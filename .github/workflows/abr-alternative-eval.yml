@@ -1,0 +1,81 @@
+name: ABR derived open-data alternative evaluation
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/abr-alternative-eval.yml']
+permissions:
+  contents: write
+concurrency:
+  group: abr-research-poc
+  cancel-in-progress: false
+jobs:
+  evaluate:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Evaluate Geolonia documented public service (small noncommercial test)
+        run: |
+          mkdir -p abr-lab/alternative-results /tmp/geo-eval
+          cd /tmp/geo-eval
+          npm install --ignore-scripts --no-audit --no-fund --save-exact @geolonia/normalize-japanese-addresses@3.2.0
+          cat > eval.mjs <<'JS'
+          import {normalize, config} from '@geolonia/normalize-japanese-addresses'
+          import fs from 'node:fs'
+          import path from 'node:path'
+          import crypto from 'node:crypto'
+          const output=path.join(process.env.GITHUB_WORKSPACE,'abr-lab/alternative-results')
+          const api=config.japaneseAddressesApi
+          const sources=[
+            {id:'yoshinobu',site:'徳川慶喜墓（公式所在地）',address:'東京都台東区谷中7-2',city:'台東区',pref:'東京都',source:'https://t-navi.city.taito.lg.jp/spot/1282',expected:'13106'},
+            {id:'unshoji',site:'運正寺（公式寺院所在地）',address:'福井県福井市足羽1丁目18番1号',city:'福井市',pref:'福井県',source:'https://otera.jodo.or.jp/temple/27-010/',expected:'18201'},
+            {id:'official-example',site:'ABR公式公開例（正常対照）',address:'東京都千代田区紀尾井町1-3',city:'千代田区',pref:'東京都',source:'https://github.com/digital-go-jp/abr-geocoder',expected:'13101'},
+            {id:'negative',site:'合成テスト・実在住所ではない',address:'架空検証文字列',source:'synthetic negative control'},
+          ]
+          const meta={}
+          for(const q of sources.filter(x=>x.city)){
+            const url=api+'/'+encodeURIComponent(q.pref)+'/'+encodeURIComponent(q.city)+'.json'
+            if(meta[url]) continue
+            try {
+              const response=await fetch(url,{signal:AbortSignal.timeout(30000)})
+              if(!response.ok)throw new Error('HTTP '+response.status)
+              const raw=await response.text()
+              const j=JSON.parse(raw)
+              meta[url]={url,meta:j.meta??null,sha256:crypto.createHash('sha256').update(raw).digest('hex'),etag:response.headers.get('etag'),last_modified:response.headers.get('last-modified'),bytes:Buffer.byteLength(raw)}
+            }catch(e){meta[url]={url,error:String(e)}}
+          }
+          for(const q of sources){
+            const t=performance.now()
+            const doc={query:q,engine:'@geolonia/normalize-japanese-addresses@3.2.0',data_source:'Geolonia住所データv2（デジタル庁ABR等を加工）',attribution:'デジタル庁アドレス・ベース・レジストリをもとに株式会社Geoloniaが作成したGeolonia住所データv2（CC BY 4.0）を日本見風録が照合・加工。元データ固有規約を別途確認。',terms:'https://github.com/geolonia/japanese-addresses-v2#ライセンス',crs:'EPSG:4326 (library documentation)',checked_at_utc:new Date().toISOString(),run_id:process.env.GITHUB_RUN_ID,api_endpoint:api,city_metadata:q.city?meta[api+'/'+encodeURIComponent(q.pref)+'/'+encodeURIComponent(q.city)+'.json']:null,usage:'research test only; no approved site coordinate',latitude:null,longitude:null,match_level:null,coordinates_level:null,unmatched_address:null}
+            try{
+              const result=await normalize(q.address,{level:8})
+              const point=result.point
+              const valid=point&&Number.isFinite(point.lat)&&Number.isFinite(point.lng)&&point.level>=3&&result.level>=3&&point.lat>=20&&point.lat<=46&&point.lng>=122&&point.lng<=154
+              Object.assign(doc,{raw_result:result,match_level:result.level??null,coordinates_level:point?.level??null,unmatched_address:result.other??null,matched_address:[result.pref,result.city,result.town,result.addr].filter(Boolean).join(''),latitude:valid?point.lat:null,longitude:valid?point.lng:null,status:valid?'research_reference_only':'no_usable_coordinate',failure_reason:valid?(point.level<8?'coarse_reference':result.other?'unmatched_suffix':'site_identity_and_source_review_required'):'no_match_or_coarse_coordinate'})
+            }catch(e){doc.status='infrastructure_failure';doc.failure_reason=String(e)}
+            doc.elapsed_ms=Math.round(performance.now()-t)
+            fs.writeFileSync(path.join(output,q.id+'.json'),JSON.stringify(doc,null,2)+'\n')
+            console.log(q.id,doc.status,doc.match_level,doc.coordinates_level,doc.elapsed_ms)
+          }
+          fs.writeFileSync(path.join(output,'geolonia-metadata.json'),JSON.stringify(meta,null,2)+'\n')
+          JS
+          node eval.mjs
+      - name: Save limited evaluation results only
+        if: always()
+        run: |
+          mkdir -p abr-lab/alternative-results
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add abr-lab/alternative-results
+          git diff --cached --quiet && exit 0
+          git commit -m 'Geolonia open-data small evaluation (research only)'
+          git fetch origin research/abr-geocoder-poc-20261203
+          git rebase origin/research/abr-geocoder-poc-20261203
+          git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203
