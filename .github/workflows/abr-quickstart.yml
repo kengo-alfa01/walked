@@ -1,0 +1,107 @@
+name: ABR official bundled-data smoke test
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/abr-quickstart.yml']
+permissions:
+  contents: write
+concurrency:
+  group: abr-research-poc
+  cancel-in-progress: false
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - name: Prepare official bundled Tokyo data (test data only)
+        run: |
+          git clone --depth 1 --branch 3.0.52 https://github.com/digital-go-jp/abr-geocoder.git /tmp/abr-upstream
+          test "$(git -C /tmp/abr-upstream rev-parse HEAD)" = 8215e09e805713f97f65604a8acd9e6dbf5d0bf5
+          cd /tmp/abr-upstream/quickstart
+          sha256sum tokyo_basic.duckdb
+          stat -c '%s' tokyo_basic.duckdb
+          /usr/bin/time -p docker compose up -d --build
+          curl --fail --silent --show-error --retry 20 --retry-delay 2 --retry-all-errors http://127.0.0.1:3001/health
+      - name: Convert the real public address and test duplicate and no-match behavior
+        run: |
+          python3 - <<'PY'
+          import datetime, hashlib, json, os, pathlib, time, urllib.parse, urllib.request
+          out=pathlib.Path("abr-lab/quickstart-results")
+          out.mkdir(exist_ok=True)
+          cache=pathlib.Path("/tmp/abr-upstream/quickstart/tokyo_basic.duckdb")
+          digest=hashlib.sha256(cache.read_bytes()).hexdigest()
+          memo={}
+          for f in sorted(pathlib.Path("abr-lab/requests").glob("*.json")):
+              q=json.loads(f.read_text())
+              addr=q["address"]
+              reused=addr in memo
+              if not reused:
+                  start=time.monotonic()
+                  u="http://127.0.0.1:3001/geocode?"+urllib.parse.urlencode({"address":addr,"pref":"13","category":"basic","limit":5})
+                  try:
+                      with urllib.request.urlopen(u,timeout=60) as r: raw=json.load(r)
+                      err=None
+                  except Exception as e:
+                      raw=None
+                      err=str(e)
+                  memo[addr]=(raw,err,round(time.monotonic()-start,4))
+              raw,err,elapsed=memo[addr]
+              features=(raw or {}).get("features") or []
+              first=features[0] if features else {}
+              p=first.get("properties") or {}
+              co=(first.get("geometry") or {}).get("coordinates")
+              valid=bool(co and len(co)==2 and co[0] is not None and co[1] is not None and 122<=co[0]<=154 and 20<=co[1]<=46)
+              valid=valid and p.get("match_level") not in (None,"unknown","pref","city")
+              result={"request":q,"request_sha256":hashlib.sha256(json.dumps(q,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()).hexdigest(),"status":"test_data_reference_only" if valid else "test_no_usable_coordinate","failure_reason":err or ("no usable coordinate or insufficient match" if not valid else "official bundled test dataset; not current data"),"latitude":co[1] if valid else None,"longitude":co[0] if valid else None,"match_level":p.get("match_level"),"coordinates_level":p.get("coordinates_level"),"unmatched_address":p.get("unmatched_address"),"matched_address":p.get("matched_address"),"raw_response":raw,"reused_in_run":reused,"elapsed_seconds":elapsed,"run_id":os.environ["GITHUB_RUN_ID"],"processed_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"engine":"ABR Geocoder v3.0.52","upstream_commit":"8215e09e805713f97f65604a8acd9e6dbf5d0bf5","data_source":"Digital Agency official quickstart/tokyo_basic.duckdb (bundled TEST data; NOT verified current ABR)","data_url":"https://github.com/digital-go-jp/abr-geocoder/tree/3.0.52/quickstart","data_terms":"https://www.digital.go.jp/policies/base_registry_address_tos","cache_sha256":digest,"cache_bytes":cache.stat().st_size,"dataset_release_date":None,"datum":"unverified; GeoJSON longitude/latitude order only","usage":"TEST ONLY. Never use for approval or game coordinates."}
+              (out/(q["id"]+".json")).write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
+          print("records",len(list(out.glob("*.json"))),"unique queries",len(memo))
+          PY
+      - name: Inspect official public DCAT metadata for national archive size
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re, urllib.request, urllib.parse, datetime
+          out=pathlib.Path("abr-lab/quickstart-results")
+          out.mkdir(exist_ok=True)
+          url="https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json"
+          doc={"url":url,"checked_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"note":"Metadata only; no restricted download retry or bypass. Size totals only when all matching distributions declare byteSize."}
+          try:
+              with urllib.request.urlopen(url,timeout=45) as response:
+                  data=json.load(response)
+              groups={}
+              for d in data.get("dataset",[]):
+                  for v in d.get("distribution",[]):
+                      link=v.get("accessURL") or v.get("downloadURL") or ""
+                      path=urllib.parse.urlparse(link).path
+                      if not path.endswith(".csv.zip"):continue
+                      group=path.strip("/").split("/")[0]
+                      if not group.startswith("mt_"):continue
+                      item=groups.setdefault(group,{})
+                      size=v.get("byteSize")
+                      if isinstance(size,str) and size.isdigit():size=int(size)
+                      if not isinstance(size,(float,int)):size=None
+                      item[link]={"bytes":size,"modified":d.get("modified"),"path":path}
+              doc["datasets"]=len(data.get("dataset",[]))
+              doc["groups"]={g:{"distribution_count":len(a),"with_byte_size":sum(x["bytes"] is not None for x in a.values()),"sum_known_bytes":sum(x["bytes"] or 0 for x in a.values()),"example":list(a.values())[:1]} for g,a in sorted(groups.items())}
+          except Exception as e:doc["error"]=str(e)
+          (out/"catalog-metadata.json").write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n")
+          PY
+      - name: Save test-only results to the research branch
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add abr-lab/quickstart-results
+          git diff --cached --quiet && exit 0
+          git commit -m 'ABR quickstart test evidence (not current dataset)'
+          git fetch origin research/abr-geocoder-poc-20261203
+          git rebase origin/research/abr-geocoder-poc-20261203
+          git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203
+      - name: Cleanup
+        if: always()
+        run: |
+          if test -d /tmp/abr-upstream/quickstart; then cd /tmp/abr-upstream/quickstart; docker compose down -v || true; fi
