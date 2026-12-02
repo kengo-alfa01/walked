@@ -1,0 +1,46 @@
+{
+  "address": "東京都台東区谷中7-2",
+  "source_url": "https://t-navi.city.taito.lg.jp/spot/1282",
+  "engine": "jageocoder 2.2.1.1",
+  "dictionary": "gaiku_all_v22.20260417.zip",
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "2d86aafda71a48371a810188fcfcebda91b510deed3aff95db62b060a641fdbe",
+  "data_source": "株式会社情報試作室 Jageocoder 全国街区辞書（国土交通省位置参照情報等の加工）",
+  "terms_url": "https://www.info-proto.com/static/jageocoder/latest/",
+  "usage": "research evaluation only; dictionary-specific terms and coordinate reference system not yet approved",
+  "run_id": "46995818660",
+  "processed_at_utc": "2026-12-02T23:34:44.463007+00:00",
+  "latitude": 35.723588,
+  "longitude": 139.77195,
+  "address_match_level": 7,
+  "coordinate_level": null,
+  "unmatched_address": "",
+  "raw_result": {
+    "matched": "東京都台東区谷中7-2",
+    "candidates": [
+      {
+        "id": 5985137,
+        "name": "2番",
+        "x": 139.77195,
+        "y": 35.723588,
+        "level": 7,
+        "priority": 3,
+        "note": "",
+        "parent_id": 5985125,
+        "sibling_id": 5985138,
+        "fullname": [
+          "東京都",
+          "台東区",
+          "谷中",
+          "七丁目",
+          "2番"
+        ]
+      }
+    ]
+  },
+  "matched": "東京都台東区谷中7-2",
+  "candidate_count": 1,
+  "status": "research_reference_only",
+  "failure_reason": "not site-verified; coordinate resolution requires source check",
+  "elapsed_ms": 1.91
+}

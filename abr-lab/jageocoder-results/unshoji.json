@@ -1,0 +1,46 @@
+{
+  "address": "福井県福井市足羽1丁目18番1号",
+  "source_url": "https://otera.jodo.or.jp/temple/27-010/",
+  "engine": "jageocoder 2.2.1.1",
+  "dictionary": "gaiku_all_v22.20260417.zip",
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "2d86aafda71a48371a810188fcfcebda91b510deed3aff95db62b060a641fdbe",
+  "data_source": "株式会社情報試作室 Jageocoder 全国街区辞書（国土交通省位置参照情報等の加工）",
+  "terms_url": "https://www.info-proto.com/static/jageocoder/latest/",
+  "usage": "research evaluation only; dictionary-specific terms and coordinate reference system not yet approved",
+  "run_id": "46995818660",
+  "processed_at_utc": "2026-12-02T23:34:44.465064+00:00",
+  "latitude": 36.059899,
+  "longitude": 136.20859,
+  "address_match_level": 7,
+  "coordinate_level": null,
+  "unmatched_address": "1号",
+  "raw_result": {
+    "matched": "福井県福井市足羽1丁目18番",
+    "candidates": [
+      {
+        "id": 7390124,
+        "name": "18番",
+        "x": 136.20859,
+        "y": 36.059899,
+        "level": 7,
+        "priority": 3,
+        "note": "",
+        "parent_id": 7390114,
+        "sibling_id": 7390125,
+        "fullname": [
+          "福井県",
+          "福井市",
+          "足羽",
+          "一丁目",
+          "18番"
+        ]
+      }
+    ]
+  },
+  "matched": "福井県福井市足羽1丁目18番",
+  "candidate_count": 1,
+  "status": "research_reference_only",
+  "failure_reason": "not site-verified; coordinate resolution requires source check",
+  "elapsed_ms": 1.34
+}

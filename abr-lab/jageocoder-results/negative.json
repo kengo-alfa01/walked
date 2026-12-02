@@ -1,0 +1,44 @@
+{
+  "address": "架空検証文字列",
+  "source_url": "synthetic negative control",
+  "engine": "jageocoder 2.2.1.1",
+  "dictionary": "gaiku_all_v22.20260417.zip",
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "2d86aafda71a48371a810188fcfcebda91b510deed3aff95db62b060a641fdbe",
+  "data_source": "株式会社情報試作室 Jageocoder 全国街区辞書（国土交通省位置参照情報等の加工）",
+  "terms_url": "https://www.info-proto.com/static/jageocoder/latest/",
+  "usage": "research evaluation only; dictionary-specific terms and coordinate reference system not yet approved",
+  "run_id": "46995818660",
+  "processed_at_utc": "2026-12-02T23:34:44.467502+00:00",
+  "latitude": 35.862285,
+  "longitude": 139.741148,
+  "address_match_level": 5,
+  "coordinate_level": null,
+  "unmatched_address": "架空検証文字列",
+  "raw_result": {
+    "matched": "",
+    "candidates": [
+      {
+        "id": 3971054,
+        "name": "大字",
+        "x": 139.741148,
+        "y": 35.862285,
+        "level": 5,
+        "priority": 3,
+        "note": "",
+        "parent_id": 3970846,
+        "sibling_id": 3971079,
+        "fullname": [
+          "埼玉県",
+          "川口市",
+          "大字"
+        ]
+      }
+    ]
+  },
+  "matched": "",
+  "candidate_count": 1,
+  "status": "research_reference_only",
+  "failure_reason": "not site-verified; coordinate resolution requires source check",
+  "elapsed_ms": 0.33
+}

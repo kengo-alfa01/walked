@@ -1,0 +1,27 @@
+{
+  "catalog": "https://www.info-proto.com/static/jageocoder/latest/",
+  "file": "gaiku_all_v22.20260417.zip",
+  "published_dictionary_date": "2026-04-17",
+  "scope": "nationwide street-block dictionary; NOT full residence/parcel dictionary",
+  "expected_bytes": 374239218,
+  "expected_sha1": "eab282940e124376995c67bbe01d1e405b3a2df6",
+  "checked_at_utc": "2026-12-02T23:34:27.045094+00:00",
+  "url": "https://www.info-proto.com/static/jageocoder/latest/gaiku_all_v22.20260417.zip",
+  "last_modified": "Tue, 21 Apr 2026 04:45:09 GMT",
+  "content_length": "374239218",
+  "download_bytes": 374239218,
+  "download_seconds": 13.0,
+  "sha1": "eab282940e124376995c67bbe01d1e405b3a2df6",
+  "sha256": "2d86aafda71a48371a810188fcfcebda91b510deed3aff95db62b060a641fdbe",
+  "status": "dictionary_ready",
+  "uncompressed_bytes": 1495413007,
+  "license_files": [
+    {
+      "name": "README.md",
+      "sha256": "a8595b14b6ebab6c8f44155efaac49d818a4f9514f867a26d70eed8b449d3bdf",
+      "bytes": 6231
+    }
+  ],
+  "license_review_pending": true,
+  "install_and_init_seconds": 3.435
+}
