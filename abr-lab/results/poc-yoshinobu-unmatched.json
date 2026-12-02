@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "request": {
+    "id": "poc-yoshinobu-unmatched",
+    "address": "東京都台東区谷中7-2 架空検証文字列",
+    "kind": "synthetic_unmatched_suffix",
+    "pref": "13",
+    "category": "rsdtdsp",
+    "public_address_confirmed": true,
+    "site": "徳川慶喜の墓（公表住所、実墓位置未確定）",
+    "source_url": "https://t-navi.city.taito.lg.jp/spot/1282",
+    "source_checked": "2026-12-03",
+    "department": "幕末・明治／共通基盤検証",
+    "usage": "研究のみ; 史跡実位置・公開承認ではない"
+  },
+  "request_sha256": "bd6aed325837aba4ef0268ab3817638915859b063683fb130bc86f1c613824ee",
+  "run_id": "46992203903",
+  "attempt": "1",
+  "processed_at_utc": "2026-12-02T23:13:12.200079+00:00",
+  "engine": "ABR Geocoder v3.0.52",
+  "upstream_commit": "8215e09e805713f97f65604a8acd9e6dbf5d0bf5",
+  "data_source": "デジタル庁 アドレス・ベース・レジストリ",
+  "data_url": "https://www.digital.go.jp/policies/base_registry_address",
+  "terms_url": "https://www.digital.go.jp/policies/base_registry_address_tos",
+  "license": "PDL1.0 subject to dataset-specific terms; rsdtdsp pilot excludes parcel",
+  "dataset_scope": {
+    "pref": "13",
+    "category": "rsdtdsp"
+  },
+  "data_import_date_utc": "2026-12-02",
+  "dataset_release_date": null,
+  "datum": "GeoJSON lon/lat; geodetic datum requires source metadata confirmation",
+  "usage": "research candidate only; never an approved site coordinate",
+  "latitude": null,
+  "longitude": null,
+  "match_level": null,
+  "coordinates_level": null,
+  "unmatched_address": null,
+  "failure_reason": "workflow stage failed; inspect Actions job logs",
+  "status": "infrastructure_failure"
+}

@@ -1,0 +1,19 @@
+{
+  "started_at": "2026-12-02T23:11:08Z",
+  "recorded_at": "2026-12-02T23:13:05.521751+00:00",
+  "upstream_commit": "8215e09e805713f97f65604a8acd9e6dbf5d0bf5",
+  "scope": {
+    "pref": "13",
+    "category": "rsdtdsp"
+  },
+  "volume_bytes_raw": {
+    "abr_postgres_data": "Unable to find image 'busybox:latest' locally\nlatest: Pulling from library/busybox\n37bb94b0940b: Pulling fs layer\n37bb94b0940b: Verifying Checksum\n37bb94b0940b: Download complete\n37bb94b0940b: Pull complete\nDigest: sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4\nStatus: Downloaded newer image for busybox:latest\n48376349\t/v",
+    "abr_abrdb_data": "4096\t/v",
+    "abr_abrg_cache": "4096\t/v"
+  },
+  "download_manifest_raw": "",
+  "docker_system_df": "TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE\nImages          10        1         3.196GB   2.804GB (87%)\nContainers      1         1         63B       0B (0%)\nLocal Volumes   3         1         48.25MB   0B (0%)\nBuild Cache     52        0         1.741GB   1.741GB",
+  "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/root       145G   63G   82G  44% /",
+  "memory": "total        used        free      shared  buff/cache   available\nMem:           15983        2746        8865          62        4780       13237\nSwap:           3071           0        3071",
+  "persistent_cache": false
+}
