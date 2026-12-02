@@ -1,0 +1,199 @@
+name: Nationwide residence and parcel dictionary pilot
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/jageocoder-jukyo-eval.yml']
+permissions:
+  contents: write
+concurrency:
+  group: abr-research-poc
+  cancel-in-progress: false
+jobs:
+  evaluate:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download official published archive once and validate size SHA1 SHA256 and space
+        run: |
+          mkdir -p abr-lab/jukyo-results
+          python -m pip install --disable-pip-version-check 'jageocoder==2.2.1.1'
+          python - <<'PY'
+          import datetime, hashlib, json, pathlib, time, urllib.request, urllib.parse, shutil, zipfile, stat
+          from html.parser import HTMLParser
+          p=pathlib.Path('abr-lab/jukyo-results')
+          m={'catalog':'https://www.info-proto.com/static/jageocoder/latest/','file':'jukyo_all_v22.20260417.zip','published_dictionary_date':'2026-04-17','scope':'nationwide residence and parcel dictionary v2.2','expected_bytes':5599646978,'expected_sha1':'3f100270c487764a249f3c9b456f77f3c20c4229','checked_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'disk_free_before_download':shutil.disk_usage('/tmp').free,'status':'started'}
+          def save():
+              (p/'dictionary-metadata.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.urls=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag=='a':
+                      href=dict(attrs).get('href')
+                      if href:self.urls.append(href)
+          save()
+          try:
+              if m['disk_free_before_download'] < m['expected_bytes']+8*1024**3:raise ValueError('insufficient free disk even for archive and reserve; no paid runner')
+              parser=Links()
+              with urllib.request.urlopen(m['catalog'],timeout=30) as r:parser.feed(r.read().decode('utf-8'))
+              matches=[urllib.parse.urljoin(m['catalog'],x) for x in parser.urls if urllib.parse.urlparse(x).path.endswith('/'+m['file']) or urllib.parse.urlparse(x).path==m['file']]
+              if len(set(matches))!=1:raise ValueError('published archive link not uniquely identified')
+              url=matches[0]
+              if urllib.parse.urlparse(url).hostname!='www.info-proto.com' or not url.startswith('https://'):raise ValueError('unexpected archive host')
+              m['url']=url
+              start=time.monotonic()
+              h=hashlib.sha1(); h256=hashlib.sha256(); n=0
+              with urllib.request.urlopen(url,timeout=60) as r, open('/tmp/jageocoder-jukyo.zip','wb') as f:
+                  m['last_modified']=r.headers.get('Last-Modified')
+                  m['content_length']=r.headers.get('Content-Length')
+                  if m['content_length'] and int(m['content_length'])!=m['expected_bytes']:raise ValueError('unexpected Content-Length')
+                  next_report=1024**3
+                  while True:
+                      if time.monotonic()-start>720:raise TimeoutError('single download exceeded 720 seconds')
+                      chunk=r.read(4*1024*1024)
+                      if not chunk:break
+                      n+=len(chunk)
+                      if n>m['expected_bytes']:raise ValueError('archive larger than published size')
+                      h.update(chunk);h256.update(chunk);f.write(chunk)
+                      if n>=next_report:
+                          print('downloaded bytes',n,flush=True)
+                          next_report+=1024**3
+              m.update(download_bytes=n,download_seconds=round(time.monotonic()-start,3),sha1=h.hexdigest(),sha256=h256.hexdigest())
+              if n!=m['expected_bytes'] or h.hexdigest()!=m['expected_sha1']:raise ValueError('size/hash mismatch')
+              with zipfile.ZipFile('/tmp/jageocoder-jukyo.zip') as a:
+                  entries=a.infolist()
+                  if any(pathlib.PurePosixPath(i.filename).is_absolute() or '..' in pathlib.PurePosixPath(i.filename).parts or stat.S_ISLNK(i.external_attr>>16) for i in entries):raise ValueError('unsafe archive path or symlink')
+                  m['uncompressed_bytes']=sum(i.file_size for i in entries)
+                  m['disk_free_before_extract']=shutil.disk_usage('/tmp').free
+                  if m['uncompressed_bytes']+4*1024**3>m['disk_free_before_extract']:raise ValueError('insufficient free disk for extraction and reserve; no paid runner')
+                  names=[i.filename for i in entries if pathlib.PurePosixPath(i.filename).name.lower() in ('readme.md','readme.txt')]
+                  if 'README.md' not in names:raise ValueError('required archive root README.md missing')
+                  license_raw=a.read('README.md')
+                  license_text=license_raw.decode('utf-8-sig')
+                  m['license_readme']={'name':'README.md','sha256':hashlib.sha256(license_raw).hexdigest(),'bytes':len(license_raw),'archive_license_date_expected':'2026-04-17','commercial_noncommercial_allowed':'商用・非商用を問わず' in license_text,'publication_attribution_required':'二次利用' in license_text,'gsi_approval_R8JHs42':'R 8JHs 42' in license_text,'readme_must_accompany_database':'README.md' in license_text}
+                  # Gate this test on the actual accompanying terms matching the publisher's documented conditions.
+                  if not all(m['license_readme'][x] for x in ['commercial_noncommercial_allowed','publication_attribution_required','gsi_approval_R8JHs42','readme_must_accompany_database']):raise ValueError('actual archive terms differ from reviewed published conditions; stop before public output')
+                  m['license_url']='https://jageocoder.info-proto.com/license'
+                  m['license_review']='publisher terms and accompanying README consistency checks passed for this research test; attribution attached to each result; no dictionary redistribution'
+              m['status']='verified_archive'
+          except Exception as e:
+              m.update(status='download_or_preflight_failure',failure_reason=type(e).__name__+': '+str(e))
+          save()
+          print(json.dumps({k:m.get(k) for k in ['status','download_bytes','download_seconds','uncompressed_bytes','disk_free_before_extract','failure_reason']},ensure_ascii=False))
+          if m['status']!='verified_archive':raise SystemExit(2)
+          PY
+      - name: Install nationwide dictionary and run independent quality gates
+        run: |
+          python - <<'PY'
+          import pathlib, json, hashlib, time, os, datetime, math, shutil, resource, jageocoder
+          p=pathlib.Path('abr-lab/jukyo-results')
+          m=json.loads((p/'dictionary-metadata.json').read_text())
+          z='/tmp/jageocoder-jukyo.zip'
+          d=pathlib.Path('/tmp/jageocoder-jukyo')
+          attribution=[
+            {'source':'国土交通省「位置参照情報」を加工','url':'https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi'},
+            {'source':'国土地理院「電子国土基本図住居表示住所」を加工','url':'https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html'},
+            {'source':'Geolonia Inc.「Geolonia 住所データ」を加工','url':'https://geolonia.github.io/japanese-addresses/'},
+            {'source':'「アドレス・ベース・レジストリ」を加工','url':'https://www.digital.go.jp/policies/base_registry_address'},
+            {'source':'「登記所備付地図データ」（法務省）をデジタル庁が加工したデータを再加工','url':'https://front.geospatial.jp/moj-chizu-xml-readme/'}
+          ]
+          try:
+              start=time.monotonic()
+              jageocoder.install_dictionary(z,db_dir=str(d),skip_confirmation=True)
+              if hashlib.sha256((d/'README.md').read_bytes()).hexdigest()!=m['license_readme']['sha256']:raise ValueError('accompanying terms not preserved')
+              extract_seconds=round(time.monotonic()-start,3)
+              init=time.monotonic()
+              jageocoder.init(db_dir=str(d),mode='r',best_only=True)
+              m['extract_seconds']=extract_seconds
+              m['init_seconds']=round(time.monotonic()-init,3)
+              m['disk_free_after_extract']=shutil.disk_usage('/tmp').free
+              m['status']='dictionary_ready'
+              m['engine']='jageocoder 2.2.1.1'
+              m['attribution']=attribution
+              m['data_provider']='株式会社情報試作室加工 jageocoder 用住所データベース（住居表示レベル）'
+              m['datum']='座標は経緯度。元データ別の測地系・個別点の座標精度は別途確認。'
+              (p/'dictionary-metadata.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+              # Only published public institution/site addresses and explicitly synthetic controls.
+              queries=[
+                ('yoshinobu','東京都台東区谷中7-2','https://t-navi.city.taito.lg.jp/spot/1282','東京都','台東区','public grave address; not grave stone'),
+                ('unshoji','福井県福井市足羽1丁目18番1号','https://otera.jodo.or.jp/temple/27-010/','福井県','福井市','public temple address'),
+                ('official-example','東京都千代田区紀尾井町1-3','https://github.com/digital-go-jp/abr-geocoder','東京都','千代田区','official ABR example'),
+                ('sekigahara','岐阜県不破郡関ケ原町関ケ原894-55','https://sekigahara.pref.gifu.lg.jp/guide/','岐阜県','関ケ原町','public museum address; parcel-form test'),
+                ('duplicate','東京都台東区谷中7-2','https://t-navi.city.taito.lg.jp/spot/1282','東京都','台東区','duplicate request test'),
+                ('suffix','東京都台東区谷中7-2 架空検証文字列','https://t-navi.city.taito.lg.jp/spot/1282','東京都','台東区','synthetic unmatched suffix'),
+                ('negative','架空検証文字列','synthetic negative control',None,None,'reject even if candidate returned'),
+                ('wrong-municipality','東京都千代田区紀尾井町1-3','https://github.com/digital-go-jp/abr-geocoder','東京都','台東区','intentional mismatched expected municipality')
+              ]
+              memo={}; results=[]
+              for name,address,url,pref,city,case in queries:
+                  t=time.monotonic()
+                  out={'id':name,'address':address,'source_url':url,'case':case,'expected_pref':pref,'expected_city':city,'engine':m['engine'],'dictionary':m['file'],'dictionary_date':m['published_dictionary_date'],'dictionary_sha256':m['sha256'],'data_provider':m['data_provider'],'attribution':attribution,'terms_url':m['license_url'],'datum':m['datum'],'usage':'research only; never an approved site coordinate','run_id':os.environ.get('GITHUB_RUN_ID'),'processed_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'latitude':None,'longitude':None,'address_match_level':None,'coordinates_level':None,'unmatched_address':None,'approved':False}
+                  try:
+                      reused=address in memo
+                      if not reused:memo[address]=jageocoder.search(address)
+                      result=memo[address]
+                      matched=result.get('matched','') or ''
+                      candidates=result.get('candidates') or []
+                      c=candidates[0] if len(candidates)==1 else {}
+                      full=c.get('fullname') or []
+                      lat=c.get('y');lon=c.get('x');level=c.get('level')
+                      out.update(reused_in_run=reused,matched=matched,candidate_count=len(candidates),address_match_level=level,unmatched_address=address[len(matched):] if address.startswith(matched) else None)
+                      reason=None
+                      if not matched.strip():reason='empty_match'
+                      elif not address.startswith(matched):reason='match_not_exact_input_prefix'
+                      elif not pref or not city:reason='negative_control_no_expected_municipality'
+                      elif len(candidates)!=1:reason='no_unique_candidate'
+                      elif not full or full[0]!=pref or city not in full[:4]:reason='municipality_mismatch'
+                      elif not isinstance(level,int) or level<5:reason='coarse_address_match'
+                      elif not all(isinstance(x,(float,int)) and math.isfinite(x) for x in (lat,lon)) or not (20<=lat<=46 and 122<=lon<=154):reason='invalid_coordinate'
+                      if reason:
+                          out.update(status='rejected',failure_reason=reason)
+                      else:
+                          out.update(status='research_reference_only',latitude=lat,longitude=lon,normalized_address=''.join(full),candidate_id=c.get('id'),candidate_priority=c.get('priority'),candidate_note=c.get('note'),failure_reason='unmatched_suffix_requires_review' if out['unmatched_address'] else 'address_match_only; coordinate_precision_and_site_identity_unverified')
+                  except Exception as e:
+                      out.update(status='infrastructure_failure',failure_reason=type(e).__name__+': '+str(e))
+                  out['elapsed_ms']=round(1000*(time.monotonic()-t),3)
+                  (p/(name+'.json')).write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
+                  results.append(out)
+                  print(name,out['status'],out['address_match_level'],out['elapsed_ms'],flush=True)
+              m['peak_process_rss_kib']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+              m['result_count']=len(results)
+              m['unique_api_calls']=len(memo)
+              m['usable_research_candidates']=sum(r['status']=='research_reference_only' for r in results)
+              by_id={r['id']:r for r in results}
+              m['quality_checks']={
+                'negative_rejected':by_id['negative']['status']=='rejected' and by_id['negative']['latitude'] is None,
+                'wrong_municipality_rejected':by_id['wrong-municipality']['status']=='rejected' and by_id['wrong-municipality']['latitude'] is None,
+                'duplicate_reused':by_id['duplicate'].get('reused_in_run') is True or by_id['yoshinobu'].get('reused_in_run') is True,
+                'duplicate_coordinates_equal':all(by_id['duplicate'][k]==by_id['yoshinobu'][k] for k in ['latitude','longitude','matched']),
+                'suffix_preserved':bool(by_id['suffix'].get('unmatched_address')),
+                'no_approved_site_points':all(r['approved'] is False for r in results)}
+              m['quality_checks_pass']=all(m['quality_checks'].values())
+              m['status']='completed' if m['quality_checks_pass'] else 'quality_gate_failed'
+              (p/'summary.json').write_text(json.dumps({'metadata':m,'results':results},ensure_ascii=False,indent=2)+'\n')
+          except Exception as e:
+              m.update(status='dictionary_failure',failure_reason=type(e).__name__+': '+str(e))
+          (p/'dictionary-metadata.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+          print(json.dumps({k:m.get(k) for k in ['status','extract_seconds','init_seconds','result_count','quality_checks','failure_reason']},ensure_ascii=False))
+          if m['status']!='completed':raise SystemExit(2)
+          PY
+      - name: Save small JSON evidence only (do not upload or cache database)
+        if: always()
+        run: |
+          mkdir -p abr-lab/jukyo-results
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add abr-lab/jukyo-results
+          git diff --cached --quiet && exit 0
+          git commit -m 'Nationwide residence-parcel dictionary pilot evidence (research only)'
+          git fetch origin research/abr-geocoder-poc-20261203
+          git rebase origin/research/abr-geocoder-poc-20261203
+          git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203
