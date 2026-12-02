@@ -1,0 +1,133 @@
+name: Address dictionary offline evaluation
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/jageocoder-offline-eval.yml']
+permissions:
+  contents: write
+concurrency:
+  group: abr-research-poc
+  cancel-in-progress: false
+jobs:
+  evaluate:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download published street-block dictionary once and verify it
+        run: |
+          mkdir -p abr-lab/jageocoder-results
+          python -m pip install --disable-pip-version-check 'jageocoder==2.2.1.1'
+          python - <<'PY'
+          import datetime, hashlib, json, pathlib, time, urllib.request, urllib.parse
+          from html.parser import HTMLParser
+          p=pathlib.Path('abr-lab/jageocoder-results')
+          m={'catalog':'https://www.info-proto.com/static/jageocoder/latest/','file':'gaiku_all_v22.20260417.zip','published_dictionary_date':'2026-04-17','scope':'nationwide street-block dictionary; NOT full residence/parcel dictionary','expected_bytes':374239218,'expected_sha1':'eab282940e124376995c67bbe01d1e405b3a2df6','checked_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.urls=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag=='a':
+                      href=dict(attrs).get('href')
+                      if href:self.urls.append(href)
+          try:
+              parser=Links()
+              with urllib.request.urlopen(m['catalog'],timeout=25) as r:parser.feed(r.read().decode('utf-8'))
+              matches=[urllib.parse.urljoin(m['catalog'],x) for x in parser.urls if urllib.parse.urlparse(x).path.endswith('/'+m['file']) or urllib.parse.urlparse(x).path==m['file']]
+              assert len(set(matches))==1, 'published archive link not uniquely identified'
+              url=matches[0]
+              assert urllib.parse.urlparse(url).hostname=='www.info-proto.com' and url.startswith('https://'), 'unexpected archive host'
+              m['url']=url
+              start=time.monotonic()
+              h=hashlib.sha1(); h256=hashlib.sha256(); n=0
+              with urllib.request.urlopen(url,timeout=40) as r, open('/tmp/jageocoder-gaiku.zip','wb') as f:
+                  m['last_modified']=r.headers.get('Last-Modified')
+                  m['content_length']=r.headers.get('Content-Length')
+                  while True:
+                      if time.monotonic()-start>150:raise TimeoutError('bounded single download exceeded 150 seconds')
+                      chunk=r.read(1024*1024)
+                      if not chunk:break
+                      n+=len(chunk)
+                      if n>m['expected_bytes']:raise ValueError('archive larger than published size')
+                      h.update(chunk);h256.update(chunk);f.write(chunk)
+              m.update(download_bytes=n,download_seconds=round(time.monotonic()-start,3),sha1=h.hexdigest(),sha256=h256.hexdigest())
+              if n!=m['expected_bytes'] or h.hexdigest()!=m['expected_sha1']:raise ValueError('size/hash mismatch')
+              m['status']='verified_archive'
+          except Exception as e:
+              m.update(status='download_failure',failure_reason=type(e).__name__+': '+str(e))
+          (p/'dictionary-metadata.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+          if m['status']!='verified_archive':raise SystemExit(2)
+          PY
+      - name: Install local dictionary and evaluate public site addresses
+        run: |
+          python - <<'PY'
+          import pathlib, json, hashlib, zipfile, time, os, datetime, math, jageocoder
+          p=pathlib.Path('abr-lab/jageocoder-results')
+          m=json.loads((p/'dictionary-metadata.json').read_text())
+          z='/tmp/jageocoder-gaiku.zip'
+          d=pathlib.Path('/tmp/jageocoder-gaiku')
+          try:
+              with zipfile.ZipFile(z) as a:
+                  entries=a.infolist()
+                  if any(pathlib.PurePosixPath(i.filename).is_absolute() or '..' in pathlib.PurePosixPath(i.filename).parts for i in entries):raise ValueError('unsafe archive path')
+                  m['uncompressed_bytes']=sum(i.file_size for i in entries)
+                  names=[i.filename for i in entries if pathlib.PurePosixPath(i.filename).name.lower() in ('readme.md','readme.txt')]
+                  if not names:raise ValueError('archive lacks required terms readme')
+                  m['license_files']=[{'name':x,'sha256':hashlib.sha256(a.read(x)).hexdigest(),'bytes':len(a.read(x))} for x in names]
+                  m['license_review_pending']=True
+              start=time.monotonic()
+              jageocoder.install_dictionary(z,db_dir=str(d),skip_confirmation=True)
+              jageocoder.init(db_dir=str(d),mode='r')
+              m['install_and_init_seconds']=round(time.monotonic()-start,3)
+              m['status']='dictionary_ready'
+              queries=[
+                ('yoshinobu','東京都台東区谷中7-2','https://t-navi.city.taito.lg.jp/spot/1282'),
+                ('unshoji','福井県福井市足羽1丁目18番1号','https://otera.jodo.or.jp/temple/27-010/'),
+                ('official-example','東京都千代田区紀尾井町1-3','https://github.com/digital-go-jp/abr-geocoder'),
+                ('negative','架空検証文字列','synthetic negative control')]
+              for name,address,url in queries:
+                  t=time.monotonic()
+                  out={'address':address,'source_url':url,'engine':'jageocoder 2.2.1.1','dictionary':m['file'],'dictionary_date':m['published_dictionary_date'],'dictionary_sha256':m['sha256'],'data_source':'株式会社情報試作室 Jageocoder 全国街区辞書（国土交通省位置参照情報等の加工）','terms_url':'https://www.info-proto.com/static/jageocoder/latest/','usage':'research evaluation only; dictionary-specific terms and coordinate reference system not yet approved','run_id':os.environ.get('GITHUB_RUN_ID'),'processed_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'latitude':None,'longitude':None,'address_match_level':None,'coordinate_level':None,'unmatched_address':None}
+                  try:
+                      result=jageocoder.search(address)
+                      out['raw_result']=result
+                      matched=result.get('matched','')
+                      candidates=result.get('candidates') or []
+                      out['matched']=matched
+                      out['unmatched_address']=address[len(matched):] if address.startswith(matched) else None
+                      out['candidate_count']=len(candidates)
+                      if len(candidates)==1:
+                          c=candidates[0];lat=c.get('y');lon=c.get('x')
+                          out['address_match_level']=c.get('level')
+                          if isinstance(lat,(float,int)) and isinstance(lon,(float,int)) and 20<=lat<=46 and 122<=lon<=154 and c.get('level',0)>=5:
+                              out.update(latitude=lat,longitude=lon,status='research_reference_only',failure_reason='not site-verified; coordinate resolution requires source check')
+                          else:out.update(status='no_usable_coordinate',failure_reason='insufficient level or invalid coordinates')
+                      else:out.update(status='no_usable_coordinate',failure_reason='no match or multiple candidates')
+                  except Exception as e:out.update(status='infrastructure_failure',failure_reason=str(e))
+                  out['elapsed_ms']=round(1000*(time.monotonic()-t),2)
+                  (p/(name+'.json')).write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
+                  print(name,out['status'],out['address_match_level'],out['elapsed_ms'])
+          except Exception as e:
+              m.update(status='dictionary_failure',failure_reason=type(e).__name__+': '+str(e))
+          (p/'dictionary-metadata.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+          if m['status']!='dictionary_ready':raise SystemExit(2)
+          PY
+      - name: Save small evaluation evidence only (no dictionary upload)
+        if: always()
+        run: |
+          mkdir -p abr-lab/jageocoder-results
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add abr-lab/jageocoder-results
+          git diff --cached --quiet && exit 0
+          git commit -m 'Local street-block dictionary evaluation evidence (research only)'
+          git fetch origin research/abr-geocoder-poc-20261203
+          git rebase origin/research/abr-geocoder-poc-20261203
+          git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203
