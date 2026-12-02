@@ -1,0 +1,56 @@
+{
+  "id": "sekigahara",
+  "address": "岐阜県不破郡関ケ原町関ケ原894-55",
+  "source_url": "https://sekigahara.pref.gifu.lg.jp/guide/",
+  "case": "public museum address; parcel-form test",
+  "expected_pref": "岐阜県",
+  "expected_city": "関ケ原町",
+  "engine": "jageocoder 2.2.1.1",
+  "dictionary": "jukyo_all_v22.20260417.zip",
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "752685a1c7e59abedab77ee33043eef4ef2f396d4d1f4191f8d7ce573521ed82",
+  "data_provider": "株式会社情報試作室加工 jageocoder 用住所データベース（住居表示レベル）",
+  "attribution": [
+    {
+      "source": "国土交通省「位置参照情報」を加工",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    {
+      "source": "国土地理院「電子国土基本図住居表示住所」を加工",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+    },
+    {
+      "source": "Geolonia Inc.「Geolonia 住所データ」を加工",
+      "url": "https://geolonia.github.io/japanese-addresses/"
+    },
+    {
+      "source": "「アドレス・ベース・レジストリ」を加工",
+      "url": "https://www.digital.go.jp/policies/base_registry_address"
+    },
+    {
+      "source": "「登記所備付地図データ」（法務省）をデジタル庁が加工したデータを再加工",
+      "url": "https://front.geospatial.jp/moj-chizu-xml-readme/"
+    }
+  ],
+  "terms_url": "https://jageocoder.info-proto.com/license",
+  "datum": "座標は経緯度。元データ別の測地系・個別点の座標精度は別途確認。",
+  "usage": "research only; never an approved site coordinate",
+  "run_id": "46997509950",
+  "processed_at_utc": "2026-12-02T23:51:14.364891+00:00",
+  "latitude": 35.367093,
+  "longitude": 136.465561,
+  "address_match_level": 7,
+  "coordinates_level": null,
+  "unmatched_address": "55",
+  "approved": false,
+  "reused_in_run": false,
+  "matched": "岐阜県不破郡関ケ原町関ケ原894-",
+  "candidate_count": 1,
+  "status": "research_reference_only",
+  "normalized_address": "岐阜県不破郡関ケ原町大字関ケ原894番地",
+  "candidate_id": 131810587,
+  "candidate_priority": 3,
+  "candidate_note": "",
+  "failure_reason": "unmatched_suffix_requires_review",
+  "elapsed_ms": 20.625
+}

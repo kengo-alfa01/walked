@@ -1,0 +1,73 @@
+{
+  "catalog": "https://www.info-proto.com/static/jageocoder/latest/",
+  "file": "jukyo_all_v22.20260417.zip",
+  "published_dictionary_date": "2026-04-17",
+  "scope": "nationwide residence and parcel dictionary v2.2",
+  "expected_bytes": 5599646978,
+  "expected_sha1": "3f100270c487764a249f3c9b456f77f3c20c4229",
+  "checked_at_utc": "2026-12-02T23:45:51.096563+00:00",
+  "disk_free_before_download": 90887061504,
+  "status": "completed",
+  "url": "https://www.info-proto.com/static/jageocoder/latest/jukyo_all_v22.20260417.zip",
+  "last_modified": "Tue, 21 Apr 2026 04:55:08 GMT",
+  "content_length": "5599646978",
+  "download_bytes": 5599646978,
+  "download_seconds": 237.247,
+  "sha1": "3f100270c487764a249f3c9b456f77f3c20c4229",
+  "sha256": "752685a1c7e59abedab77ee33043eef4ef2f396d4d1f4191f8d7ce573521ed82",
+  "uncompressed_bytes": 16674367468,
+  "disk_free_before_extract": 85287477248,
+  "license_readme": {
+    "name": "README.md",
+    "sha256": "5f8d70c4f3806c3a4ea09567aab300494254f49cd6d5a256ffba6b0f50c1ed28",
+    "bytes": 9988,
+    "archive_license_date_expected": "2026-04-17",
+    "commercial_noncommercial_allowed": true,
+    "publication_attribution_required": true,
+    "gsi_approval_R8JHs42": true,
+    "readme_must_accompany_database": true
+  },
+  "license_url": "https://jageocoder.info-proto.com/license",
+  "license_review": "publisher terms and accompanying README consistency checks passed for this research test; attribution attached to each result; no dictionary redistribution",
+  "extract_seconds": 84.607,
+  "init_seconds": 0.048,
+  "disk_free_after_extract": 68612861952,
+  "engine": "jageocoder 2.2.1.1",
+  "attribution": [
+    {
+      "source": "国土交通省「位置参照情報」を加工",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    {
+      "source": "国土地理院「電子国土基本図住居表示住所」を加工",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+    },
+    {
+      "source": "Geolonia Inc.「Geolonia 住所データ」を加工",
+      "url": "https://geolonia.github.io/japanese-addresses/"
+    },
+    {
+      "source": "「アドレス・ベース・レジストリ」を加工",
+      "url": "https://www.digital.go.jp/policies/base_registry_address"
+    },
+    {
+      "source": "「登記所備付地図データ」（法務省）をデジタル庁が加工したデータを再加工",
+      "url": "https://front.geospatial.jp/moj-chizu-xml-readme/"
+    }
+  ],
+  "data_provider": "株式会社情報試作室加工 jageocoder 用住所データベース（住居表示レベル）",
+  "datum": "座標は経緯度。元データ別の測地系・個別点の座標精度は別途確認。",
+  "peak_process_rss_kib": 40064,
+  "result_count": 8,
+  "unique_api_calls": 6,
+  "usable_research_candidates": 6,
+  "quality_checks": {
+    "negative_rejected": true,
+    "wrong_municipality_rejected": true,
+    "duplicate_reused": true,
+    "duplicate_coordinates_equal": true,
+    "suffix_preserved": true,
+    "no_approved_site_points": true
+  },
+  "quality_checks_pass": true
+}
