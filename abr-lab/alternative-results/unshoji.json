@@ -1,0 +1,97 @@
+{
+  "query": {
+    "id": "unshoji",
+    "site": "運正寺（公式寺院所在地）",
+    "address": "福井県福井市足羽1丁目18番1号",
+    "city": "福井市",
+    "pref": "福井県",
+    "source": "https://otera.jodo.or.jp/temple/27-010/",
+    "expected": "18201"
+  },
+  "engine": "@geolonia/normalize-japanese-addresses@3.2.0",
+  "data_source": "Geolonia住所データv2（デジタル庁ABR等を加工）",
+  "attribution": "デジタル庁アドレス・ベース・レジストリをもとに株式会社Geoloniaが作成したGeolonia住所データv2（CC BY 4.0）を日本見風録が照合・加工。元データ固有規約を別途確認。",
+  "terms": "https://github.com/geolonia/japanese-addresses-v2#ライセンス",
+  "crs": "EPSG:4326 (library documentation)",
+  "checked_at_utc": "2026-12-02T23:32:31.578Z",
+  "run_id": "46995503554",
+  "api_endpoint": "https://japanese-addresses-v2.geoloniamaps.com/api/ja",
+  "city_metadata": {
+    "url": "https://japanese-addresses-v2.geoloniamaps.com/api/ja/%E7%A6%8F%E4%BA%95%E7%9C%8C/%E7%A6%8F%E4%BA%95%E5%B8%82.json",
+    "meta": {
+      "updated": 1735102670
+    },
+    "sha256": "074c0afc01f93b6a2d76db0fe7722f46450e5b7496608c18ba8c6fe7cff9613e",
+    "etag": "W/\"8e4956409853480dd604ac7f1526d112\"",
+    "last_modified": "Wed, 25 Dec 2024 08:21:09 GMT",
+    "bytes": 3205647
+  },
+  "usage": "research test only; no approved site coordinate",
+  "latitude": 36.060102994,
+  "longitude": 136.209263861,
+  "match_level": 8,
+  "coordinates_level": 8,
+  "unmatched_address": "",
+  "raw_result": {
+    "pref": "福井県",
+    "city": "福井市",
+    "town": "足羽一丁目",
+    "addr": "18-1",
+    "level": 8,
+    "point": {
+      "lat": 36.060102994,
+      "lng": 136.209263861,
+      "level": 8
+    },
+    "other": "",
+    "metadata": {
+      "input": "福井県福井市足羽1丁目18番1号",
+      "prefecture": {
+        "code": 180009,
+        "pref": "福井県",
+        "pref_k": "フクイケン",
+        "pref_r": "Fukui",
+        "point": [
+          136.221791,
+          36.065244
+        ]
+      },
+      "city": {
+        "code": 182010,
+        "city": "福井市",
+        "city_k": "フクイシ",
+        "city_r": "Fukui-shi",
+        "point": [
+          136.219452,
+          36.06412
+        ]
+      },
+      "machiAza": {
+        "machiaza_id": "0009001",
+        "oaza_cho": "足羽",
+        "oaza_cho_k": "アスワ",
+        "oaza_cho_r": "Asuwa",
+        "chome": "一丁目",
+        "chome_n": 1,
+        "rsdt": true,
+        "point": [
+          136.209421,
+          36.059357
+        ]
+      },
+      "rsdt": {
+        "blk_num": "18",
+        "rsdt_num": "1",
+        "rsdt_num2": "",
+        "point": [
+          136.209263861,
+          36.060102994
+        ]
+      }
+    }
+  },
+  "matched_address": "福井県福井市足羽一丁目18-1",
+  "status": "research_reference_only",
+  "failure_reason": "site_identity_and_source_review_required",
+  "elapsed_ms": 1280
+}

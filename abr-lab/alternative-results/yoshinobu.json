@@ -1,0 +1,87 @@
+{
+  "query": {
+    "id": "yoshinobu",
+    "site": "徳川慶喜墓（公式所在地）",
+    "address": "東京都台東区谷中7-2",
+    "city": "台東区",
+    "pref": "東京都",
+    "source": "https://t-navi.city.taito.lg.jp/spot/1282",
+    "expected": "13106"
+  },
+  "engine": "@geolonia/normalize-japanese-addresses@3.2.0",
+  "data_source": "Geolonia住所データv2（デジタル庁ABR等を加工）",
+  "attribution": "デジタル庁アドレス・ベース・レジストリをもとに株式会社Geoloniaが作成したGeolonia住所データv2（CC BY 4.0）を日本見風録が照合・加工。元データ固有規約を別途確認。",
+  "terms": "https://github.com/geolonia/japanese-addresses-v2#ライセンス",
+  "crs": "EPSG:4326 (library documentation)",
+  "checked_at_utc": "2026-12-02T23:32:30.980Z",
+  "run_id": "46995503554",
+  "api_endpoint": "https://japanese-addresses-v2.geoloniamaps.com/api/ja",
+  "city_metadata": {
+    "url": "https://japanese-addresses-v2.geoloniamaps.com/api/ja/%E6%9D%B1%E4%BA%AC%E9%83%BD/%E5%8F%B0%E6%9D%B1%E5%8C%BA.json",
+    "meta": {
+      "updated": 1735102670
+    },
+    "sha256": "cbe49a5f79ea350c8d73943594b6901ae43c146367a732053bde11dd16c8c09d",
+    "etag": "W/\"48746859e2679aa7baaf36291333e64d\"",
+    "last_modified": "Wed, 25 Dec 2024 08:20:59 GMT",
+    "bytes": 29919
+  },
+  "usage": "research test only; no approved site coordinate",
+  "latitude": 35.725192,
+  "longitude": 139.771219,
+  "match_level": 3,
+  "coordinates_level": 3,
+  "unmatched_address": "2",
+  "raw_result": {
+    "pref": "東京都",
+    "city": "台東区",
+    "town": "谷中七丁目",
+    "level": 3,
+    "point": {
+      "lat": 35.725192,
+      "lng": 139.771219,
+      "level": 3
+    },
+    "other": "2",
+    "metadata": {
+      "input": "東京都台東区谷中7-2",
+      "prefecture": {
+        "code": 130001,
+        "pref": "東京都",
+        "pref_k": "トウキョウト",
+        "pref_r": "Tokyo",
+        "point": [
+          139.691717,
+          35.689568
+        ]
+      },
+      "city": {
+        "code": 131067,
+        "city": "台東区",
+        "city_k": "タイトウク",
+        "city_r": "Taito-ku",
+        "point": [
+          139.779984,
+          35.712607
+        ]
+      },
+      "machiAza": {
+        "machiaza_id": "0030007",
+        "oaza_cho": "谷中",
+        "oaza_cho_k": "ヤナカ",
+        "oaza_cho_r": "Yanaka",
+        "chome": "七丁目",
+        "chome_n": 7,
+        "rsdt": true,
+        "point": [
+          139.771219,
+          35.725192
+        ]
+      }
+    }
+  },
+  "matched_address": "東京都台東区谷中七丁目",
+  "status": "research_reference_only",
+  "failure_reason": "coarse_reference",
+  "elapsed_ms": 598
+}
