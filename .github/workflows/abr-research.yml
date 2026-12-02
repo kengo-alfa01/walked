@@ -1,0 +1,88 @@
+name: ABR isolated research pilot
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['abr-lab/requests/**']
+permissions:
+  contents: write
+concurrency:
+  group: abr-research-poc
+  cancel-in-progress: false
+jobs:
+  geocode:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      ABR_UPSTREAM: 8215e09e805713f97f65604a8acd9e6dbf5d0bf5
+      ABR_PREF: '13'
+      ABR_CATEGORY: rsdtdsp
+      ABRDB_DOWNLOAD_CONCURRENCY: '2'
+      ABRDB_IMPORT_CONCURRENCY: '2'
+      ABRG_CACHE_MEMORY_LIMIT: 3GB
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - name: Start metrics
+        run: |
+          mkdir -p abr-lab/metrics
+          date -u +%FT%TZ > /tmp/abr-start
+          df -h /
+          free -m
+      - name: Check immutable requests
+        run: python3 abr-lab/worker.py check
+      - name: Clone pinned official release
+        run: |
+          git clone --depth 1 --branch 3.0.52 https://github.com/digital-go-jp/abr-geocoder.git /tmp/abr-upstream
+          test "$(git -C /tmp/abr-upstream rev-parse HEAD)" = "$ABR_UPSTREAM"
+          cd /tmp/abr-upstream
+          sed 's/^DB_PASSWORD=$/DB_PASSWORD=abr-local-ephemeral/' .env.example > .env
+          docker compose config -q
+      - name: Build official images and start database
+        run: |
+          cd /tmp/abr-upstream
+          /usr/bin/time -p docker compose --profile cli --profile server build
+          docker compose up -d postgres
+      - name: Import real ABR data for Tokyo
+        run: |
+          cd /tmp/abr-upstream
+          /usr/bin/time -p docker compose run --rm -e ABRDB_DOWNLOAD_CONCURRENCY=2 -e ABRDB_IMPORT_CONCURRENCY=2 abrdb_app init --pref "$ABR_PREF" --category "$ABR_CATEGORY" --pos --yes
+          /usr/bin/time -p docker compose run --rm -e ABRDB_DOWNLOAD_CONCURRENCY=2 -e ABRDB_IMPORT_CONCURRENCY=2 abrdb_app import
+      - name: Build DuckDB cache and start API
+        run: |
+          cd /tmp/abr-upstream
+          /usr/bin/time -p docker compose run --rm -e ABRG_CACHE_MEMORY_LIMIT=3GB abrg_app cache build
+          docker compose run --rm abrg_app cache info
+          docker compose up -d abrg_app
+          curl --fail --silent --show-error --retry 15 --retry-delay 2 --retry-all-errors http://127.0.0.1:3000/health
+      - name: Process all unprocessed requests
+        run: python3 abr-lab/worker.py run
+      - name: Measure storage and snapshot source manifest
+        if: always()
+        run: |
+          python3 abr-lab/worker.py metrics
+          df -h /
+      - name: Record infrastructure failure without fabricated coordinates
+        if: failure()
+        run: python3 abr-lab/worker.py failure
+      - name: Save small JSON results to the research branch only
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add abr-lab/results abr-lab/metrics
+          git diff --cached --quiet && exit 0
+          git commit -m 'ABR research results (not approved for game publication)'
+          for attempt in 1 2 3; do
+            git fetch origin research/abr-geocoder-poc-20261203
+            git rebase origin/research/abr-geocoder-poc-20261203 || exit 1
+            if git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+      - name: Clean up
+        if: always()
+        run: |
+          if test -d /tmp/abr-upstream; then cd /tmp/abr-upstream; docker compose down -v || true; fi
