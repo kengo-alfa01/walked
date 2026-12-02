@@ -1,0 +1,105 @@
+{
+  "request": {
+    "id": "poc-negative-001",
+    "address": "架空検証文字列",
+    "kind": "synthetic_no_match",
+    "pref": "13",
+    "category": "rsdtdsp",
+    "public_address_confirmed": true,
+    "site": "合成の失敗テスト（実在住所ではない）",
+    "source_url": "https://github.com/digital-go-jp/abr-geocoder",
+    "source_checked": "2026-12-03",
+    "department": "幕末・明治／共通基盤検証",
+    "usage": "研究のみ; 史跡実位置・公開承認ではない"
+  },
+  "request_sha256": "a625a8e1b690779870e3e6cadf86d30721608aabeb1f06c13a6ff5d3b358161d",
+  "status": "test_no_usable_coordinate",
+  "failure_reason": "no usable coordinate or insufficient match",
+  "latitude": null,
+  "longitude": null,
+  "match_level": "pref",
+  "coordinates_level": "pref",
+  "unmatched_address": [
+    "架空検証文字列"
+  ],
+  "matched_address": "東京都",
+  "raw_response": {
+    "type": "FeatureCollection",
+    "query": {
+      "address": "架空検証文字列",
+      "category": "basic",
+      "pref": "13",
+      "limit": 5
+    },
+    "result_info": {
+      "count": 1,
+      "limit": 5,
+      "api_version": "3.0.52",
+      "db_version": "3.0.28",
+      "enabled_category": "basic",
+      "enabled_pref": "13",
+      "duration_ms": 14.095
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            139.691711,
+            35.689568
+          ]
+        },
+        "properties": {
+          "matched_address": "東京都",
+          "unmatched_address": [
+            "架空検証文字列"
+          ],
+          "score": 0.1,
+          "match_level": "pref",
+          "coordinates_level": "pref",
+          "ids": {
+            "lg_code": "130001",
+            "machiaza_id": null,
+            "rsdt_addr_flg": null,
+            "blk_id": null,
+            "rsdt_id": null,
+            "rsdt2_id": null,
+            "prc_id": null
+          },
+          "structured_address": {
+            "pref": "東京都",
+            "county": null,
+            "city": null,
+            "ward": null,
+            "kyoto_st": null,
+            "oaza_cho": null,
+            "chome": null,
+            "koaza": null,
+            "machiaza_dist": null,
+            "blk_num": null,
+            "rsdt_num": null,
+            "rsdt_num2": null,
+            "prc_num1": null,
+            "prc_num2": null,
+            "prc_num3": null
+          }
+        }
+      }
+    ]
+  },
+  "reused_in_run": false,
+  "elapsed_seconds": 0.0301,
+  "run_id": "46992945143",
+  "processed_at_utc": "2026-12-02T23:16:52.475373+00:00",
+  "engine": "ABR Geocoder v3.0.52",
+  "upstream_commit": "8215e09e805713f97f65604a8acd9e6dbf5d0bf5",
+  "data_source": "Digital Agency official quickstart/tokyo_basic.duckdb (bundled TEST data; NOT verified current ABR)",
+  "data_url": "https://github.com/digital-go-jp/abr-geocoder/tree/3.0.52/quickstart",
+  "data_terms": "https://www.digital.go.jp/policies/base_registry_address_tos",
+  "cache_sha256": "aac36e0ebc03ccbd56eeaf0278343060b1d56a4ca016de96a9630efbb4f465aa",
+  "cache_bytes": 2371584,
+  "dataset_release_date": null,
+  "datum": "unverified; GeoJSON longitude/latitude order only",
+  "usage": "TEST ONLY. Never use for approval or game coordinates."
+}
