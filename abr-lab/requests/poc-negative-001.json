@@ -1,0 +1,13 @@
+{
+  "id": "poc-negative-001",
+  "address": "架空検証文字列",
+  "kind": "synthetic_no_match",
+  "pref": "13",
+  "category": "rsdtdsp",
+  "public_address_confirmed": true,
+  "site": "合成の失敗テスト（実在住所ではない）",
+  "source_url": "https://github.com/digital-go-jp/abr-geocoder",
+  "source_checked": "2026-12-03",
+  "department": "幕末・明治／共通基盤検証",
+  "usage": "研究のみ; 史跡実位置・公開承認ではない"
+}
