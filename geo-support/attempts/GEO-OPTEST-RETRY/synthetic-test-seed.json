@@ -1,0 +1,13 @@
+{
+  "approved": false,
+  "failure_reason": "SYNTHETIC: forced retry fixture",
+  "latitude": null,
+  "longitude": null,
+  "pin_decision": null,
+  "queue_version": "SYNTHETIC-OPERATION-TEST-SEED",
+  "request_id": "GEO-OPTEST-RETRY",
+  "request_sha256": "01ef3f0a83d3a731d384f1c5e921363b74d1fbb73e4049a6288a6a01ff3f423d",
+  "run_id": "synthetic-test-seed",
+  "status": "infrastructure_failure",
+  "synthetic_test_fixture": true
+}
