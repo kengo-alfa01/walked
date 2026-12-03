@@ -1,0 +1,14 @@
+{
+  "request_id": "GEO-TEST2-UNSHOJI",
+  "department": "test",
+  "role": "test",
+  "site_id": "運正寺",
+  "site_version": "test-20261203-v2",
+  "public_address_confirmed": true,
+  "address": "福井県福井市足羽1丁目18番1号",
+  "municipality_code": "18201",
+  "expected_pref": "福井県",
+  "expected_city": "福井市",
+  "source_url": "https://otera.jodo.or.jp/temple/27-010/",
+  "supersedes_test": "GEO-TEST-UNSHOJI"
+}

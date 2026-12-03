@@ -1,0 +1,15 @@
+{
+  "request_id": "GEO-TEST2-WRONG-CITY",
+  "department": "test",
+  "role": "test",
+  "site_id": "合成自治体不一致試験",
+  "site_version": "test-20261203-v2",
+  "public_address_confirmed": true,
+  "address": "東京都千代田区紀尾井町1-3",
+  "municipality_code": "13106",
+  "expected_pref": "東京都",
+  "expected_city": "台東区",
+  "source_url": "https://github.com/digital-go-jp/abr-geocoder",
+  "test_control": "wrong_city",
+  "supersedes_test": "GEO-TEST-WRONG-CITY"
+}

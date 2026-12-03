@@ -5,7 +5,7 @@ ROOT=pathlib.Path("geo-support")
 REQUESTS=ROOT/"requests"
 RESULTS=ROOT/"results"
 TERMINAL={"research_reference_only","rejected","invalid_request"}
-VERSION="GEO-QUEUE-20261203-v1"
+VERSION="GEO-QUEUE-20261203-v2"
 ATTR=[
  {"source":"国土交通省「位置参照情報」を加工","url":"https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"},
  {"source":"国土地理院「電子国土基本図住居表示住所」を加工","url":"https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"},
@@ -80,6 +80,47 @@ def get_original(jageocoder,c):
     if isinstance(datasets,dict):
         source=datasets.get(node.priority,datasets.get(str(node.priority)))
     return {"x":node.x,"y":node.y,"level":node.level,"city_code":node.get_city_jiscode(),"priority":node.priority,"dataset":source,"note":node.note}
+def lookup(jageocoder,address):
+    # Preserve the longest textual match separately from a coordinate-bearing match.
+    modes=[]
+    for required in (False,True):
+        jageocoder.set_search_config(require_coordinates=required,best_only=True)
+        r=jageocoder.search(address)
+        candidates=r.get("candidates") or []
+        # Never save coordinates of rejected or unrelated candidates to a public result.
+        pairs=[(c,get_original(jageocoder,c)) for c in candidates]
+        modes.append((required,r,pairs))
+    return modes
+def choose(d,modes):
+    attempts=[];acceptable=[]
+    for required,r,pairs in modes:
+        evaluated=[]
+        for c,original in pairs:
+            out=gate(d,{"matched":r.get("matched") or "","candidates":[c]},original)
+            evaluated.append((out,c,original))
+        if not pairs:
+            evaluated=[(gate(d,r,None),{},None)]
+        valid=[x[0] for x in evaluated if x[0]["status"]=="research_reference_only"]
+        # Multiple truly valid candidates are ambiguous; do not select the nearest by guess.
+        attempts.append({"require_coordinates":required,"matched":r.get("matched") or "","raw_candidate_count":len(pairs),"valid_candidate_count":len(valid),"candidate_checks":[{"id":c.get("id"),"level":c.get("level"),"municipality_code":orig.get("city_code") if orig else None,"reason":o["failure_reason"],"status":o["status"]} for o,c,orig in evaluated]})
+        acceptable.extend(valid)
+    if acceptable:
+        longest=max(len(x["matched"]) for x in acceptable)
+        best=[x for x in acceptable if len(x["matched"])==longest]
+        ids={(x["candidate_id"],x["latitude"],x["longitude"]) for x in best}
+        if len(ids)==1:
+            o=best[0].copy()
+            o["search_attempts"]=attempts
+            o["text_match_longest"]=max((x["matched"] for x in attempts),key=len)
+            o["text_match_unmatched_address"]=d["address"][len(o["text_match_longest"]):] if d["address"].startswith(o["text_match_longest"]) else None
+            o["coordinate_match_shorter_than_text"]=len(o["matched"])<len(o["text_match_longest"])
+            o["candidate_count"]=len(ids)
+            return o
+        reason="multiple_distinct_best_verified_candidates"
+    else:
+        reason="no_verified_coordinate_candidate"
+    longest=max((x["matched"] for x in attempts),key=len,default="")
+    return {"status":"rejected","failure_reason":reason,"matched":longest,"unmatched_address":d["address"][len(longest):] if d["address"].startswith(longest) else None,"candidate_count":max((x["raw_candidate_count"] for x in attempts),default=0),"coordinate_origin_verified":False,"search_attempts":attempts,"address_match_level":None,"coordinate_origin_level":None}
 def write_result(dst,out):
     if dst.exists():
         old=json.loads(dst.read_text(encoding="utf-8"))
@@ -123,12 +164,8 @@ def process():
             key=d["address"]
             reused=key in memo
             if not reused:
-                result=jageocoder.search(key)
-                cand=result.get("candidates") or []
-                original=get_original(jageocoder,cand[0]) if len(cand)==1 else None
-                memo[key]=(result,original)
-            result,original=memo[key]
-            out.update(gate(d,result,original))
+                memo[key]=lookup(jageocoder,key)
+            out.update(choose(d,memo[key]))
             out["reused_in_run"]=reused
         except Exception as e:
             out.update(status="infrastructure_failure",failure_reason=type(e).__name__+": "+str(e)[:300])
@@ -150,14 +187,15 @@ def failure():
         write_result(dst,out)
 def verify_fixtures():
     outcomes={}
-    for p in REQUESTS.glob("GEO-TEST-*.json"):
+    for p in REQUESTS.glob("GEO-TEST2-*.json"):
         d=json.loads(p.read_text());dst=RESULTS/(p.stem+".json")
         if not dst.exists():continue
         r=json.loads(dst.read_text());outcomes[p.stem]=r
-    if len(outcomes)<7:return
-    y=outcomes["GEO-TEST-YOSHINOBU"];dup=outcomes["GEO-TEST-YOSHINOBU-DUP"]
-    neg=outcomes["GEO-TEST-NEGATIVE"];wrong=outcomes["GEO-TEST-WRONG-CITY"];suffix=outcomes["GEO-TEST-SUFFIX"]
-    u=outcomes["GEO-TEST-UNSHOJI"];sec=outcomes["GEO-TEST-SEKIGAHARA"]
+    if not outcomes:return
+    if len(outcomes)!=7:raise RuntimeError("incomplete v2 fixtures")
+    y=outcomes["GEO-TEST2-YOSHINOBU"];dup=outcomes["GEO-TEST2-YOSHINOBU-DUP"]
+    neg=outcomes["GEO-TEST2-NEGATIVE"];wrong=outcomes["GEO-TEST2-WRONG-CITY"];suffix=outcomes["GEO-TEST2-SUFFIX"]
+    u=outcomes["GEO-TEST2-UNSHOJI"];sec=outcomes["GEO-TEST2-SEKIGAHARA"]
     tests={"all_have_no_approval":all(not x["approved"] and x["pin_decision"] is None for x in outcomes.values()),"valid_yoshinobu":y["status"]=="research_reference_only","valid_unshoji":u["status"]=="research_reference_only","sekigahara_partial_or_rejected":sec["status"] in ("research_reference_only","rejected"),"duplicate_equal":y["latitude"]==dup["latitude"] and y["longitude"]==dup["longitude"] and y["status"]==dup["status"],"duplicate_reused":bool(y.get("reused_in_run") or dup.get("reused_in_run")),"empty_match_rejected":neg["status"]=="rejected" and neg["latitude"] is None,"wrong_municipality_rejected":wrong["status"]=="rejected" and wrong["latitude"] is None,"unmatched_preserved":bool(suffix["unmatched_address"]),"original_coordinates_verified":all(x.get("coordinate_origin_verified") is True for x in outcomes.values() if x["status"]=="research_reference_only")}
     dic.metric("fixture-check",{"checks":tests,"pass":all(tests.values()),"count":len(outcomes)})
     if not all(tests.values()):raise SystemExit(2)

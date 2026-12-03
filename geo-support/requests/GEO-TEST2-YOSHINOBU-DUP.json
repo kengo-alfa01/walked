@@ -1,0 +1,14 @@
+{
+  "request_id": "GEO-TEST2-YOSHINOBU-DUP",
+  "department": "test",
+  "role": "test",
+  "site_id": "同一住所重複試験",
+  "site_version": "test-20261203-v2",
+  "public_address_confirmed": true,
+  "address": "東京都台東区谷中7-2",
+  "municipality_code": "13106",
+  "expected_pref": "東京都",
+  "expected_city": "台東区",
+  "source_url": "https://t-navi.city.taito.lg.jp/spot/1282",
+  "supersedes_test": "GEO-TEST-YOSHINOBU-DUP"
+}
