@@ -1,0 +1,110 @@
+{
+  "actual_municipality_code": "40217",
+  "address_match_level": 7,
+  "approved": false,
+  "attribution": [
+    {
+      "source": "国土交通省「位置参照情報」を加工",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    {
+      "source": "国土地理院「電子国土基本図住居表示住所」を加工",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+    },
+    {
+      "source": "Geolonia Inc.「Geolonia 住所データ」を加工",
+      "url": "https://geolonia.github.io/japanese-addresses/"
+    },
+    {
+      "source": "「アドレス・ベース・レジストリ」を加工",
+      "url": "https://www.digital.go.jp/policies/base_registry_address"
+    },
+    {
+      "source": "「登記所備付地図データ」をデジタル庁が加工したデータを再加工",
+      "url": "https://front.geospatial.jp/moj-chizu-xml-readme/"
+    }
+  ],
+  "candidate_count": 1,
+  "candidate_id": 242344733,
+  "coordinate_match_shorter_than_text": false,
+  "coordinate_origin_level": 7,
+  "coordinate_origin_verified": true,
+  "coordinates_level": null,
+  "datum_status": "source_specific_confirmation_required",
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "752685a1c7e59abedab77ee33043eef4ef2f396d4d1f4191f8d7ce573521ed82",
+  "dictionary_url": "https://www.info-proto.com/static/jageocoder/latest/jukyo_all_v22.20260417.zip",
+  "elapsed_ms": 5.081,
+  "engine": "jageocoder 2.2.1.1",
+  "failure_reason": "unmatched_suffix_requires_review",
+  "latitude": 33.505173422,
+  "license_readme_sha256": "5f8d70c4f3806c3a4ea09567aab300494254f49cd6d5a256ffba6b0f50c1ed28",
+  "location_kind": "address_reference",
+  "longitude": 130.522256069,
+  "matched": "福岡県筑紫野市二日市北2丁目271",
+  "normalized_address": "福岡県筑紫野市二日市北二丁目271番地",
+  "pin_decision": null,
+  "precision_candidate": "approximate",
+  "processed_at_utc": "2026-12-03T22:49:04.273803+00:00",
+  "queue_version": "GEO-QUEUE-20261203-v2",
+  "request": {
+    "address": "福岡県筑紫野市二日市北2丁目271番1",
+    "department": "sengoku",
+    "expected_city": "筑紫野市",
+    "expected_pref": "福岡県",
+    "municipality_code": "40217",
+    "request_id": "GEO-SENGOKU-A-RECHECK-324-V3-20261204-R2",
+    "role": "A",
+    "site_id": "sg2site-a-joun-head-mound-20261111",
+    "site_version": "v3",
+    "source_url": "https://www.city.chikushino.fukuoka.jp/soshiki/38/2064.html"
+  },
+  "request_id": "GEO-SENGOKU-A-RECHECK-324-V3-20261204-R2",
+  "request_sha256": "7543e916b3a84f0288f69c56b6f327c67fac6b0be7f316d6bbcd3308ea1770f8",
+  "reused_in_run": false,
+  "run_id": "47220885376-1",
+  "search_attempts": [
+    {
+      "candidate_checks": [
+        {
+          "id": 242344733,
+          "level": 7,
+          "municipality_code": "40217",
+          "reason": "unmatched_suffix_requires_review",
+          "status": "research_reference_only"
+        }
+      ],
+      "matched": "福岡県筑紫野市二日市北2丁目271",
+      "raw_candidate_count": 1,
+      "require_coordinates": false,
+      "valid_candidate_count": 1
+    },
+    {
+      "candidate_checks": [
+        {
+          "id": 242344733,
+          "level": 7,
+          "municipality_code": "40217",
+          "reason": "unmatched_suffix_requires_review",
+          "status": "research_reference_only"
+        }
+      ],
+      "matched": "福岡県筑紫野市二日市北2丁目271",
+      "raw_candidate_count": 1,
+      "require_coordinates": true,
+      "valid_candidate_count": 1
+    }
+  ],
+  "source_dataset": {
+    "id": 9,
+    "title": "アドレス・ベース・レジストリ",
+    "url": "https://dataset.address-br.digital.go.jp/"
+  },
+  "source_note": "",
+  "source_priority": 9,
+  "status": "research_reference_only",
+  "terms_url": "https://jageocoder.info-proto.com/license",
+  "text_match_longest": "福岡県筑紫野市二日市北2丁目271",
+  "text_match_unmatched_address": "番1",
+  "unmatched_address": "番1"
+}

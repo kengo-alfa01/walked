@@ -1,0 +1,110 @@
+{
+  "actual_municipality_code": "04361",
+  "address_match_level": 8,
+  "approved": false,
+  "attribution": [
+    {
+      "source": "国土交通省「位置参照情報」を加工",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    {
+      "source": "国土地理院「電子国土基本図住居表示住所」を加工",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+    },
+    {
+      "source": "Geolonia Inc.「Geolonia 住所データ」を加工",
+      "url": "https://geolonia.github.io/japanese-addresses/"
+    },
+    {
+      "source": "「アドレス・ベース・レジストリ」を加工",
+      "url": "https://www.digital.go.jp/policies/base_registry_address"
+    },
+    {
+      "source": "「登記所備付地図データ」をデジタル庁が加工したデータを再加工",
+      "url": "https://front.geospatial.jp/moj-chizu-xml-readme/"
+    }
+  ],
+  "candidate_count": 1,
+  "candidate_id": 19416603,
+  "coordinate_match_shorter_than_text": false,
+  "coordinate_origin_level": 8,
+  "coordinate_origin_verified": true,
+  "coordinates_level": null,
+  "datum_status": "source_specific_confirmation_required",
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "752685a1c7e59abedab77ee33043eef4ef2f396d4d1f4191f8d7ce573521ed82",
+  "dictionary_url": "https://www.info-proto.com/static/jageocoder/latest/jukyo_all_v22.20260417.zip",
+  "elapsed_ms": 4.252,
+  "engine": "jageocoder 2.2.1.1",
+  "failure_reason": "address_reference_only; site_identity_and_actual_precision_require_independent_review",
+  "latitude": 38.027295777,
+  "license_readme_sha256": "5f8d70c4f3806c3a4ea09567aab300494254f49cd6d5a256ffba6b0f50c1ed28",
+  "location_kind": "address_reference",
+  "longitude": 140.845989553,
+  "matched": "宮城県亘理郡亘理町字泉ヶ入87-2",
+  "normalized_address": "宮城県亘理郡亘理町字泉ケ入87番地2",
+  "pin_decision": null,
+  "precision_candidate": "approximate",
+  "processed_at_utc": "2026-12-03T22:49:04.279186+00:00",
+  "queue_version": "GEO-QUEUE-20261203-v2",
+  "request": {
+    "address": "宮城県亘理郡亘理町字泉ヶ入87-2",
+    "department": "sengoku",
+    "expected_city": "亘理町",
+    "expected_pref": "宮城県",
+    "municipality_code": "04361",
+    "request_id": "GEO-SENGOKU-A-RECHECK-363-V1-20261204",
+    "role": "A",
+    "site_id": "sg2site-a-shigezane-daiouji-20261112",
+    "site_version": "v1",
+    "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20220614_161939.pdf"
+  },
+  "request_id": "GEO-SENGOKU-A-RECHECK-363-V1-20261204",
+  "request_sha256": "5b57fd881dd504f0c804008c494aad849e2b76d2d957edb291c8c2719a8f36a9",
+  "reused_in_run": false,
+  "run_id": "47220885376-1",
+  "search_attempts": [
+    {
+      "candidate_checks": [
+        {
+          "id": 19416603,
+          "level": 8,
+          "municipality_code": "04361",
+          "reason": "address_reference_only; site_identity_and_actual_precision_require_independent_review",
+          "status": "research_reference_only"
+        }
+      ],
+      "matched": "宮城県亘理郡亘理町字泉ヶ入87-2",
+      "raw_candidate_count": 1,
+      "require_coordinates": false,
+      "valid_candidate_count": 1
+    },
+    {
+      "candidate_checks": [
+        {
+          "id": 19416603,
+          "level": 8,
+          "municipality_code": "04361",
+          "reason": "address_reference_only; site_identity_and_actual_precision_require_independent_review",
+          "status": "research_reference_only"
+        }
+      ],
+      "matched": "宮城県亘理郡亘理町字泉ヶ入87-2",
+      "raw_candidate_count": 1,
+      "require_coordinates": true,
+      "valid_candidate_count": 1
+    }
+  ],
+  "source_dataset": {
+    "id": 9,
+    "title": "アドレス・ベース・レジストリ",
+    "url": "https://dataset.address-br.digital.go.jp/"
+  },
+  "source_note": "",
+  "source_priority": 9,
+  "status": "research_reference_only",
+  "terms_url": "https://jageocoder.info-proto.com/license",
+  "text_match_longest": "宮城県亘理郡亘理町字泉ヶ入87-2",
+  "text_match_unmatched_address": "",
+  "unmatched_address": ""
+}
