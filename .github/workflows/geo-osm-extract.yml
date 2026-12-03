@@ -1,0 +1,44 @@
+name: OSM regional extract named site test
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/geo-osm-extract.yml','geo-support/osm-extract/*.py']
+permissions:
+  contents: write
+concurrency:
+  group: geo-osm-research
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install bounded extract reader
+        run: python -m pip install --disable-pip-version-check 'osmium==4.3.2' 'shapely==2.1.2'
+      - name: Download and search two named regional extracts without public Overpass requests
+        env:
+          PYTHONPATH: geo-support
+        run: python geo-support/osm-extract/extract_pilot.py
+      - name: Save small explicitly attributed research results
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add geo-support/osm-extract-results
+          git diff --cached --quiet && exit 0
+          git commit -m 'OSM regional extract named-site results (ODbL research only)'
+          for attempt in 1 2 3; do
+            git fetch origin research/abr-geocoder-poc-20261203
+            git rebase origin/research/abr-geocoder-poc-20261203 || exit 1
+            if git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203; then exit 0; fi
+            sleep 3
+          done
+          exit 1
