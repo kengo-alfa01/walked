@@ -1,0 +1,18 @@
+name: Common geocode queue local regression
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/geo-queue-unit.yml', 'geo-support/tests/**']
+permissions:
+  contents: read
+jobs:
+  local-regression:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run isolated local tests without downloading address dictionary
+        run: |
+          python3 -m py_compile geo-support/dictionary.py geo-support/queue_worker.py
+          python3 geo-support/tests/test_queue.py
