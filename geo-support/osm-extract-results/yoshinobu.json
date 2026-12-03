@@ -1,0 +1,19 @@
+{
+  "approved": false,
+  "attribution": "© OpenStreetMap contributors; regional extract by Geofabrik",
+  "candidate_count": 0,
+  "candidates": [],
+  "failure_reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "site": "徳川慶喜の墓",
+  "source_extract": {
+    "attribution": "© OpenStreetMap contributors; regional extract by Geofabrik",
+    "checked_at": "2026-12-03T10:50:49.712758+00:00",
+    "copyright_url": "https://www.openstreetmap.org/copyright",
+    "failure_reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "license": "ODbL-1.0",
+    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "region": "kanto",
+    "status": "lookup_failure"
+  },
+  "status": "lookup_failure"
+}
