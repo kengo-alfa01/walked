@@ -1,0 +1,62 @@
+{
+  "address_match_level": null,
+  "approved": false,
+  "attribution": [
+    {
+      "source": "国土交通省「位置参照情報」を加工",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    {
+      "source": "国土地理院「電子国土基本図住居表示住所」を加工",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+    },
+    {
+      "source": "Geolonia Inc.「Geolonia 住所データ」を加工",
+      "url": "https://geolonia.github.io/japanese-addresses/"
+    },
+    {
+      "source": "「アドレス・ベース・レジストリ」を加工",
+      "url": "https://www.digital.go.jp/policies/base_registry_address"
+    },
+    {
+      "source": "「登記所備付地図データ」をデジタル庁が加工したデータを再加工",
+      "url": "https://front.geospatial.jp/moj-chizu-xml-readme/"
+    }
+  ],
+  "candidate_count": 2,
+  "coordinate_origin_level": null,
+  "coordinate_origin_verified": false,
+  "coordinates_level": null,
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "752685a1c7e59abedab77ee33043eef4ef2f396d4d1f4191f8d7ce573521ed82",
+  "dictionary_url": "https://www.info-proto.com/static/jageocoder/latest/jukyo_all_v22.20260417.zip",
+  "elapsed_ms": 0.005,
+  "engine": "jageocoder 2.2.1.1",
+  "failure_reason": "no_unique_candidate",
+  "latitude": null,
+  "license_readme_sha256": "5f8d70c4f3806c3a4ea09567aab300494254f49cd6d5a256ffba6b0f50c1ed28",
+  "longitude": null,
+  "matched": "東京都台東区谷中7-2",
+  "pin_decision": null,
+  "processed_at_utc": "2026-12-03T10:26:22.740703+00:00",
+  "queue_version": "GEO-QUEUE-20261203-v1",
+  "request": {
+    "address": "東京都台東区谷中7-2",
+    "department": "test",
+    "expected_city": "台東区",
+    "expected_pref": "東京都",
+    "municipality_code": "13106",
+    "request_id": "GEO-TEST-YOSHINOBU",
+    "role": "test",
+    "site_id": "徳川慶喜墓・公表住所",
+    "site_version": "test-20261203",
+    "source_url": "https://t-navi.city.taito.lg.jp/spot/1282"
+  },
+  "request_id": "GEO-TEST-YOSHINOBU",
+  "request_sha256": "fa84542e35a583e537dfa96abe35e1d6983668b9a536d9e16723e0625d3b2043",
+  "reused_in_run": true,
+  "run_id": "47085161550-1",
+  "status": "rejected",
+  "terms_url": "https://jageocoder.info-proto.com/license",
+  "unmatched_address": ""
+}

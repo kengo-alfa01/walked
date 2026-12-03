@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "all_have_no_approval": true,
+    "duplicate_equal": true,
+    "duplicate_reused": true,
+    "empty_match_rejected": true,
+    "original_coordinates_verified": true,
+    "sekigahara_partial_or_rejected": true,
+    "unmatched_preserved": true,
+    "valid_unshoji": true,
+    "valid_yoshinobu": false,
+    "wrong_municipality_rejected": true
+  },
+  "count": 7,
+  "pass": false
+}
