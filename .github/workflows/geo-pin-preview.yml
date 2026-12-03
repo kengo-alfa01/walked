@@ -1,0 +1,32 @@
+name: Isolated onigiri pin prototype browser QA
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/geo-pin-preview.yml','geo-support/ui/**']
+permissions:
+  contents: read
+jobs:
+  prototype:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/checkout@v4
+        with:
+          ref: 2ae4ece9678bda71635aaa960acd2b1ea127e5ec
+          path: baseline
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install exact preview dependencies
+        run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4
+      - name: Run real Chromium and mobile WebKit on synthetic preview only
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/geo-preview-http.log 2>&1 &
+          node --test geo-support/ui/precision-marker.test.cjs

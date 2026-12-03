@@ -1,0 +1,34 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>日本見風録｜位置精度の隔離試作</title><link rel="stylesheet" href="/node_modules/leaflet/dist/leaflet.css"><link rel="stylesheet" href="/baseline/sengoku-pin-sheet.css"><style>
+body{margin:0;font:14px system-ui,sans-serif;background:#f4f7f4;color:#234137}main{max-width:900px;margin:auto;padding:16px}h1{font-size:20px}p{line-height:1.5}#map{height:430px;background:#e5ebdf} .mapwrap{position:relative} .leaflet-sengoku-pins-pane{pointer-events:none}.leaflet-sengoku-pins-pane .leaflet-interactive{pointer-events:auto}.leaflet-sengoku-pins-pane path.sengoku-pin-halo{pointer-events:none}.geo-pin:focus{outline:2px solid #153f32}.legend{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:white;padding:8px;margin:8px 0;border-radius:8px}.legend span{white-space:nowrap}.legend svg{vertical-align:middle;margin-right:4px}.geo-precision-note{background:#fff6db;border-radius:7px;padding:9px;color:#614a18}.sengoku-pin-popup{font-size:13px;line-height:1.6;overflow-wrap:anywhere}.sengoku-pin-popup h3{margin:0 0 7px}.sengoku-pin-popup p{margin:7px 0}.sengoku-pin-popup .pin-caution{border-top:1px solid #d4ded7;padding-top:7px}.sengoku-pin-popup a{display:inline-block;min-height:28px}.sengoku-pin-popup .sengoku-pin-attribution{font-size:11px}
+@media (pointer:coarse){.leaflet-sengoku-pins-pane path.leaflet-interactive{stroke:transparent!important;stroke-width:32px!important;pointer-events:all!important;touch-action:manipulation}}
+@media(max-width:700px){main{padding:10px}#map{height:355px}.legend{font-size:12px;gap:7px}}
+</style></head><body><main><h1>位置精度・ピン表示 試作</h1><p>検証用の架空史跡です。実際の史跡・ゲームの公開位置・獲得履歴ではありません。</p>
+<div class="legend" aria-label="位置精度と安全色"><span><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" fill="#21864e" stroke="#fff" stroke-width="4"/></svg>丸：位置確認済み</span><span><svg width="24" height="24" viewBox="0 0 24 24"><path id="legendTriangle" fill="#21864e" stroke="white" stroke-width="4"/></svg>おにぎり三角：概略位置</span><span>黒縁：獲得済み／白縁：未獲得</span></div>
+<div class="legend" aria-label="安全色"><span>緑：通常見学可能</span><span>黄：注意あり</span><span>赤：危険・立入制限あり</span></div>
+<div class="mapwrap"><div id="map" aria-label="検証用地図"></div></div><p>位置精度が未点検の既存ピンは旧表示を維持し、詳細で未分類と区別する案。背景は合成地図、実在する地点を示していません。</p></main>
+<script src="/node_modules/leaflet/dist/leaflet.js"></script><script src="/baseline/sengoku-v2-core.js"></script><script src="/baseline/sengoku-pin-display.js"></script><script src="/baseline/sengoku-pin-sheet.js"></script><script src="precision-marker.js"></script>
+<script>
+const map=L.map("map",{zoomControl:true,attributionControl:true,preferCanvas:false}).setView([35.0,139.0],15);
+map.attributionControl.addAttribution("検証用合成地図");
+const area=L.polygon([[35.004,138.994],[35.004,139.006],[34.996,139.006],[34.996,138.994]],{color:"#a7bba1",fillColor:"#d6e4ce",fillOpacity:.75,weight:1,interactive:false}).addTo(map);
+L.polyline([[35,138.994],[35,139.006]],{color:"#fff",weight:9,interactive:false}).addTo(map);
+const pane=map.createPane("sengoku-pins");pane.style.zIndex="625";
+const renderer=L.svg({pane:"sengoku-pins"}),halos=L.layerGroup().addTo(map),pins=L.layerGroup().addTo(map);
+const Triangle=GeoPrecisionPreview.install(L);
+document.getElementById("legendTriangle").setAttribute("d",GeoPrecisionPreview.trianglePath(12,12,7));
+const make=(id,prec,color,owned,lat,lon)=>{
+ const point=[lon,lat],approval={user:"公開OK",sheetRow:2,version:"v2"},review={decision:"可",accessStatus:color,sourceSheetRow:2,locationKind:prec==="approximate"?"公表住所の参考点":"試験用個別地点",municipality:"架空の試験自治体",restriction:color==="red"?"立入禁止（試験）":color==="yellow"?"注意事項（試験）":"",checkedAt:"2026-12-03",officialInfoUrl:null};
+ const site={siteId:id,name:"試験 "+id,description:"検証用の架空史跡",point,publicPin:true,pinApproval:approval,pinReview:review,owned};
+ if(prec!=="legacy")site.pinPrecision={siteId:id,classification:prec,bReview:"B合格",userApproval:"公開OK",approvalRow:2,approvalVersion:"v2",positionReviewRow:2,expectedPoint:point.slice()};
+ return site;
+};
+const fixtures=[make("round-green","confirmed","green",false,35.0018,138.997),make("round-yellow","confirmed","yellow",true,35.0018,139),make("round-red","confirmed","red",false,35.0018,139.003),make("tri-green","approximate","green",true,34.9982,138.997),make("tri-yellow","approximate","yellow",false,34.9982,139),make("tri-red","approximate","red",true,34.9982,139.003),make("legacy","legacy","green",false,35,139),{...make("no-pin","approximate","green",false,35,139.005),publicPin:false,point:null}];
+const sheet=SengokuPinSheet.create({document,window,map,renderContent:s=>GeoPrecisionPreview.addNotice(SengokuPinDisplay.makePopup(s,SengokuV2,document,{}),s,document),statusFor:s=>s.pinReview.accessStatus});
+const rendered=[];
+for(const s of fixtures){
+ const appearance=SengokuV2.pinPresentation(s.pinReview.accessStatus);
+ const m=GeoPrecisionPreview.makeLayers({L,triangleClass:Triangle,site:s,renderer,acquired:s.owned,appearance,haloGroup:halos,pinGroup:pins,onOpen:site=>sheet.open(site)});
+ if(m)rendered.push(m);
+}
+window.preview={map,fixtures,rendered,sheet,pinCount:pins.getLayers().length};
+</script></body></html>
