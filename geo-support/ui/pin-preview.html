@@ -24,11 +24,6 @@ const make=(id,prec,color,owned,lat,lon)=>{
 };
 const fixtures=[make("round-green","confirmed","green",false,35.0018,138.997),make("round-yellow","confirmed","yellow",true,35.0018,139),make("round-red","confirmed","red",false,35.0018,139.003),make("tri-green","approximate","green",true,34.9982,138.997),make("tri-yellow","approximate","yellow",false,34.9982,139),make("tri-red","approximate","red",true,34.9982,139.003),make("legacy","legacy","green",false,35,139),{...make("no-pin","approximate","green",false,35,139.005),publicPin:false,point:null}];
 const sheet=SengokuPinSheet.create({document,window,map,renderContent:s=>GeoPrecisionPreview.addNotice(SengokuPinDisplay.makePopup(s,SengokuV2,document,{}),s,document),statusFor:s=>s.pinReview.accessStatus});
-const rendered=[];
-for(const s of fixtures){
- const appearance=SengokuV2.pinPresentation(s.pinReview.accessStatus);
- const m=GeoPrecisionPreview.makeLayers({L,triangleClass:Triangle,site:s,renderer,acquired:s.owned,appearance,haloGroup:halos,pinGroup:pins,onOpen:site=>sheet.open(site)});
- if(m)rendered.push(m);
-}
+const rendered=GeoPrecisionPreview.renderBatch({L,triangleClass:Triangle,renderer,haloGroup:halos,pinGroup:pins,onOpen:site=>sheet.open(site)},fixtures.map(site=>({site,acquired:site.owned,appearance:SengokuV2.pinPresentation(site.pinReview.accessStatus)})));
 window.preview={map,fixtures,rendered,sheet,pinCount:pins.getLayers().length};
 </script></body></html>

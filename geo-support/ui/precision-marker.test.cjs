@@ -31,6 +31,13 @@ for(const [label,engine,device] of [["PC Chromium",chromium,{viewport:{width:100
    assert.equal(by["tri-green"].halo,"#151515");assert.equal(by["tri-yellow"].halo,"#ffffff");
    assert.equal(by["tri-green"].fill,"#21864e");assert.equal(by["tri-yellow"].fill,"#edb42d");assert.equal(by["tri-red"].fill,"#ca3a3a");
    assert.equal(await page.locator('[data-site-id="no-pin"]').count(),0);
+   const painterOrder=await page.evaluate(()=>Array.from(document.querySelectorAll(".leaflet-sengoku-pins-pane path")).filter(p=>p.classList.contains("geo-halo")||p.classList.contains("geo-pin")).map(p=>p.classList.contains("geo-halo")?"halo":"pin"));
+   assert.deepEqual(painterOrder,[...Array(7).fill("halo"),...Array(7).fill("pin")]);
+   // Force overlap, then verify the original two-pass order stays intact.
+   await page.evaluate(()=>{const [round]=window.preview.rendered;const tri=window.preview.rendered.find(p=>p.marker.getElement().dataset.siteId==="tri-green");const point=round.marker.getLatLng();tri.marker.setLatLng(point);tri.halo.setLatLng(point)});
+   const overlapped=await page.evaluate(()=>Array.from(document.querySelectorAll(".leaflet-sengoku-pins-pane path")).filter(p=>p.classList.contains("geo-halo")||p.classList.contains("geo-pin")).map(p=>p.classList.contains("geo-halo")?"halo":"pin"));
+   assert.deepEqual(overlapped,painterOrder);
+   await page.evaluate(()=>{const p=window.preview.rendered.find(p=>p.marker.getElement().dataset.siteId==="tri-green");p.marker.setLatLng([34.9982,138.997]);p.halo.setLatLng([34.9982,138.997])});
    const tri=page.locator('[data-site-id="tri-red"]');
    await tri.click();
    await page.waitForFunction(()=>window.preview.sheet.activeSiteId==="tri-red");

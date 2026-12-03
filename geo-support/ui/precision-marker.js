@@ -42,7 +42,7 @@
   p.dataset.precision=c;p.textContent=c==="approximate"?NOTICE:LEGACY;
   popup.append(p);return popup;
  }
- function makeLayers({L,triangleClass,site,renderer,acquired,appearance,haloGroup,pinGroup,onOpen}){
+ function makeLayers({L,triangleClass,site,renderer,acquired,appearance,haloGroup,pinGroup,onOpen,deferMount=false}){
   const c=classification(site);
   if(c==="none")return null;
   const [lng,lat]=site.point;
@@ -50,16 +50,28 @@
   const make=(ll,opts)=>c==="approximate"?new triangleClass(ll,opts):L.circleMarker(ll,opts);
   const h=make([lat,lng],{renderer,radius:10.5,color:halo,weight:1,fillColor:halo,fillOpacity:1,interactive:false,className:"sengoku-pin-halo geo-halo geo-"+c});
   const m=make([lat,lng],{renderer,radius:7,color:appearance.stroke,fillColor:appearance.fill,weight:2,opacity:1,fillOpacity:.98,bubblingMouseEvents:false,className:"geo-pin geo-"+c});
-  h.addTo(haloGroup);m.addTo(pinGroup);
-  m.on("click",ev=>{if(ev.originalEvent)L.DomEvent.stopPropagation(ev.originalEvent);onOpen(site)});
-  const path=m.getElement();
-  if(path){
-   path.setAttribute("tabindex","0");path.setAttribute("role","button");
-   path.setAttribute("aria-label",site.name+"、"+labels[c]+"、"+appearance.label+"、"+(acquired?"獲得済み":"未獲得"));
-   path.dataset.siteId=site.siteId;path.dataset.precision=c;path.dataset.acquired=String(acquired);
-   L.DomEvent.on(path,"keydown",e=>{if(e.key==="Enter"||e.key===" "){L.DomEvent.preventDefault(e);L.DomEvent.stopPropagation(e);onOpen(site)}});
-  }
-  return {halo:h,marker:m,classification:c};
+  const mountHalo=()=>h.addTo(haloGroup);
+  const mountMarker=()=>{
+   m.addTo(pinGroup);
+   m.on("click",ev=>{if(ev.originalEvent)L.DomEvent.stopPropagation(ev.originalEvent);onOpen(site)});
+   const path=m.getElement();
+   if(path){
+    path.setAttribute("tabindex","0");path.setAttribute("role","button");
+    path.setAttribute("aria-label",site.name+"、"+labels[c]+"、"+appearance.label+"、"+(acquired?"獲得済み":"未獲得"));
+    path.dataset.siteId=site.siteId;path.dataset.precision=c;path.dataset.acquired=String(acquired);
+    L.DomEvent.on(path,"keydown",e=>{if(e.key==="Enter"||e.key===" "){L.DomEvent.preventDefault(e);L.DomEvent.stopPropagation(e);onOpen(site)}});
+   }
+  };
+  if(!deferMount){mountHalo();mountMarker()}
+  return {halo:h,marker:m,classification:c,mountHalo,mountMarker};
  }
- return {classification,trianglePath,install,makeLayers,addNotice,NOTICE,LEGACY};
+ function renderBatch(common,items){
+  const pairs=items.map(item=>makeLayers({...common,...item,deferMount:true})).filter(Boolean);
+  // Match the existing game's two-pass painter: all noninteractive underlays
+  // below every interactive colored center, even when sites overlap.
+  pairs.forEach(p=>p.mountHalo());
+  pairs.forEach(p=>p.mountMarker());
+  return pairs;
+ }
+ return {classification,trianglePath,install,makeLayers,renderBatch,addNotice,NOTICE,LEGACY};
 });
