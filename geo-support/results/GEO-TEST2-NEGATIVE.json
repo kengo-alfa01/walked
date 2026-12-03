@@ -1,0 +1,94 @@
+{
+  "address_match_level": null,
+  "approved": false,
+  "attribution": [
+    {
+      "source": "国土交通省「位置参照情報」を加工",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    {
+      "source": "国土地理院「電子国土基本図住居表示住所」を加工",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+    },
+    {
+      "source": "Geolonia Inc.「Geolonia 住所データ」を加工",
+      "url": "https://geolonia.github.io/japanese-addresses/"
+    },
+    {
+      "source": "「アドレス・ベース・レジストリ」を加工",
+      "url": "https://www.digital.go.jp/policies/base_registry_address"
+    },
+    {
+      "source": "「登記所備付地図データ」をデジタル庁が加工したデータを再加工",
+      "url": "https://front.geospatial.jp/moj-chizu-xml-readme/"
+    }
+  ],
+  "candidate_count": 1,
+  "coordinate_origin_level": null,
+  "coordinate_origin_verified": false,
+  "coordinates_level": null,
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "752685a1c7e59abedab77ee33043eef4ef2f396d4d1f4191f8d7ce573521ed82",
+  "dictionary_url": "https://www.info-proto.com/static/jageocoder/latest/jukyo_all_v22.20260417.zip",
+  "elapsed_ms": 9.986,
+  "engine": "jageocoder 2.2.1.1",
+  "failure_reason": "no_verified_coordinate_candidate",
+  "latitude": null,
+  "license_readme_sha256": "5f8d70c4f3806c3a4ea09567aab300494254f49cd6d5a256ffba6b0f50c1ed28",
+  "longitude": null,
+  "matched": "",
+  "pin_decision": null,
+  "processed_at_utc": "2026-12-03T10:32:45.566990+00:00",
+  "queue_version": "GEO-QUEUE-20261203-v2",
+  "request": {
+    "address": "架空検証文字列",
+    "department": "test",
+    "expected_city": "台東区",
+    "expected_pref": "東京都",
+    "municipality_code": "13106",
+    "request_id": "GEO-TEST2-NEGATIVE",
+    "role": "test",
+    "site_id": "合成負例・実在住所ではない",
+    "site_version": "test-20261203-v2",
+    "source_url": "https://github.com/digital-go-jp/abr-geocoder"
+  },
+  "request_id": "GEO-TEST2-NEGATIVE",
+  "request_sha256": "c1cf3334eccfc9aa3c4f3cc7e1b75ddbfe040336f308bf2c43185bf3bd7d0f1a",
+  "reused_in_run": false,
+  "run_id": "47086469379-1",
+  "search_attempts": [
+    {
+      "candidate_checks": [
+        {
+          "id": 63089025,
+          "level": 5,
+          "municipality_code": "11203",
+          "reason": "empty_match",
+          "status": "rejected"
+        }
+      ],
+      "matched": "",
+      "raw_candidate_count": 1,
+      "require_coordinates": false,
+      "valid_candidate_count": 0
+    },
+    {
+      "candidate_checks": [
+        {
+          "id": 63089025,
+          "level": 5,
+          "municipality_code": "11203",
+          "reason": "empty_match",
+          "status": "rejected"
+        }
+      ],
+      "matched": "",
+      "raw_candidate_count": 1,
+      "require_coordinates": true,
+      "valid_candidate_count": 0
+    }
+  ],
+  "status": "rejected",
+  "terms_url": "https://jageocoder.info-proto.com/license",
+  "unmatched_address": "架空検証文字列"
+}
