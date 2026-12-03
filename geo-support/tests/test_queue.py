@@ -54,5 +54,42 @@ class QueueTest(unittest.TestCase):
         for i,dept,role in [(2,"bakumatsu","alpha"),(3,"region","N")]:
             stem="GEO-UNIT-"+str(i);d.save(q.REQUESTS/(stem+".json"),{**self.req,"request_id":stem,"department":dept,"role":role})
         p,c=q.pending();self.assertEqual(len(p),3);self.assertEqual(c,[])
+    def mode(self,required,matched,pairs):
+        return (required,{"matched":matched,"candidates":[p[0] for p in pairs]},pairs)
+    def candidate(self,ident=1,level=7,x=139.77,y=35.72,code="13106",original_x=None):
+        c={"id":ident,"level":level,"x":x,"y":y,"fullname":["東京都","台東区","谷中","七丁目","2番"]}
+        o={"level":level,"x":x if original_x is None else original_x,"y":y,"city_code":code,"priority":3,"dataset":{"title":"test"}}
+        return c,o
+    def test_two_pass_preserves_missing_detail(self):
+        a={**self.req,"address":"東京都台東区谷中7-2-1"}
+        invalid=self.candidate(2,8,original_x=999)
+        valid=self.candidate(1,7)
+        out=q.choose(a,[self.mode(False,a["address"],[invalid]),self.mode(True,"東京都台東区谷中7-2",[valid])])
+        self.assertEqual(out["status"],"research_reference_only")
+        self.assertTrue(out["coordinate_match_shorter_than_text"])
+        self.assertEqual(out["unmatched_address"],"-1")
+        self.assertEqual(out["text_match_unmatched_address"],"")
+    def test_two_pass_distinct_valid_candidates_rejected(self):
+        a={**self.req,"address":"東京都台東区谷中7-2"}
+        out=q.choose(a,[self.mode(False,a["address"],[self.candidate(1),self.candidate(2,x=139.78)]),self.mode(True,a["address"],[self.candidate(1)])])
+        self.assertEqual(out["failure_reason"],"multiple_distinct_best_verified_candidates")
+        self.assertNotIn("latitude",out)
+    def test_two_pass_identical_node_deduplicates(self):
+        a={**self.req,"address":"東京都台東区谷中7-2"}
+        x=self.candidate()
+        out=q.choose(a,[self.mode(False,a["address"],[x]),self.mode(True,a["address"],[x])])
+        self.assertEqual(out["status"],"research_reference_only")
+        self.assertEqual(out["candidate_count"],1)
+    def test_two_pass_no_dummy_coordinate(self):
+        a={**self.req,"address":"東京都台東区谷中7-2"}
+        x=self.candidate(original_x=139.76)
+        out=q.choose(a,[self.mode(False,a["address"],[x]),self.mode(True,a["address"],[x])])
+        self.assertEqual(out["status"],"rejected")
+        self.assertEqual(out["search_attempts"][1]["candidate_checks"][0]["reason"],"returned_coordinate_differs_from_original_record")
+    def test_two_pass_empty_match_is_rejected(self):
+        x=self.candidate()
+        out=q.choose(self.req,[self.mode(False,"",[x]),self.mode(True,"",[x])])
+        self.assertEqual(out["status"],"rejected")
+        self.assertNotIn("longitude",out)
     def test_quality_gate(self):q.selftest()
 if __name__=="__main__":unittest.main(verbosity=2)
