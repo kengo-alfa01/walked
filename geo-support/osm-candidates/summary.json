@@ -1,0 +1,32 @@
+{
+  "approved": false,
+  "attribution": "© OpenStreetMap contributors",
+  "checked_at": "2026-12-03T10:48:40.817513+00:00",
+  "license": "ODbL-1.0 for OSM-derived candidate data",
+  "results": [
+    {
+      "count": 0,
+      "failure_reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "http_status": null,
+      "site_key": "yoshinobu",
+      "status": "lookup_failure"
+    },
+    {
+      "count": 0,
+      "failure_reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "http_status": null,
+      "site_key": "unshoji",
+      "status": "lookup_failure"
+    },
+    {
+      "count": 0,
+      "failure_reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "http_status": null,
+      "site_key": "sekigahara",
+      "status": "lookup_failure"
+    }
+  ],
+  "run_id": "47089699830",
+  "scope": "three named publicly documented historic-site lookups; not a comprehensive geographic search",
+  "source": "https://www.openstreetmap.org/copyright"
+}

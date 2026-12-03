@@ -1,0 +1,26 @@
+{
+  "approval": false,
+  "attribution": "© OpenStreetMap contributors",
+  "candidate_coordinate_system": "WGS84 (OSM longitude/latitude)",
+  "candidate_count": 0,
+  "candidates": [],
+  "checked_at_utc": "2026-12-03T10:48:40.467042+00:00",
+  "copyright_url": "https://www.openstreetmap.org/copyright",
+  "data_license": "ODbL 1.0",
+  "elapsed_seconds": 0.35,
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "failure_reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "pin_decision": null,
+  "query": "[out:json][timeout:25][maxsize:16777216];(nwr(around:1000,35.367093,136.465561)[\"name\"~\"関[ケヶ]原古戦場記念館|Sekigahara.*(Museum|Memorial)\",i];nwr(around:1000,35.367093,136.465561)[\"name:ja\"~\"関[ケヶ]原古戦場記念館|Sekigahara.*(Museum|Memorial)\",i];nwr(around:1000,35.367093,136.465561)[\"name:en\"~\"関[ケヶ]原古戦場記念館|Sekigahara.*(Museum|Memorial)\",i];nwr(around:1000,35.367093,136.465561)[\"alt_name\"~\"関[ケヶ]原古戦場記念館|Sekigahara.*(Museum|Memorial)\",i];nwr(around:1000,35.367093,136.465561)[\"official_name\"~\"関[ケヶ]原古戦場記念館|Sekigahara.*(Museum|Memorial)\",i];);out meta center 20;",
+  "radius_m": 1000,
+  "search_anchor_address_reference": [
+    35.367093,
+    136.465561
+  ],
+  "site": "岐阜関ケ原古戦場記念館",
+  "site_identity_source": "https://sekigahara.pref.gifu.lg.jp/guide/",
+  "site_key": "sekigahara",
+  "status": "lookup_failure",
+  "test_only": true
+}

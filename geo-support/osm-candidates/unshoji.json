@@ -1,0 +1,26 @@
+{
+  "approval": false,
+  "attribution": "© OpenStreetMap contributors",
+  "candidate_coordinate_system": "WGS84 (OSM longitude/latitude)",
+  "candidate_count": 0,
+  "candidates": [],
+  "checked_at_utc": "2026-12-03T10:48:37.115178+00:00",
+  "copyright_url": "https://www.openstreetmap.org/copyright",
+  "data_license": "ODbL 1.0",
+  "elapsed_seconds": 0.351,
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "failure_reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "pin_decision": null,
+  "query": "[out:json][timeout:25][maxsize:16777216];(nwr(around:500,36.060102994,136.209263861)[\"name\"~\"運正寺|Unshoji|Unshōji\",i];nwr(around:500,36.060102994,136.209263861)[\"name:ja\"~\"運正寺|Unshoji|Unshōji\",i];nwr(around:500,36.060102994,136.209263861)[\"name:en\"~\"運正寺|Unshoji|Unshōji\",i];nwr(around:500,36.060102994,136.209263861)[\"alt_name\"~\"運正寺|Unshoji|Unshōji\",i];nwr(around:500,36.060102994,136.209263861)[\"official_name\"~\"運正寺|Unshoji|Unshōji\",i];);out meta center 20;",
+  "radius_m": 500,
+  "search_anchor_address_reference": [
+    36.060102994,
+    136.209263861
+  ],
+  "site": "運正寺",
+  "site_identity_source": "https://otera.jodo.or.jp/temple/27-010/",
+  "site_key": "unshoji",
+  "status": "lookup_failure",
+  "test_only": true
+}

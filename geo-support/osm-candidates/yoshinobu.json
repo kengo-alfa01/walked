@@ -1,0 +1,26 @@
+{
+  "approval": false,
+  "attribution": "© OpenStreetMap contributors",
+  "candidate_coordinate_system": "WGS84 (OSM longitude/latitude)",
+  "candidate_count": 0,
+  "candidates": [],
+  "checked_at_utc": "2026-12-03T10:48:33.748554+00:00",
+  "copyright_url": "https://www.openstreetmap.org/copyright",
+  "data_license": "ODbL 1.0",
+  "elapsed_seconds": 0.366,
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "failure_reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "pin_decision": null,
+  "query": "[out:json][timeout:25][maxsize:16777216];(nwr(around:600,35.723588,139.77195)[\"name\"~\"徳川慶喜|Tokugawa Yoshinobu|Yoshinobu Tokugawa\",i];nwr(around:600,35.723588,139.77195)[\"name:ja\"~\"徳川慶喜|Tokugawa Yoshinobu|Yoshinobu Tokugawa\",i];nwr(around:600,35.723588,139.77195)[\"name:en\"~\"徳川慶喜|Tokugawa Yoshinobu|Yoshinobu Tokugawa\",i];nwr(around:600,35.723588,139.77195)[\"alt_name\"~\"徳川慶喜|Tokugawa Yoshinobu|Yoshinobu Tokugawa\",i];nwr(around:600,35.723588,139.77195)[\"official_name\"~\"徳川慶喜|Tokugawa Yoshinobu|Yoshinobu Tokugawa\",i];);out meta center 20;",
+  "radius_m": 600,
+  "search_anchor_address_reference": [
+    35.723588,
+    139.77195
+  ],
+  "site": "徳川慶喜の墓",
+  "site_identity_source": "https://t-navi.city.taito.lg.jp/spot/1282",
+  "site_key": "yoshinobu",
+  "status": "lookup_failure",
+  "test_only": true
+}
