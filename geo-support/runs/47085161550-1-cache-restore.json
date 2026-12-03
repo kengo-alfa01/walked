@@ -1,0 +1,25 @@
+{
+  "cache_hit": true,
+  "cache_key": "nk-geo-jukyo-20260417-752685a1-v1",
+  "checked_at": "2026-12-03T10:27:50.424753+00:00",
+  "readme_sha256_verified": "5f8d70c4f3806c3a4ea09567aab300494254f49cd6d5a256ffba6b0f50c1ed28",
+  "repository_cache_inventory": {
+    "conservative_bytes": 5596716912,
+    "count": 1,
+    "listed_bytes": 5596716912,
+    "reported_bytes": 5596716912,
+    "this_key": [
+      {
+        "id": 11505034525,
+        "key": "nk-geo-jukyo-20260417-752685a1-v1",
+        "ref": "refs/heads/research/abr-geocoder-poc-20261203",
+        "size_in_bytes": 5596716912
+      }
+    ]
+  },
+  "sha256_verified": "752685a1c7e59abedab77ee33043eef4ef2f396d4d1f4191f8d7ce573521ed82",
+  "status": "restored_verified",
+  "uncompressed_bytes": 16674367468,
+  "verify_seconds": 5.346,
+  "zip_bytes": 5599646978
+}
