@@ -18,3 +18,10 @@ OSMF Collective Database guideline https://osmfoundation.org/wiki/Licence/Commun
 Nominatim公共サービスの体系的なPOI収集・大量検索は禁止（https://operations.osmfoundation.org/policies/nominatim/）。公式データ配布・許される検索方法を使い、公開個別地物を対象に版・同一性を確認。非公表住宅・危険区画の位置を抽出しない。
 ## UI
 本番 index.html の refreshSengokuPins は現在 L.circleMarker。既存の白ハロー・安全色・黒/白縁・クリック/ボトムシートを保持し、承認済み precision=approximate のみ角丸三角を使う仕様。未確認精度の既存座標の一括丸分類・未承認座標配信は不可。形状を変えても獲得判定は自治体のまま。C/γの変更ブランチと承認・本番QAが必要。本メモでは本番に手を加えない。
+
+## 2026-12-03 追記：個別出典ID・測地系と位置種別
+実機辞書の dataset 情報（run 47085161550）により、priority=3 は国交省街区レベル位置参照情報、priority=4 は国土地理院住居表示住所、priority=8 は国交省大字・町丁目レベル位置参照情報、priority=9 はABRと確認した。priorityだけで元資料内の個別点の精度や測地系を断定しない。
+- 国交省の街区・大字町丁目位置参照情報は公式データ形式に世界測地系（JGD2000）との記載がある。2024年版の個別製品仕様・更新履歴・代表フラグも確認する。代表点であり史跡の実測座標ではない。https://nlftp.mlit.go.jp/isj/data.html ／ https://nlftp.mlit.go.jp/isj/dls/form/23.0a.html
+- 国土地理院「住居表示住所」は基礎番号を表すフロンテージ中央付近の位置で、建築物そのものを識別しない。2025-07-31よりJGD2024表記。位置精度コード・基礎番号・更新年を原典に照合する。https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html
+- 国交省位置参照情報および国土地理院の元資料の水平座標とWeb地図WGS84の扱いは、対象年次・測地系・必要な変換を確認して決定する。座標小数桁で精度を断定しない。ABR・法務省地番は個別rep_srid等の確認が残る。
+- OSMF公式 Geocoding Guideline では、限定的な座標等の個別結果を他データと併存させることが認められる条件がある。ただし市規模以上で特定種類の地物の全件又は実質的全部を体系的に集約する場合や汎用地理DBへの蓄積は別。日本見風録は特定人物・史跡に限定するが、全国の歴史地物を収集するため、無条件の非実質的抽出とは扱わない。必要に応じODbL由来層を公開できるように分離し、累積収集範囲・API規約・出典表示を管理する。https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline
