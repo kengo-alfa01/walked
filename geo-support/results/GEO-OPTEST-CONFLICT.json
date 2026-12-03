@@ -1,0 +1,13 @@
+{
+  "request_id": "GEO-OPTEST-CONFLICT",
+  "request_sha256": "ac1bb6e827dc230420fcde4ca22f9d41db8f89e67761a00c5293478037b836f9",
+  "queue_version": "SYNTHETIC-OPERATION-TEST-SEED",
+  "run_id": "synthetic-test-seed",
+  "status": "rejected",
+  "latitude": null,
+  "longitude": null,
+  "approved": false,
+  "pin_decision": null,
+  "failure_reason": "SYNTHETIC: terminal result to be preserved",
+  "synthetic_test_fixture": true
+}

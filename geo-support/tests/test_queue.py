@@ -91,5 +91,14 @@ class QueueTest(unittest.TestCase):
         out=q.choose(self.req,[self.mode(False,"",[x]),self.mode(True,"",[x])])
         self.assertEqual(out["status"],"rejected")
         self.assertNotIn("longitude",out)
+    def test_recorded_conflict_is_not_requeued(self):
+        old=self.result("rejected");q.write_result(self.dst,old)
+        changed={**self.req,"site_version":"v2"}
+        d.save(self.rp,changed)
+        h=q.sha(changed)
+        self.assertEqual(len(q.pending()[1]),1)
+        d.save(self.root/"conflicts"/self.id/(h+".json"),{"request_sha256":h,"existing_request_sha256":old["request_sha256"]})
+        self.assertEqual(q.pending(),([],[]))
+        self.assertEqual(json.loads(self.dst.read_text()),old)
     def test_quality_gate(self):q.selftest()
 if __name__=="__main__":unittest.main(verbosity=2)

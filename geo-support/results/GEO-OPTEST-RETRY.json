@@ -1,0 +1,13 @@
+{
+  "request_id": "GEO-OPTEST-RETRY",
+  "request_sha256": "01ef3f0a83d3a731d384f1c5e921363b74d1fbb73e4049a6288a6a01ff3f423d",
+  "queue_version": "SYNTHETIC-OPERATION-TEST-SEED",
+  "run_id": "synthetic-test-seed",
+  "status": "infrastructure_failure",
+  "latitude": null,
+  "longitude": null,
+  "approved": false,
+  "pin_decision": null,
+  "failure_reason": "SYNTHETIC: forced retry fixture",
+  "synthetic_test_fixture": true
+}

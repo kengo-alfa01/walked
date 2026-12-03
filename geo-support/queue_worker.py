@@ -38,7 +38,10 @@ def pending():
         old=json.loads(dst.read_text(encoding="utf-8")) if dst.exists() else None
         if old:
             if old.get("request_sha256")!=h:
-                conflicts.append((p.stem,h,old.get("request_sha256")))
+                cp=ROOT/"conflicts"/p.stem/(h+".json")
+                recorded=json.loads(cp.read_text(encoding="utf-8")) if cp.exists() else {}
+                if recorded.get("request_sha256")!=h or recorded.get("existing_request_sha256")!=old.get("request_sha256"):
+                    conflicts.append((p.stem,h,old.get("request_sha256")))
                 continue
             if old.get("status") in TERMINAL:continue
         result.append((p.stem,d,h,dst))
@@ -217,5 +220,7 @@ def selftest():
 if __name__=="__main__":
     mode=sys.argv[1]
     if mode=="count":
-        p,c=pending();dic.output("pending",str(len(p)+len(c)));print("pending",len(p),"conflicts",len(c))
+        p,c=pending()
+        dic.metric("preflight",{"run_id":dic.run_id(),"pending":len(p),"unrecorded_conflicts":len(c),"pending_ids":[x[0] for x in p],"conflict_ids":[x[0] for x in c]})
+        dic.output("pending",str(len(p)+len(c)));print("pending",len(p),"conflicts",len(c))
     else:{"run":process,"failure":failure,"fixtures":verify_fixtures,"selftest":selftest}[mode]()

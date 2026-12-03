@@ -1,0 +1,14 @@
+{
+  "request_id": "GEO-OPTEST-A",
+  "department": "sengoku",
+  "role": "A",
+  "site_id": "TEST-ONLY:岐阜関ケ原古戦場記念館",
+  "site_version": "operation-test-20261203",
+  "public_address_confirmed": true,
+  "address": "岐阜県不破郡関ケ原町関ケ原894-55",
+  "municipality_code": "21362",
+  "expected_pref": "岐阜県",
+  "expected_city": "関ケ原町",
+  "source_url": "https://sekigahara.pref.gifu.lg.jp/guide/",
+  "operation_test": true
+}

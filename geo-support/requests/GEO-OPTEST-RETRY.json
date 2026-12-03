@@ -1,0 +1,14 @@
+{
+  "request_id": "GEO-OPTEST-RETRY",
+  "department": "test",
+  "role": "test",
+  "site_id": "TEST-ONLY:運正寺",
+  "site_version": "operation-test-20261203",
+  "public_address_confirmed": true,
+  "address": "福井県福井市足羽1丁目18番1号",
+  "municipality_code": "18201",
+  "expected_pref": "福井県",
+  "expected_city": "福井市",
+  "source_url": "https://otera.jodo.or.jp/temple/27-010/",
+  "test_control": "retry_fixture"
+}

@@ -1,0 +1,14 @@
+{
+  "request_id": "GEO-OPTEST-INVALID",
+  "department": "test",
+  "role": "test",
+  "site_id": "TEST-ONLY:架空入力",
+  "site_version": "operation-test-20261203",
+  "public_address_confirmed": false,
+  "address": "架空検証文字列",
+  "municipality_code": "18201",
+  "expected_pref": "福井県",
+  "expected_city": "福井市",
+  "source_url": "https://otera.jodo.or.jp/temple/27-010/",
+  "test_control": "invalid_fixture"
+}
