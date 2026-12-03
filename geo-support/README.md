@@ -31,3 +31,8 @@ geo-support/results/GEO-<ID>.json をGitHubから読戻し。依頼SHA・元ID/�
 4. geo-support/results/<ID>.json を読戻し、request_sha256・元ID/版・status・address_match_level・coordinate_origin_level・actual_municipality_code・unmatched_address・text_match_longest・source_dataset・datum_status・辞書版を照合。research_reference_onlyは参考点、rejected/invalid_requestは不採用、infrastructure_failureは未処理。全件approved=false。元DBの記載を確認しただけで、実際の史跡位置・地理的精度・測地系・個別利用条件は保証されない。元データの利用条件・測地系・個別位置対応を確認してB/β（地域図鑑は精査班）へ提出する。座標未取得、権利不明、所在未確定を合格にしない。
 5. B/βは独立確認、A/α受入、⑥本人の版別承認、C/γの実測QA。候補取得システムから正本・本番への自動反映はしない。ピン形状は位置精度判定後、色・獲得条件・既得と独立。元データ別の測地系/権利、OSM個別実取得とODbL適用、UI・既存全史跡の再点検は別工程。
 証跡: https://github.com/kengo-alfa01/walked/actions/runs/47086469379 ／ https://github.com/kengo-alfa01/walked/actions/runs/47087855861 ／ https://github.com/kengo-alfa01/walked/actions/runs/47087855974
+
+## GEO-ROLE-20261203-v1｜2026-12-03 ユーザー決定（上記の役割記述より優先）
+住所変換の実行担当は戦国A・幕末明治α、地域図鑑は調査A/N。B・βおよび地域図鑑精査班は原則として既存結果を読取り、別資料による独立審査を行う。新規変換依頼・Actions起動・再実行は調査担当に集約する。追加変換は対象ID/版・住所・具体的不足理由を調査担当へ返す。例外は部門全体設計・全体統括が実行枠と担当を明示して調整したときのみ。同一辞書での同一住所再変換は独立根拠にならない。Bとβの同時稼働は住所変換のためには制限しない。戦国Aと幕末明治αの変換実行時間は運用で分離し、地域図鑑の利用も調整する。既存の正本/GAS排他・独立審査・本人承認を維持する。この役割制御は運用ルールで、依頼スキーマのrole検証を技術的な担当権限分離とみなさない。
+各部門全体設計は正本全史跡の棚卸し・優先ロット・現在の担当/停止設定を管理し、A/αへ位置再調査、B/βへ独立審査、C/γへ精度区分に基づく共通UI統合・QAを引き渡す。OSM取得・ODbL対応・共通変換基盤・描画仕様は全体統括が横断管理する。OSM未取得は地物なしとみなさない。三角ピンは隔離ブラウザ試験合格だが本番統合未実施。個別座標・精度判定・承認欄・本番は本追記では変更しない。
+共通正本: https://docs.google.com/spreadsheets/d/1Ll4APTw-7hETGW6ZonvQQ9DUkfLZDDs_97aoGxZ4dmE/edit#gid=1003872873&range=A87:F90
