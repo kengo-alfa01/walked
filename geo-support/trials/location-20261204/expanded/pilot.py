@@ -51,11 +51,11 @@ def codh():
         lat=choose(keys,[r"^latitude$",r"^lat$",r"緯度"])
         lon=choose(keys,[r"^longitude$",r"^lon$",r"^lng$",r"経度"])
         ident=choose(keys,[r"^id$",r"^項目ID$",r"^nrct_id$",r"id"])
-        geo=choose(keys,[r"^address$",r"^current",r"^所在地$",r"現在地|住所|address"])
+        geo=choose(keys,[r"^住所$",r"^address$",r"^current",r"^所在地$",r"現在地|住所|address"])
         pref=choose(keys,[r"^prefecture$",r"^都道府県$",r"pref"])
         meta.update(name_field=name,latitude_field=lat,longitude_field=lon,id_field=ident,address_field=geo,pref_field=pref)
         # Additional columns for municipality and provenance if present.
-        mkeys=[k for k in keys if re.search(r"municip|city|ward|address|現在|所在地|市区町村|行政|都道府県|pref",k,re.I)]
+        mkeys=[k for k in keys if re.search(r"municip|city|ward|address|住所|現在|所在地|市区町村|行政|都道府県|pref",k,re.I)]
         results=[]
         for s in sites:
             candidates=[]
@@ -105,11 +105,11 @@ def commons():
     out=[]
     for s in chosen:
         q=s["aliases"][0]
-        u="https://commons.wikimedia.org/w/api.php?"+urllib.parse.urlencode({"action":"query","format":"json","generator":"search","gsrsearch":q,"gsrnamespace":"6","gsrlimit":5,"prop":"coordinates|imageinfo","iiprop":"timestamp","colimit":5,"formatversion":2})
+        u="https://commons.wikimedia.org/w/api.php?"+urllib.parse.urlencode({"action":"query","format":"json","generator":"search","gsrsearch":'"'+q+'" filetype:bitmap',"gsrnamespace":"6","gsrlimit":8,"prop":"coordinates|imageinfo","iiprop":"timestamp","colimit":8,"formatversion":2})
         try:
             raw,m=get(u,2_000_000);d=json.loads(raw)
             if d.get("error"):raise ValueError(str(d["error"])[:200])
-            pages=d.get("query",{}).get("pages",[])
+            pages=[p for p in d.get("query",{}).get("pages",[]) if re.search(r"\.(jpg|jpeg|png|tif|tiff|webp)$",p.get("title",""),re.I)]
             out.append({"row":s["row"],"id":s["id"],"query":q,"status":"files_found" if pages else "no_file_match","source":u,"files":[{"title":p.get("title"),"pageid":p.get("pageid"),"coordinate_metadata_present":bool(p.get("coordinates"))} for p in pages],"file_count":len(pages),"coordinate_file_count":sum(bool(p.get("coordinates")) for p in pages),"warning":"search match only, no photo/object coordinate classification or adoption"})
         except Exception as e:out.append({"row":s["row"],"id":s["id"],"query":q,"status":"lookup_failure","reason":str(e)[:300],"source":u})
         time.sleep(1)
@@ -125,6 +125,6 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
     cm,cr=collect(a,"codh",({"status":"failed_unhandled"},[{"row":s["row"],"id":s["id"],"status":"source_failure"} for s in sites]))
     mm,mr=collect(b,"municipal",({"status":"failed_unhandled"},[{"row":s["row"],"id":s["id"],"status":"source_failure"} for s in sites]))
     ph=collect(c,"commons",[])
-out={"run_id":os.getenv("GITHUB_RUN_ID"),"scope_count":len(sites),"canonical_has_coordinate_count":sum(s["existing_coordinate"] for s in sites),"codh_metadata":cm,"codh":cr,"municipal_metadata":mm,"municipal":mr,"commons_sample":ph,"approved":False}
+out={"run_id":os.getenv("GITHUB_RUN_ID"),"revision":"v3-address-column-and-image-filter","scope_count":len(sites),"canonical_has_coordinate_count":sum(s["existing_coordinate"] for s in sites),"codh_metadata":cm,"codh":cr,"municipal_metadata":mm,"municipal":mr,"commons_sample":ph,"approved":False}
 (P/"results.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n")
 print(json.dumps({"codh":cm,"codh_hits":sum(x.get("municipality_matched_coordinate_count",0)>0 for x in cr),"municipal_hits":sum(x.get("match_count",0)>0 for x in mr),"commons_files":sum(x.get("file_count",0)>0 for x in ph)},ensure_ascii=False),flush=True)
