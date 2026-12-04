@@ -1,0 +1,240 @@
+{
+  "trial": "v5-origin-check",
+  "date_utc": "2026-12-04T14:02:23.310146+00:00",
+  "cases": [
+    {
+      "row": 302,
+      "code": "45201",
+      "name": "島津家久・豊久公墓二基",
+      "resource_id": "04ef0f13-746d-4b69-8924-a9968aad5ffa",
+      "known_raw": "https://data.bodik.jp/dataset/877e57b8-9ae9-46a6-a438-acc2ffdfb0fd/resource/04ef0f13-746d-4b69-8924-a9968aad5ffa/download/bunkazai20230215.csv",
+      "approved": false,
+      "api_matches": [
+        {
+          "name": "島津家久・豊久公墓二基",
+          "resource_id": "04ef0f13-746d-4b69-8924-a9968aad5ffa",
+          "resource_organ_code": "452017",
+          "geometry": null,
+          "coordinate_related_fields": {},
+          "geometry_key_present": false,
+          "record_keys": [
+            "type",
+            "properties"
+          ]
+        }
+      ],
+      "catalog_checks": [
+        {
+          "fetch": {
+            "url": "https://data.bodik.jp/api/3/action/resource_show?id=04ef0f13-746d-4b69-8924-a9968aad5ffa",
+            "http": 200,
+            "bytes": 1264,
+            "sha256": "e517ace7d9d959fae8d18d87c2ba57ee76009fb4227af82abfa8a8e2d9a5ba8c"
+          },
+          "found": true,
+          "resource": {
+            "id": "04ef0f13-746d-4b69-8924-a9968aad5ffa",
+            "name": "文化財一覧（R5.2.15時点）",
+            "format": "CSV",
+            "url": "https://data.bodik.jp/dataset/877e57b8-9ae9-46a6-a438-acc2ffdfb0fd/resource/04ef0f13-746d-4b69-8924-a9968aad5ffa/download/bunkazai20230215.csv",
+            "package_id": "877e57b8-9ae9-46a6-a438-acc2ffdfb0fd",
+            "last_modified": "2023-02-15T07:48:15.830097"
+          },
+          "package_fetch": {
+            "url": "https://data.bodik.jp/api/3/action/package_show?id=877e57b8-9ae9-46a6-a438-acc2ffdfb0fd",
+            "http": 200,
+            "bytes": 4301,
+            "sha256": "5139e607b5eade56afddcd74b9dedbc26cab2a8390f91062d4f242ca3604c7f2"
+          },
+          "package": {
+            "id": "877e57b8-9ae9-46a6-a438-acc2ffdfb0fd",
+            "name": "452017_bunkazai",
+            "title": "宮崎市の文化財一覧",
+            "license_id": "cc-by-40-intl",
+            "license_title": "Creative Commons Attribution 4.0 International",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+            "metadata_modified": "2023-02-15T07:48:15.851804"
+          },
+          "organization_title": "宮崎市"
+        }
+      ],
+      "api_fetch": {
+        "url": "https://wapi.bodik.jp/cultural_property?select_type=data&maxResults=2000&municipalityCode=45201",
+        "http": 200,
+        "bytes": 190774,
+        "sha256": "039c66496e916a1d57a3a48284c314a974b1d20a5f102483e77dba13c163b813"
+      },
+      "raw_fetch": {
+        "url": "https://data.bodik.jp/dataset/877e57b8-9ae9-46a6-a438-acc2ffdfb0fd/resource/04ef0f13-746d-4b69-8924-a9968aad5ffa/download/bunkazai20230215.csv",
+        "http": 200,
+        "bytes": 42078,
+        "sha256": "f6235a9e1754f6e5edd4267c903cfc504a84723b7dccb2db9c525a696f5c68ed"
+      },
+      "raw_matches": [
+        {
+          "市区町村コード": "452017",
+          "名称": "島津家久・豊久公墓二基",
+          "緯度": "32.049977",
+          "経度": "131.431273"
+        }
+      ],
+      "raw_columns": [
+        "市区町村コード",
+        "NO",
+        "都道府県名",
+        "市区町村名",
+        "名称",
+        "名称_カナ",
+        "名称_通称",
+        "名称_英語",
+        "文化財分類",
+        "種類",
+        "場所名称",
+        "住所",
+        "方書",
+        "地区",
+        "緯度",
+        "経度",
+        "電話番号",
+        "員数（数）",
+        "員数（単位）",
+        "所有者等",
+        "文化財指定日",
+        "利用可能曜日",
+        "開始時間",
+        "終了時間",
+        "利用可能日時特記事項",
+        "画像",
+        "画像_ライセンス",
+        "概要",
+        "概要_英語",
+        "説明",
+        "説明_英語",
+        "URL",
+        "備考",
+        "",
+        ""
+      ]
+    },
+    {
+      "row": 595,
+      "code": "21203",
+      "name": "江馬輝盛の墓",
+      "resource_id": "581e5b53-b179-4b46-bae0-27b1bd314fe1",
+      "approved": false,
+      "api_matches": [
+        {
+          "name": "江馬輝盛の墓",
+          "resource_id": "581e5b53-b179-4b46-bae0-27b1bd314fe1",
+          "resource_organ_code": "212032",
+          "geometry": null,
+          "coordinate_related_fields": {},
+          "geometry_key_present": false,
+          "record_keys": [
+            "type",
+            "properties"
+          ]
+        }
+      ],
+      "catalog_checks": [
+        {
+          "fetch": {
+            "url": "https://data.bodik.jp/api/3/action/resource_show?id=581e5b53-b179-4b46-bae0-27b1bd314fe1",
+            "error": "HTTP Error 404: NOT FOUND"
+          },
+          "found": false
+        },
+        {
+          "fetch": {
+            "url": "https://odm.bodik.jp/api/3/action/resource_show?id=581e5b53-b179-4b46-bae0-27b1bd314fe1",
+            "http": 200,
+            "bytes": 1152,
+            "sha256": "585195eaccad89a2e8cce9c7549514eb4dc52a842b5d37ce7c41e5ebddfa8860"
+          },
+          "found": true,
+          "resource": {
+            "id": "581e5b53-b179-4b46-bae0-27b1bd314fe1",
+            "name": "【高山市】文化財一覧（市町村指定）（csv）（202204）",
+            "format": "CSV",
+            "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/13e48831-5500-4fc4-8ce6-e287fd0a0ca6/resource/5ad2d036-0756-4b9e-83f7-18ba9055b4b8/download/212032_cultural_property_municipality-specify_202204.csv",
+            "package_id": "521c41e7-faea-4fac-b40f-50a131835f5d",
+            "last_modified": "2022-12-09T05:35:07.417161"
+          },
+          "package_fetch": {
+            "url": "https://odm.bodik.jp/api/3/action/package_show?id=521c41e7-faea-4fac-b40f-50a131835f5d",
+            "http": 200,
+            "bytes": 3995,
+            "sha256": "c69b30150b823d4a3ef6a6ef7e6196a1dcbaa1fc46467a05654e8cb8407b459c"
+          },
+          "package": {
+            "id": "521c41e7-faea-4fac-b40f-50a131835f5d",
+            "name": "212032__c212032-008",
+            "title": "【高山市】文化財一覧（市町村指定）",
+            "license_id": "cc-by",
+            "license_title": "Creative Commons Attribution",
+            "license_url": "http://www.opendefinition.org/licenses/cc-by",
+            "metadata_modified": "2023-09-08T10:37:43.919560"
+          },
+          "organization_title": "212032_岐阜県高山市"
+        }
+      ],
+      "api_fetch": {
+        "url": "https://wapi.bodik.jp/cultural_property?select_type=data&maxResults=2000&municipalityCode=21203",
+        "http": 200,
+        "bytes": 915349,
+        "sha256": "dba65ebd7e7013f2b0203b0bb67d81b743b75fb93eec77a48324553cfc5df2ea"
+      },
+      "raw_fetch": {
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/13e48831-5500-4fc4-8ce6-e287fd0a0ca6/resource/5ad2d036-0756-4b9e-83f7-18ba9055b4b8/download/212032_cultural_property_municipality-specify_202204.csv",
+        "http": 200,
+        "bytes": 98474,
+        "sha256": "b49a09466f95cbbb8e238f81d94b7e64d7ffe827ad7741da83a5ceb129843910"
+      },
+      "raw_matches": [
+        {
+          "名称": "江馬輝盛の墓",
+          "緯度": "",
+          "経度": ""
+        }
+      ],
+      "raw_columns": [
+        "都道府県コード又は市区町村コード",
+        "NO",
+        "都道府県名",
+        "市区町村名",
+        "名称",
+        "名称_カナ",
+        "名称_通称",
+        "名称_英語",
+        "文化財分類",
+        "種類",
+        "場所名称",
+        "住所",
+        "方書",
+        "緯度",
+        "経度",
+        "電話番号",
+        "内線番号",
+        "員数（数）",
+        "員数（単位）",
+        "法人番号",
+        "所有者等",
+        "文化財指定日",
+        "利用可能曜日",
+        "開始時間",
+        "終了時間",
+        "利用可能日時特記事項",
+        "画像",
+        "画像_ライセンス",
+        "概要",
+        "概要_英語",
+        "説明",
+        "説明_英語",
+        "URL",
+        "備考"
+      ]
+    }
+  ],
+  "approved": false,
+  "note": "No residential addresses or owner data retained; API geometry and raw columns checked only on public named historic resources."
+}
