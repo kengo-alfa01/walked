@@ -1,0 +1,302 @@
+{
+  "trial": "GEO-METHOD-TRIAL-20261204-v7",
+  "start_utc": "2026-12-04T14:20:37.383787+00:00",
+  "run_id": "47352821184",
+  "scope": "two public designated cultural properties, not all parcels or all versions; private/nonpublic sites excluded",
+  "cases": [
+    {
+      "row": 418,
+      "name": "鍋島直茂誕生地",
+      "town": [
+        "本庄町大字本庄",
+        "本庄町本庄",
+        "本庄"
+      ],
+      "parcel": "836-5",
+      "comparison_only": [
+        "836-2"
+      ],
+      "source": "https://www.city.saga.lg.jp/site_files/file/2024/202402/p1hn2niog71pbqqa011it9g81cdg5.pdf",
+      "scope": "public designated parcel; 2024 report identifies new parcel, final register correction not assumed"
+    },
+    {
+      "row": 493,
+      "name": "高麗人の墓碑・逆修碑",
+      "town": [
+        "金立町大字金立",
+        "金立町金立",
+        "金立"
+      ],
+      "parcel": "3101",
+      "comparison_only": [],
+      "source": "https://www.city.saga.lg.jp/site_files/file/2025/202508/p1j2j5f6jm48g1fqi1q2ntfhc6d4.pdf",
+      "scope": "public designated cultural property; official list address"
+    }
+  ],
+  "datasets": [
+    {
+      "name": "41201_佐賀市_公共座標2系_筆R_2025.geojson",
+      "url": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/ef38fdee-05e5-41b5-b6b9-a0ae30c184f1/download/41201__2_r_2025.geojson",
+      "year": "2025",
+      "system": "2",
+      "status": "complete",
+      "features": 351832,
+      "town_features": {
+        "418": 4733,
+        "493": 6704
+      },
+      "candidate_hits": 2,
+      "content_length_header": "377576438",
+      "last_modified": "Tue, 29 Sep 2026 22:49:00 GMT",
+      "property_keys": [
+        "ID",
+        "市区町村C",
+        "大字コード",
+        "丁目コード",
+        "小字コード",
+        "予備コード",
+        "市区町村名",
+        "大字名",
+        "地番",
+        "精度区分",
+        "座標値種別",
+        "地図名",
+        "座標系",
+        "測地系判別"
+      ],
+      "bytes": 377576438,
+      "sha256": "43aad6ad6e95104fa31c42ac775538de755f007ac698e4e4174f7112c8ff49a5",
+      "seconds": 12.41
+    }
+  ],
+  "results": [
+    {
+      "row": 418,
+      "name": "鍋島直茂誕生地",
+      "parcel": "836-5",
+      "approved": false,
+      "all_selected_resources_complete": true,
+      "matches": {
+        "836-5": {
+          "count": 1,
+          "items": [
+            {
+              "resource": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/ef38fdee-05e5-41b5-b6b9-a0ae30c184f1/download/41201__2_r_2025.geojson",
+              "year": "2025",
+              "metadata": {
+                "大字名": "本庄町大字本庄",
+                "地番": "836-5",
+                "精度区分": "甲二",
+                "座標値種別": "測量成果",
+                "座標系": "公共座標2系",
+                "測地系判別": "測量",
+                "地図名": "20180209"
+              },
+              "geometry_type": "Polygon"
+            }
+          ]
+        },
+        "836-2": {
+          "count": 0,
+          "items": []
+        }
+      },
+      "status": "unique_public_designated_parcel_candidate",
+      "geometry_analysis": {
+        "valid": true,
+        "type": "Polygon",
+        "area_m2": 233.1,
+        "representative_point_inside": true,
+        "centroid_inside": true,
+        "candidate_point_generated": true,
+        "comparisons": {
+          "geolonia": {
+            "inside": true,
+            "distance_to_boundary_or_polygon_m": 3.3,
+            "distance_to_representative_m": 0.0
+          },
+          "gsi": {
+            "inside": false,
+            "distance_to_boundary_or_polygon_m": 81.9,
+            "distance_to_representative_m": 93.1
+          },
+          "jmh": {
+            "inside": false,
+            "distance_to_boundary_or_polygon_m": 328.7,
+            "distance_to_representative_m": 338.7
+          }
+        }
+      }
+    },
+    {
+      "row": 493,
+      "name": "高麗人の墓碑・逆修碑",
+      "parcel": "3101",
+      "approved": false,
+      "all_selected_resources_complete": true,
+      "matches": {
+        "3101": {
+          "count": 1,
+          "items": [
+            {
+              "resource": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/ef38fdee-05e5-41b5-b6b9-a0ae30c184f1/download/41201__2_r_2025.geojson",
+              "year": "2025",
+              "metadata": {
+                "大字名": "金立町大字金立",
+                "地番": "3101",
+                "精度区分": "乙一",
+                "座標値種別": "図上測量",
+                "座標系": "公共座標2系",
+                "測地系判別": "変換",
+                "地図名": "佐賀市金立町・久保泉町（１９８１）"
+              },
+              "geometry_type": "Polygon"
+            }
+          ]
+        }
+      },
+      "status": "unique_public_designated_parcel_candidate",
+      "geometry_analysis": {
+        "valid": true,
+        "type": "Polygon",
+        "area_m2": 73.1,
+        "representative_point_inside": true,
+        "centroid_inside": true,
+        "candidate_point_generated": true,
+        "comparisons": {
+          "geolonia": {
+            "inside": true,
+            "distance_to_boundary_or_polygon_m": 3.6,
+            "distance_to_representative_m": 0.0
+          },
+          "gsi": {
+            "inside": false,
+            "distance_to_boundary_or_polygon_m": 73.5,
+            "distance_to_representative_m": 80.5
+          },
+          "jmh": {
+            "inside": false,
+            "distance_to_boundary_or_polygon_m": 867.9,
+            "distance_to_representative_m": 874.1
+          }
+        }
+      }
+    }
+  ],
+  "approved": false,
+  "geocoder_status": {
+    "418": {
+      "geolonia": {
+        "level": 8,
+        "point_level": 8,
+        "remaining": "836-5",
+        "city": "佐賀市",
+        "town": "本庄町大字本庄"
+      },
+      "gsi": {
+        "count": 1,
+        "title": "佐賀県佐賀市本庄町本庄８３６番地"
+      }
+    },
+    "493": {
+      "geolonia": {
+        "level": 8,
+        "point_level": 8,
+        "remaining": "3101",
+        "city": "佐賀市",
+        "town": "金立町大字金立"
+      },
+      "gsi": {
+        "count": 1,
+        "title": "佐賀県佐賀市金立町金立３１０１番地"
+      }
+    }
+  },
+  "jmh_source": {
+    "url": "https://raw.githubusercontent.com/kazuki-netizen/jp-municipal-heritage/2303e533b4bf96d6e26d0fed7d68849e12c4be7d/data/saga.geojson",
+    "bytes": 358485,
+    "sha256": "a4ce6d782a0b1de88cf56e2d09af6dceb9e24b78fbcc5e88a49eda0e4ec99f58",
+    "last_modified": null
+  },
+  "catalog": {
+    "url": "https://www.geospatial.jp/ckan/api/3/action/package_show?id=aigid-moj-41201",
+    "bytes": 18290,
+    "sha256": "4ab36ead6ca804f291c9b9399c099c0fcbc6ed7f701ab3f14da1746bd8a3873a",
+    "last_modified": null,
+    "title": "佐賀県-佐賀市",
+    "license": "クリエイティブ・コモンズ 表示",
+    "license_url": "http://www.opendefinition.org/licenses/cc-by/",
+    "resources": [
+      {
+        "name": "41201_佐賀市_公共座標2系_筆R_2022.geojson",
+        "format": "GeoJSON",
+        "url": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/661825ae-18fd-4cd9-ac63-f08e2c5ef696/download/41201__2_r.geojson",
+        "size": 464033099,
+        "year": "2022",
+        "public_polygon": true
+      },
+      {
+        "name": "41201_佐賀市_公共座標2系_筆R_2022.shp.zip",
+        "format": "SHP",
+        "url": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/49f21e23-6f83-4969-8c7c-5d9bbbcf4fa4/download/41201__2_r.shp.zip",
+        "size": 452861265,
+        "year": "2022",
+        "public_polygon": false
+      },
+      {
+        "name": "41201_佐賀市_公共座標2系_筆R_2023.geojson",
+        "format": "GeoJSON",
+        "url": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/79ccbb06-a385-4739-a5a7-6ba41420c95f/download/41201__2_r_2023.geojson",
+        "size": 470695062,
+        "year": "2023",
+        "public_polygon": true
+      },
+      {
+        "name": "41201_佐賀市_公共座標2系_筆R_2023.shp.zip",
+        "format": "ZIP",
+        "url": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/1e362dfd-ecea-4eb1-85d0-f5f1117bf816/download/41201__2_r_2023.shp.zip",
+        "size": 46282989,
+        "year": "2023",
+        "public_polygon": false
+      },
+      {
+        "name": "41201_佐賀市_公共座標2系_筆R_2024.geojson",
+        "format": "GeoJSON",
+        "url": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/812360c2-0c08-456b-9515-e844e2a0ef1b/download/41201__2_r_2024.geojson",
+        "size": 375555655,
+        "year": "2024",
+        "public_polygon": true
+      },
+      {
+        "name": "41201_佐賀市_公共座標2系_筆R_2024.shp.zip",
+        "format": "ZIP",
+        "url": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/cc193a48-7c4c-498c-abb7-054bca3ec175/download/41201__2_r_2024.shp.zip",
+        "size": 58320630,
+        "year": "2024",
+        "public_polygon": false
+      },
+      {
+        "name": "41201_佐賀市_公共座標2系_筆R_2025.geojson",
+        "format": "GeoJSON",
+        "url": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/ef38fdee-05e5-41b5-b6b9-a0ae30c184f1/download/41201__2_r_2025.geojson",
+        "size": 377576438,
+        "year": "2025",
+        "public_polygon": true
+      },
+      {
+        "name": "41201_佐賀市_公共座標2系_筆R_2025.shp.zip",
+        "format": "ZIP",
+        "url": "https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/28ddc6b5-f532-4908-a69d-f298461dfd7a/download/41201__2_r_2025.shp.zip",
+        "size": 58543937,
+        "year": "2025",
+        "public_polygon": false
+      }
+    ]
+  },
+  "selected_count": 1,
+  "selected_resources_complete": true,
+  "end_utc": "2026-12-04T14:20:50.839396+00:00",
+  "seconds": 13.46,
+  "peak_rss_mb": 65.9,
+  "note": "Distances are geometric comparisons, not observed true site accuracy. No precise geometry/point exported. Only explicit public-coordinate polygon resources, newest per system; arbitrary-coordinate blocks and all historical versions not examined. Parcel identity, final designation, rights, safety, independent B review remain separate."
+}
