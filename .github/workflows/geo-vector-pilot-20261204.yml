@@ -1,0 +1,40 @@
+name: Public address and national vector pilot 20261204
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/geo-vector-pilot-20261204.yml','geo-support/trials/location-20261204/vector.py','geo-support/trials/location-20261204/address.mjs']
+permissions:
+  contents: write
+concurrency:
+  group: geo-vector-pilot-20261204
+  cancel-in-progress: false
+jobs:
+  pilot:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock --ignore-scripts @geolonia/normalize-japanese-addresses@3.2.0
+      - run: node geo-support/trials/location-20261204/address.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --disable-pip-version-check 'shapely==2.1.2' 'pyproj==3.7.2'
+      - run: python geo-support/trials/location-20261204/vector.py
+      - if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add geo-support/trials/location-20261204/
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record public address and national vector pilot results'
+          git fetch origin research/abr-geocoder-poc-20261203
+          git rebase origin/research/abr-geocoder-poc-20261203
+          git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203
