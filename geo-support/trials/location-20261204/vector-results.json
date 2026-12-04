@@ -1,0 +1,126 @@
+{
+  "run_id": "47340685621",
+  "annotation": [
+    {
+      "row": "302",
+      "approved": false,
+      "license_note": "国土地理院ベクトルタイル提供実験、国土地理院コンテンツ利用規約に従う。第三者権利・必要手続は審査。",
+      "source": "https://cyberjapandata.gsi.go.jp/xyz/experimental_anno/15/28347/13301.geojson",
+      "sha256": "bc76f0c327c45079565cacc15fef457442f26187911f5af798f526bf9db3b834",
+      "features": 6,
+      "search_scope": "single z15 tile",
+      "status": "no_name_match_in_tile",
+      "matches": [],
+      "match_count": 0
+    },
+    {
+      "row": "366",
+      "approved": false,
+      "license_note": "国土地理院ベクトルタイル提供実験、国土地理院コンテンツ利用規約に従う。第三者権利・必要手続は審査。",
+      "source": "https://cyberjapandata.gsi.go.jp/xyz/experimental_anno/15/29177/12334.geojson",
+      "sha256": "533d68301b08cd3028f25516df54e0c680c6682147d23bc7d1225cff7d99bd96",
+      "features": 3,
+      "search_scope": "single z15 tile",
+      "status": "no_name_match_in_tile",
+      "matches": [],
+      "match_count": 0
+    },
+    {
+      "row": "371",
+      "approved": false,
+      "license_note": "国土地理院ベクトルタイル提供実験、国土地理院コンテンツ利用規約に従う。第三者権利・必要手続は審査。",
+      "source": "https://cyberjapandata.gsi.go.jp/xyz/experimental_anno/15/29183/12331.geojson",
+      "sha256": "f95e33900809125020166b9a56fb68d99dad668406b9c89d8fedcdc1b062ac76",
+      "features": 1,
+      "search_scope": "single z15 tile",
+      "status": "no_name_match_in_tile",
+      "matches": [],
+      "match_count": 0
+    },
+    {
+      "row": "427",
+      "approved": false,
+      "license_note": "国土地理院ベクトルタイル提供実験、国土地理院コンテンツ利用規約に従う。第三者権利・必要手続は審査。",
+      "source": "https://cyberjapandata.gsi.go.jp/xyz/experimental_anno/15/28279/13218.geojson",
+      "sha256": "d607cd9f8adddf6570c478cbadaa4c6fffebf463cbd597d75087b7fbf0c1ce0f",
+      "features": 3,
+      "search_scope": "single z15 tile",
+      "status": "name_match_requires_review",
+      "matches": [
+        {
+          "properties": {
+            "ftCode": "0662",
+            "annoCtg": "建物（寺院）",
+            "knj": "本妙寺",
+            "kana": "ほんみょうじ"
+          },
+          "geometry_type": "Point"
+        }
+      ],
+      "match_count": 1
+    },
+    {
+      "row": "319",
+      "approved": false,
+      "license_note": "国土地理院ベクトルタイル提供実験、国土地理院コンテンツ利用規約に従う。第三者権利・必要手続は審査。",
+      "source": "https://cyberjapandata.gsi.go.jp/xyz/experimental_anno/15/28740/12977.geojson",
+      "sha256": "46f2d3984c248c5dd6217d53cdc38f772007b4985c3363dc73887f33b5bcdf48",
+      "features": 9,
+      "search_scope": "single z15 tile",
+      "status": "no_name_match_in_tile",
+      "matches": [],
+      "match_count": 0
+    },
+    {
+      "row": "326",
+      "approved": false,
+      "license_note": "国土地理院ベクトルタイル提供実験、国土地理院コンテンツ利用規約に従う。第三者権利・必要手続は審査。",
+      "source": "https://cyberjapandata.gsi.go.jp/xyz/experimental_anno/15/29047/12836.geojson",
+      "sha256": "345290abd2ab0ad508dfe93c65ea6dbc26c7f8de42adb508ffc7cb252e1d2ac8",
+      "features": 4,
+      "search_scope": "single z15 tile",
+      "status": "no_name_match_in_tile",
+      "matches": [],
+      "match_count": 0
+    },
+    {
+      "row": "540",
+      "approved": false,
+      "license_note": "国土地理院ベクトルタイル提供実験、国土地理院コンテンツ利用規約に従う。第三者権利・必要手続は審査。",
+      "source": "https://cyberjapandata.gsi.go.jp/xyz/experimental_anno/15/29103/12856.geojson",
+      "sha256": "e74401a1e384346245cba969066685bf5b039caa7904d86deb23ae6d3236a08d",
+      "features": 4,
+      "search_scope": "single z15 tile",
+      "status": "no_name_match_in_tile",
+      "matches": [],
+      "match_count": 0
+    },
+    {
+      "row": "595",
+      "approved": false,
+      "license_note": "国土地理院ベクトルタイル提供実験、国土地理院コンテンツ利用規約に従う。第三者権利・必要手続は審査。",
+      "status": "fetch_failure",
+      "reason": "HTTP Error 404: Not Found"
+    }
+  ],
+  "road_projection": {
+    "row": "319",
+    "approved": false,
+    "status": "road_reference_geometry_only",
+    "source": "https://cyberjapandata.gsi.go.jp/xyz/experimental_rdcl/16/57481/25955.geojson",
+    "sha256": "d36721bd735ed717e967ca00de51eb0ca1b94cafe93770163347879b4dd3f4d4",
+    "road_count": 86,
+    "offset_m": 1.24,
+    "calculated_point": [
+      35.01230809857242,
+      135.75726248583578
+    ],
+    "properties": {
+      "ftCode": "2701",
+      "rdCtg": "市区町村道等",
+      "rnkWidth": "3m-5.5m未満",
+      "motorway": 9
+    },
+    "reason": "近傍道路中心線への投影。史跡の公的情報地点、通行安全性、衣棚通との対応は未確定。道路上へのピンの自動設定は禁止。"
+  }
+}
