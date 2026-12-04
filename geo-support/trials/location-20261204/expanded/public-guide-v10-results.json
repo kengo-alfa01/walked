@@ -1,0 +1,378 @@
+{
+  "trial": "GEO-METHOD-TRIAL-20261204-v10",
+  "start_utc": "2026-12-04T15:09:12.823022+00:00",
+  "scope": "seven fixed public-information-point sites; 6 public PDF source metadata tests plus four Takamatsu city open GeoJSON categories; Hida tourism HTML used as source only",
+  "approved": false,
+  "takamatsu_geojson": [
+    {
+      "dataset": "cemetery",
+      "fetch": {
+        "url": "https://opendata.takamatsu-fact.com/cemetery/data.geojson",
+        "http": 200,
+        "bytes": 7339,
+        "sha256": "ad7cb359b66d0544ba8fc01df036241bc62ed201cdf81f1639955509f16e8be8",
+        "final_url": "https://opendata.takamatsu-fact.com/cemetery/data.geojson",
+        "content_type": "application/geo+json",
+        "modified": "Mon, 30 Nov 2026 23:44:19 GMT"
+      },
+      "matches": [],
+      "status": "parsed",
+      "features": 29,
+      "numeric_point_features": 29,
+      "keys": [
+        "#property",
+        "name",
+        "address",
+        "telephoneNumber",
+        "referenceObject",
+        "note"
+      ],
+      "exact_target_candidates": 0
+    },
+    {
+      "dataset": "tourist_facilities",
+      "fetch": {
+        "url": "https://opendata.takamatsu-fact.com/tourist_facilities/data.geojson",
+        "http": 200,
+        "bytes": 28500,
+        "sha256": "d1a16e1d33ebcf3b27ed7e8677d2623e916193ff6d8a817d0e5b6c74d9cf3def",
+        "final_url": "https://opendata.takamatsu-fact.com/tourist_facilities/data.geojson",
+        "content_type": "application/geo+json",
+        "modified": "Mon, 30 Nov 2026 23:44:39 GMT"
+      },
+      "matches": [],
+      "status": "parsed",
+      "features": 52,
+      "numeric_point_features": 52,
+      "keys": [
+        "#property",
+        "name",
+        "address",
+        "telephoneNumber",
+        "referenceObject",
+        "note",
+        "availableDate",
+        "startTime",
+        "endTime",
+        "availableDateNote",
+        "basicPrice",
+        "detailPrice",
+        "description",
+        "access",
+        "parkingInformation"
+      ],
+      "exact_target_candidates": 0
+    },
+    {
+      "dataset": "folklore_facility",
+      "fetch": {
+        "url": "https://opendata.takamatsu-fact.com/folklore_facility/data.geojson",
+        "http": 200,
+        "bytes": 3438,
+        "sha256": "f6d80f04829bc0607f27f040c370db2300fe0ceff3a9c700a45fad04454496ce",
+        "final_url": "https://opendata.takamatsu-fact.com/folklore_facility/data.geojson",
+        "content_type": "application/geo+json",
+        "modified": "Mon, 30 Nov 2026 23:44:21 GMT"
+      },
+      "matches": [],
+      "status": "parsed",
+      "features": 6,
+      "numeric_point_features": 6,
+      "keys": [
+        "#property",
+        "name",
+        "address",
+        "telephoneNumber",
+        "referenceObject",
+        "note",
+        "availableDate",
+        "startTime",
+        "endTime",
+        "availableDateNote"
+      ],
+      "exact_target_candidates": 0
+    },
+    {
+      "dataset": "cultural_property",
+      "fetch": {
+        "url": "https://opendata.takamatsu-fact.com/cultural_property/data.geojson",
+        "http": 200,
+        "bytes": 155661,
+        "sha256": "81f58b8742a84c3c1f6d0cd74bc2dd7870debe9d7b7ce3474f708968d3653d6e",
+        "final_url": "https://opendata.takamatsu-fact.com/cultural_property/data.geojson",
+        "content_type": "application/geo+json",
+        "modified": "Mon, 30 Nov 2026 23:44:20 GMT"
+      },
+      "matches": [
+        {
+          "name": "十河城跡",
+          "class": "other_related_or_same_name",
+          "coordinate_present": false,
+          "geometry_type": "Point",
+          "approved": false
+        }
+      ],
+      "status": "parsed",
+      "features": 185,
+      "numeric_point_features": 55,
+      "keys": [
+        "#property",
+        "prefCode",
+        "identification",
+        "pref",
+        "city",
+        "name",
+        "fullNameInKana",
+        "alternativeName",
+        "fullNameInRomaji",
+        "classification",
+        "category",
+        "placeName",
+        "address",
+        "katagaki",
+        "telephoneNumber",
+        "extensionNumber",
+        "member",
+        "memberUnit",
+        "corporateNumber",
+        "owner",
+        "culturalPropertyDate",
+        "availableDate",
+        "startTime",
+        "endTime",
+        "availableDateNote",
+        "image",
+        "iamgeLicense",
+        "summary",
+        "summaryInRomaji",
+        "description",
+        "descriptionEng",
+        "referenceObject"
+      ],
+      "exact_target_candidates": 0
+    }
+  ],
+  "pdf_metadata": [
+    {
+      "row": 484,
+      "label": "山梨城マップ韮崎",
+      "url": "https://www.pref.yamanashi.jp/documents/99115/yamanashishiromapura1-5.pdf",
+      "aliases": [
+        "大坪古戦場",
+        "大坪古戦場跡"
+      ],
+      "fetch": {
+        "url": "https://www.pref.yamanashi.jp/documents/99115/yamanashishiromapura1-5.pdf",
+        "http": 200,
+        "bytes": 5832512,
+        "sha256": "c8b2b77f211c93dc3c3e85704837928ffbd3f5464e0f4cc61ad8ee1dfcf33c14",
+        "final_url": "https://www.pref.yamanashi.jp/documents/99115/yamanashishiromapura1-5.pdf",
+        "content_type": "application/pdf",
+        "modified": "Mon, 02 Sep 2024 08:00:11 GMT"
+      },
+      "status": "parsed",
+      "pages": 1,
+      "geo_metadata_pages": [],
+      "target_text_pages": [],
+      "page_text_errors": 0
+    },
+    {
+      "row": 326,
+      "label": "埼玉県本庄宿散策ガイド",
+      "url": "https://www.pref.saitama.lg.jp/documents/80043/honjojuku2.pdf",
+      "aliases": [
+        "神流川合戦古戦場",
+        "神流川古戦場"
+      ],
+      "fetch": {
+        "url": "https://www.pref.saitama.lg.jp/documents/80043/honjojuku2.pdf",
+        "http": 200,
+        "bytes": 3787694,
+        "sha256": "fb292823192869701232024691ee019c3fda577c0458545e609452c017ab343e",
+        "final_url": "https://www.pref.saitama.lg.jp/documents/80043/honjojuku2.pdf",
+        "content_type": "application/pdf",
+        "modified": "Wed, 01 Nov 2023 02:30:51 GMT"
+      },
+      "status": "parsed",
+      "pages": 52,
+      "geo_metadata_pages": [],
+      "target_text_pages": [
+        {
+          "page": 3,
+          "aliases": [
+            "神流川合戦古戦場"
+          ]
+        },
+        {
+          "page": 50,
+          "aliases": [
+            "神流川合戦古戦場",
+            "神流川古戦場"
+          ]
+        }
+      ],
+      "page_text_errors": 0
+    },
+    {
+      "row": 351,
+      "label": "大川市歴史文化資料",
+      "url": "https://www.city.okawa.lg.jp/s065/010/010/020/zenbun.pdf",
+      "aliases": [
+        "三太夫地蔵",
+        "八院合戦"
+      ],
+      "fetch": {
+        "url": "https://www.city.okawa.lg.jp/s065/010/010/020/zenbun.pdf",
+        "http": 200,
+        "bytes": 17064185,
+        "sha256": "1065cc69d5381abd7e02d9ac26a6a5b4d8c08e69d9a92b251f6129ff305fcd79",
+        "final_url": "https://www.city.okawa.lg.jp/s065/010/010/020/zenbun.pdf",
+        "content_type": "application/pdf",
+        "modified": "Mon, 29 Sep 2025 08:59:15 GMT"
+      },
+      "status": "parsed",
+      "pages": 107,
+      "geo_metadata_pages": [],
+      "target_text_pages": [
+        {
+          "page": 37,
+          "aliases": [
+            "三太夫地蔵",
+            "八院合戦"
+          ]
+        },
+        {
+          "page": 56,
+          "aliases": [
+            "八院合戦"
+          ]
+        }
+      ],
+      "page_text_errors": 0
+    },
+    {
+      "row": 556,
+      "label": "大仙市文化財マップ",
+      "url": "https://www.city.daisen.lg.jp/uploads/contents/archive_0000001724_00/r3_bunkazaimap.pdf",
+      "aliases": [
+        "唐松城跡",
+        "唐松城"
+      ],
+      "fetch": {
+        "url": "https://www.city.daisen.lg.jp/uploads/contents/archive_0000001724_00/r3_bunkazaimap.pdf",
+        "http": 200,
+        "bytes": 5335912,
+        "sha256": "709710796f860e104fdd1a94d68bfeca668abc761b002293ed1180b60ccaff9d",
+        "final_url": "https://www.city.daisen.lg.jp/uploads/contents/archive_0000001724_00/r3_bunkazaimap.pdf",
+        "content_type": "application/pdf",
+        "modified": "Mon, 28 Jul 2025 05:55:02 GMT"
+      },
+      "status": "parsed",
+      "pages": 1,
+      "geo_metadata_pages": [],
+      "target_text_pages": [
+        {
+          "page": 1,
+          "aliases": [
+            "唐松城跡",
+            "唐松城"
+          ]
+        }
+      ],
+      "page_text_errors": 0
+    },
+    {
+      "row": 558,
+      "label": "勝瑞周辺の史跡・みどころ",
+      "url": "https://aizumi-shouzui.sakura.ne.jp/iseki/pdf/aizumi-shuuhen.pdf",
+      "aliases": [
+        "中富川合戦場",
+        "犬伏左近"
+      ],
+      "fetch": {
+        "url": "https://aizumi-shouzui.sakura.ne.jp/iseki/pdf/aizumi-shuuhen.pdf",
+        "http": 200,
+        "bytes": 1857526,
+        "sha256": "7c49dc01fe50dfa941de312ccb67315129c441dd5fb0f4433dfeafda94fdc9a2",
+        "final_url": "https://aizumi-shouzui.sakura.ne.jp/iseki/pdf/aizumi-shuuhen.pdf",
+        "content_type": "application/pdf",
+        "modified": "Mon, 30 Nov 2026 02:02:26 GMT"
+      },
+      "status": "parsed",
+      "pages": 1,
+      "geo_metadata_pages": [],
+      "target_text_pages": [
+        {
+          "page": 1,
+          "aliases": [
+            "犬伏左近"
+          ]
+        }
+      ],
+      "page_text_errors": 0
+    },
+    {
+      "row": 574,
+      "label": "高松市十河城跡探訪資料",
+      "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/furusato/kako.files/h2605furutan.pdf",
+      "aliases": [
+        "十河氏の墓所",
+        "十河氏墓所",
+        "十河家の墓所",
+        "千松丸"
+      ],
+      "fetch": {
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/furusato/kako.files/h2605furutan.pdf",
+        "http": 200,
+        "bytes": 3172945,
+        "sha256": "da60411ebdead458d59b03c6328adca27b05a6e4ffebc2e116f7f16effce72e2",
+        "final_url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/furusato/kako.files/h2605furutan.pdf",
+        "content_type": "application/pdf",
+        "modified": "Tue, 09 Sep 2025 08:04:53 GMT"
+      },
+      "status": "parsed",
+      "pages": 28,
+      "geo_metadata_pages": [],
+      "target_text_pages": [
+        {
+          "page": 13,
+          "aliases": [
+            "千松丸"
+          ]
+        },
+        {
+          "page": 20,
+          "aliases": [
+            "千松丸"
+          ]
+        },
+        {
+          "page": 21,
+          "aliases": [
+            "千松丸"
+          ]
+        },
+        {
+          "page": 26,
+          "aliases": [
+            "千松丸"
+          ]
+        }
+      ],
+      "page_text_errors": 0
+    }
+  ],
+  "summary": {
+    "geojson_attempted": 4,
+    "geojson_parsed": 4,
+    "geojson_features": 272,
+    "geojson_target_name_hits": 0,
+    "pdf_attempted": 6,
+    "pdf_parsed": 6,
+    "pdf_pages_parsed": 190,
+    "pdf_geospatial_metadata_files": 0,
+    "pdf_target_text_files": 5
+  },
+  "end_utc": "2026-12-04T15:09:26.381624+00:00",
+  "note": "PDF geospatial metadata absence is not absence of mapped information; some PDFs have outline/raster-only text or third-party maps. Do not derive coordinates from restricted maps. Akita KML guide links identified but public service suspended Nov 20, 2026, no additional bulk requests. No coordinate or unrelated personal record exported."
+}
