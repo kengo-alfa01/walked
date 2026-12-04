@@ -1,0 +1,675 @@
+{
+  "trial": "GEO-METHOD-TRIAL-20261205-v12",
+  "purpose": "readback audit and deduplicated research closure proposal; no new external coordinate search",
+  "baseline": {
+    "fixed_sites": 32,
+    "previous_38": 38,
+    "previous_coordinate_present": 6
+  },
+  "checks": {
+    "fixed32": true,
+    "classificationExactlyOnce": true,
+    "parcelOverlapNoDoubleCount": true,
+    "allCountedCandidatesInCohort": true,
+    "landmarkSourceFound": true
+  },
+  "counts": {
+    "codh": [
+      536,
+      540,
+      551,
+      609
+    ],
+    "jmh": [
+      324,
+      326,
+      418,
+      493,
+      595,
+      616
+    ],
+    "source_discovery_union": [
+      324,
+      326,
+      418,
+      493,
+      536,
+      540,
+      551,
+      595,
+      609,
+      616
+    ],
+    "address": [
+      324,
+      418,
+      493,
+      609
+    ],
+    "parcel": [
+      324,
+      418,
+      493
+    ],
+    "landmark": [
+      322
+    ],
+    "dedup_address_parcel_landmark": [
+      322,
+      324,
+      418,
+      493,
+      609
+    ],
+    "owner_states": {
+      "A：B指摘対応": 5,
+      "A：位置候補調査": 24,
+      "既存工程参照（重複禁止）": 3
+    },
+    "formal_approval_by_this_research": 0,
+    "published_by_this_research": 0
+  },
+  "controls_outside_32": [
+    "大名館跡",
+    "姉帯城跡",
+    "伊達成実霊屋"
+  ],
+  "sources": [
+    {
+      "path": "geo-support/trials/location-20261204/expanded/plan.json",
+      "blob": "926e3ef4e9bc22d8a6e811090a14c59495df39c6"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/results.json",
+      "blob": "a4398550f248105c1377c9b6bdfaa26214cfc6f8"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/targeted-address-results.json",
+      "blob": "79f99f20b2580cdb784f7a4a2cdaa70b0b1c8736"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/parcel-targeted-results.json",
+      "blob": "9861ca25aaa1c0e6df06ec412a91dff330752c77"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/saga-stream-v7-results.json",
+      "blob": "365dceab26d32699b58cc37ce11245272f2fd86b"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/landmark-v4-results.json",
+      "blob": "5531f2457fbbea2c4b7f79805eeb9b392feb5095"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/route-and-catalog-v9-results.json",
+      "blob": "2f4febcd20f59110dbee03cfbd27c0aaf47e4fa5"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/wikimedia-results-v4.json",
+      "blob": "7c58aabd8d1e20c01e34bbe96adaeed2c80fda1c"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/bodik-v5-recheck-results.json",
+      "blob": "65c8230930d0989652d5be618c7ab20a939a867a"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/public-guide-v10-results.json",
+      "blob": "c660280a3ba5c14b506e4535144857379f51dbb3"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/archaeology-v11-results.json",
+      "blob": "c9a621389a86d24e7467f977a10d875a210f9f19"
+    },
+    {
+      "path": "geo-support/trials/location-20261204/expanded/archaeology-v11-recheck-results.json",
+      "blob": "6a4dcc4e452745738cab7324c7b70d8118d37b41"
+    }
+  ],
+  "rows": [
+    {
+      "id": "sg2site-a-rikyu-old-myokakuji-20261109",
+      "baseline_row": 319,
+      "name": "旧妙覚寺二条衣棚旧地（1573年信長茶会）",
+      "research_route": "privacy_or_access_caution",
+      "private_caution": true,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：B指摘対応",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-joun-homan-20261111",
+      "baseline_row": 322,
+      "name": "宝満城跡（紹運の高橋家城督拠点）",
+      "research_route": "related_existing_landmark",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": true
+      },
+      "existing_owner_state": "A：B指摘対応",
+      "next_research_reference": "自然地名点・山頂城域対応/安全/権利審査",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-joun-head-mound-20261111",
+      "baseline_row": 324,
+      "name": "高橋紹運首塚伝承地（二日市北）",
+      "research_route": "published_parcel",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": true,
+        "public_detailed_address_level8": true,
+        "public_parcel_geometry": true,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "公開筆一致・指定範囲と筆の差・見学点確認",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-kazumasu-kannagawa-20261111",
+      "baseline_row": 326,
+      "name": "神流川古戦場（上里町・1582年6月）",
+      "research_route": "public_information_point",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": true,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-kazumasu-otakiji-20261111",
+      "baseline_row": 329,
+      "name": "大滝寺旧地（1575年一益の越前一向一揆攻撃）",
+      "research_route": "related_existing_landmark",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：B指摘対応",
+      "next_research_reference": "既存候補の別出典照合・代表点/測地系",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-dosetsu-kitano-camp-20261111",
+      "baseline_row": 348,
+      "name": "立花道雪陣没の地（筑後北野付近）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-muneshige-egami-yain-20261111",
+      "baseline_row": 351,
+      "name": "江上・八院合戦伝承地域（1600年）",
+      "research_route": "public_information_point",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-nabe-birth-honjo-20261114",
+      "baseline_row": 418,
+      "name": "本庄館跡（鍋島直茂誕生伝承地）",
+      "research_route": "published_parcel",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": true,
+        "public_detailed_address_level8": true,
+        "public_parcel_geometry": true,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：B指摘対応",
+      "next_research_reference": "公開筆一致・現行指定地番の不整合解消",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a18-nobutora-kawarabe-1531-20261121",
+      "baseline_row": 484,
+      "name": "河原辺合戦古戦場跡（1531年武田信虎）",
+      "research_route": "public_information_point",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a20-dosetsu-ikinomatsubara-20261121",
+      "baseline_row": 487,
+      "name": "生の松原合戦伝承地（1579年戸次・原田勢）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a26-nabe-korean-potter-memorial-20261121",
+      "baseline_row": 493,
+      "name": "高麗人の墓碑・逆修碑（佐賀の朝鮮陶工ゆかりの史跡）",
+      "research_route": "published_parcel",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": true,
+        "public_detailed_address_level8": true,
+        "public_parcel_geometry": true,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "公開筆一致・碑実体/見学条件確認",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a43-ishida-nagoya-camp-20261121",
+      "baseline_row": 532,
+      "name": "石田三成陣跡（肥前名護屋・私有地）",
+      "research_route": "privacy_or_access_caution",
+      "private_caution": true,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a44-miyoshi-eguchi-battle-castle-20261121",
+      "baseline_row": 534,
+      "name": "江口合戦の広域伝承地（江口城の位置未確定）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a45-asakura-gosho-anyo-20261121",
+      "baseline_row": 536,
+      "name": "御所・安養寺跡（足利義秋の1567年滞在地）",
+      "research_route": "related_existing_landmark",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": true,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：B指摘対応",
+      "next_research_reference": "既存CODH POI・同一性/精度/権利",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a45-asakura-tonezaka-wide-20261121",
+      "baseline_row": 537,
+      "name": "刀根坂古戦場関連地（柳ヶ瀬～刀根の旧北国街道）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a47-ujiteru-kurihashi-20261121",
+      "baseline_row": 540,
+      "name": "栗橋城跡（北条氏照の北関東支配拠点）",
+      "research_route": "privacy_or_access_caution",
+      "private_caution": true,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": true,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a50-sagara-usonohara-battle-20261121",
+      "baseline_row": 547,
+      "name": "獺野原古戦場（1559年相良家中の争い）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "関連レコード2・説明欄一致のみ、対象名確認",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a53-oda-fujisawa-castle-20261121",
+      "baseline_row": 551,
+      "name": "藤沢城跡（小田氏治晩年の拠点）",
+      "research_route": "privacy_or_access_caution",
+      "private_caution": true,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": true,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a54-ando-pushiko-tegata-20261121",
+      "baseline_row": 553,
+      "name": "推子山古戦場（現・手形山／1570年）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a55-tozawa-akeno-battle-20261121",
+      "baseline_row": 555,
+      "name": "阿気野古戦場（戸沢・小野寺氏の戦い）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a55-tozawa-karamatsuno-battle-20261121",
+      "baseline_row": 556,
+      "name": "唐松野古戦場（戸沢・安東氏の戦い）",
+      "research_route": "public_information_point",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "既存A番地座標結果参照、追加依頼不要",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a56-sogo-nakatomigawa-battle-20261121",
+      "baseline_row": 558,
+      "name": "中富川古戦場（1582年三好・長宗我部の決戦）",
+      "research_route": "public_information_point",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a56-sogo-shikakuji-hara-20261121",
+      "baseline_row": 559,
+      "name": "四覚寺原寺内再興地（1583年・現三木町）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a57-soteki-kuzuryu-nakanogo-20261121",
+      "baseline_row": 561,
+      "name": "九頭竜川・中ノ郷合戦推定地（1506年）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a59-ashina-nakaji-battle-20261121",
+      "baseline_row": 565,
+      "name": "中地合戦推定地（1550年・蘆名と田村の戦い）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a61-sogo-graves-takamatsu-20261121",
+      "baseline_row": 574,
+      "name": "十河一存・存保・千松丸墓所（十川東町）",
+      "research_route": "public_information_point",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-hirotsuna-takouhara-20261125",
+      "baseline_row": 584,
+      "name": "多功原合戦の伝承地域（1572年）",
+      "research_route": "wide_historic_area",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-anegakoji-yoka-20261125",
+      "baseline_row": 594,
+      "name": "八日町合戦伝承地（1582年江馬輝盛敗死）",
+      "research_route": "public_information_point",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "現行担当が既往証跡を再利用し、方針87〜91に沿う不足手段のみ",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-anegakoji-ema_grave-20261125",
+      "baseline_row": 595,
+      "name": "江馬輝盛の墓（八日町合戦の追善地）",
+      "research_route": "published_parcel",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": true,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "A：位置候補調査",
+      "next_research_reference": "4年度筆データ不一致・公表案内点等へ切替",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-arima-seminario-20261127",
+      "baseline_row": 609,
+      "name": "有馬セミナリヨ跡（推定地・案内点）",
+      "research_route": "related_existing_landmark",
+      "private_caution": false,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": true,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": true,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "既存工程参照（重複禁止）",
+      "next_research_reference": "既存工程参照・公開案内点の詳細住所候補",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-arima-kazusa-20261127",
+      "baseline_row": 611,
+      "name": "加津佐コレジヨ・セミナリヨ跡（推定地）",
+      "research_route": "privacy_or_access_caution",
+      "private_caution": true,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": false,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "既存工程参照（重複禁止）",
+      "next_research_reference": "既存工程参照・非公表地点探索禁止",
+      "approved": false
+    },
+    {
+      "id": "sg2site-a-arima-exile-20261127",
+      "baseline_row": 616,
+      "name": "有馬晴信謫居の跡（初鹿野・丸林）",
+      "research_route": "privacy_or_access_caution",
+      "private_caution": true,
+      "prior_methods": {
+        "codh_name_municipality_coordinate": false,
+        "jmh_original_source_hit": true,
+        "public_detailed_address_level8": false,
+        "public_parcel_geometry": false,
+        "related_public_natural_name_point": false
+      },
+      "existing_owner_state": "既存工程参照（重複禁止）",
+      "next_research_reference": "既存工程参照・非公開保護",
+      "approved": false
+    }
+  ],
+  "approved": false,
+  "note": "Candidate means numeric research reference in a particular method, not fit for public map. Other source hits, A existing results and 3 out-of-cohort GIS controls are counted separately. Current project status readback of fixed lot only; no live production verification."
+}
