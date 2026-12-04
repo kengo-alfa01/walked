@@ -1,0 +1,83 @@
+{
+  "row": 322,
+  "name": "宝満城跡",
+  "landmark": "宝満山",
+  "search_seed": {
+    "source": "https://ja.dbpedia.org/page/宝満山",
+    "purpose": "tile selection only, not adoption"
+  },
+  "tiles": [
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28267/13139.geojson",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28267/13140.geojson",
+      "http_status": 200,
+      "features": 1,
+      "sha256": "3db2672a74c0aef632a07fffd01544d21951cdb2a9ab20732d2cccb3d74b14ef"
+    },
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28267/13141.geojson",
+      "http_status": 200,
+      "features": 1,
+      "sha256": "53fb8b7293f66fad0f54cf6c5ffc2963b665adcfeaf7f3aaf6a56ff13eb8f87b"
+    },
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28268/13139.geojson",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28268/13140.geojson",
+      "http_status": 200,
+      "features": 1,
+      "sha256": "d38a63ad2adb43af789f6d1473c0bb61d2228557746480d0e0be3bee76b23bc7"
+    },
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28268/13141.geojson",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28269/13139.geojson",
+      "http_status": 200,
+      "features": 1,
+      "sha256": "c3621ac47fc9377d32173e8440bf683ad55dfd976ac4076c220d7ad30b071e3c"
+    },
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28269/13140.geojson",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28269/13141.geojson",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "matches": [
+    {
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_nnfpt/15/28268/13140.geojson",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.56905,
+          33.539768
+        ]
+      },
+      "properties": {
+        "class": "NNFPt",
+        "lfSpanFr": "2012-10-12",
+        "orgGILvl": 25000,
+        "type": "山",
+        "name": "宝満山",
+        "kana": "ほうまんざん",
+        "rj": "Homan Zan",
+        "Aname": "",
+        "Akana": "",
+        "Arj": "",
+        "gaijiFlg": "0"
+      }
+    }
+  ],
+  "approved": false,
+  "note": "Natural-name labels may not be surveyed summit points. Verify historical association, position kind, safety and rights separately. No private addresses.",
+  "checked_utc": "2026-12-04T13:47:05.220258+00:00"
+}
