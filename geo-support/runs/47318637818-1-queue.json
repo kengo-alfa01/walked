@@ -1,0 +1,69 @@
+{
+  "conflicts": 0,
+  "dictionary_datasets": {
+    "0": {
+      "id": 0,
+      "title": "住所変更履歴",
+      "url": "https://github.com/t-sagara/analyze_city_history"
+    },
+    "1": {
+      "id": 1,
+      "title": "歴史的行政区域データセットβ版地名辞書",
+      "url": "https://geonlp.ex.nii.ac.jp/dictionary/geoshape-city/"
+    },
+    "2": {
+      "id": 2,
+      "title": "Geolonia 住所データ",
+      "url": "https://geolonia.github.io/japanese-addresses/"
+    },
+    "3": {
+      "id": 3,
+      "title": "街区レベル位置参照情報",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    "4": {
+      "id": 4,
+      "title": "電子国土基本図（地名情報）「住居表示住所」",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+    },
+    "8": {
+      "id": 8,
+      "title": "大字・町丁目レベル位置参照情報",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    "9": {
+      "id": 9,
+      "title": "アドレス・ベース・レジストリ",
+      "url": "https://dataset.address-br.digital.go.jp/"
+    }
+  },
+  "install_init_seconds": 57.316,
+  "lookup_count": 2,
+  "pending": 2,
+  "queue_version": "GEO-QUEUE-20261203-v2",
+  "results": [
+    {
+      "actual_municipality_code": "02210",
+      "address_match_level": 8,
+      "coordinate_origin_verified": true,
+      "failure_reason": "address_reference_only; site_identity_and_actual_precision_require_independent_review",
+      "request_id": "GEO-SENGOKU-A-RECHECK-366-V2-20261204",
+      "reused_in_run": false,
+      "source_priority": 9,
+      "status": "research_reference_only"
+    },
+    {
+      "actual_municipality_code": "21203",
+      "address_match_level": 5,
+      "coordinate_origin_verified": true,
+      "failure_reason": "unmatched_suffix_requires_review",
+      "request_id": "GEO-SENGOKU-A-RECHECK-595-V1-20261204",
+      "reused_in_run": false,
+      "source_priority": 2,
+      "status": "research_reference_only"
+    }
+  ],
+  "run_id": "47318637818-1",
+  "started_at": "2026-12-04T10:44:52.338494+00:00",
+  "status": "complete"
+}
