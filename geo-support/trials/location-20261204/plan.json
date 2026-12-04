@@ -1,0 +1,55 @@
+{
+  "version": "GEO-METHOD-TRIAL-20261204-v1",
+  "scope": "Eight purposively selected previous published-catalog no-pin cases, fixed from live GEO first lot. No publication, approvals or task changes.",
+  "sites": [
+    [
+      "sg2site-iehisa-ten-shoji",
+      302,
+      "天昌寺跡・島津家久・豊久墓所"
+    ],
+    [
+      "sg2site-a-tamenobu-daikoji-20261112",
+      366,
+      "大光寺城跡"
+    ],
+    [
+      "sg2site-a-tamenobu-asaseishi-20261112",
+      371,
+      "浅瀬石城跡"
+    ],
+    [
+      "sg2site-a-kiyomasa-honmyoji-20261115",
+      427,
+      "本妙寺・浄池廟"
+    ],
+    [
+      "sg2site-a-rikyu-old-myokakuji-20261109",
+      319,
+      "旧妙覚寺二条衣棚旧地"
+    ],
+    [
+      "sg2site-a-kazumasu-kannagawa-20261111",
+      326,
+      "神流川古戦場"
+    ],
+    [
+      "sg2site-a47-ujiteru-kurihashi-20261121",
+      540,
+      "栗橋城跡"
+    ],
+    [
+      "sg2site-a-anegakoji-ema_grave-20261125",
+      595,
+      "江馬輝盛の墓"
+    ]
+  ],
+  "criteria": [
+    "source acquisition",
+    "exact identity and coordinate or derived representative",
+    "commercial/derivative license and attribution",
+    "public/safety/location correspondence",
+    "new compared with existing canonical value",
+    "independent review before publication"
+  ],
+  "note": "Methods not applicable/not run/failed fetch are separate; do not claim nationwide hit rate or adopt automatically."
+}
