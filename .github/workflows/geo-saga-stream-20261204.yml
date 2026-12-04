@@ -1,0 +1,59 @@
+name: GEO Saga streaming public parcel comparison
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/geo-saga-stream-20261204.yml','geo-support/trials/location-20261204/expanded/saga-stream-v7.py']
+permissions:
+  contents: write
+concurrency:
+  group: geo-saga-stream-v7
+  cancel-in-progress: false
+jobs:
+  compare:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock --ignore-scripts @geolonia/normalize-japanese-addresses@3.2.0
+      - run: |
+          node --input-type=module <<'JS'
+          import {normalize} from '@geolonia/normalize-japanese-addresses';
+          import fs from 'node:fs/promises';
+          const cases=[{row:418,address:'佐賀県佐賀市本庄町大字本庄836-5'},{row:493,address:'佐賀県佐賀市金立町大字金立3101'}];
+          const out={};
+          for(const c of cases){
+            let r={};out[c.row]=r;
+            try{
+              const x=await Promise.race([normalize(c.address),new Promise((_,reject)=>{const t=setTimeout(()=>reject(Error('timeout')),25000);t.unref();})]);
+              r.geolonia={level:x.level,point_level:x.point?.level,remaining:x.addr,city:x.city,town:x.town,point:[Number(x.point?.lng??x.lng),Number(x.point?.lat??x.lat)]};
+            }catch(e){r.geolonia={error:String(e).slice(0,200)};}
+            try{
+              const res=await fetch('https://msearch.gsi.go.jp/address-search/AddressSearch?q='+encodeURIComponent(c.address),{signal:AbortSignal.timeout(20000),headers:{'User-Agent':'NihonKenfurokuGeoResearch/1.0'}});
+              if(!res.ok)throw Error('HTTP '+res.status);
+              const j=await res.json();r.gsi={count:j.length,title:j[0]?.properties?.title,point:j[0]?.geometry?.coordinates};
+            }catch(e){r.gsi={error:String(e).slice(0,200)};}
+          }
+          await fs.writeFile('/tmp/geo-v7-compare.json',JSON.stringify(out));
+          JS
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --disable-pip-version-check ijson==3.4.0 shapely==2.1.2 pyproj==3.7.2
+      - run: python3 geo-support/trials/location-20261204/expanded/saga-stream-v7.py
+      - run: |
+          rm -f /tmp/geo-v7-compare.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add geo-support/trials/location-20261204/expanded/saga-stream-v7-results.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record Saga streaming parcel verification'
+          git fetch origin research/abr-geocoder-poc-20261203
+          git rebase origin/research/abr-geocoder-poc-20261203
+          git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203
