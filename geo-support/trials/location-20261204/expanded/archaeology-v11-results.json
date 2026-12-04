@@ -1,0 +1,692 @@
+{
+  "trial": "GEO-METHOD-TRIAL-20261204-v11",
+  "run_id": "47443303898",
+  "start_utc": "2026-12-04T23:02:08.827547+00:00",
+  "end_utc": "2026-12-04T23:02:16.301382+00:00",
+  "scope": "3 formerly unset fixed-32 targets and 3 supplementary fixed-lot controls; no production or source-sheet writes",
+  "prefectures": [
+    {
+      "pref": "岩手県",
+      "portal": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html",
+      "kind": "zip",
+      "license": "CC BY 4.0",
+      "targets": [
+        {
+          "row": 398,
+          "name": "大名館跡",
+          "city": "九戸村",
+          "aliases": [
+            "大名館跡",
+            "大名館",
+            "大名館遺跡"
+          ],
+          "control": true
+        },
+        {
+          "row": 399,
+          "name": "姉帯城跡",
+          "city": "一戸町",
+          "aliases": [
+            "姉帯城跡",
+            "姉帯城",
+            "姉帯城遺跡"
+          ],
+          "control": true
+        }
+      ],
+      "files": [
+        {
+          "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/006/815/20260331.zip",
+          "name": "いわて遺跡地図shapefileデータ(R8.3.31時点） （zip 10.8MB）",
+          "fetch": {
+            "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/006/815/20260331.zip",
+            "http": 200,
+            "bytes": 11284539,
+            "sha256": "e61d3821c0e4365351fa1192adb93f300f86bf46f693f81bec00e931a3098d8f",
+            "final_url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/006/815/20260331.zip",
+            "modified": "Wed, 22 Apr 2026 01:04:21 GMT"
+          },
+          "layers": [
+            {
+              "layer": "03_shapefileデータ/BUNKA.shp",
+              "crs": "EPSG:2452",
+              "matches": [],
+              "error": "'utf-8' codec can't decode byte 0x93 in position 0: invalid start byte"
+            }
+          ]
+        }
+      ],
+      "portal_fetch": {
+        "url": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html",
+        "http": 200,
+        "bytes": 49759,
+        "sha256": "34c41f2594dc4e5e9ef0e8a0b9a7cd0ec3fd3bff9cbde1b26b09556d27484dd5",
+        "final_url": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html",
+        "modified": "Fri, 04 Dec 2026 15:16:49 GMT"
+      },
+      "discovered_resources": [
+        {
+          "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/006/815/20260331.zip",
+          "name": "いわて遺跡地図shapefileデータ(R8.3.31時点） （zip 10.8MB）"
+        }
+      ]
+    },
+    {
+      "pref": "宮城県",
+      "portal": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html",
+      "kind": "zip",
+      "license": "CC BY 4.0",
+      "targets": [
+        {
+          "row": 363,
+          "name": "大雄寺・伊達成実霊屋",
+          "city": "亘理町",
+          "aliases": [
+            "大雄寺",
+            "伊達成実霊屋",
+            "亘理伊達家墓所",
+            "伊達成実公霊屋"
+          ],
+          "control": true
+        }
+      ],
+      "files": [
+        {
+          "url": "https://www.pref.miyagi.jp/documents/4193/iseki20260710.zip",
+          "name": "埋蔵文化財包蔵地のシェープデータ（ZIP：2,383KB）",
+          "fetch": {
+            "url": "https://www.pref.miyagi.jp/documents/4193/iseki20260710.zip",
+            "http": 200,
+            "bytes": 2439817,
+            "sha256": "4aab4214951f7e9eb3cab00017d505c912c301c3d3769a281ec8b5faaa36b90f",
+            "final_url": "https://www.pref.miyagi.jp/documents/4193/iseki20260710.zip",
+            "modified": "Thu, 16 Jul 2026 00:30:05 GMT"
+          },
+          "layers": [
+            {
+              "layer": "iseki20260710/iseki.shp",
+              "crs": "EPSG:6678",
+              "matches": [],
+              "status": "parsed",
+              "encoding": "cp932",
+              "records": 6446,
+              "fields": [
+                "分類",
+                "番号",
+                "名称",
+                "よみがな",
+                "時代",
+                "種別",
+                "指定年月日",
+                "city1",
+                "city2",
+                "city3",
+                "X",
+                "Y",
+                "編集フラグ",
+                "所在地",
+                "立地",
+                "地目",
+                "出土品",
+                "特例",
+                "範囲等変更",
+                "現行市町村"
+              ]
+            }
+          ]
+        },
+        {
+          "url": "https://www.pref.miyagi.jp/documents/4193/shitei.zip",
+          "name": "指定文化財のシェープデータ（ZIP：435KB）",
+          "fetch": {
+            "url": "https://www.pref.miyagi.jp/documents/4193/shitei.zip",
+            "http": 200,
+            "bytes": 445191,
+            "sha256": "a989074af0e6dd8dbca27326436f375065f30d855db7083711ec3ee22ce566e9",
+            "final_url": "https://www.pref.miyagi.jp/documents/4193/shitei.zip",
+            "modified": "Mon, 07 Aug 2023 01:00:04 GMT"
+          },
+          "layers": [
+            {
+              "layer": "shitei.shp",
+              "crs": "EPSG:6678",
+              "matches": [
+                {
+                  "row": 363,
+                  "name": "大雄寺・伊達成実霊屋",
+                  "kind": "substring",
+                  "matched_aliases": [
+                    "伊達成実霊屋"
+                  ],
+                  "municipality_text_match": true,
+                  "control": true,
+                  "attributes": {
+                    "名称": "伊達成実霊屋（附木造彩色甲冑像）",
+                    "時代": "",
+                    "種別": "",
+                    "市町村": "亘理町"
+                  },
+                  "approved": false,
+                  "geometry": {
+                    "status": "representative_generated",
+                    "type": "Polygon",
+                    "inside": true,
+                    "area_m2": 3491.2,
+                    "centroid_inside": true
+                  }
+                }
+              ],
+              "status": "parsed",
+              "encoding": "cp932",
+              "records": 252,
+              "fields": [
+                "分類",
+                "番号",
+                "名称",
+                "よみがな",
+                "時代",
+                "種別",
+                "指定年月日",
+                "city1",
+                "city2",
+                "city3",
+                "X",
+                "Y",
+                "編集フラグ",
+                "P修正FLG",
+                "員数",
+                "市町村",
+                "所在地",
+                "所有者",
+                "変更理由",
+                "図形面積"
+              ]
+            }
+          ]
+        }
+      ],
+      "portal_fetch": {
+        "url": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html",
+        "http": 200,
+        "bytes": 28741,
+        "sha256": "2fff9f46944377a72b65c3be1c132242a5138f5ffed417b480a8921d062a252e",
+        "final_url": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html",
+        "modified": "Wed, 02 Dec 2026 04:45:05 GMT"
+      },
+      "discovered_resources": [
+        {
+          "url": "https://www.pref.miyagi.jp/documents/4193/iseki20260710.zip",
+          "name": "埋蔵文化財包蔵地のシェープデータ（ZIP：2,383KB）"
+        },
+        {
+          "url": "https://www.pref.miyagi.jp/documents/4193/shitei.zip",
+          "name": "指定文化財のシェープデータ（ZIP：435KB）"
+        }
+      ]
+    },
+    {
+      "pref": "熊本県",
+      "portal": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/430005_ruins",
+      "api": "https://datacatalogportal.dlp-kumamoto.jp/ckan/api/3/action/package_show?id=430005_ruins",
+      "kind": "geojson",
+      "license": "CC BY (catalog)",
+      "targets": [
+        {
+          "row": 547,
+          "name": "獺野原古戦場",
+          "city": "多良木町",
+          "aliases": [
+            "獺野原古戦場",
+            "獺野原合戦跡",
+            "獺野原合戦"
+          ],
+          "related": [
+            "獺野原横穴群",
+            "獺野原横穴",
+            "獺野原遺跡",
+            "獺野原"
+          ],
+          "control": false
+        }
+      ],
+      "files": [
+        {
+          "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/8e0aa812-3ff9-4215-8047-07a18ae0cce2/download/r80116.geojson",
+          "name": "Men(Geo JSON).geojson",
+          "modified": "2026-01-21T01:54:56.196162",
+          "fetch": {
+            "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/8e0aa812-3ff9-4215-8047-07a18ae0cce2/download/r80116.geojson",
+            "http": 200,
+            "bytes": 23081398,
+            "sha256": "3ca850bd92d512f3f4c71d60d6e1e872de06f37d31499bf50cde422cc6cc0883",
+            "final_url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/8e0aa812-3ff9-4215-8047-07a18ae0cce2/download/r80116.geojson",
+            "modified": "Wed, 21 Jan 2026 01:54:56 GMT"
+          },
+          "layers": [
+            {
+              "status": "parsed",
+              "records": 4849,
+              "crs": "OGC:CRS84",
+              "declared_crs": {
+                "type": "name",
+                "properties": {
+                  "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+                }
+              },
+              "fields": [
+                "layer",
+                "form_tb",
+                "title",
+                "registant",
+                "contact_ad",
+                "contact_te",
+                "contact_ur",
+                "user_id",
+                "shape",
+                "content_id",
+                "map_year",
+                "reg_date",
+                "exp_date",
+                "x",
+                "y",
+                "lx",
+                "ly",
+                "private",
+                "koukai_d",
+                "summary",
+                "m_title1",
+                "m_cont1",
+                "m_title2",
+                "m_cont2",
+                "m_title3",
+                "m_cont3",
+                "m_title4",
+                "m_cont4",
+                "m_title5",
+                "m_cont5",
+                "m_title6",
+                "m_cont6",
+                "m_title7",
+                "m_cont7",
+                "m_title8",
+                "m_cont8",
+                "m_title9",
+                "m_cont9",
+                "m_title10",
+                "m_cont10",
+                "m_title11",
+                "m_cont11",
+                "m_title12",
+                "m_cont12",
+                "m_title13",
+                "m_cont13",
+                "m_title14",
+                "m_cont14",
+                "m_title15",
+                "m_cont15",
+                "file_name1",
+                "file1",
+                "file_name2",
+                "file2",
+                "file_name3",
+                "file3",
+                "hp_title1",
+                "hp_url1",
+                "hp_title2",
+                "hp_url2"
+              ],
+              "matches": []
+            }
+          ]
+        },
+        {
+          "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/bb87a303-2481-4c5b-acd8-d931fbaaf267/download/r80116.geojson",
+          "name": "Sen(Geo JSON).geojson",
+          "modified": "2026-01-21T01:55:13.103356",
+          "fetch": {
+            "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/bb87a303-2481-4c5b-acd8-d931fbaaf267/download/r80116.geojson",
+            "http": 200,
+            "bytes": 550655,
+            "sha256": "66c54deef93a9615542871a550d1a93a71f7ad6fdb1c8a22e2add07d525cca47",
+            "final_url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/bb87a303-2481-4c5b-acd8-d931fbaaf267/download/r80116.geojson",
+            "modified": "Wed, 21 Jan 2026 01:55:13 GMT"
+          },
+          "layers": [
+            {
+              "status": "parsed",
+              "records": 39,
+              "crs": "OGC:CRS84",
+              "declared_crs": {
+                "type": "name",
+                "properties": {
+                  "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+                }
+              },
+              "fields": [
+                "layer",
+                "form_tb",
+                "title",
+                "registant",
+                "contact_ad",
+                "contact_te",
+                "contact_ur",
+                "user_id",
+                "shape",
+                "content_id",
+                "map_year",
+                "reg_date",
+                "exp_date",
+                "x",
+                "y",
+                "lx",
+                "ly",
+                "private",
+                "koukai_d",
+                "summary",
+                "m_title1",
+                "m_cont1",
+                "m_title2",
+                "m_cont2",
+                "m_title3",
+                "m_cont3",
+                "m_title4",
+                "m_cont4",
+                "m_title5",
+                "m_cont5",
+                "m_title6",
+                "m_cont6",
+                "m_title7",
+                "m_cont7",
+                "m_title8",
+                "m_cont8",
+                "m_title9",
+                "m_cont9",
+                "m_title10",
+                "m_cont10",
+                "m_title11",
+                "m_cont11",
+                "m_title12",
+                "m_cont12",
+                "m_title13",
+                "m_cont13",
+                "m_title14",
+                "m_cont14",
+                "m_title15",
+                "m_cont15",
+                "file_name1",
+                "file1",
+                "file_name2",
+                "file2",
+                "file_name3",
+                "file3",
+                "hp_title1",
+                "hp_url1",
+                "hp_title2",
+                "hp_url2"
+              ],
+              "matches": []
+            }
+          ]
+        },
+        {
+          "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/ba7d3a80-1f41-44b6-98f8-24c1cc5bc818/download/r80116.geojson",
+          "name": "Ten(Geo JSON).geojson",
+          "modified": "2026-01-21T01:55:27.941953",
+          "fetch": {
+            "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/ba7d3a80-1f41-44b6-98f8-24c1cc5bc818/download/r80116.geojson",
+            "http": 200,
+            "bytes": 4268922,
+            "sha256": "ad46136da7d8dc797edd8786a397579197f174f0e14b91e533d9c3f9407c22d4",
+            "final_url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/ba7d3a80-1f41-44b6-98f8-24c1cc5bc818/download/r80116.geojson",
+            "modified": "Wed, 21 Jan 2026 01:55:28 GMT"
+          },
+          "layers": [
+            {
+              "status": "parsed",
+              "records": 2852,
+              "crs": "OGC:CRS84",
+              "declared_crs": {
+                "type": "name",
+                "properties": {
+                  "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+                }
+              },
+              "fields": [
+                "layer",
+                "form_tb",
+                "title",
+                "registant",
+                "contact_ad",
+                "contact_te",
+                "contact_ur",
+                "user_id",
+                "shape",
+                "content_id",
+                "map_year",
+                "reg_date",
+                "exp_date",
+                "x",
+                "y",
+                "lx",
+                "ly",
+                "private",
+                "koukai_d",
+                "summary",
+                "m_title1",
+                "m_cont1",
+                "m_title2",
+                "m_cont2",
+                "m_title3",
+                "m_cont3",
+                "m_title4",
+                "m_cont4",
+                "m_title5",
+                "m_cont5",
+                "m_title6",
+                "m_cont6",
+                "m_title7",
+                "m_cont7",
+                "m_title8",
+                "m_cont8",
+                "m_title9",
+                "m_cont9",
+                "m_title10",
+                "m_cont10",
+                "m_title11",
+                "m_cont11",
+                "m_title12",
+                "m_cont12",
+                "m_title13",
+                "m_cont13",
+                "m_title14",
+                "m_cont14",
+                "m_title15",
+                "m_cont15",
+                "file_name1",
+                "file1",
+                "file_name2",
+                "file2",
+                "file_name3",
+                "file3",
+                "hp_title1",
+                "hp_url1",
+                "hp_title2",
+                "hp_url2",
+                "icon"
+              ],
+              "matches": [
+                {
+                  "row": 547,
+                  "name": "獺野原古戦場",
+                  "kind": "substring",
+                  "matched_aliases": [
+                    "獺野原合戦"
+                  ],
+                  "municipality_text_match": true,
+                  "control": false,
+                  "attributes": {},
+                  "approved": false,
+                  "geometry": {
+                    "status": "representative_generated",
+                    "type": "Point",
+                    "inside": true
+                  }
+                },
+                {
+                  "row": 547,
+                  "name": "獺野原古戦場",
+                  "kind": "related",
+                  "matched_aliases": [
+                    "獺野原横穴群"
+                  ],
+                  "municipality_text_match": true,
+                  "control": false,
+                  "attributes": {},
+                  "approved": false,
+                  "geometry": {
+                    "status": "representative_generated",
+                    "type": "Point",
+                    "inside": true
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "portal_fetch": {
+        "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/430005_ruins",
+        "http": 200,
+        "bytes": 23840,
+        "sha256": "a1a4ee9a95a43c7e32af44f805fb44dbd90a6b2387250b129ae8d24be66b7cee",
+        "final_url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/430005_ruins",
+        "modified": null
+      },
+      "api_fetch": {
+        "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/api/3/action/package_show?id=430005_ruins",
+        "http": 200,
+        "bytes": 4401,
+        "sha256": "cc89f09049039362b1a6ac90893504d8bca28760c6a60dd59ab4480673717dee",
+        "final_url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/api/3/action/package_show?id=430005_ruins",
+        "modified": null
+      },
+      "catalog_license": "クリエイティブ・コモンズ 表示",
+      "catalog_modified": "2026-01-21T01:55:27.957444",
+      "discovered_resources": [
+        {
+          "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/8e0aa812-3ff9-4215-8047-07a18ae0cce2/download/r80116.geojson",
+          "name": "Men(Geo JSON).geojson",
+          "modified": "2026-01-21T01:54:56.196162"
+        },
+        {
+          "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/bb87a303-2481-4c5b-acd8-d931fbaaf267/download/r80116.geojson",
+          "name": "Sen(Geo JSON).geojson",
+          "modified": "2026-01-21T01:55:13.103356"
+        },
+        {
+          "url": "https://datacatalogportal.dlp-kumamoto.jp/ckan/dataset/33b90dcc-322f-4678-86b1-e14b48e7ac1b/resource/ba7d3a80-1f41-44b6-98f8-24c1cc5bc818/download/r80116.geojson",
+          "name": "Ten(Geo JSON).geojson",
+          "modified": "2026-01-21T01:55:27.941953"
+        }
+      ]
+    },
+    {
+      "pref": "岐阜県",
+      "portal": "https://gifu-opendata.pref.gifu.lg.jp/dataset/c11148-005",
+      "api": "https://gifu-opendata.pref.gifu.lg.jp/api/3/action/package_show?id=c11148-005",
+      "kind": "csv",
+      "license": "CC BY 2.0",
+      "targets": [
+        {
+          "row": 594,
+          "name": "八日町合戦伝承地",
+          "city": "高山市",
+          "aliases": [
+            "八日町古戦場",
+            "八日町合戦跡",
+            "八日町合戦"
+          ],
+          "related": [
+            "八日町遺跡",
+            "八日町城跡",
+            "梨打城跡"
+          ],
+          "control": false
+        },
+        {
+          "row": 595,
+          "name": "江馬輝盛の墓",
+          "city": "高山市",
+          "aliases": [
+            "江馬輝盛の墓",
+            "江馬輝盛墓",
+            "江馬輝盛墓碑"
+          ],
+          "control": false
+        }
+      ],
+      "files": [
+        {
+          "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/35b98840-13dc-4b2c-92ce-06cddd439dc3/resource/58acb214-9fd4-4ba6-b239-96c28da3baf0/download/gifuisekicsv.csv",
+          "name": "岐阜県文化財保護センター調査マップ（CSV）",
+          "modified": "2026-06-01T04:19:03.397051",
+          "fetch": {
+            "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/35b98840-13dc-4b2c-92ce-06cddd439dc3/resource/58acb214-9fd4-4ba6-b239-96c28da3baf0/download/gifuisekicsv.csv",
+            "http": 200,
+            "bytes": 121539,
+            "sha256": "c4bdfa1484bbb5711cc6c54f0537e5d13be8e646b6b8af50dc2264f47cc3e8fd",
+            "final_url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/35b98840-13dc-4b2c-92ce-06cddd439dc3/resource/58acb214-9fd4-4ba6-b239-96c28da3baf0/download/gifuisekicsv.csv",
+            "modified": "Mon, 01 Jun 2026 04:19:03 GMT"
+          },
+          "layers": [
+            {
+              "status": "parsed",
+              "records": 201,
+              "encoding": "utf-8-sig",
+              "fields": [
+                "遺跡名",
+                "所在地",
+                "地区",
+                "調査年度",
+                "主な時",
+                "要約",
+                "報告書シリーズ番号",
+                "遺跡紹介ページ",
+                "JGD2011_10進_X",
+                "JGD2011_10進_Y"
+              ],
+              "matches": []
+            }
+          ]
+        }
+      ],
+      "portal_fetch": {
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/c11148-005",
+        "http": 200,
+        "bytes": 22473,
+        "sha256": "db9a4d0e0962bd663b5cce1a04f9a344681dd12dd3c15b4b701f777780e00bb8",
+        "final_url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/c11148-005",
+        "modified": null
+      },
+      "api_fetch": {
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/api/3/action/package_show?id=c11148-005",
+        "http": 200,
+        "bytes": 6437,
+        "sha256": "7c45e1e87bbb658c77055f763907463e30bcb7d4991eebb7abf46e1d8ed20292",
+        "final_url": "https://gifu-opendata.pref.gifu.lg.jp/api/3/action/package_show?id=c11148-005",
+        "modified": null
+      },
+      "catalog_license": "CC-BY-2.0",
+      "catalog_modified": "2026-06-01T04:20:56.607042",
+      "discovered_resources": [
+        {
+          "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/35b98840-13dc-4b2c-92ce-06cddd439dc3/resource/58acb214-9fd4-4ba6-b239-96c28da3baf0/download/gifuisekicsv.csv",
+          "name": "岐阜県文化財保護センター調査マップ（CSV）",
+          "modified": "2026-06-01T04:19:03.397051"
+        }
+      ]
+    }
+  ],
+  "approved": false,
+  "note": "No matching is not absence of all archaeological records. A polygon is archaeological coverage, not a historical event point or safe public access. No precise coordinates saved; related or substring matches not treated as exact."
+}
