@@ -1,5 +1,6 @@
 {
-  "run_id": "47342825978",
+  "run_id": "47342973332",
+  "revision": "v3-address-column-and-image-filter",
   "scope_count": 38,
   "canonical_has_coordinate_count": 6,
   "codh_metadata": {
@@ -10,7 +11,7 @@
     "bytes": 5120976,
     "sha256": "760c5c9356916738ca6c39f47922688f07a029b5c56ac3649710858a0574f961",
     "last_modified": "Wed, 18 Nov 2026 04:42:22 GMT",
-    "seconds": 8.186,
+    "seconds": 6.037,
     "row_count": 32038,
     "columns": [
       "id",
@@ -59,13 +60,13 @@
       "id": "sg2site-a-tamenobu-daikoji-20261112",
       "row": 366,
       "name": "大光寺城跡（南部方の津軽南部拠点）",
-      "status": "name_only_review",
+      "status": "named_coordinate_review",
       "candidates": [
         {
           "name": "大光寺城跡",
           "record_id": "020000132100",
           "record_url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/02/020000132100.html",
-          "municipality_name_or_code_match": false,
+          "municipality_name_or_code_match": true,
           "coordinate_present": true,
           "metadata": {
             "都道府県コード": "02"
@@ -74,7 +75,7 @@
           "approved": false
         }
       ],
-      "municipality_matched_coordinate_count": 0,
+      "municipality_matched_coordinate_count": 1,
       "name_matches": 1,
       "existing_coordinate": true
     },
@@ -82,13 +83,13 @@
       "id": "sg2site-a-tamenobu-asaseishi-20261112",
       "row": 371,
       "name": "浅瀬石城跡（千徳氏の居城）",
-      "status": "name_only_review",
+      "status": "named_coordinate_review",
       "candidates": [
         {
           "name": "浅瀬石城跡",
           "record_id": "020000143700",
           "record_url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/02/020000143700.html",
-          "municipality_name_or_code_match": false,
+          "municipality_name_or_code_match": true,
           "coordinate_present": true,
           "metadata": {
             "都道府県コード": "02"
@@ -97,7 +98,7 @@
           "approved": false
         }
       ],
-      "municipality_matched_coordinate_count": 0,
+      "municipality_matched_coordinate_count": 1,
       "name_matches": 1,
       "existing_coordinate": true
     },
@@ -105,7 +106,7 @@
       "id": "sg2site-a-kiyomasa-honmyoji-20261115",
       "row": 427,
       "name": "本妙寺・浄池廟（加藤清正の霊廟）",
-      "status": "name_only_review",
+      "status": "named_coordinate_review",
       "candidates": [
         {
           "name": "本妙寺",
@@ -147,7 +148,7 @@
           "name": "本妙寺",
           "record_id": "440000180700",
           "record_url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/44/440000180700.html",
-          "municipality_name_or_code_match": false,
+          "municipality_name_or_code_match": true,
           "coordinate_present": true,
           "metadata": {
             "都道府県コード": "44"
@@ -156,7 +157,7 @@
           "approved": false
         }
       ],
-      "municipality_matched_coordinate_count": 0,
+      "municipality_matched_coordinate_count": 1,
       "name_matches": 4,
       "existing_coordinate": true
     },
@@ -317,7 +318,7 @@
       "id": "sg2site-a45-asakura-gosho-anyo-20261121",
       "row": 536,
       "name": "御所・安養寺跡（足利義秋の1567年滞在地）",
-      "status": "name_only_review",
+      "status": "named_coordinate_review",
       "candidates": [
         {
           "name": "安養寺跡",
@@ -335,7 +336,7 @@
           "name": "安養寺跡",
           "record_id": "180000132300",
           "record_url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/18/180000132300.html",
-          "municipality_name_or_code_match": false,
+          "municipality_name_or_code_match": true,
           "coordinate_present": true,
           "metadata": {
             "都道府県コード": "18"
@@ -380,7 +381,7 @@
           "approved": false
         }
       ],
-      "municipality_matched_coordinate_count": 0,
+      "municipality_matched_coordinate_count": 1,
       "name_matches": 5,
       "existing_coordinate": false
     },
@@ -398,13 +399,13 @@
       "id": "sg2site-a47-ujiteru-kurihashi-20261121",
       "row": 540,
       "name": "栗橋城跡（北条氏照の北関東支配拠点）",
-      "status": "name_only_review",
+      "status": "named_coordinate_review",
       "candidates": [
         {
           "name": "栗橋城跡",
           "record_id": "080000383600",
           "record_url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/08/080000383600.html",
-          "municipality_name_or_code_match": false,
+          "municipality_name_or_code_match": true,
           "coordinate_present": true,
           "metadata": {
             "都道府県コード": "08"
@@ -437,7 +438,7 @@
           "approved": false
         }
       ],
-      "municipality_matched_coordinate_count": 0,
+      "municipality_matched_coordinate_count": 1,
       "name_matches": 3,
       "existing_coordinate": false
     },
@@ -455,7 +456,7 @@
       "id": "sg2site-a53-oda-fujisawa-castle-20261121",
       "row": 551,
       "name": "藤沢城跡（小田氏治晩年の拠点）",
-      "status": "name_only_review",
+      "status": "named_coordinate_review",
       "candidates": [
         {
           "name": "藤沢城跡",
@@ -473,7 +474,7 @@
           "name": "藤沢城跡",
           "record_id": "080000220200",
           "record_url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/08/080000220200.html",
-          "municipality_name_or_code_match": false,
+          "municipality_name_or_code_match": true,
           "coordinate_present": true,
           "metadata": {
             "都道府県コード": "08"
@@ -494,7 +495,7 @@
           "approved": false
         }
       ],
-      "municipality_matched_coordinate_count": 0,
+      "municipality_matched_coordinate_count": 1,
       "name_matches": 3,
       "existing_coordinate": false
     },
@@ -612,13 +613,13 @@
       "id": "sg2site-a-kiyomasa-uto-castle-20261115",
       "row": 426,
       "name": "近世宇土城跡（城山・1600年清正攻城）",
-      "status": "name_only_review",
+      "status": "named_coordinate_review",
       "candidates": [
         {
           "name": "宇土城跡",
           "record_id": "440000257600",
           "record_url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/44/440000257600.html",
-          "municipality_name_or_code_match": false,
+          "municipality_name_or_code_match": true,
           "coordinate_present": true,
           "metadata": {
             "都道府県コード": "44"
@@ -627,7 +628,7 @@
           "approved": false
         }
       ],
-      "municipality_matched_coordinate_count": 0,
+      "municipality_matched_coordinate_count": 1,
       "name_matches": 1,
       "existing_coordinate": true
     },
@@ -635,13 +636,13 @@
       "id": "sg2site-a-arima-seminario-20261127",
       "row": 609,
       "name": "有馬セミナリヨ跡（推定地・案内点）",
-      "status": "name_only_review",
+      "status": "named_coordinate_review",
       "candidates": [
         {
           "name": "有馬セミナリオ跡",
           "record_id": "430000111400",
           "record_url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/43/430000111400.html",
-          "municipality_name_or_code_match": false,
+          "municipality_name_or_code_match": true,
           "coordinate_present": true,
           "metadata": {
             "都道府県コード": "43"
@@ -650,7 +651,7 @@
           "approved": false
         }
       ],
-      "municipality_matched_coordinate_count": 0,
+      "municipality_matched_coordinate_count": 1,
       "name_matches": 1,
       "existing_coordinate": false
     },
@@ -686,7 +687,7 @@
         "bytes": 314214,
         "sha256": "c752e3b31d7988238d8623ba9f29f11759af653b378f8238d21404dc498f4692",
         "last_modified": null,
-        "seconds": 0.217,
+        "seconds": 0.365,
         "status": "loaded",
         "rows": 631
       },
@@ -695,7 +696,7 @@
         "bytes": 421166,
         "sha256": "861ba18a8f51257b4d73b3833ef6e8b1a3bc0f9a3cc68f47ca388d802ccf82e9",
         "last_modified": null,
-        "seconds": 0.15,
+        "seconds": 0.207,
         "status": "loaded",
         "rows": 818
       },
@@ -704,7 +705,7 @@
         "bytes": 983258,
         "sha256": "aa25c3f9ca6fa022be56a90ba40df85b2f2eeef46a2323f41ac18ed51fc33517",
         "last_modified": null,
-        "seconds": 0.414,
+        "seconds": 0.542,
         "status": "loaded",
         "rows": 1995
       },
@@ -713,7 +714,7 @@
         "bytes": 1041828,
         "sha256": "ef4723b00919248512aaf74d0a1825d384c9fdb18248f5369d783259f7b5b35c",
         "last_modified": null,
-        "seconds": 0.126,
+        "seconds": 0.236,
         "status": "loaded",
         "rows": 2137
       },
@@ -722,7 +723,7 @@
         "bytes": 589510,
         "sha256": "10d1b3c01e39f317fdfdd20c688416f018798a5506c3898b360cf63798aac9df",
         "last_modified": null,
-        "seconds": 0.122,
+        "seconds": 0.212,
         "status": "loaded",
         "rows": 1177
       },
@@ -731,7 +732,7 @@
         "bytes": 579572,
         "sha256": "8c560e1cb4865c31f1989ff4ed127512d7402c671c76504e98d79cfaf0933ded",
         "last_modified": null,
-        "seconds": 0.114,
+        "seconds": 0.198,
         "status": "loaded",
         "rows": 1227
       },
@@ -740,7 +741,7 @@
         "bytes": 1972790,
         "sha256": "8532de2e82524a2c3787f7bbe574f24e0ad463f3c4d8f188b5ff663baee21e35",
         "last_modified": null,
-        "seconds": 0.141,
+        "seconds": 0.262,
         "status": "loaded",
         "rows": 4236
       },
@@ -749,7 +750,7 @@
         "bytes": 721168,
         "sha256": "28d463f6e75ea7475f73c9aaa2e3c2a65aa4f2fb7fb166c8004a348dade67366",
         "last_modified": null,
-        "seconds": 0.107,
+        "seconds": 0.194,
         "status": "loaded",
         "rows": 1507
       },
@@ -758,7 +759,7 @@
         "bytes": 296961,
         "sha256": "0b719b9df38522571144e82d2113ded9775f615bfaddec19e68abb660d541078",
         "last_modified": null,
-        "seconds": 0.384,
+        "seconds": 0.47,
         "status": "loaded",
         "rows": 455
       },
@@ -767,7 +768,7 @@
         "bytes": 684196,
         "sha256": "0415a1c8adfe66c0e466ace6438808ecb24567de60e3020b8ffe7f32b99c5513",
         "last_modified": null,
-        "seconds": 0.396,
+        "seconds": 0.509,
         "status": "loaded",
         "rows": 1419
       },
@@ -776,7 +777,7 @@
         "bytes": 634733,
         "sha256": "831637d2058462dd0e7ba5f5e9d40102fcc90752a32291ebffb6717f7d8d0a94",
         "last_modified": null,
-        "seconds": 0.104,
+        "seconds": 0.21,
         "status": "loaded",
         "rows": 1329
       },
@@ -785,7 +786,7 @@
         "bytes": 792646,
         "sha256": "26315b1588443ba1af002a782ff40c546db99f2d6432d3eeca1031000fb0a262",
         "last_modified": null,
-        "seconds": 0.431,
+        "seconds": 0.462,
         "status": "loaded",
         "rows": 1536
       },
@@ -794,7 +795,7 @@
         "bytes": 1041410,
         "sha256": "2369684c20ba35c37c11fb3b70d51a91df21c5fc785cab608d0e9a1e96843ee5",
         "last_modified": null,
-        "seconds": 0.126,
+        "seconds": 0.181,
         "status": "loaded",
         "rows": 2263
       },
@@ -803,7 +804,7 @@
         "bytes": 800079,
         "sha256": "a635fdea1b0e136794b2c06ff54384409db34919c1885c3c22ed0b2d9e11a14f",
         "last_modified": null,
-        "seconds": 0.108,
+        "seconds": 0.208,
         "status": "loaded",
         "rows": 1536
       },
@@ -812,7 +813,7 @@
         "bytes": 347257,
         "sha256": "86e1a01bf528dd66160b1b999d10badeaede9fa66e2ba6f38792386cd2a1118b",
         "last_modified": null,
-        "seconds": 0.084,
+        "seconds": 0.174,
         "status": "loaded",
         "rows": 670
       },
@@ -821,7 +822,7 @@
         "bytes": 395021,
         "sha256": "64b142f4914a96eb19d2e9a37a0e6e2be37cb25e248fdf133e219020cd8eb17a",
         "last_modified": null,
-        "seconds": 0.335,
+        "seconds": 0.42,
         "status": "loaded",
         "rows": 799
       },
@@ -830,7 +831,7 @@
         "bytes": 744795,
         "sha256": "470f833fadb18c2efbfc3e80cc7ccd7150043f26b0e75c91cd68f38c7f767e91",
         "last_modified": null,
-        "seconds": 0.13,
+        "seconds": 0.202,
         "status": "loaded",
         "rows": 1457
       },
@@ -839,7 +840,7 @@
         "bytes": 2523674,
         "sha256": "f1b0ddc4867b336204cc6f522bf28ebb8b99327e8c4183b85c36b9dbabedaeba",
         "last_modified": null,
-        "seconds": 0.13,
+        "seconds": 0.225,
         "status": "loaded",
         "rows": 4559
       },
@@ -848,7 +849,7 @@
         "bytes": 559382,
         "sha256": "f40e87368e024ab24f3584824964ff21079589a87f771a3369f828059fafba92",
         "last_modified": null,
-        "seconds": 0.399,
+        "seconds": 0.442,
         "status": "loaded",
         "rows": 1105
       }
@@ -1291,36 +1292,10 @@
       "row": 542,
       "id": "sg2site-a48-satake-tenno-yakata-20261121",
       "query": "天王館跡",
-      "status": "files_found",
-      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%E5%A4%A9%E7%8E%8B%E9%A4%A8%E8%B7%A1&gsrnamespace=6&gsrlimit=5&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=5&formatversion=2",
-      "files": [
-        {
-          "title": "File:高麗畵跡에 對하야.djvu",
-          "pageid": 38688286,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:右台仙館筆記(八).djvu",
-          "pageid": 68518907,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:NLC416-11jh001599-53792 滿清十三朝宮闈秘史.pdf",
-          "pageid": 132932039,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:NDL764888 尾張名所図会 後編巻２ 中島郡.pdf",
-          "pageid": 144402023,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:NDL763750 鎌倉旧蹟地誌.pdf",
-          "pageid": 144669050,
-          "coordinate_metadata_present": false
-        }
-      ],
-      "file_count": 5,
+      "status": "no_file_match",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22%E5%A4%A9%E7%8E%8B%E9%A4%A8%E8%B7%A1%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=8&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=8&formatversion=2",
+      "files": [],
+      "file_count": 0,
       "coordinate_file_count": 0,
       "warning": "search match only, no photo/object coordinate classification or adoption"
     },
@@ -1328,26 +1303,10 @@
       "row": 322,
       "id": "sg2site-a-joun-homan-20261111",
       "query": "宝満城跡",
-      "status": "files_found",
-      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%E5%AE%9D%E6%BA%80%E5%9F%8E%E8%B7%A1&gsrnamespace=6&gsrlimit=5&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=5&formatversion=2",
-      "files": [
-        {
-          "title": "File:NDL764892 尾張名所図会 後編巻６ 丹羽郡.pdf",
-          "pageid": 144334812,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:NDL765624 京都名所独案内 part2.pdf",
-          "pageid": 144352550,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:NDL765652 京都名所独案内 part2.pdf",
-          "pageid": 144490367,
-          "coordinate_metadata_present": false
-        }
-      ],
-      "file_count": 3,
+      "status": "no_file_match",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22%E5%AE%9D%E6%BA%80%E5%9F%8E%E8%B7%A1%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=8&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=8&formatversion=2",
+      "files": [],
+      "file_count": 0,
       "coordinate_file_count": 0,
       "warning": "search match only, no photo/object coordinate classification or adoption"
     },
@@ -1355,36 +1314,10 @@
       "row": 324,
       "id": "sg2site-a-joun-head-mound-20261111",
       "query": "高橋紹運首塚",
-      "status": "files_found",
-      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%E9%AB%98%E6%A9%8B%E7%B4%B9%E9%81%8B%E9%A6%96%E5%A1%9A&gsrnamespace=6&gsrlimit=5&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=5&formatversion=2",
-      "files": [
-        {
-          "title": "File:NLC403-312001089636-93114 昭通縣志稿 民國27年(1938) 卷三.pdf",
-          "pageid": 125491251,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:NLC403-312001079124-110609 欽州志 清道光14年(1834) 卷一十二.pdf",
-          "pageid": 125559294,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:NLC403-312001077627-89739 儀隴縣誌 清光緒33年(1907) 卷三.pdf",
-          "pageid": 126112066,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:NDL992078 常山紀談 part2.pdf",
-          "pageid": 141956210,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:NDL766664 太宰府名所誌.pdf",
-          "pageid": 144526587,
-          "coordinate_metadata_present": false
-        }
-      ],
-      "file_count": 5,
+      "status": "no_file_match",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22%E9%AB%98%E6%A9%8B%E7%B4%B9%E9%81%8B%E9%A6%96%E5%A1%9A%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=8&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=8&formatversion=2",
+      "files": [],
+      "file_count": 0,
       "coordinate_file_count": 0,
       "warning": "search match only, no photo/object coordinate classification or adoption"
     },
@@ -1392,16 +1325,10 @@
       "row": 329,
       "id": "sg2site-a-kazumasu-otakiji-20261111",
       "query": "大滝寺跡",
-      "status": "files_found",
-      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%E5%A4%A7%E6%BB%9D%E5%AF%BA%E8%B7%A1&gsrnamespace=6&gsrlimit=5&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=5&formatversion=2",
-      "files": [
-        {
-          "title": "File:NDL763255 雄鹿名勝誌.pdf",
-          "pageid": 144604431,
-          "coordinate_metadata_present": false
-        }
-      ],
-      "file_count": 1,
+      "status": "no_file_match",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22%E5%A4%A7%E6%BB%9D%E5%AF%BA%E8%B7%A1%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=8&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=8&formatversion=2",
+      "files": [],
+      "file_count": 0,
       "coordinate_file_count": 0,
       "warning": "search match only, no photo/object coordinate classification or adoption"
     },
@@ -1410,7 +1337,7 @@
       "id": "sg2site-a-dosetsu-kitano-camp-20261111",
       "query": "立花道雪陣没の地",
       "status": "no_file_match",
-      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%E7%AB%8B%E8%8A%B1%E9%81%93%E9%9B%AA%E9%99%A3%E6%B2%A1%E3%81%AE%E5%9C%B0&gsrnamespace=6&gsrlimit=5&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=5&formatversion=2",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22%E7%AB%8B%E8%8A%B1%E9%81%93%E9%9B%AA%E9%99%A3%E6%B2%A1%E3%81%AE%E5%9C%B0%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=8&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=8&formatversion=2",
       "files": [],
       "file_count": 0,
       "coordinate_file_count": 0,
@@ -1421,7 +1348,7 @@
       "id": "sg2site-a-muneshige-egami-yain-20261111",
       "query": "江上八院合戦跡",
       "status": "no_file_match",
-      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%E6%B1%9F%E4%B8%8A%E5%85%AB%E9%99%A2%E5%90%88%E6%88%A6%E8%B7%A1&gsrnamespace=6&gsrlimit=5&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=5&formatversion=2",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22%E6%B1%9F%E4%B8%8A%E5%85%AB%E9%99%A2%E5%90%88%E6%88%A6%E8%B7%A1%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=8&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=8&formatversion=2",
       "files": [],
       "file_count": 0,
       "coordinate_file_count": 0,
@@ -1431,36 +1358,10 @@
       "row": 418,
       "id": "sg2site-a-nabe-birth-honjo-20261114",
       "query": "本庄館跡",
-      "status": "files_found",
-      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%E6%9C%AC%E5%BA%84%E9%A4%A8%E8%B7%A1&gsrnamespace=6&gsrlimit=5&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=5&formatversion=2",
-      "files": [
-        {
-          "title": "File:CNTS-00094546598 每日申報 1932-08-14.pdf",
-          "pageid": 163954883,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:CNTS-00108909659 朝鮮新聞 1932-09-09.pdf",
-          "pageid": 164091131,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:CNTS-00108880106 朝鮮新聞 1932-06-23.pdf",
-          "pageid": 164181758,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:CNTS-00125008013 朝鮮新聞 1940-06-08.pdf",
-          "pageid": 164416786,
-          "coordinate_metadata_present": false
-        },
-        {
-          "title": "File:CNTS-00125812790 京城日報 1931-10-07.pdf",
-          "pageid": 164456632,
-          "coordinate_metadata_present": false
-        }
-      ],
-      "file_count": 5,
+      "status": "no_file_match",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22%E6%9C%AC%E5%BA%84%E9%A4%A8%E8%B7%A1%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=8&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=8&formatversion=2",
+      "files": [],
+      "file_count": 0,
       "coordinate_file_count": 0,
       "warning": "search match only, no photo/object coordinate classification or adoption"
     },
@@ -1469,7 +1370,7 @@
       "id": "sg2site-a18-nobutora-kawarabe-1531-20261121",
       "query": "河原辺合戦古戦場跡",
       "status": "no_file_match",
-      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%E6%B2%B3%E5%8E%9F%E8%BE%BA%E5%90%88%E6%88%A6%E5%8F%A4%E6%88%A6%E5%A0%B4%E8%B7%A1&gsrnamespace=6&gsrlimit=5&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=5&formatversion=2",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22%E6%B2%B3%E5%8E%9F%E8%BE%BA%E5%90%88%E6%88%A6%E5%8F%A4%E6%88%A6%E5%A0%B4%E8%B7%A1%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=8&prop=coordinates%7Cimageinfo&iiprop=timestamp&colimit=8&formatversion=2",
       "files": [],
       "file_count": 0,
       "coordinate_file_count": 0,
