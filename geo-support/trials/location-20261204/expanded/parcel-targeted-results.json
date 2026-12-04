@@ -1,0 +1,177 @@
+{
+  "run_id": "47343375726",
+  "cases": [
+    {
+      "row": 418,
+      "name": "鍋島直茂誕生地",
+      "city_code": "41201",
+      "town": "本庄",
+      "parcel": "836-5",
+      "source": "https://www.city.saga.lg.jp/site_files/file/2024/202402/p1hn2niog71pbqqa011it9g81cdg5.pdf",
+      "status_note": "official meeting PDF text names current parcel after subdivision; visual PDF retrieval failed; independent recheck required"
+    },
+    {
+      "row": 493,
+      "name": "高麗人の墓碑・逆修碑",
+      "city_code": "41201",
+      "town": "金立",
+      "parcel": "3101",
+      "source": "https://www.city.saga.lg.jp/site_files/file/2025/202508/p1j2j5f6jm48g1fqi1q2ntfhc6d4.pdf",
+      "status_note": "official municipal list text; visual PDF retrieval failed; independent recheck required"
+    },
+    {
+      "row": 324,
+      "name": "高橋紹運首塚伝承地",
+      "city_code": "40217",
+      "town": "二日市北",
+      "parcel": "271-1",
+      "source": "https://www.city.chikushino.fukuoka.jp/soshiki/38/2064.html",
+      "status_note": "city designation list gives cadastral 2-271-1; public site separately documented; residential surroundings require safety check"
+    },
+    {
+      "row": 595,
+      "name": "江馬輝盛の墓",
+      "city_code": "21203",
+      "town": "八日町",
+      "parcel": "660",
+      "source": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
+      "status_note": "city-designated grave parcel; prior 2025 search had zero matches"
+    }
+  ],
+  "datasets": {
+    "21203": {
+      "url": "https://www.geospatial.jp/ckan/api/3/action/package_show?id=aigid-moj-21203",
+      "bytes": 18282,
+      "sha256": "b7c611a68f502501ac9ada7400c053b74bd29d771689a218c56c534113fda421",
+      "seconds": 0.74,
+      "last_modified": null,
+      "catalog_title": "岐阜県-高山市",
+      "catalog_license": "クリエイティブ・コモンズ 表示",
+      "catalog_license_url": "http://www.opendefinition.org/licenses/cc-by/",
+      "resource_name": "21203_高山市_公共座標7系_筆R_2025.geojson",
+      "resource_year": "2025",
+      "resource_count": 4,
+      "resource": {
+        "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/4cb2a854-c978-440b-b706-271184325352/download/21203__7_r_2025.geojson",
+        "bytes": 60940564,
+        "sha256": "88c11df16307c6e24bddeb08509cfac4d21e9522cb16e51d6bef01f2512f911d",
+        "seconds": 3.73,
+        "last_modified": "Tue, 29 Sep 2026 21:47:46 GMT"
+      },
+      "feature_count": 54585,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "urn:ogc:def:crs:OGC::CRS84"
+        }
+      },
+      "status": "loaded",
+      "property_keys": [
+        "ID",
+        "市区町村C",
+        "大字コード",
+        "丁目コード",
+        "小字コード",
+        "予備コード",
+        "市区町村名",
+        "大字名",
+        "地番",
+        "精度区分",
+        "座標値種別",
+        "地図名",
+        "座標系",
+        "測地系判別"
+      ]
+    },
+    "40217": {
+      "url": "https://www.geospatial.jp/ckan/api/3/action/package_show?id=aigid-moj-40217",
+      "bytes": 18369,
+      "sha256": "1c30d2a0137f21ba953b7ab593a88b22cbf3be5ff848312697fdc93684c71a9f",
+      "seconds": 0.47,
+      "last_modified": null,
+      "catalog_title": "福岡県-筑紫野市",
+      "catalog_license": "クリエイティブ・コモンズ 表示",
+      "catalog_license_url": "http://www.opendefinition.org/licenses/cc-by/",
+      "resource_name": "40217_筑紫野市_公共座標2系_筆R_2025.geojson",
+      "resource_year": "2025",
+      "resource_count": 4,
+      "resource": {
+        "url": "https://www.geospatial.jp/ckan/dataset/d59afcb7-be19-4ac1-bfff-6e9d0bb22382/resource/2f544760-4da8-4eaa-9cfb-ccf06d32d3b9/download/40217__2_r_2025.geojson",
+        "bytes": 108890271,
+        "sha256": "0f39e349b17462884d3bc956009121d600cc13a9b9f2368d453bbcc7dcd911db",
+        "seconds": 5.04,
+        "last_modified": "Tue, 29 Sep 2026 22:43:44 GMT"
+      },
+      "feature_count": 102813,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "urn:ogc:def:crs:OGC::CRS84"
+        }
+      },
+      "status": "loaded",
+      "property_keys": [
+        "ID",
+        "市区町村C",
+        "大字コード",
+        "丁目コード",
+        "小字コード",
+        "予備コード",
+        "市区町村名",
+        "大字名",
+        "地番",
+        "精度区分",
+        "座標値種別",
+        "地図名",
+        "座標系",
+        "測地系判別"
+      ]
+    },
+    "41201": {
+      "status": "lookup_failure",
+      "reason": "size limit"
+    }
+  },
+  "results": [
+    {
+      "row": 595,
+      "name": "江馬輝盛の墓",
+      "parcel_matches": 0,
+      "approved": false,
+      "status": "no_unique_parcel"
+    },
+    {
+      "row": 324,
+      "name": "高橋紹運首塚伝承地",
+      "parcel_matches": 1,
+      "approved": false,
+      "status": "public_designated_parcel_geometry_candidate",
+      "geometry_metadata": {
+        "大字名": "二日市北",
+        "地番": "271-1",
+        "精度区分": "甲三",
+        "座標値種別": "図上測量",
+        "座標系": "公共座標2系",
+        "測地系判別": "変換"
+      },
+      "inside": true,
+      "centroid_inside": true,
+      "area_m2": 75.1,
+      "point_generated": true,
+      "coordinate_disclosure": "withheld until public-site identity and rights/safety/datum independently confirmed"
+    },
+    {
+      "row": 418,
+      "name": "鍋島直茂誕生地",
+      "status": "lookup_failure",
+      "approved": false
+    },
+    {
+      "row": 493,
+      "name": "高麗人の墓碑・逆修碑",
+      "status": "lookup_failure",
+      "approved": false
+    }
+  ],
+  "approved": false
+}
