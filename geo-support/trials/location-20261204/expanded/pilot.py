@@ -33,7 +33,7 @@ def namehit(n,s):
 def city_tokens(s):
     # municipality names in the canonical field, not whole-prefecture matching.
     v=s["municipality"]
-    toks=re.findall(r"[^、・／\s,]+?[市区町村]",re.sub(r"^.*?[都道府県]","",v))
+    toks=re.findall(r"[^、・／\s,]+?[市区町村]",re.sub(r"^(?:北海道|東京都|京都府|大阪府|.{2,3}県)","",v))
     return [t for t in toks if len(t)>1]
 def codh():
     meta={"license":"CC BY 4.0; individual location provenance may include Google API, old place/administrative estimate; no coordinates published by this trial","credit":"『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456","status":"not_run"}
@@ -73,7 +73,7 @@ def codh():
         return meta,results
     except Exception as e:
         meta.update(status="failed",reason=str(e)[:300]);return meta,[{"row":s["row"],"status":"source_failure","id":s["id"]} for s in sites]
-prefmap={"02":"aomori","05":"akita","07":"fukushima","08":"ibaraki","09":"tochigi","11":"saitama","18":"fukui","19":"yamanashi","21":"gifu","26":"kyoto","27":"osaka","36":"tokushima","37":"kagawa","40":"fukuoka","41":"saga","42":"nagasaki","43":"kumamoto","45":"miyazaki"}
+prefmap={"02":"aomori","05":"akita","07":"fukushima","08":"ibaraki","09":"tochigi","11":"saitama","18":"fukui","19":"yamanashi","21":"gifu","25":"shiga","26":"kyoto","27":"osaka","36":"tokushima","37":"kagawa","40":"fukuoka","41":"saga","42":"nagasaki","43":"kumamoto","45":"miyazaki"}
 def municipal():
     groups={}
     for s in sites:
@@ -117,7 +117,14 @@ def commons():
 # Independent bulk sources. One fetch per prefecture; bounded.
 with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
     a,b,c=ex.submit(codh),ex.submit(municipal),ex.submit(commons)
-    cm,cr=a.result();mm,mr=b.result();ph=c.result()
+    def collect(f, label, default):
+        try:return f.result()
+        except Exception as e:
+            print(label,"failed",str(e),flush=True)
+            return default
+    cm,cr=collect(a,"codh",({"status":"failed_unhandled"},[{"row":s["row"],"id":s["id"],"status":"source_failure"} for s in sites]))
+    mm,mr=collect(b,"municipal",({"status":"failed_unhandled"},[{"row":s["row"],"id":s["id"],"status":"source_failure"} for s in sites]))
+    ph=collect(c,"commons",[])
 out={"run_id":os.getenv("GITHUB_RUN_ID"),"scope_count":len(sites),"canonical_has_coordinate_count":sum(s["existing_coordinate"] for s in sites),"codh_metadata":cm,"codh":cr,"municipal_metadata":mm,"municipal":mr,"commons_sample":ph,"approved":False}
 (P/"results.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n")
 print(json.dumps({"codh":cm,"codh_hits":sum(x.get("municipality_matched_coordinate_count",0)>0 for x in cr),"municipal_hits":sum(x.get("match_count",0)>0 for x in mr),"commons_files":sum(x.get("file_count",0)>0 for x in ph)},ensure_ascii=False),flush=True)
