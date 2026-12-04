@@ -1,0 +1,2024 @@
+{
+  "trial": "GEO-METHOD-TRIAL-20261204-v9",
+  "scope": "32 fixed formerly unset rows, not live unresolved count; official directory & targeted source verification only",
+  "start_utc": "2026-12-04T14:58:03.358765+00:00",
+  "groups": {
+    "wide_historic_area": [
+      348,
+      487,
+      534,
+      537,
+      547,
+      553,
+      555,
+      559,
+      561,
+      565,
+      584
+    ],
+    "public_information_point": [
+      326,
+      351,
+      484,
+      556,
+      558,
+      574,
+      594
+    ],
+    "privacy_or_access_caution": [
+      319,
+      532,
+      540,
+      551,
+      611,
+      616
+    ],
+    "published_parcel": [
+      324,
+      418,
+      493,
+      595
+    ],
+    "related_existing_landmark": [
+      322,
+      329,
+      536,
+      609
+    ]
+  },
+  "rows": [
+    {
+      "row": 319,
+      "id": "sg2site-a-rikyu-old-myokakuji-20261109",
+      "name": "旧妙覚寺二条衣棚旧地（1573年信長茶会）",
+      "municipality": "京都府京都市中京区",
+      "codes": [
+        "26104"
+      ],
+      "route": "privacy_or_access_caution",
+      "owner_state_at_readback": "A_B_return",
+      "approved": false,
+      "directory_direct": [
+        "https://data.bodik.jp/organization/261009",
+        "https://data.city.kyoto.lg.jp/"
+      ],
+      "directory_prefecture": [
+        "http://hyakugo.kyoto.jp/",
+        "http://www.pref.kyoto.jp/digital/opendata/index.html",
+        "https://odcs.bodik.jp/260002/"
+      ]
+    },
+    {
+      "row": 322,
+      "id": "sg2site-a-joun-homan-20261111",
+      "name": "宝満城跡（紹運の高橋家城督拠点）",
+      "municipality": "福岡県太宰府市・筑紫野市",
+      "codes": [
+        "40221",
+        "40217"
+      ],
+      "route": "related_existing_landmark",
+      "owner_state_at_readback": "A_B_return",
+      "approved": false,
+      "directory_direct": [
+        "http://chikushino.bodik.jp",
+        "https://odcs.bodik.jp/402176/",
+        "https://odcs.bodik.jp/402214/",
+        "https://www.city.chikushino.fukuoka.jp/sougouseisakubu/senryakukikaku/jouhou/opendata.html",
+        "https://www.city.dazaifu.lg.jp/soshiki/3/1233.html"
+      ],
+      "directory_prefecture": [
+        "https://odcs.bodik.jp/400009/",
+        "https://www.pref.fukuoka.lg.jp/contents/opendata.html"
+      ]
+    },
+    {
+      "row": 324,
+      "id": "sg2site-a-joun-head-mound-20261111",
+      "name": "高橋紹運首塚伝承地（二日市北）",
+      "municipality": "福岡県筑紫野市",
+      "codes": [
+        "40217"
+      ],
+      "route": "published_parcel",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://chikushino.bodik.jp",
+        "https://odcs.bodik.jp/402176/",
+        "https://www.city.chikushino.fukuoka.jp/sougouseisakubu/senryakukikaku/jouhou/opendata.html"
+      ],
+      "directory_prefecture": [
+        "https://odcs.bodik.jp/400009/",
+        "https://www.pref.fukuoka.lg.jp/contents/opendata.html"
+      ]
+    },
+    {
+      "row": 326,
+      "id": "sg2site-a-kazumasu-kannagawa-20261111",
+      "name": "神流川古戦場（上里町・1582年6月）",
+      "municipality": "埼玉県児玉郡上里町",
+      "codes": [
+        "11385"
+      ],
+      "route": "public_information_point",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://www.town.kamisato.saitama.jp/2901.htm",
+        "https://opendata.pref.saitama.lg.jp/datasets?organization_id=83"
+      ],
+      "directory_prefecture": [
+        "https://opendata.pref.saitama.lg.jp/"
+      ]
+    },
+    {
+      "row": 329,
+      "id": "sg2site-a-kazumasu-otakiji-20261111",
+      "name": "大滝寺旧地（1575年一益の越前一向一揆攻撃）",
+      "municipality": "福井県越前市",
+      "codes": [
+        "18209"
+      ],
+      "route": "related_existing_landmark",
+      "owner_state_at_readback": "A_B_return",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.echizen.lg.jp/office/030/021/open-data-echizen.html",
+        "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_ct.html"
+      ],
+      "directory_prefecture": [
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/",
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/index.html",
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/list_ct.html"
+      ]
+    },
+    {
+      "row": 348,
+      "id": "sg2site-a-dosetsu-kitano-camp-20261111",
+      "name": "立花道雪陣没の地（筑後北野付近）",
+      "municipality": "福岡県久留米市",
+      "codes": [
+        "40203"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://kurume.bodik.jp",
+        "https://odcs.bodik.jp/402036/"
+      ],
+      "directory_prefecture": [
+        "https://odcs.bodik.jp/400009/",
+        "https://www.pref.fukuoka.lg.jp/contents/opendata.html"
+      ]
+    },
+    {
+      "row": 351,
+      "id": "sg2site-a-muneshige-egami-yain-20261111",
+      "name": "江上・八院合戦伝承地域（1600年）",
+      "municipality": "福岡県久留米市・大川市・三潴郡大木町",
+      "codes": [
+        "40203",
+        "40212",
+        "40522"
+      ],
+      "route": "public_information_point",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://kurume.bodik.jp",
+        "http://odcs.bodik.jp/402125/",
+        "http://odcs.bodik.jp/405221/",
+        "https://odcs.bodik.jp/402036/",
+        "https://www.city.okawa.lg.jp/s008/20170831105118.html",
+        "https://www.town.ooki.lg.jp/soshiki/somu/jinji/jyouhou/sonota/3410.html"
+      ],
+      "directory_prefecture": [
+        "https://odcs.bodik.jp/400009/",
+        "https://www.pref.fukuoka.lg.jp/contents/opendata.html"
+      ]
+    },
+    {
+      "row": 418,
+      "id": "sg2site-a-nabe-birth-honjo-20261114",
+      "name": "本庄館跡（鍋島直茂誕生伝承地）",
+      "municipality": "佐賀県佐賀市",
+      "codes": [
+        "41201"
+      ],
+      "route": "published_parcel",
+      "owner_state_at_readback": "A_B_return",
+      "approved": false,
+      "directory_direct": [
+        "http://odcs.bodik.jp/412015/",
+        "https://www.city.saga.lg.jp/main/39534.html"
+      ],
+      "directory_prefecture": [
+        "http://odcs.bodik.jp/410004/"
+      ]
+    },
+    {
+      "row": 484,
+      "id": "sg2site-a18-nobutora-kawarabe-1531-20261121",
+      "name": "河原辺合戦古戦場跡（1531年武田信虎）",
+      "municipality": "山梨県韮崎市",
+      "codes": [
+        "19207"
+      ],
+      "route": "public_information_point",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.nirasaki.lg.jp/soshikiichiran/digitalsenryakuka/dx/1/opendata.html"
+      ],
+      "directory_prefecture": [
+        "http://www.pref.yamanashi.jp/opendata/index.html",
+        "https://www.pref.yamanashi.jp/opendata/"
+      ]
+    },
+    {
+      "row": 487,
+      "id": "sg2site-a20-dosetsu-ikinomatsubara-20261121",
+      "name": "生の松原合戦伝承地（1579年戸次・原田勢）",
+      "municipality": "福岡県福岡市西区",
+      "codes": [
+        "40135"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://www.open-governmentdata.org/fukuoka-city/",
+        "https://odcs.bodik.jp/401307/"
+      ],
+      "directory_prefecture": [
+        "https://odcs.bodik.jp/400009/",
+        "https://www.pref.fukuoka.lg.jp/contents/opendata.html"
+      ]
+    },
+    {
+      "row": 493,
+      "id": "sg2site-a26-nabe-korean-potter-memorial-20261121",
+      "name": "高麗人の墓碑・逆修碑（佐賀の朝鮮陶工ゆかりの史跡）",
+      "municipality": "佐賀県佐賀市",
+      "codes": [
+        "41201"
+      ],
+      "route": "published_parcel",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://odcs.bodik.jp/412015/",
+        "https://www.city.saga.lg.jp/main/39534.html"
+      ],
+      "directory_prefecture": [
+        "http://odcs.bodik.jp/410004/"
+      ]
+    },
+    {
+      "row": 532,
+      "id": "sg2site-a43-ishida-nagoya-camp-20261121",
+      "name": "石田三成陣跡（肥前名護屋・私有地）",
+      "municipality": "佐賀県唐津市",
+      "codes": [
+        "41202"
+      ],
+      "route": "privacy_or_access_caution",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [],
+      "directory_prefecture": [
+        "http://odcs.bodik.jp/410004/"
+      ]
+    },
+    {
+      "row": 534,
+      "id": "sg2site-a44-miyoshi-eguchi-battle-castle-20261121",
+      "name": "江口合戦の広域伝承地（江口城の位置未確定）",
+      "municipality": "大阪府大阪市東淀川区",
+      "codes": [
+        "27114"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.osaka.lg.jp/contents/wdu290/opendata/",
+        "https://www.city.osaka.lg.jp/ictsenryakushitsu/page/0000348055.html"
+      ],
+      "directory_prefecture": [
+        "http://www.pref.osaka.lg.jp/kikaku_keikaku/opendata/index.html",
+        "https://odcs.bodik.jp/270008/"
+      ]
+    },
+    {
+      "row": 536,
+      "id": "sg2site-a45-asakura-gosho-anyo-20261121",
+      "name": "御所・安養寺跡（足利義秋の1567年滞在地）",
+      "municipality": "福井県福井市",
+      "codes": [
+        "18201"
+      ],
+      "route": "related_existing_landmark",
+      "owner_state_at_readback": "A_B_return",
+      "approved": false,
+      "directory_direct": [
+        "http://www.city.fukui.lg.jp/sisei/tokei/opendata/opengov.html",
+        "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_ct.html"
+      ],
+      "directory_prefecture": [
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/",
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/index.html",
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/list_ct.html"
+      ]
+    },
+    {
+      "row": 537,
+      "id": "sg2site-a45-asakura-tonezaka-wide-20261121",
+      "name": "刀根坂古戦場関連地（柳ヶ瀬～刀根の旧北国街道）",
+      "municipality": "福井県敦賀市・滋賀県長浜市",
+      "codes": [
+        "18202",
+        "25203"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://user.linkdata.org/user/city_tsuruga/work",
+        "http://www.city.tsuruga.lg.jp/about_city/tokei_nenpo/opendata.html",
+        "https://odcs.bodik.jp/252034/",
+        "https://www.city.nagahama.lg.jp/0000013053.html",
+        "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_ct.html"
+      ],
+      "directory_prefecture": [
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/",
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/index.html",
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/list_ct.html",
+        "https://www.pref.shiga.lg.jp/ippan/kurashi/ict/300004.html"
+      ]
+    },
+    {
+      "row": 540,
+      "id": "sg2site-a47-ujiteru-kurihashi-20261121",
+      "name": "栗橋城跡（北条氏照の北関東支配拠点）",
+      "municipality": "茨城県猿島郡五霞町",
+      "codes": [
+        "08542"
+      ],
+      "route": "privacy_or_access_caution",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.town.goka.lg.jp/opendata.php"
+      ],
+      "directory_prefecture": [
+        "http://www.pref.ibaraki.jp/kikaku/joho/it/opendata/od-00.html"
+      ]
+    },
+    {
+      "row": 547,
+      "id": "sg2site-a50-sagara-usonohara-battle-20261121",
+      "name": "獺野原古戦場（1559年相良家中の争い）",
+      "municipality": "熊本県球磨郡多良木町",
+      "codes": [
+        "43505"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://odcs.bodik.jp/435058/",
+        "https://www.town.taragi.lg.jp/gyousei/soshiki/soumu/news/3546.html"
+      ],
+      "directory_prefecture": [
+        "http://www.pref.kumamoto.jp/kiji_22038.html",
+        "https://odcs.bodik.jp/433641/"
+      ]
+    },
+    {
+      "row": 551,
+      "id": "sg2site-a53-oda-fujisawa-castle-20261121",
+      "name": "藤沢城跡（小田氏治晩年の拠点）",
+      "municipality": "茨城県土浦市",
+      "codes": [
+        "08203"
+      ],
+      "route": "privacy_or_access_caution",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.tsuchiura.lg.jp/opendata.php"
+      ],
+      "directory_prefecture": [
+        "http://www.pref.ibaraki.jp/kikaku/joho/it/opendata/od-00.html"
+      ]
+    },
+    {
+      "row": 553,
+      "id": "sg2site-a54-ando-pushiko-tegata-20261121",
+      "name": "推子山古戦場（現・手形山／1570年）",
+      "municipality": "秋田県秋田市",
+      "codes": [
+        "05201"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.akita.lg.jp/opendata/",
+        "https://www.city.akita.lg.jp/opendata/index.html"
+      ],
+      "directory_prefecture": [
+        "https://opendata.pref.akita.lg.jp/",
+        "https://www.pref.akita.lg.jp/pages/archive/32419"
+      ]
+    },
+    {
+      "row": 555,
+      "id": "sg2site-a55-tozawa-akeno-battle-20261121",
+      "name": "阿気野古戦場（戸沢・小野寺氏の戦い）",
+      "municipality": "秋田県横手市",
+      "codes": [
+        "05203"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.yokote.lg.jp/shisei/1001176/1001461/1005572/index.html"
+      ],
+      "directory_prefecture": [
+        "https://opendata.pref.akita.lg.jp/",
+        "https://www.pref.akita.lg.jp/pages/archive/32419"
+      ]
+    },
+    {
+      "row": 556,
+      "id": "sg2site-a55-tozawa-karamatsuno-battle-20261121",
+      "name": "唐松野古戦場（戸沢・安東氏の戦い）",
+      "municipality": "秋田県大仙市",
+      "codes": [
+        "05212"
+      ],
+      "route": "public_information_point",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.daisen.lg.jp/open-data.html",
+        "https://www.city.daisen.lg.jp/open-data/dataset/2021120600138"
+      ],
+      "directory_prefecture": [
+        "https://opendata.pref.akita.lg.jp/",
+        "https://www.pref.akita.lg.jp/pages/archive/32419"
+      ]
+    },
+    {
+      "row": 558,
+      "id": "sg2site-a56-sogo-nakatomigawa-battle-20261121",
+      "name": "中富川古戦場（1582年三好・長宗我部の決戦）",
+      "municipality": "徳島県板野郡藍住町・板野町",
+      "codes": [
+        "36403",
+        "36404"
+      ],
+      "route": "public_information_point",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://www.town.itano.tokushima.jp/docs/2019091800015/",
+        "https://opendata.pref.tokushima.lg.jp/dataset/chiiki/tokushima/aizumi/",
+        "https://opendata.pref.tokushima.lg.jp/dataset/chiiki/tokushima/itano/",
+        "https://www.town.aizumi.lg.jp/docs/2021032300034/"
+      ],
+      "directory_prefecture": [
+        "https://opendata.pref.tokushima.lg.jp/"
+      ]
+    },
+    {
+      "row": 559,
+      "id": "sg2site-a56-sogo-shikakuji-hara-20261121",
+      "name": "四覚寺原寺内再興地（1583年・現三木町）",
+      "municipality": "香川県木田郡三木町",
+      "codes": [
+        "37341"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=6927"
+      ],
+      "directory_prefecture": [
+        "https://opendata.pref.kagawa.lg.jp/"
+      ]
+    },
+    {
+      "row": 561,
+      "id": "sg2site-a57-soteki-kuzuryu-nakanogo-20261121",
+      "name": "九頭竜川・中ノ郷合戦推定地（1506年）",
+      "municipality": "福井県福井市",
+      "codes": [
+        "18201"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://www.city.fukui.lg.jp/sisei/tokei/opendata/opengov.html",
+        "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_ct.html"
+      ],
+      "directory_prefecture": [
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/",
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/index.html",
+        "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/list_ct.html"
+      ]
+    },
+    {
+      "row": 565,
+      "id": "sg2site-a59-ashina-nakaji-battle-20261121",
+      "name": "中地合戦推定地（1550年・蘆名と田村の戦い）",
+      "municipality": "福島県郡山市",
+      "codes": [
+        "07203"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.koriyama.lg.jp/life/6/37/256/"
+      ],
+      "directory_prefecture": [
+        "https://www.pref.fukushima.lg.jp/sec/11045a/open-data-top.html"
+      ]
+    },
+    {
+      "row": 574,
+      "id": "sg2site-a61-sogo-graves-takamatsu-20261121",
+      "name": "十河一存・存保・千松丸墓所（十川東町）",
+      "municipality": "香川県高松市",
+      "codes": [
+        "37201"
+      ],
+      "route": "public_information_point",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "http://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/opendata/takamatsu/index.html"
+      ],
+      "directory_prefecture": [
+        "https://opendata.pref.kagawa.lg.jp/"
+      ]
+    },
+    {
+      "row": 584,
+      "id": "sg2site-a-hirotsuna-takouhara-20261125",
+      "name": "多功原合戦の伝承地域（1572年）",
+      "municipality": "栃木県河内郡上三川町",
+      "codes": [
+        "09301"
+      ],
+      "route": "wide_historic_area",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.town.kaminokawa.lg.jp/0303/info-0000002199-0.html"
+      ],
+      "directory_prefecture": [
+        "http://tochigiken.jp/",
+        "https://odcs.bodik.jp/090000/"
+      ]
+    },
+    {
+      "row": 594,
+      "id": "sg2site-a-anegakoji-yoka-20261125",
+      "name": "八日町合戦伝承地（1582年江馬輝盛敗死）",
+      "municipality": "岐阜県高山市",
+      "codes": [
+        "21203"
+      ],
+      "route": "public_information_point",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.takayama.lg.jp/shisei/1005252/1010628.html"
+      ],
+      "directory_prefecture": [
+        "https://gifu-opendata.pref.gifu.lg.jp/"
+      ]
+    },
+    {
+      "row": 595,
+      "id": "sg2site-a-anegakoji-ema_grave-20261125",
+      "name": "江馬輝盛の墓（八日町合戦の追善地）",
+      "municipality": "岐阜県高山市",
+      "codes": [
+        "21203"
+      ],
+      "route": "published_parcel",
+      "owner_state_at_readback": "A_candidate_research",
+      "approved": false,
+      "directory_direct": [
+        "https://www.city.takayama.lg.jp/shisei/1005252/1010628.html"
+      ],
+      "directory_prefecture": [
+        "https://gifu-opendata.pref.gifu.lg.jp/"
+      ]
+    },
+    {
+      "row": 609,
+      "id": "sg2site-a-arima-seminario-20261127",
+      "name": "有馬セミナリヨ跡（推定地・案内点）",
+      "municipality": "長崎県南島原市",
+      "codes": [
+        "42214"
+      ],
+      "route": "related_existing_landmark",
+      "owner_state_at_readback": "existing_reference",
+      "approved": false,
+      "directory_direct": [
+        "https://data.bodik.jp/organization/422142"
+      ],
+      "directory_prefecture": [
+        "https://odcs.bodik.jp/420000/"
+      ]
+    },
+    {
+      "row": 611,
+      "id": "sg2site-a-arima-kazusa-20261127",
+      "name": "加津佐コレジヨ・セミナリヨ跡（推定地）",
+      "municipality": "長崎県南島原市",
+      "codes": [
+        "42214"
+      ],
+      "route": "privacy_or_access_caution",
+      "owner_state_at_readback": "existing_reference",
+      "approved": false,
+      "directory_direct": [
+        "https://data.bodik.jp/organization/422142"
+      ],
+      "directory_prefecture": [
+        "https://odcs.bodik.jp/420000/"
+      ]
+    },
+    {
+      "row": 616,
+      "id": "sg2site-a-arima-exile-20261127",
+      "name": "有馬晴信謫居の跡（初鹿野・丸林）",
+      "municipality": "山梨県甲州市",
+      "codes": [
+        "19213"
+      ],
+      "route": "privacy_or_access_caution",
+      "owner_state_at_readback": "existing_reference",
+      "approved": false,
+      "directory_direct": [],
+      "directory_prefecture": [
+        "http://www.pref.yamanashi.jp/opendata/index.html",
+        "https://www.pref.yamanashi.jp/opendata/"
+      ]
+    }
+  ],
+  "directory": {
+    "fetch": {
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2b1128e2-c699-4aa0-9206-37169a6697c8/3d2142af/20260630_resources_opendata_lg_list_02.csv",
+      "http": 200,
+      "final_url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2b1128e2-c699-4aa0-9206-37169a6697c8/3d2142af/20260630_resources_opendata_lg_list_02.csv",
+      "bytes": 768601,
+      "sha256": "928307667dde46f5f7943058c93515865a69e72c14eb4fc804c7acf73bc45887",
+      "last_modified": "Wed, 22 Jul 2026 02:27:56 GMT"
+    },
+    "encoding": "utf-8-sig",
+    "physical_rows": 1649,
+    "headers": [
+      [
+        "団体コード",
+        "団体名",
+        "自治体サイトのオープンデータページURL",
+        "オープンデータ掲載サイトのURL1",
+        "オープンデータ掲載サイトのURL1の名称",
+        "オープンデータ掲載サイトのURL1の概要",
+        "オープンデータ掲載サイトのURL2",
+        "オープンデータ掲載サイトのURL2の名称",
+        "オープンデータ掲載サイトのURL2の概要",
+        "オープンデータ掲載サイトのURL3",
+        "オープンデータ掲載サイトのURL3の名称",
+        "オープンデータ掲載サイトのURL3の概要",
+        "初回登録日",
+        "更新日",
+        "主な分類",
+        "API有無",
+        "ライセンス"
+      ],
+      [
+        "010006",
+        "北海道",
+        "http://www.pref.hokkaido.lg.jp/ss/jsk/opendata/opendata.htm",
+        "https://www.harp.lg.jp/opendata/",
+        "北海道オープンデータポータル",
+        "北海道と北海道内市町村（北海道電子自治体共同システム参加団体）が共同でデータを登録できるポータルサイト。",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "2025/10/31",
+        "人口・世帯、農林水産業、統計、防災、運輸・観光、子育て、ゴミ・環境保全、区市町村の基本情報、行政活動情報、健康・医療、教育・文化・スポーツ・生活",
+        "無",
+        "CC-BY"
+      ],
+      [
+        "020001",
+        "青森県",
+        "https://opendata.pref.aomori.lg.jp/",
+        "https://opendata.pref.aomori.lg.jp/",
+        "青い森オープンデータカタログ",
+        "青森県では、行政や民間が有する公共公益的なデータを登録し、利用できる「青い森オープンデータカタログ」を開設し、生活・環境、教育、保健・医療・福祉、観光、文化、産業など幅広い分野の統計データや映像素材などのコンテンツを公開しています。",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "2019/3/11",
+        "運輸・観光、教育・文化・スポーツ・生活、住民向け情報(暮らしの情報)、自然景観、施設景観、公園・庭園、動・植物",
+        "無",
+        "CC-BY"
+      ],
+      [
+        "030007",
+        "岩手県",
+        "https://www.pref.iwate.jp/opendata/",
+        "https://iwate.dataeye.jp/datasets?organization_id=2",
+        "岩手県及び市町村共同オープンデータポータルサイト",
+        "岩手県及び県内市町村の共同オープンデータポータルサイト",
+        "https://www.pref.iwate.jp/opendata/",
+        "岩手県オープンデータサイト",
+        "岩手県の各組織が保有するデータのうち、オープンデータとして利用できるデータを公開しています。",
+        "",
+        "",
+        "",
+        "",
+        "2024/2/6",
+        "国土・気象、人口・世帯、労働・賃金、農林水産業、鉱工業、商業・サービス業、企業・家計・経済、住宅・土地・建設、エネルギー・水、運輸・観光、情報通信・科学技術、教育・文化・スポーツ・生活、行財政、司法・安全・環境、社会保障・衛生、",
+        "無",
+        "CC-BY"
+      ]
+    ],
+    "code_column": 0,
+    "validated_code_hits": 46,
+    "records": {
+      "05000": [
+        {
+          "code": "05000",
+          "links": [
+            "https://opendata.pref.akita.lg.jp/",
+            "https://www.pref.akita.lg.jp/pages/archive/32419"
+          ],
+          "text_cells": [
+            "050008",
+            "秋田県",
+            "秋田県オープンデータカタログサイト",
+            "秋田県が所有する統計、防犯・防災、地理及び暮らしに関わる情報などを、利用者の皆さまが加工、配布等も含めて利用できるデータとして提供（オープン化）することで、ホームページ等で公開されているデータでは難しかった商業利用や効率的なデータ活用など満",
+            "2024/9/27",
+            "人口・世帯、労働・賃金、農林水産業、鉱工業、商業・サービス業、企業・家計・経済、住宅・土地・建設、エネルギー・水、情報通信・科学技術、教育・文化・スポーツ・生活、行財政、司法・安全・環境、運輸・観光、社会保障・衛生、国際、その他、",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "07000": [
+        {
+          "code": "07000",
+          "links": [
+            "https://www.pref.fukushima.lg.jp/sec/11045a/open-data-top.html"
+          ],
+          "text_cells": [
+            "070009",
+            "福島県",
+            "福島県オープンデータ推進コーナー",
+            "県が保有するデータのうち、県民生活に身近な情報等を優先して、準備が整ったものから機械判読に適した形式（CSV形式）かつ二次利用可能なルールで順次公開し、オープンデータの拡大を図ります。",
+            "2025/10/31",
+            "運輸・観光、教育・文化・スポーツ・生活、社会保障・衛生、住民向け情報(暮らしの情報)、行政活動情報、子育て、統計",
+            "無",
+            "CC-BY"
+          ]
+        }
+      ],
+      "08000": [
+        {
+          "code": "08000",
+          "links": [
+            "http://www.pref.ibaraki.jp/kikaku/joho/it/opendata/od-00.html"
+          ],
+          "text_cells": [
+            "080004",
+            "茨城県",
+            "茨城県オープンデータカタログ",
+            "茨城県では，県が保有するデータについて、より広く民間の利用に供するため、新たにカタログサイトを開設し、オープンデータとして公開しています。",
+            "2025/10/31",
+            "人口・世帯、エネルギー・水、運輸・観光、教育・文化・スポーツ・生活、住民向け情報(暮らしの情報)、行政活動情報、統計",
+            "無",
+            "CC-BY"
+          ]
+        }
+      ],
+      "09000": [
+        {
+          "code": "09000",
+          "links": [
+            "http://tochigiken.jp/",
+            "https://odcs.bodik.jp/090000/"
+          ],
+          "text_cells": [
+            "090000",
+            "栃木県",
+            "オープンデータ・ベリーとちぎ",
+            "このサイトは、栃木県の保有するデータを公開するカタログサイトです。可能な限り、機器判読可能なCSV等の形式でデータを提供しています。",
+            "2025/10/31",
+            "人口・世帯、運輸・観光、教育・文化・スポーツ・生活、救急・消防、統計・調査・報告・観測データ",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "11000": [
+        {
+          "code": "11000",
+          "links": [
+            "https://opendata.pref.saitama.lg.jp/"
+          ],
+          "text_cells": [
+            "110001",
+            "埼玉県",
+            "埼玉県オープンデータポータルサイト",
+            "埼玉県のオープンデータ化の推進においては、庁内に保有しているデータについて二次利用できる形式による公開を拡大していくとともに、民間ニーズとのマッチングや複数データの組み合わせ等を図ることで効果的なデータ活用を促進していきます。",
+            "2025/10/31",
+            "運輸・観光、教育・文化・スポーツ・生活、住民向け情報(暮らしの情報)、行政活動情報、子育て",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "18000": [
+        {
+          "code": "18000",
+          "links": [
+            "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/",
+            "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/index.html",
+            "http://www.pref.fukui.lg.jp/doc/toukei-jouhou/opendata/list_ct.html"
+          ],
+          "text_cells": [
+            "180009",
+            "福井県",
+            "福井県オープンデータライブラリ",
+            "福井県独自のデータだけではなく、県と全市町（１７）で共同公開データを県オープンデータライブラリにて公開し、県全体でオープンデータを推進している。あわせて、公開データを活用したアプリも紹介している。 ",
+            "福井県・県内１７市町共同公開データ",
+            "福井県・県内１７市町の公開データを共同で公開しているカタログサイトです。",
+            "2025/10/31",
+            "教育・文化・スポーツ・生活、司法・安全・環境、運輸・観光、国土・気象、社会保障・衛生"
+          ]
+        }
+      ],
+      "19000": [
+        {
+          "code": "19000",
+          "links": [
+            "http://www.pref.yamanashi.jp/opendata/index.html",
+            "https://www.pref.yamanashi.jp/opendata/"
+          ],
+          "text_cells": [
+            "190004",
+            "山梨県",
+            "山梨県オープンデータサイト",
+            "山梨県オープンデータサイトでは、公共データの活用促進を図るため、県が保有する様々なデータのうち、オープンデータとして利用できるデータを公開しています。",
+            "2025/10/31",
+            "国土・気象、人口・世帯、労働・賃金、農林水産業、鉱工業、商業・サービス業、企業・家計・経済、住宅・土地・建設、エネルギー・水、運輸・観光、情報通信・科学技術、教育・文化・スポーツ・生活、行財政、司法・安全・環境、社会保障・衛生、国際、その他",
+            "無",
+            "CC-BY"
+          ]
+        }
+      ],
+      "21000": [
+        {
+          "code": "21000",
+          "links": [
+            "https://gifu-opendata.pref.gifu.lg.jp/"
+          ],
+          "text_cells": [
+            "210005",
+            "岐阜県",
+            "岐阜県オープンデータカタログサイト",
+            "岐阜県では、オープンデータの取り組みを加速するため、「地方公共団体向けオープンデータパッケージ」を利用して、「岐阜県オープンデータカタログサイト」を開設しています。データプレビュー機能の強化に加え、県内市町村と取り組む「共通フォーマットデー",
+            "2025/10/31",
+            "司法・安全・環境、住宅・土地・建設、行財政、人口・世帯、企業・家計・経済、農林水産業、労働・賃金、教育・文化・スポーツ・生活、商業・サービス業、鉱工業",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "25000": [
+        {
+          "code": "25000",
+          "links": [
+            "https://www.pref.shiga.lg.jp/ippan/kurashi/ict/300004.html"
+          ],
+          "text_cells": [
+            "250007",
+            "滋賀県",
+            "滋賀県オープンデータカタログ",
+            "オープンデータとして公開できるデータ一覧を滋賀県オープンデータカタログとして整備し、準備が整ったものから、順次公開していきます。",
+            "2025/10/31",
+            "人口・世帯・防災・安全・子育て・教育・環境・ゴミ・経済・観光・行政・財政・農林水産・建物・土地",
+            "無",
+            "CC-BY"
+          ]
+        }
+      ],
+      "26000": [
+        {
+          "code": "26000",
+          "links": [
+            "http://hyakugo.kyoto.jp/",
+            "http://www.pref.kyoto.jp/digital/opendata/index.html",
+            "https://odcs.bodik.jp/260002/"
+          ],
+          "text_cells": [
+            "260002",
+            "京都府",
+            "京都府オープンデータカタログサイト「KYOTO DATASTORE」",
+            "「京都府スマート社会推進計画」に基づき、課題解決に向けた対話のための様々なデータや情報を蓄積、共有し、具体的な活動を推進するためのデータ・プラットフォームです。",
+            "京都百合文書ＷＥＢ",
+            "東寺百合文書WEBでは、京都府立総合資料館が所蔵する国宝「東寺百合文書」全点のデジタル画像（約8万画像）を公開。",
+            "京都府オープンデータカタログサイト「KYOTO DATASTORE」",
+            "「京都府スマート社会推進計画」に基づき、課題解決に向けた対話のための様々なデータや情報を蓄積、共有し、具体的な活動を推進するためのデータ・プラットフォームです。"
+          ]
+        }
+      ],
+      "27000": [
+        {
+          "code": "27000",
+          "links": [
+            "http://www.pref.osaka.lg.jp/kikaku_keikaku/opendata/index.html",
+            "https://odcs.bodik.jp/270008/"
+          ],
+          "text_cells": [
+            "270008",
+            "大阪府",
+            "大阪府オープンデータサイト",
+            "大阪府では、多くのデータをアクセシビリティ等の観点からExcel形式等で公開しているところ、本サイトは、当該データの一部を編集可能な形式で分野別に紹介し、様々な用途に活用いただく趣旨でまとめたもの。",
+            "－",
+            "－",
+            "2025/10/31",
+            "国土・気象、エネルギー・水、運輸・観光、教育・文化・スポーツ・生活、文化・スポーツ・生涯学習、文化史跡、文化施設、福祉、子育て、健康、医療"
+          ]
+        }
+      ],
+      "36000": [
+        {
+          "code": "36000",
+          "links": [
+            "https://opendata.pref.tokushima.lg.jp/"
+          ],
+          "text_cells": [
+            "360007",
+            "徳島県",
+            "徳島県オープンデータポータルサイト",
+            "徳島県においては、「宝の山」である統計データをはじめとする公共データの一層の有効活用を図り、新サービス創出による県民の利便性向上や地域課題の解決等につなげていくため、オープンデータの取組を推進しています。",
+            "2022/6/16",
+            "運輸・観光、教育・文化・スポーツ・生活、司法・安全・環境、住民向け情報(暮らしの情報)、行政活動情報、統計、名産品",
+            "対応予定",
+            "CC-BY"
+          ]
+        }
+      ],
+      "37000": [
+        {
+          "code": "37000",
+          "links": [
+            "https://opendata.pref.kagawa.lg.jp/"
+          ],
+          "text_cells": [
+            "370002",
+            "香川県",
+            "香川県オープンデータカタログサイト",
+            "香川県では、オープンデータが地域の課題の解決を、県民や民間企業等と連携して実現するための有効かつ効率的な手段であると認識し、オープンデータを推進します。",
+            "2025/10/31",
+            "人口・世帯、労働・賃金、鉱工業、商業・サービス業、企業・会計・経済、エネルギー・水、運輸・観光、スポーツ・生活、行財政、司法・安全・環境、社会保障・衛生、住民向け情報(暮らしの情報)、子育て、名産品",
+            "無",
+            "CC-BY"
+          ]
+        }
+      ],
+      "40000": [
+        {
+          "code": "40000",
+          "links": [
+            "https://odcs.bodik.jp/400009/",
+            "https://www.pref.fukuoka.lg.jp/contents/opendata.html"
+          ],
+          "text_cells": [
+            "400009",
+            "福岡県",
+            "－",
+            "－",
+            "2026/4/30",
+            "－",
+            "有",
+            "－"
+          ]
+        }
+      ],
+      "41000": [
+        {
+          "code": "41000",
+          "links": [
+            "http://odcs.bodik.jp/410004/"
+          ],
+          "text_cells": [
+            "410004",
+            "佐賀県",
+            "佐賀県オープンデータカタログサイト（試行版）",
+            "佐賀県では、県などが保有する公共データを、「オープンデータ」として公開するウェブサイト「佐賀県オープンデータカタログサイト（試行版）」開設しました。今後、皆様方からのご要望も踏まえながら、くらし・子育て、健康・福祉、産業、観光・スポーツなど",
+            "2025/10/31",
+            "情報通信・科学技術、司法・安全・環境",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "42000": [
+        {
+          "code": "42000",
+          "links": [
+            "https://odcs.bodik.jp/420000/"
+          ],
+          "text_cells": [
+            "420000",
+            "長崎県",
+            "－",
+            "－",
+            "2025/10/31",
+            "－",
+            "有",
+            "－"
+          ]
+        }
+      ],
+      "43000": [
+        {
+          "code": "43000",
+          "links": [
+            "http://www.pref.kumamoto.jp/kiji_22038.html",
+            "https://odcs.bodik.jp/433641/"
+          ],
+          "text_cells": [
+            "430005",
+            "熊本県",
+            "玉東町オープンデータサイト",
+            "玉東町のオープンデータを公開しています。",
+            "2025/10/31",
+            "人口・世帯;運輸・観光;教育・文化・スポーツ・生活;",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "05201": [
+        {
+          "code": "05201",
+          "links": [
+            "https://www.city.akita.lg.jp/opendata/",
+            "https://www.city.akita.lg.jp/opendata/index.html"
+          ],
+          "text_cells": [
+            "052019",
+            "秋田県秋田市",
+            "秋田市オープンデータ ",
+            "秋田市では、保有するデータをオープンデータとして提供することにより、市政の透明性・信頼性の向上や市民協働の推進および地域課題の解決、地域経済の活性化を目指しております。 ",
+            "2025/10/31",
+            "人口・世帯、労働・賃金、農林水産業、商業・サービス業、住宅・土地・建設、運輸・観光、教育・文化・スポーツ・生活、行財政、司法・安全・環境、社会保障・衛生",
+            "無",
+            "CC-BY"
+          ]
+        }
+      ],
+      "05203": [
+        {
+          "code": "05203",
+          "links": [
+            "https://www.city.yokote.lg.jp/shisei/1001176/1001461/1005572/index.html"
+          ],
+          "text_cells": [
+            "052035",
+            "秋田県横手市",
+            "横手市オープンデータ",
+            "横手市は、ホームページやパンフレット等で公開済の情報を中心に、オープンデータ（二次利用可能なデータ）としての公開を推進しています。市が所有する情報を自由に利活用出来るようにすることで、新たな価値の創造に取り組みます。",
+            "2022/6/20",
+            "人口・世帯、運輸・観光、教育・文化・スポーツ・生活、行財政、司法・安全・環境、住民向け情報(暮らしの情報)",
+            "無",
+            "CC-BY"
+          ]
+        }
+      ],
+      "05212": [
+        {
+          "code": "05212",
+          "links": [
+            "https://www.city.daisen.lg.jp/open-data.html",
+            "https://www.city.daisen.lg.jp/open-data/dataset/2021120600138"
+          ],
+          "text_cells": [
+            "052124",
+            "秋田県大仙市",
+            "大仙市オープンデータ",
+            "大仙市は、市が保有している情報を可能な限りオープンデータ化し、公開によりさらなる行政の信頼性向上や業務効率化を目指します。また、市民協働による地域課題の解決などに役立てられることを期待しています。",
+            "2021/12/23",
+            "2026/4/30",
+            "人口・世帯、労働・賃金、農林水産業、鉱工業、商業・サービス業、企業・家計・経済、住宅・土地・建設、エネルギー・水、教育・文化・スポーツ・生活、行財政、司法・安全・環境、社会保障・衛生",
+            "無"
+          ]
+        }
+      ],
+      "07203": [
+        {
+          "code": "07203",
+          "links": [
+            "https://www.city.koriyama.lg.jp/life/6/37/256/"
+          ],
+          "text_cells": [
+            "072036",
+            "福島県郡山市",
+            "郡山市オープンデータサイト",
+            "郡山市では、市ウェブサイトにオープンデータサイトを開設し、施設情報や統計情報などを二次利用が可能な形で提供しています。公開データは順次拡充し、サイトの充実を図ります。",
+            "2026/4/30",
+            "人口・世帯、鉱工業、商業・サービス業、教育・文化・スポーツ・生活、施設、統計",
+            "無",
+            "CC-BY"
+          ]
+        }
+      ],
+      "08203": [
+        {
+          "code": "08203",
+          "links": [
+            "https://www.city.tsuchiura.lg.jp/opendata.php"
+          ],
+          "text_cells": [
+            "082031",
+            "茨城県土浦市",
+            "土浦市オープンデータ",
+            "土浦市では、公共データの活用促進を図るため、市が保有する様々なデータを二次利用可能な形で公開する取組を進めています。 準備が整ったものから、順次公開します。",
+            "2021/11/9",
+            "2021/11/9",
+            "司法・安全・環境",
+            "無"
+          ]
+        }
+      ],
+      "08542": [
+        {
+          "code": "08542",
+          "links": [
+            "https://www.town.goka.lg.jp/opendata.php"
+          ],
+          "text_cells": [
+            "085421",
+            "茨城県五霞町",
+            "五霞町オープンデータ",
+            "五霞町では、公共データの活用促進を図るため、町が保有する様々なデータのうち、個人情報など公開できないものを除くデータについて、二次利用可能な形で公開する「オープンデータ」の取組を進めています。",
+            "2020/6/23",
+            "2020/6/23",
+            "その他",
+            "無"
+          ]
+        }
+      ],
+      "09301": [
+        {
+          "code": "09301",
+          "links": [
+            "https://www.town.kaminokawa.lg.jp/0303/info-0000002199-0.html"
+          ],
+          "text_cells": [
+            "093017",
+            "栃木県上三川町",
+            "上三川町オープンデータ",
+            "上三川町が保有する公共データを、民間企業や個人に活用してもらうことを目的に公開します。 ",
+            "2021/2/1",
+            "2021/2/1",
+            "司法・安全・環境",
+            "無"
+          ]
+        }
+      ],
+      "11385": [
+        {
+          "code": "11385",
+          "links": [
+            "http://www.town.kamisato.saitama.jp/2901.htm",
+            "https://opendata.pref.saitama.lg.jp/datasets?organization_id=83"
+          ],
+          "text_cells": [
+            "113859",
+            "埼玉県上里町",
+            "（上里町）埼玉県オープンデータポータルサイト",
+            "埼玉県内のオープンデータをとりまとめたポータルサイト",
+            "上里町公式ホームページ",
+            "上里町公式ホームページ",
+            "2020/12/16",
+            "2020/12/16"
+          ]
+        }
+      ],
+      "18201": [
+        {
+          "code": "18201",
+          "links": [
+            "http://www.city.fukui.lg.jp/sisei/tokei/opendata/opengov.html",
+            "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_ct.html"
+          ],
+          "text_cells": [
+            "182010",
+            "福井県福井市",
+            "（福井市）福井県・県内１７市町共同公開データ",
+            "福井県・県内１７市町の公開データを共同で公開しているカタログサイトです。",
+            "福井市オープンデータパーク",
+            "「福井市オープンデータパーク」では、公共施設の位置情報や人口統計情報などを公開しています。 データ形式は、コンピュータが判読しやすいRDFやXMLです。 本市のデータを引用している旨を表示すれば、自由に利用することができます。",
+            "2025/10/31",
+            "運輸・観光、教育・文化・スポーツ・生活、司法・安全・環境、社会保障・衛生、住民向け情報(暮らしの情報)"
+          ]
+        }
+      ],
+      "18202": [
+        {
+          "code": "18202",
+          "links": [
+            "http://user.linkdata.org/user/city_tsuruga/work",
+            "http://www.city.tsuruga.lg.jp/about_city/tokei_nenpo/opendata.html",
+            "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_ct.html"
+          ],
+          "text_cells": [
+            "182028",
+            "福井県敦賀市",
+            "（敦賀市）福井県・県内１７市町共同公開データ",
+            "福井県・県内１７市町の公開データを共同で公開しているカタログサイトです。",
+            "－",
+            "－",
+            "敦賀市オープンデータ",
+            "敦賀市では、市が保有する様々な情報を、CSV、XML、RDFなど多方面で利用可能なデータ形式で公開する「オープンデータ」に取り組んでいます。ホームページで公開しているデータの内、準備が整ったものから順次公開していきますので、本市のデータをぜ"
+          ]
+        }
+      ],
+      "18209": [
+        {
+          "code": "18209",
+          "links": [
+            "https://www.city.echizen.lg.jp/office/030/021/open-data-echizen.html",
+            "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_ct.html"
+          ],
+          "text_cells": [
+            "182095",
+            "福井県越前市",
+            "（越前市）福井県・県内１７市町共同公開データ",
+            "福井県・県内１７市町の公開データを共同で公開しているカタログサイトです。",
+            "オープンデータ越前",
+            "越前市のオープンデータを紹介し、CSVや3Dデータを公開・活用促進しています。",
+            "2025/7/28",
+            "国土・気象、人口・世帯、労働・賃金、農林水産業、情報通信・科学技術、教育・文化・スポーツ・生活、行財政、司法・安全・環境、社会保障・衛生、国際、その他、"
+          ]
+        }
+      ],
+      "19207": [
+        {
+          "code": "19207",
+          "links": [
+            "https://www.city.nirasaki.lg.jp/soshikiichiran/digitalsenryakuka/dx/1/opendata.html"
+          ],
+          "text_cells": [
+            "192074",
+            "山梨県韮崎市",
+            "韮崎市オープンデータ",
+            "韮崎市は、市が保有する情報をオープンデータして公開することにより、多様なサービスの効率的な提供、官民協働による新たな公共サービスの実現、行政の透明性や信頼性の向上を目指しています。",
+            "2020/6/3",
+            "2026/4/30",
+            "人口・世帯、教育・文化・スポーツ・生活、運輸・観光、社会保障・衛生、行財政",
+            "無"
+          ]
+        }
+      ],
+      "21203": [
+        {
+          "code": "21203",
+          "links": [
+            "https://www.city.takayama.lg.jp/shisei/1005252/1010628.html"
+          ],
+          "text_cells": [
+            "212032",
+            "岐阜県高山市",
+            "高山市オープンデータサイト",
+            "高山市では、推奨データセットを参考とし、地域・年齢別人口や子育て施設など、市が保有しているデータをオープンデータ化し、順次公開していきます。",
+            "2019/3/11",
+            "2022/8/30",
+            "AED、高齢者・介護、健康・医療、文化財、スポーツ、観光情報、施設、消防、子育て、人口・世帯、防災",
+            "無"
+          ]
+        }
+      ],
+      "25203": [
+        {
+          "code": "25203",
+          "links": [
+            "https://odcs.bodik.jp/252034/",
+            "https://www.city.nagahama.lg.jp/0000013053.html"
+          ],
+          "text_cells": [
+            "252034",
+            "滋賀県長浜市",
+            "長浜市オープンデータ",
+            "長浜市が保有するさまざまなデータのうち、個人情報など公開できないものを除いて、二次利用可能な形で公開を進めています。",
+            "2024/10/1",
+            "人口・世帯、労働・賃金、農林水産業、商業・サービス業、企業・家計・経済、住宅・土地・建設、エネルギー・水、運輸・観光、情報通信・科学技術、教育・文化・スポーツ・生活、行財政、司法・安全・環境、社会保障・衛生、",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "26100": [
+        {
+          "code": "26100",
+          "links": [
+            "https://data.bodik.jp/organization/261009",
+            "https://data.city.kyoto.lg.jp/"
+          ],
+          "text_cells": [
+            "261009",
+            "京都府京都市",
+            "－",
+            "－",
+            "京都市オープンデータポータルサイト",
+            "京都市オープンデータポータルサイト「KYOTO OPEN DATA」は，京都市がオープンデータを公開するための専用サイトです。データを横断的に検索し，ダウンロードすることが可能で，ダウンロードしたデータは，二次利用（複製，公衆送信，翻訳・変",
+            "2022/1/12",
+            "観光・産業、文化・芸術、安心安全・防災、子育て・教育、環境・まちづくり、市政情報"
+          ]
+        }
+      ],
+      "27100": [
+        {
+          "code": "27100",
+          "links": [
+            "https://www.city.osaka.lg.jp/contents/wdu290/opendata/",
+            "https://www.city.osaka.lg.jp/ictsenryakushitsu/page/0000348055.html"
+          ],
+          "text_cells": [
+            "271004",
+            "大阪府大阪市",
+            "大阪市オープンデータポータルサイト",
+            "大阪市のオープンデータを掲載しています。",
+            "2023/7/27",
+            "人口・世帯、労働・賃金、商業・サービス業、企業・家計・経済、住宅・土地・建設、エネルギー・水、情報通信・科学技術、教育・文化・スポーツ・生活、行財政、司法・安全・環境、社会保障・衛生、",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "36403": [
+        {
+          "code": "36403",
+          "links": [
+            "https://opendata.pref.tokushima.lg.jp/dataset/chiiki/tokushima/aizumi/",
+            "https://www.town.aizumi.lg.jp/docs/2021032300034/"
+          ],
+          "text_cells": [
+            "364037",
+            "徳島県藍住町",
+            "（藍住町）徳島県オープンデータポータルサイト",
+            "徳島県及び県内市町が保有するオープンデータを公開するためのサイト",
+            "藍住町オープンデータ（徳島県オープンデータポータルサイト　Our Open Data）",
+            "徳島県内における２次利用が可能な公共データの案内・登録を目的としたオープンデータの「データカタログサイト」です。オープンデータの検索や登録が行えます。",
+            "2021/7/1",
+            "2025/8/13"
+          ]
+        }
+      ],
+      "36404": [
+        {
+          "code": "36404",
+          "links": [
+            "http://www.town.itano.tokushima.jp/docs/2019091800015/",
+            "https://opendata.pref.tokushima.lg.jp/dataset/chiiki/tokushima/itano/"
+          ],
+          "text_cells": [
+            "364045",
+            "徳島県板野町",
+            "（板野町）徳島県オープンデータポータルサイト",
+            "徳島県及び県内市町が保有するオープンデータを公開するためのサイト",
+            "板野町オープンデータ（徳島県オープンデータポータルサイト Our Open Data）",
+            "徳島県内各自治体のオープンデータを公開するサイト「徳島県オープンデータポータルサイト Our Open Data」に板野町のオープンデータを公開しています。",
+            "2020/1/16",
+            "2025/7/19"
+          ]
+        }
+      ],
+      "37201": [
+        {
+          "code": "37201",
+          "links": [
+            "http://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/opendata/takamatsu/index.html"
+          ],
+          "text_cells": [
+            "372013",
+            "香川県高松市",
+            "オープンデータ高松",
+            "本市ホームページにオープンデータのサイトを開設し、避難所情報などの市が保有するデータを機械判読に適した形式かつ二次利用可能なルールで公開しています。",
+            "2025/10/31",
+            "運輸・観光、教育・文化・スポーツ・生活、司法・安全・環境、社会保障・衛生、住民向け情報(暮らしの情報)、子育て、事業者向け情報",
+            "無",
+            "CC-BY"
+          ]
+        }
+      ],
+      "37341": [
+        {
+          "code": "37341",
+          "links": [
+            "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=6927"
+          ],
+          "text_cells": [
+            "373419",
+            "香川県三木町",
+            "－",
+            "－",
+            "2023/4/3",
+            "2023/4/3",
+            "－",
+            "－"
+          ]
+        }
+      ],
+      "40130": [
+        {
+          "code": "40130",
+          "links": [
+            "http://www.open-governmentdata.org/fukuoka-city/",
+            "https://odcs.bodik.jp/401307/"
+          ],
+          "text_cells": [
+            "401307",
+            "福岡県福岡市",
+            "福岡市オープンデータサイト",
+            "福岡市が提供するオープンデータを掲載・取りまとめているサイト",
+            "福岡市オープンデータ",
+            "「福岡市オープンデータ」は、皆さんの生活を便利にするアプリケーションの開発やサイトを構築する企業、公共データを利用して調査研究を行う学術・研究機関、そして、新たなビジネスを立ち上げようとしている起業家など、利用者にとって「とことん使いやすい",
+            "2025/8/14",
+            "国土・気象、人口・世帯、農林水産業、鉱工業、商業・サービス業、企業・家計・経済、住宅・土地・建設、エネルギー・水、運輸・観光、情報通信・科学技術、教育・文化・スポーツ・生活、司法・安全・環境、社会保障・衛生、その他、救急・消防、選挙、統計"
+          ]
+        }
+      ],
+      "40203": [
+        {
+          "code": "40203",
+          "links": [
+            "http://kurume.bodik.jp",
+            "https://odcs.bodik.jp/402036/"
+          ],
+          "text_cells": [
+            "402036",
+            "福岡県久留米市",
+            "久留米市オープンデータ",
+            "久留米市では、民産学官の協働による「久留米オープンデータ活用推進研究会」に参加し、オープンデータを公開・活用することで、地域課題の解消を図り、市民の利便性向上及び地場企業の活性化を目指します。",
+            "2025/7/22",
+            "人口・世帯、農林水産業、住宅・土地・建設、情報通信・科学技術、教育・文化・スポーツ・生活、司法・安全・環境、社会保障・衛生、その他",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "40212": [
+        {
+          "code": "40212",
+          "links": [
+            "http://odcs.bodik.jp/402125/",
+            "https://www.city.okawa.lg.jp/s008/20170831105118.html"
+          ],
+          "text_cells": [
+            "402125",
+            "福岡県大川市",
+            "大川市オープンデータカタログサイト",
+            "市ホームページで公開・公表しているデータを、4市2町からなる「久留米広域連携中枢都市圏」の共通フォーマットにて公開しています。",
+            "2025/10/31",
+            "子育て、教育・文化・スポーツ・生活、司法・安全・環境、その他",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "40217": [
+        {
+          "code": "40217",
+          "links": [
+            "http://chikushino.bodik.jp",
+            "https://odcs.bodik.jp/402176/",
+            "https://www.city.chikushino.fukuoka.jp/sougouseisakubu/senryakukikaku/jouhou/opendata.html"
+          ],
+          "text_cells": [
+            "402176",
+            "福岡県筑紫野市",
+            "－",
+            "－",
+            "筑紫野市オープンデータ",
+            "筑紫野市の公共データを随時公開するオープンデータサイトです。",
+            "2019/6/17",
+            "2019/6/17"
+          ]
+        }
+      ],
+      "40221": [
+        {
+          "code": "40221",
+          "links": [
+            "https://odcs.bodik.jp/402214/",
+            "https://www.city.dazaifu.lg.jp/soshiki/3/1233.html"
+          ],
+          "text_cells": [
+            "402214",
+            "福岡県太宰府市",
+            "太宰府市オープンデータカタログサイト",
+            "太宰府市が所有する公共データを、オープンデータとして公開するカタログサイトです。",
+            "2025/9/16",
+            "人口・世帯、教育・文化・スポーツ・生活、司法・安全・環境、その他、",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "40522": [
+        {
+          "code": "40522",
+          "links": [
+            "http://odcs.bodik.jp/405221/",
+            "https://www.town.ooki.lg.jp/soshiki/somu/jinji/jyouhou/sonota/3410.html"
+          ],
+          "text_cells": [
+            "405221",
+            "福岡県大木町",
+            "大木町オープンデータカタログサイト",
+            "大木町に関するオープンデータを公開しています。",
+            "2025/8/15",
+            "人口・世帯、教育・文化・スポーツ・生活、子育て、教育",
+            "有",
+            "CC-BY"
+          ]
+        }
+      ],
+      "41201": [
+        {
+          "code": "41201",
+          "links": [
+            "http://odcs.bodik.jp/412015/",
+            "https://www.city.saga.lg.jp/main/39534.html"
+          ],
+          "text_cells": [
+            "412015",
+            "佐賀県佐賀市",
+            "佐賀市オープンデータカタログサイト",
+            "佐賀市の公共データを公開するオープンデータサイトです。くらし・子育て、観光・イベント情報など、市民の皆様の身近なデータを、二次利用しやすい形式で提供します。",
+            "2019/6/17",
+            "2019/6/17",
+            "人口・世帯、イベント、子育て、ごみ・環境保全、防災、施設、救急・消防",
+            "有"
+          ]
+        }
+      ],
+      "42214": [
+        {
+          "code": "42214",
+          "links": [
+            "https://data.bodik.jp/organization/422142"
+          ],
+          "text_cells": [
+            "422142",
+            "長崎県南島原市",
+            "南島原市オープンデータカタログサイト",
+            "「南島原市オープンデータサイト」は、南島原市が所有する統計、防犯・防災、地理及び暮らしに関わる情報などを、利用者の皆さまが加工、配布等も含めて利用できるデータとして提供（オープン化）することで、ホームページ等で公開されているデータでは難しか",
+            "2022/8/3",
+            "2022/8/3",
+            "防災、健康・医療、施設、人口・世帯",
+            "有"
+          ]
+        }
+      ],
+      "43505": [
+        {
+          "code": "43505",
+          "links": [
+            "https://odcs.bodik.jp/435058/",
+            "https://www.town.taragi.lg.jp/gyousei/soshiki/soumu/news/3546.html"
+          ],
+          "text_cells": [
+            "435058",
+            "熊本県多良木町",
+            "多良木町オープンデータサイト",
+            "多良木町のオープンデータサイトです。",
+            "2024/8/15",
+            "2024/8/15",
+            "人口・世帯;商業・サービス業;企業・家計・経済;社会保障・衛生;教育・文化・スポーツ・生活;情報通信・科学技術;その他;",
+            "有"
+          ]
+        }
+      ]
+    },
+    "summary": {
+      "target_codes": 31,
+      "direct_or_parent_code_matches": 29,
+      "target_sites_with_direct_links": 30,
+      "target_sites_with_prefecture_links": 32,
+      "target_sites_with_either_links": 32
+    }
+  },
+  "direct_tests": [
+    {
+      "row": 484,
+      "name": "河原辺合戦古戦場跡",
+      "portal": "https://www.city.nirasaki.lg.jp/soshikiichiran/digitalsenryakuka/dx/1/opendata.html",
+      "aliases": [
+        "大坪古戦場",
+        "河原辺古戦場",
+        "河原辺合戦"
+      ],
+      "records": [
+        {
+          "fetch": {
+            "url": "https://www.city.nirasaki.lg.jp/material/files/group/3/bunnkazai1.csv",
+            "http": 200,
+            "final_url": "https://www.city.nirasaki.lg.jp/material/files/group/3/bunnkazai1.csv",
+            "bytes": 10003,
+            "sha256": "51fad8f5459399ea547a125a2352195aefbe451707f9e478c2b093c3455d369a",
+            "last_modified": "Thu, 26 Mar 2020 12:38:09 GMT"
+          },
+          "encoding": "cp932",
+          "header": [
+            "都道府県コード又は市区町村コード",
+            "NO",
+            "都道府県名",
+            "市区町村名",
+            "名称",
+            "名称_カナ",
+            "名称_通称",
+            "名称_英語",
+            "文化財分類",
+            "種類",
+            "場所名称",
+            "住所",
+            "方書",
+            "緯度",
+            "経度",
+            "電話番号",
+            "内線番号",
+            "員数（数）",
+            "員数（単位）",
+            "法人番号",
+            "所有者等",
+            "文化財指定日",
+            "利用可能曜日",
+            "開始時間",
+            "終了時間",
+            "利用可能日時特記事項",
+            "画像",
+            "画像_ライセンス",
+            "概要",
+            "概要_英語",
+            "説明",
+            "説明_英語",
+            "URL",
+            "備考"
+          ],
+          "records": 53,
+          "matches": [],
+          "name_columns": [
+            "名称",
+            "名称_通称",
+            "場所名称"
+          ],
+          "has_coordinate_columns": true
+        },
+        {
+          "fetch": {
+            "url": "https://www.city.nirasaki.lg.jp/material/files/group/3/kankoushisetsu_20200327.csv",
+            "http": 200,
+            "final_url": "https://www.city.nirasaki.lg.jp/material/files/group/3/kankoushisetsu_20200327.csv",
+            "bytes": 16781,
+            "sha256": "c1b62f25c4881d69c95f39d9ae87cda383f091c9353825405eab6fbc75862d2f",
+            "last_modified": "Fri, 27 Mar 2020 03:22:44 GMT"
+          },
+          "encoding": "cp932",
+          "header": [
+            "物件ID",
+            "一般名称",
+            "一般名称ヨミ（カナ）",
+            "ジャンル",
+            "問い合わせ先名称",
+            "問い合わせ先名称ヨミ（カナ）",
+            "郵便番号",
+            "都道府県",
+            "郡市区町村",
+            "町丁目・番地",
+            "ビル名",
+            "階数",
+            "電話番号",
+            "電話番号備考",
+            "FAX番号",
+            "FAX番号備考",
+            "問い合わせ先郵便番号",
+            "問い合わせ先都道府県",
+            "問い合わせ先郡市区町村",
+            "問い合わせ先町丁目・番地",
+            "問い合わせ先ビル名",
+            "問い合わせ先階数",
+            "問い合わせ先電話番号",
+            "問い合わせ先電話備考",
+            "問い合わせ先FAX番号",
+            "問い合わせ先FAX備考",
+            "問い合わせ先メールアドレス",
+            "ホームページ",
+            "説明"
+          ],
+          "records": 42,
+          "matches": [],
+          "name_columns": [
+            "一般名称",
+            "問い合わせ先名称"
+          ],
+          "has_coordinate_columns": false
+        }
+      ],
+      "portal_fetch": {
+        "url": "https://www.city.nirasaki.lg.jp/soshikiichiran/digitalsenryakuka/dx/1/opendata.html",
+        "http": 200,
+        "final_url": "https://www.city.nirasaki.lg.jp/soshikiichiran/digitalsenryakuka/dx/1/opendata.html",
+        "bytes": 52061,
+        "sha256": "e82ba2112e0ab186c9294f191d5260651562d819d4c8f05cd4964c690cdfd952",
+        "last_modified": "Fri, 04 Dec 2026 04:58:39 GMT"
+      },
+      "source_discovery": [
+        {
+          "url": "https://www.city.nirasaki.lg.jp/material/files/group/3/bunnkazai1.csv",
+          "label": "文化財(CSVファイル:9.8KB)"
+        },
+        {
+          "url": "https://www.city.nirasaki.lg.jp/material/files/group/3/kankoushisetsu_20200327.csv",
+          "label": "観光施設(CSVファイル:16.4KB)"
+        }
+      ],
+      "selected_urls": [
+        "https://www.city.nirasaki.lg.jp/material/files/group/3/bunnkazai1.csv",
+        "https://www.city.nirasaki.lg.jp/material/files/group/3/kankoushisetsu_20200327.csv"
+      ]
+    },
+    {
+      "row": 556,
+      "name": "唐松野古戦場",
+      "portal": "https://www.city.daisen.lg.jp/open-data/dataset/2025031200010/resource/fd08c667-c155-45c4-8cd5-6dadd519e018",
+      "aliases": [
+        "唐松城跡",
+        "唐松野古戦場",
+        "唐松野合戦",
+        "唐松岳"
+      ],
+      "records": [
+        {
+          "fetch": {
+            "url": "https://daisen-public.lgwan.torapants.net/open-data/dataset/c15a6fc5-513d-4fe9-af45-6a5d3c4ce3c7/resource/fd08c667-c155-45c4-8cd5-6dadd519e018/download/260616_bunkazai_240122.csv",
+            "http": 200,
+            "final_url": "https://daisen-public.lgwan.torapants.net/open-data/dataset/c15a6fc5-513d-4fe9-af45-6a5d3c4ce3c7/resource/fd08c667-c155-45c4-8cd5-6dadd519e018/download/260616_bunkazai_240122.csv",
+            "bytes": 50376,
+            "sha256": "bb59b9383a0a53c48ea7263010a72b0669f38b10d93bf7b2d5babea4f15d4705",
+            "last_modified": "Tue, 16 Jun 2026 08:26:09 GMT"
+          },
+          "encoding": "utf-8-sig",
+          "header": [
+            "NO",
+            "市町村コード",
+            "都道府県名",
+            "市区町村名",
+            "名称",
+            "名称_カナ",
+            "文化財分類",
+            "種類",
+            "住所",
+            "電話番号",
+            "員数（数）",
+            "員数（単位）",
+            "所有者等",
+            "文化財指定日",
+            "備考"
+          ],
+          "records": 243,
+          "matches": [
+            {
+              "names": [
+                "唐松城跡"
+              ],
+              "numeric_coordinate_present": false,
+              "public_record_only": true,
+              "approved": false
+            }
+          ],
+          "name_columns": [
+            "名称"
+          ],
+          "has_coordinate_columns": false
+        }
+      ],
+      "portal_fetch": {
+        "url": "https://www.city.daisen.lg.jp/open-data/dataset/2025031200010/resource/fd08c667-c155-45c4-8cd5-6dadd519e018",
+        "http": 200,
+        "final_url": "https://www.city.daisen.lg.jp/open-data/dataset/2025031200010/resource/fd08c667-c155-45c4-8cd5-6dadd519e018",
+        "bytes": 34234,
+        "sha256": "a87e4fce6899529888d9913080a58757f046c8bb574cb77dba52300c989b6d01",
+        "last_modified": null
+      },
+      "source_discovery": [
+        {
+          "url": "https://daisen-public.lgwan.torapants.net/open-data/dataset/c15a6fc5-513d-4fe9-af45-6a5d3c4ce3c7/resource/fd08c667-c155-45c4-8cd5-6dadd519e018/download/260616_bunkazai_240122.csv",
+          "label": "ダウンロード"
+        },
+        {
+          "url": "https://daisen-public.lgwan.torapants.net/open-data/dataset/c15a6fc5-513d-4fe9-af45-6a5d3c4ce3c7/resource/fd08c667-c155-45c4-8cd5-6dadd519e018/download/260616_bunkazai_240122.csv",
+          "label": "https://daisen-public.lgwan.torapants.net/open-data/dataset/c15a6fc5-513d-4fe9-af45-6a5d3c4ce3c7/resource/fd08c667-c155-"
+        },
+        {
+          "url": "https://daisen-public.lgwan.torapants.net/open-data/dataset/c15a6fc5-513d-4fe9-af45-6a5d3c4ce3c7/resource/fd08c667-c155-45c4-8cd5-6dadd519e018/download/260616_bunkazai_240122.csv",
+          "label": "リソースをダウンロード"
+        }
+      ],
+      "ckan_fetch": {
+        "url": "https://www.city.daisen.lg.jp/open-data/api/3/action/resource_show?id=fd08c667-c155-45c4-8cd5-6dadd519e018",
+        "http": 200,
+        "final_url": "https://www.city.daisen.lg.jp/open-data/api/3/action/resource_show?id=fd08c667-c155-45c4-8cd5-6dadd519e018",
+        "bytes": 1384,
+        "sha256": "3d383ced9b5e0d8494feac0cac373efb0db0d89c378e9af6ef137aba9596193d",
+        "last_modified": null
+      },
+      "selected_urls": [
+        "https://daisen-public.lgwan.torapants.net/open-data/dataset/c15a6fc5-513d-4fe9-af45-6a5d3c4ce3c7/resource/fd08c667-c155-45c4-8cd5-6dadd519e018/download/260616_bunkazai_240122.csv"
+      ]
+    },
+    {
+      "row": 595,
+      "name": "江馬輝盛の墓",
+      "portal": "https://www.city.takayama.lg.jp/shisei/1005252/1010628.html",
+      "aliases": [
+        "江馬輝盛の墓",
+        "江馬輝盛墓"
+      ],
+      "records": [
+        {
+          "fetch": {
+            "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/010/628/212032_2_cultural_property_specify2026.csv",
+            "http": 200,
+            "final_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/010/628/212032_2_cultural_property_specify2026.csv",
+            "bytes": 145392,
+            "sha256": "e1802ab95dcd1af2587e5c3afc4340ae59b70bc5e554ec89d812cf0df7c64071",
+            "last_modified": "Thu, 13 Aug 2026 05:20:27 GMT"
+          },
+          "encoding": "cp932",
+          "header": [
+            "都道府県コード又は\n市区町村コード",
+            "NO",
+            "都道\n府県名",
+            "市区町村名",
+            "名称",
+            "名称_カナ",
+            "名称_通称",
+            "名称_英語",
+            "文化財分類",
+            "種類",
+            "場所\n名称",
+            "住所",
+            "方書",
+            "緯度",
+            "経度",
+            "電話\n番号",
+            "内線\n番号",
+            "員数\n（数）",
+            "員数\n（単位）",
+            "法人\n番号",
+            "所有\n者等",
+            "文化財指定日",
+            "利用可能曜日",
+            "開始時間",
+            "終了時間",
+            "利用可能日時特記事項",
+            "画像",
+            "画像_ライセンス",
+            "概要",
+            "概要_英語",
+            "説明",
+            "説明_英語",
+            "URL",
+            "備考"
+          ],
+          "records": 956,
+          "matches": [
+            {
+              "names": [
+                "江馬輝盛の墓",
+                "",
+                ""
+              ],
+              "numeric_coordinate_present": false,
+              "public_record_only": true,
+              "approved": false
+            }
+          ],
+          "name_columns": [
+            "名称",
+            "名称_通称",
+            "場所\n名称"
+          ],
+          "has_coordinate_columns": true
+        },
+        {
+          "fetch": {
+            "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/010/628/212032_11_tourism2026.csv",
+            "http": 200,
+            "final_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/010/628/212032_11_tourism2026.csv",
+            "bytes": 4680,
+            "sha256": "727871a1fd033285912e4d18d7fba6b6ac591d0567b918186cfe080172451288",
+            "last_modified": "Thu, 13 Aug 2026 05:21:22 GMT"
+          },
+          "encoding": "cp932",
+          "header": [
+            "都道府県コード又は市区町村コード",
+            "NO",
+            "都道府県名",
+            "市区町村名",
+            "名称",
+            "名称_カナ",
+            "名称_英語",
+            "POIコード",
+            "住所",
+            "方書",
+            "緯度",
+            "経度",
+            "利用可能曜日",
+            "開始時間",
+            "終了時間",
+            "利用可能日時特記事項",
+            "料金（基本）",
+            "料金（詳細）",
+            "説明",
+            "説明_英語",
+            "アクセス方法",
+            "駐車場情報",
+            "バリアフリー情報",
+            "連絡先名称",
+            "連絡先電話番号",
+            "連絡先内線番号",
+            "画像",
+            "画像_ライセンス",
+            "URL",
+            "備考"
+          ],
+          "records": 23,
+          "matches": [],
+          "name_columns": [
+            "名称",
+            "連絡先名称"
+          ],
+          "has_coordinate_columns": true
+        }
+      ],
+      "portal_fetch": {
+        "url": "https://www.city.takayama.lg.jp/shisei/1005252/1010628.html",
+        "http": 200,
+        "final_url": "https://www.city.takayama.lg.jp/shisei/1005252/1010628.html",
+        "bytes": 36176,
+        "sha256": "3bb2ef462a06e051b10e6195af8cafd91d0f6b79f0a8cdfccbe9133753b544ce",
+        "last_modified": "Fri, 04 Dec 2026 07:09:03 GMT"
+      },
+      "source_discovery": [
+        {
+          "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/010/628/212032_2_cultural_property_specify2026.csv",
+          "label": "04_文化財一覧(2026年4月現在)(CSV142.0KB)"
+        },
+        {
+          "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/010/628/212032_11_tourism2026.csv",
+          "label": "05_観光施設一覧(2026年4月現在)(CSV4.6KB)"
+        }
+      ],
+      "selected_urls": [
+        "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/010/628/212032_2_cultural_property_specify2026.csv",
+        "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/010/628/212032_11_tourism2026.csv"
+      ]
+    }
+  ],
+  "approved": false,
+  "end_utc": "2026-12-04T14:58:08.193175+00:00",
+  "note": "Directory URLs indicate discovery coverage, not actual content/coordinate coverage. Direct spot checks not whole cohort. No private coordinate/owner data stored. Source URL and license, historical identity, location accuracy and safety require independent confirmation."
+}
