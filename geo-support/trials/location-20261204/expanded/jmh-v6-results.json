@@ -1,0 +1,544 @@
+{
+  "trial": "GEO-METHOD-TRIAL-20261204-v6",
+  "start": "2026-12-04T14:15:00.664Z",
+  "end": "2026-12-04T14:15:31.221Z",
+  "source_commit": "2303e533b4bf96d6e26d0fed7d68849e12c4be7d",
+  "geolonia_version": "3.2.0",
+  "datasets": {
+    "fukuoka": {
+      "url": "https://raw.githubusercontent.com/kazuki-netizen/jp-municipal-heritage/2303e533b4bf96d6e26d0fed7d68849e12c4be7d/data/fukuoka.geojson",
+      "bytes": 745918,
+      "sha256": "e0dcce3bc268389fb4d9d2b918f6fe88434fd02d3e9fe2eb9955d6de98468f2a",
+      "records": 1227,
+      "precision_counts": {
+        "address": 940,
+        "municipality": 287
+      }
+    },
+    "saitama": {
+      "url": "https://raw.githubusercontent.com/kazuki-netizen/jp-municipal-heritage/2303e533b4bf96d6e26d0fed7d68849e12c4be7d/data/saitama.geojson",
+      "bytes": 2548290,
+      "sha256": "e6b64c83282a3be6a88e6fea33e515745a731ffcabc544328f7ab91c7cf70541",
+      "records": 4236,
+      "precision_counts": {
+        "municipality": 914,
+        "address": 3322
+      }
+    },
+    "saga": {
+      "url": "https://raw.githubusercontent.com/kazuki-netizen/jp-municipal-heritage/2303e533b4bf96d6e26d0fed7d68849e12c4be7d/data/saga.geojson",
+      "bytes": 358485,
+      "sha256": "a4ce6d782a0b1de88cf56e2d09af6dceb9e24b78fbcc5e88a49eda0e4ec99f58",
+      "records": 455,
+      "precision_counts": {
+        "address": 429,
+        "municipality": 26
+      }
+    },
+    "gifu": {
+      "url": "https://raw.githubusercontent.com/kazuki-netizen/jp-municipal-heritage/2303e533b4bf96d6e26d0fed7d68849e12c4be7d/data/gifu.geojson",
+      "bytes": 3157465,
+      "sha256": "d95d6d61c94f4a324078faa7c12a8ef9e3deebfebb45023d78a657e2d9342f99",
+      "records": 4559,
+      "precision_counts": {
+        "municipality": 3783,
+        "address": 776
+      }
+    },
+    "yamanashi": {
+      "url": "https://raw.githubusercontent.com/kazuki-netizen/jp-municipal-heritage/2303e533b4bf96d6e26d0fed7d68849e12c4be7d/data/yamanashi.geojson",
+      "bytes": 876356,
+      "sha256": "6b499cf4d75e377b3abf184dc6789402208a37455e27efee96ba86e4a726c69b",
+      "records": 1419,
+      "precision_counts": {
+        "address": 1230,
+        "municipality": 189
+      }
+    }
+  },
+  "rows": [
+    {
+      "row": 324,
+      "name": "高橋紹運首塚伝承地",
+      "jmh_id": "JMH-402176-0009",
+      "found": true,
+      "approved": false,
+      "geo_precision": "address",
+      "source": "https://www.city.chikushino.fukuoka.jp/soshiki/38/2064.html",
+      "source_location": "筑紫野市二日市北2-271-1",
+      "duplicate_count": 1,
+      "gsi": {
+        "original": {
+          "query": "筑紫野市二日市北2-271-1",
+          "result_count": 1,
+          "first_title": "福岡県筑紫野市二日市北二丁目",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "472fa9113f6b1b42ce51e93368231df8f66ec01f0564a17c72b21979fe459cbe"
+        },
+        "prefixed_original": {
+          "query": "福岡県筑紫野市二日市北2-271-1",
+          "result_count": 1,
+          "first_title": "福岡県筑紫野市二日市北二丁目",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "472fa9113f6b1b42ce51e93368231df8f66ec01f0564a17c72b21979fe459cbe"
+        },
+        "area": {
+          "query": "福岡県筑紫野市二日市北2丁目",
+          "result_count": 1,
+          "first_title": "福岡県筑紫野市二日市北二丁目",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "472fa9113f6b1b42ce51e93368231df8f66ec01f0564a17c72b21979fe459cbe"
+        },
+        "detailed": {
+          "query": "福岡県筑紫野市二日市北2丁目14番1号",
+          "result_count": 1,
+          "first_title": "福岡県筑紫野市二日市北二丁目１４番１号",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 83.4,
+          "sha256": "338ba109c2b5e5e02512a89eef8c879ee9d2f24014c64b779d40442f94ee964e"
+        }
+      },
+      "gsi_detailed_area_distance_m": 83.4,
+      "geolonia": {
+        "area": {
+          "query": "福岡県筑紫野市二日市北2丁目",
+          "level": 3,
+          "point_level": 3,
+          "pref": "福岡県",
+          "city": "筑紫野市",
+          "town": "二日市北二丁目",
+          "remaining": null,
+          "point_present": true,
+          "distance_from_compiled_m": 0.2
+        },
+        "detailed": {
+          "query": "福岡県筑紫野市二日市北2丁目14番1号",
+          "level": 8,
+          "point_level": 8,
+          "pref": "福岡県",
+          "city": "筑紫野市",
+          "town": "二日市北二丁目",
+          "remaining": "14-1",
+          "point_present": true,
+          "distance_from_compiled_m": 83.2
+        }
+      },
+      "geolonia_detailed_area_distance_m": 83.1,
+      "geolonia_gsi_detailed_distance_m": 0.4
+    },
+    {
+      "row": 326,
+      "name": "神流川古戦場",
+      "jmh_id": "JMH-113859-0025",
+      "found": true,
+      "approved": false,
+      "geo_precision": "address",
+      "source": "https://www.town.kamisato.saitama.jp/1324.htm",
+      "source_location": "上里町大字毘沙吐",
+      "duplicate_count": 1,
+      "gsi": {
+        "original": {
+          "query": "上里町大字毘沙吐",
+          "result_count": 1,
+          "first_title": "埼玉県上里町毘沙吐",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "108b3f6ad29b845f1284b7030cb7681c52b502829ea7653e6cbf8ecae642e1e9"
+        },
+        "prefixed_original": {
+          "query": "埼玉県上里町大字毘沙吐",
+          "result_count": 1,
+          "first_title": "埼玉県上里町毘沙吐",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "108b3f6ad29b845f1284b7030cb7681c52b502829ea7653e6cbf8ecae642e1e9"
+        },
+        "area": {
+          "query": "埼玉県児玉郡上里町大字毘沙吐",
+          "result_count": 1,
+          "first_title": "埼玉県上里町毘沙吐",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "108b3f6ad29b845f1284b7030cb7681c52b502829ea7653e6cbf8ecae642e1e9"
+        }
+      },
+      "gsi_detailed_area_distance_m": 0,
+      "geolonia": {
+        "area": {
+          "query": "埼玉県児玉郡上里町大字毘沙吐",
+          "level": 3,
+          "point_level": 3,
+          "pref": "埼玉県",
+          "city": "児玉郡上里町",
+          "town": "大字毘沙吐",
+          "remaining": null,
+          "point_present": true,
+          "distance_from_compiled_m": 0.5
+        }
+      },
+      "geolonia_detailed_area_distance_m": 0,
+      "geolonia_gsi_detailed_distance_m": 0.5
+    },
+    {
+      "row": 418,
+      "name": "鍋島直茂誕生地",
+      "jmh_id": "JMH-412015-0006",
+      "found": true,
+      "approved": false,
+      "geo_precision": "address",
+      "source": "https://www.city.saga.lg.jp/bunka-sports/rekishi-bunkazai/4/3/2281.html",
+      "source_location": "佐賀市本庄町大字本庄",
+      "duplicate_count": 8,
+      "gsi": {
+        "original": {
+          "query": "佐賀市本庄町大字本庄",
+          "result_count": 1,
+          "first_title": "佐賀県佐賀市本庄町本庄",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "7aef44450228d4408a1ca0d6db460a1543ab7108ff1f57a1655bf298acf7e204"
+        },
+        "prefixed_original": {
+          "query": "佐賀県佐賀市本庄町大字本庄",
+          "result_count": 1,
+          "first_title": "佐賀県佐賀市本庄町本庄",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "7aef44450228d4408a1ca0d6db460a1543ab7108ff1f57a1655bf298acf7e204"
+        },
+        "area": {
+          "query": "佐賀県佐賀市本庄町大字本庄",
+          "result_count": 1,
+          "first_title": "佐賀県佐賀市本庄町本庄",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "7aef44450228d4408a1ca0d6db460a1543ab7108ff1f57a1655bf298acf7e204"
+        },
+        "detailed": {
+          "query": "佐賀県佐賀市本庄町大字本庄836-5",
+          "result_count": 1,
+          "first_title": "佐賀県佐賀市本庄町本庄８３６番地",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 429.7,
+          "sha256": "7d5227a86afa6e8431fadbafee8ed4afbc95430b2f88643a40734a45dda9702f"
+        },
+        "older": {
+          "query": "佐賀県佐賀市本庄町大字本庄836-2",
+          "result_count": 1,
+          "first_title": "佐賀県佐賀市本庄町本庄８３６番地",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 429.7,
+          "sha256": "7d5227a86afa6e8431fadbafee8ed4afbc95430b2f88643a40734a45dda9702f"
+        }
+      },
+      "gsi_detailed_area_distance_m": 429.7,
+      "geolonia": {
+        "area": {
+          "query": "佐賀県佐賀市本庄町大字本庄",
+          "level": 3,
+          "point_level": 3,
+          "pref": "佐賀県",
+          "city": "佐賀市",
+          "town": "本庄町大字本庄",
+          "remaining": null,
+          "point_present": true,
+          "distance_from_compiled_m": 0.4
+        },
+        "detailed": {
+          "query": "佐賀県佐賀市本庄町大字本庄836-5",
+          "level": 8,
+          "point_level": 8,
+          "pref": "佐賀県",
+          "city": "佐賀市",
+          "town": "本庄町大字本庄",
+          "remaining": "836-5",
+          "point_present": true,
+          "distance_from_compiled_m": 338.4
+        },
+        "older": {
+          "query": "佐賀県佐賀市本庄町大字本庄836-2",
+          "level": 3,
+          "point_level": 3,
+          "pref": "佐賀県",
+          "city": "佐賀市",
+          "town": "本庄町大字本庄",
+          "remaining": null,
+          "point_present": true,
+          "distance_from_compiled_m": 0.4
+        }
+      },
+      "geolonia_detailed_area_distance_m": 338.1,
+      "geolonia_gsi_detailed_distance_m": 93
+    },
+    {
+      "row": 493,
+      "name": "高麗人の墓碑・逆修碑",
+      "jmh_id": "JMH-412015-0071",
+      "found": true,
+      "approved": false,
+      "geo_precision": "address",
+      "source": "https://www.city.saga.lg.jp/bunka-sports/rekishi-bunkazai/4/3/2281.html",
+      "source_location": "佐賀市金立町大字金立",
+      "duplicate_count": 5,
+      "gsi": {
+        "original": {
+          "query": "佐賀市金立町大字金立",
+          "result_count": 1,
+          "first_title": "佐賀県佐賀市金立町金立",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "9449c8ec14c10a408af2a735e0af0bee3bf449362ff284a32ad9ca83eda0ee15"
+        },
+        "prefixed_original": {
+          "query": "佐賀県佐賀市金立町大字金立",
+          "result_count": 1,
+          "first_title": "佐賀県佐賀市金立町金立",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "9449c8ec14c10a408af2a735e0af0bee3bf449362ff284a32ad9ca83eda0ee15"
+        },
+        "area": {
+          "query": "佐賀県佐賀市金立町大字金立",
+          "result_count": 1,
+          "first_title": "佐賀県佐賀市金立町金立",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "9449c8ec14c10a408af2a735e0af0bee3bf449362ff284a32ad9ca83eda0ee15"
+        },
+        "detailed": {
+          "query": "佐賀県佐賀市金立町大字金立3101",
+          "result_count": 1,
+          "first_title": "佐賀県佐賀市金立町金立３１０１番地",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 931.4,
+          "sha256": "2117c3d4ec96b12a816412ce34960ecf8ba06028885f07cf8d30ebb334e0ee97"
+        }
+      },
+      "gsi_detailed_area_distance_m": 931.4,
+      "geolonia": {
+        "area": {
+          "query": "佐賀県佐賀市金立町大字金立",
+          "level": 3,
+          "point_level": 3,
+          "pref": "佐賀県",
+          "city": "佐賀市",
+          "town": "金立町大字金立",
+          "remaining": null,
+          "point_present": true,
+          "distance_from_compiled_m": 0.5
+        },
+        "detailed": {
+          "query": "佐賀県佐賀市金立町大字金立3101",
+          "level": 8,
+          "point_level": 8,
+          "pref": "佐賀県",
+          "city": "佐賀市",
+          "town": "金立町大字金立",
+          "remaining": "3101",
+          "point_present": true,
+          "distance_from_compiled_m": 875.5
+        }
+      },
+      "geolonia_detailed_area_distance_m": 875.8,
+      "geolonia_gsi_detailed_distance_m": 80.3
+    },
+    {
+      "row": 595,
+      "name": "江馬輝盛の墓",
+      "jmh_id": "JMH-212032-0241",
+      "found": true,
+      "approved": false,
+      "geo_precision": "address",
+      "source": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
+      "source_location": "高山市国府町八日町660",
+      "duplicate_count": 2,
+      "gsi": {
+        "original": {
+          "query": "高山市国府町八日町660",
+          "result_count": 1,
+          "first_title": "岐阜県高山市国府町八日町",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "5a1561ec88a3608f1f1f4fa93db296b8060a34088de77f93bd07f5796b52c4cc"
+        },
+        "prefixed_original": {
+          "query": "岐阜県高山市国府町八日町660",
+          "result_count": 1,
+          "first_title": "岐阜県高山市国府町八日町",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "5a1561ec88a3608f1f1f4fa93db296b8060a34088de77f93bd07f5796b52c4cc"
+        },
+        "area": {
+          "query": "岐阜県高山市国府町八日町",
+          "result_count": 1,
+          "first_title": "岐阜県高山市国府町八日町",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "5a1561ec88a3608f1f1f4fa93db296b8060a34088de77f93bd07f5796b52c4cc"
+        },
+        "detailed": {
+          "query": "岐阜県高山市国府町八日町660",
+          "result_count": 1,
+          "first_title": "岐阜県高山市国府町八日町",
+          "first_properties_keys": [
+            "addressCode",
+            "title"
+          ],
+          "point_present": true,
+          "distance_from_compiled_m": 0,
+          "sha256": "5a1561ec88a3608f1f1f4fa93db296b8060a34088de77f93bd07f5796b52c4cc"
+        }
+      },
+      "gsi_detailed_area_distance_m": 0,
+      "geolonia": {
+        "area": {
+          "query": "岐阜県高山市国府町八日町",
+          "level": 3,
+          "point_level": 3,
+          "pref": "岐阜県",
+          "city": "高山市",
+          "town": "国府町八日町",
+          "remaining": null,
+          "point_present": true,
+          "distance_from_compiled_m": 0.4
+        },
+        "detailed": {
+          "query": "岐阜県高山市国府町八日町660",
+          "level": 3,
+          "point_level": 3,
+          "pref": "岐阜県",
+          "city": "高山市",
+          "town": "国府町八日町",
+          "remaining": null,
+          "point_present": true,
+          "distance_from_compiled_m": 0.4
+        }
+      },
+      "geolonia_detailed_area_distance_m": 0,
+      "geolonia_gsi_detailed_distance_m": 0.4
+    },
+    {
+      "row": 616,
+      "name": "有馬晴信謫居の跡",
+      "jmh_id": "JMH-192139-0062",
+      "found": true,
+      "approved": false,
+      "geo_precision": "address",
+      "source": "https://www.city.koshu.yamanashi.jp/docs/2020052700107/file_contents/R6_shiteibunkazai.pdf",
+      "status": "nonpublic_excluded"
+    }
+  ],
+  "parcel": {
+    "row": 324,
+    "approved": false,
+    "url": "https://www.geospatial.jp/ckan/dataset/d59afcb7-be19-4ac1-bfff-6e9d0bb22382/resource/2f544760-4da8-4eaa-9cfb-ccf06d32d3b9/download/40217__2_r_2025.geojson",
+    "bytes": 108890271,
+    "sha256": "0f39e349b17462884d3bc956009121d600cc13a9b9f2368d453bbcc7dcd911db",
+    "feature_count": 102813,
+    "matches": 1,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC::CRS84"
+      }
+    },
+    "precision": "甲三",
+    "value_kind": "図上測量",
+    "point_comparisons": {
+      "compiled": {
+        "inside": false,
+        "distance_to_polygon_m": 87.7
+      },
+      "geolonia": {
+        "inside": false,
+        "distance_to_polygon_m": 45.8
+      },
+      "gsi_detailed": {
+        "inside": false,
+        "distance_to_polygon_m": 45.4
+      }
+    }
+  },
+  "approved": false,
+  "note": "Candidate distances are not accuracy against surveyed truth. Public designated cadastral polygon is not necessarily full designated extent. No private/nonpublic location queried or saved. No new approval or production change."
+}
