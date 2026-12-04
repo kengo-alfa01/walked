@@ -36,3 +36,12 @@ geo-support/results/GEO-<ID>.json をGitHubから読戻し。依頼SHA・元ID/�
 住所変換の実行担当は戦国A・幕末明治α、地域図鑑は調査A/N。B・βおよび地域図鑑精査班は原則として既存結果を読取り、別資料による独立審査を行う。新規変換依頼・Actions起動・再実行は調査担当に集約する。追加変換は対象ID/版・住所・具体的不足理由を調査担当へ返す。例外は部門全体設計・全体統括が実行枠と担当を明示して調整したときのみ。同一辞書での同一住所再変換は独立根拠にならない。Bとβの同時稼働は住所変換のためには制限しない。戦国Aと幕末明治αの変換実行時間は運用で分離し、地域図鑑の利用も調整する。既存の正本/GAS排他・独立審査・本人承認を維持する。この役割制御は運用ルールで、依頼スキーマのrole検証を技術的な担当権限分離とみなさない。
 各部門全体設計は正本全史跡の棚卸し・優先ロット・現在の担当/停止設定を管理し、A/αへ位置再調査、B/βへ独立審査、C/γへ精度区分に基づく共通UI統合・QAを引き渡す。OSM取得・ODbL対応・共通変換基盤・描画仕様は全体統括が横断管理する。OSM未取得は地物なしとみなさない。三角ピンは隔離ブラウザ試験合格だが本番統合未実施。個別座標・精度判定・承認欄・本番は本追記では変更しない。
 共通正本: https://docs.google.com/spreadsheets/d/1Ll4APTw-7hETGW6ZonvQQ9DUkfLZDDs_97aoGxZ4dmE/edit#gid=1003872873&range=A87:F90
+
+## GEO-PHOTO-20261204-v1｜写真由来位置情報の活用（2026-12-04 ユーザー決定、旧探索順より優先）
+位置調査の優先順: ①国・自治体・管理者の個別座標 → ②OSM個別地物（ODbL対応前採用保留）・Wikidata P625・Wikimedia Commons被写体座標P9149 → ③研究機関の個別POI（②③は根拠で入替可）→ ④公開案内点 → ⑤写真の撮影地点P1259/Location・適法なEXIF GPS → ⑥住所変換 → ⑦公的伝承地 → ⑧ピンなし。上位候補成立なら後続探索不要。写真の存在だけでは座標確定しない。
+調査A/α・地域A/Nは史跡名/別称＋自治体でCommons、自治体・管理者の写真、適法な公開アーカイブ、許諾済み原写真を有限探索。写真URL/ID/版、撮影日・確認日、被写体と史跡の同一性、座標種別（被写体/撮影地点/EXIF/照合のみ）、座標原典・取得方法/測地系・距離/方向/精度根拠、利用条件、安全を候補欄と出典に記録。写真未取得、位置情報なし、不採用、権利NGを区別する。
+Commonsのファイル名前空間の構造化データはCC0だが、画像・非構造化説明文・EXIF・テンプレート・元来歴は別確認。元来歴に制限元の無許諾転用が明らかなら採用しない。Google Maps/Street Viewは許諾された閲覧・照合に限り、スクレイピング・画像/座標の恒久保存・転載・座標抽出/補正・位置DB化を禁止。非公表住宅/私的区画/秘匿地点や撮影者の私生活位置は扱わない。
+被写体座標は対象との対応を確認して丸候補。撮影GPSは近距離・同一性・安全な情報点を確認できた場合に原則三角候補、実体との位置対応を独立立証できれば丸候補。遠景や不明確な撮影点は照合のみ又は不採用。B/β・精査班は独立判定し、追加取得を調査担当へ返す。現行版・本人承認・安全色・獲得条件・C/γ QAは変更しない。
+本ルールは調査手順への追加であり、写真の自動検索/一括収集プログラムや写真転載機能を実装済みとみなさない。
+正本: https://docs.google.com/spreadsheets/d/1Ll4APTw-7hETGW6ZonvQQ9DUkfLZDDs_97aoGxZ4dmE/edit#gid=1003872873&range=A87:F91
+公式根拠: https://commons.wikimedia.org/wiki/Commons:Structured_data/Modeling/Location ／ https://commons.wikimedia.org/wiki/Commons:Geocoding ／ https://commons.wikimedia.org/wiki/Commons:Structured_data ／ https://developers.google.com/maps/documentation/places/web-service/policies?hl=ja ／ https://developers.google.com/maps/documentation/streetview/policies?hl=ja
