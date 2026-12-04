@@ -1,0 +1,668 @@
+{
+  "version": "GEO-METHOD-TRIAL-20261204-v2",
+  "baseline": "previous 38 no-pin records, 20261128-cv3-94; not a current live publication assertion",
+  "canonical_read": "live ③ A:J and fixed lot A:I; no existing GPS values stored",
+  "sites": [
+    {
+      "row": 302,
+      "id": "sg2site-iehisa-ten-shoji",
+      "name": "天昌寺跡・島津家久・豊久墓所",
+      "municipality": "宮崎県宮崎市佐土原町",
+      "codes": [
+        "45201"
+      ],
+      "existing_coordinate": true,
+      "legacy_precision": "実地点確認済",
+      "private_caution": false,
+      "aliases": [
+        "島津家久・豊久公墓二基",
+        "天昌寺跡",
+        "島津家久墓",
+        "島津豊久墓"
+      ]
+    },
+    {
+      "row": 366,
+      "id": "sg2site-a-tamenobu-daikoji-20261112",
+      "name": "大光寺城跡（南部方の津軽南部拠点）",
+      "municipality": "青森県平川市",
+      "codes": [
+        "02210"
+      ],
+      "existing_coordinate": true,
+      "legacy_precision": "実地点確認済",
+      "private_caution": false,
+      "aliases": [
+        "大光寺城跡",
+        "大光寺城址",
+        "大光寺城"
+      ]
+    },
+    {
+      "row": 371,
+      "id": "sg2site-a-tamenobu-asaseishi-20261112",
+      "name": "浅瀬石城跡（千徳氏の居城）",
+      "municipality": "青森県黒石市",
+      "codes": [
+        "02204"
+      ],
+      "existing_coordinate": true,
+      "legacy_precision": "実地点確認済",
+      "private_caution": false,
+      "aliases": [
+        "浅瀬石城跡",
+        "浅瀬石城址",
+        "浅瀬石城"
+      ]
+    },
+    {
+      "row": 427,
+      "id": "sg2site-a-kiyomasa-honmyoji-20261115",
+      "name": "本妙寺・浄池廟（加藤清正の霊廟）",
+      "municipality": "熊本県熊本市西区",
+      "codes": [
+        "43103"
+      ],
+      "existing_coordinate": true,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "本妙寺",
+        "浄池廟",
+        "加藤清正墓"
+      ]
+    },
+    {
+      "row": 542,
+      "id": "sg2site-a48-satake-tenno-yakata-20261121",
+      "name": "天王館跡（1579年佐竹勢が攻略した城館）",
+      "municipality": "福島県白河市",
+      "codes": [
+        "07205"
+      ],
+      "existing_coordinate": true,
+      "legacy_precision": "実地点確認済",
+      "private_caution": false,
+      "aliases": [
+        "天王館跡",
+        "天王館"
+      ]
+    },
+    {
+      "row": 319,
+      "id": "sg2site-a-rikyu-old-myokakuji-20261109",
+      "name": "旧妙覚寺二条衣棚旧地（1573年信長茶会）",
+      "municipality": "京都府京都市中京区",
+      "codes": [
+        "26104"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": true,
+      "aliases": [
+        "旧妙覚寺跡",
+        "妙覚寺跡",
+        "妙覚寺旧地"
+      ]
+    },
+    {
+      "row": 322,
+      "id": "sg2site-a-joun-homan-20261111",
+      "name": "宝満城跡（紹運の高橋家城督拠点）",
+      "municipality": "福岡県太宰府市・筑紫野市",
+      "codes": [
+        "40221",
+        "40217"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "宝満城跡",
+        "宝満城",
+        "宝満山城跡"
+      ]
+    },
+    {
+      "row": 324,
+      "id": "sg2site-a-joun-head-mound-20261111",
+      "name": "高橋紹運首塚伝承地（二日市北）",
+      "municipality": "福岡県筑紫野市",
+      "codes": [
+        "40217"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "高橋紹運首塚",
+        "高橋紹運の首塚",
+        "紹運首塚"
+      ]
+    },
+    {
+      "row": 326,
+      "id": "sg2site-a-kazumasu-kannagawa-20261111",
+      "name": "神流川古戦場（上里町・1582年6月）",
+      "municipality": "埼玉県児玉郡上里町",
+      "codes": [
+        "11385"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "神流川古戦場",
+        "神流川合戦跡",
+        "神流川合戦"
+      ]
+    },
+    {
+      "row": 329,
+      "id": "sg2site-a-kazumasu-otakiji-20261111",
+      "name": "大滝寺旧地（1575年一益の越前一向一揆攻撃）",
+      "municipality": "福井県越前市",
+      "codes": [
+        "18209"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "大滝寺跡",
+        "大瀧寺跡",
+        "大滝寺"
+      ]
+    },
+    {
+      "row": 348,
+      "id": "sg2site-a-dosetsu-kitano-camp-20261111",
+      "name": "立花道雪陣没の地（筑後北野付近）",
+      "municipality": "福岡県久留米市",
+      "codes": [
+        "40203"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "立花道雪陣没の地",
+        "立花道雪終焉の地",
+        "立花道雪陣没地"
+      ]
+    },
+    {
+      "row": 351,
+      "id": "sg2site-a-muneshige-egami-yain-20261111",
+      "name": "江上・八院合戦伝承地域（1600年）",
+      "municipality": "福岡県久留米市・大川市・三潴郡大木町",
+      "codes": [
+        "40203",
+        "40212",
+        "40522"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "江上八院合戦跡",
+        "江上・八院合戦",
+        "八院古戦場",
+        "江上古戦場"
+      ]
+    },
+    {
+      "row": 418,
+      "id": "sg2site-a-nabe-birth-honjo-20261114",
+      "name": "本庄館跡（鍋島直茂誕生伝承地）",
+      "municipality": "佐賀県佐賀市",
+      "codes": [
+        "41201"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "本庄館跡",
+        "本庄館",
+        "鍋島直茂誕生地"
+      ]
+    },
+    {
+      "row": 484,
+      "id": "sg2site-a18-nobutora-kawarabe-1531-20261121",
+      "name": "河原辺合戦古戦場跡（1531年武田信虎）",
+      "municipality": "山梨県韮崎市",
+      "codes": [
+        "19207"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "河原辺合戦古戦場跡",
+        "河原辺古戦場",
+        "河原辺合戦"
+      ]
+    },
+    {
+      "row": 487,
+      "id": "sg2site-a20-dosetsu-ikinomatsubara-20261121",
+      "name": "生の松原合戦伝承地（1579年戸次・原田勢）",
+      "municipality": "福岡県福岡市西区",
+      "codes": [
+        "40135"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "生の松原合戦跡",
+        "生の松原古戦場",
+        "生の松原合戦"
+      ]
+    },
+    {
+      "row": 493,
+      "id": "sg2site-a26-nabe-korean-potter-memorial-20261121",
+      "name": "高麗人の墓碑・逆修碑（佐賀の朝鮮陶工ゆかりの史跡）",
+      "municipality": "佐賀県佐賀市",
+      "codes": [
+        "41201"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "高麗人の墓碑",
+        "高麗人墓碑",
+        "高麗人の逆修碑",
+        "高麗人墓"
+      ]
+    },
+    {
+      "row": 532,
+      "id": "sg2site-a43-ishida-nagoya-camp-20261121",
+      "name": "石田三成陣跡（肥前名護屋・私有地）",
+      "municipality": "佐賀県唐津市",
+      "codes": [
+        "41202"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": true,
+      "aliases": [
+        "石田三成陣跡",
+        "石田三成陣址",
+        "石田三成陣"
+      ]
+    },
+    {
+      "row": 534,
+      "id": "sg2site-a44-miyoshi-eguchi-battle-castle-20261121",
+      "name": "江口合戦の広域伝承地（江口城の位置未確定）",
+      "municipality": "大阪府大阪市東淀川区",
+      "codes": [
+        "27114"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "江口合戦跡",
+        "江口古戦場",
+        "江口城跡",
+        "江口の戦い"
+      ]
+    },
+    {
+      "row": 536,
+      "id": "sg2site-a45-asakura-gosho-anyo-20261121",
+      "name": "御所・安養寺跡（足利義秋の1567年滞在地）",
+      "municipality": "福井県福井市",
+      "codes": [
+        "18201"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "御所跡",
+        "安養寺跡",
+        "安養寺御所"
+      ]
+    },
+    {
+      "row": 537,
+      "id": "sg2site-a45-asakura-tonezaka-wide-20261121",
+      "name": "刀根坂古戦場関連地（柳ヶ瀬～刀根の旧北国街道）",
+      "municipality": "福井県敦賀市・滋賀県長浜市",
+      "codes": [
+        "18202",
+        "25203"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "刀根坂古戦場",
+        "刀根坂合戦跡",
+        "刀根坂"
+      ]
+    },
+    {
+      "row": 540,
+      "id": "sg2site-a47-ujiteru-kurihashi-20261121",
+      "name": "栗橋城跡（北条氏照の北関東支配拠点）",
+      "municipality": "茨城県猿島郡五霞町",
+      "codes": [
+        "08542"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": true,
+      "aliases": [
+        "栗橋城跡",
+        "栗橋城址",
+        "栗橋城",
+        "城山城跡"
+      ]
+    },
+    {
+      "row": 547,
+      "id": "sg2site-a50-sagara-usonohara-battle-20261121",
+      "name": "獺野原古戦場（1559年相良家中の争い）",
+      "municipality": "熊本県球磨郡多良木町",
+      "codes": [
+        "43505"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "獺野原古戦場",
+        "獺野原合戦跡",
+        "獺野原"
+      ]
+    },
+    {
+      "row": 551,
+      "id": "sg2site-a53-oda-fujisawa-castle-20261121",
+      "name": "藤沢城跡（小田氏治晩年の拠点）",
+      "municipality": "茨城県土浦市",
+      "codes": [
+        "08203"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点非公開",
+      "private_caution": true,
+      "aliases": [
+        "藤沢城跡",
+        "藤沢城址",
+        "藤沢城"
+      ]
+    },
+    {
+      "row": 553,
+      "id": "sg2site-a54-ando-pushiko-tegata-20261121",
+      "name": "推子山古戦場（現・手形山／1570年）",
+      "municipality": "秋田県秋田市",
+      "codes": [
+        "05201"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "推子山古戦場",
+        "推子山合戦跡",
+        "推子山"
+      ]
+    },
+    {
+      "row": 555,
+      "id": "sg2site-a55-tozawa-akeno-battle-20261121",
+      "name": "阿気野古戦場（戸沢・小野寺氏の戦い）",
+      "municipality": "秋田県横手市",
+      "codes": [
+        "05203"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "阿気野古戦場",
+        "阿気野合戦跡",
+        "阿気野"
+      ]
+    },
+    {
+      "row": 556,
+      "id": "sg2site-a55-tozawa-karamatsuno-battle-20261121",
+      "name": "唐松野古戦場（戸沢・安東氏の戦い）",
+      "municipality": "秋田県大仙市",
+      "codes": [
+        "05212"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "唐松野古戦場",
+        "唐松野合戦跡",
+        "唐松野"
+      ]
+    },
+    {
+      "row": 558,
+      "id": "sg2site-a56-sogo-nakatomigawa-battle-20261121",
+      "name": "中富川古戦場（1582年三好・長宗我部の決戦）",
+      "municipality": "徳島県板野郡藍住町・板野町",
+      "codes": [
+        "36403",
+        "36404"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "中富川古戦場",
+        "中富川合戦跡",
+        "中富川の戦い"
+      ]
+    },
+    {
+      "row": 559,
+      "id": "sg2site-a56-sogo-shikakuji-hara-20261121",
+      "name": "四覚寺原寺内再興地（1583年・現三木町）",
+      "municipality": "香川県木田郡三木町",
+      "codes": [
+        "37341"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "四覚寺原",
+        "四覚寺原寺内",
+        "四覚寺原寺内再興地"
+      ]
+    },
+    {
+      "row": 561,
+      "id": "sg2site-a57-soteki-kuzuryu-nakanogo-20261121",
+      "name": "九頭竜川・中ノ郷合戦推定地（1506年）",
+      "municipality": "福井県福井市",
+      "codes": [
+        "18201"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "中ノ郷古戦場",
+        "中ノ郷合戦",
+        "中之郷合戦"
+      ]
+    },
+    {
+      "row": 565,
+      "id": "sg2site-a59-ashina-nakaji-battle-20261121",
+      "name": "中地合戦推定地（1550年・蘆名と田村の戦い）",
+      "municipality": "福島県郡山市",
+      "codes": [
+        "07203"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "中地合戦跡",
+        "中地古戦場",
+        "中地合戦"
+      ]
+    },
+    {
+      "row": 574,
+      "id": "sg2site-a61-sogo-graves-takamatsu-20261121",
+      "name": "十河一存・存保・千松丸墓所（十川東町）",
+      "municipality": "香川県高松市",
+      "codes": [
+        "37201"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "十河一存墓",
+        "十河一存の墓",
+        "十河存保墓",
+        "十河一存・存保・千松丸墓所",
+        "十河氏墓所"
+      ]
+    },
+    {
+      "row": 584,
+      "id": "sg2site-a-hirotsuna-takouhara-20261125",
+      "name": "多功原合戦の伝承地域（1572年）",
+      "municipality": "栃木県河内郡上三川町",
+      "codes": [
+        "09301"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "多功原古戦場",
+        "多功原合戦跡",
+        "多功原"
+      ]
+    },
+    {
+      "row": 594,
+      "id": "sg2site-a-anegakoji-yoka-20261125",
+      "name": "八日町合戦伝承地（1582年江馬輝盛敗死）",
+      "municipality": "岐阜県高山市",
+      "codes": [
+        "21203"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "八日町古戦場",
+        "八日町合戦跡",
+        "八日町の戦い"
+      ]
+    },
+    {
+      "row": 595,
+      "id": "sg2site-a-anegakoji-ema_grave-20261125",
+      "name": "江馬輝盛の墓（八日町合戦の追善地）",
+      "municipality": "岐阜県高山市",
+      "codes": [
+        "21203"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "江馬輝盛の墓",
+        "江馬輝盛墓",
+        "江馬輝盛墓碑"
+      ]
+    },
+    {
+      "row": 426,
+      "id": "sg2site-a-kiyomasa-uto-castle-20261115",
+      "name": "近世宇土城跡（城山・1600年清正攻城）",
+      "municipality": "熊本県宇土市",
+      "codes": [
+        "43211"
+      ],
+      "existing_coordinate": true,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "宇土城跡",
+        "宇土城址",
+        "近世宇土城跡",
+        "宇土城"
+      ]
+    },
+    {
+      "row": 609,
+      "id": "sg2site-a-arima-seminario-20261127",
+      "name": "有馬セミナリヨ跡（推定地・案内点）",
+      "municipality": "長崎県南島原市",
+      "codes": [
+        "42214"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点不明",
+      "private_caution": false,
+      "aliases": [
+        "有馬セミナリヨ跡",
+        "有馬セミナリオ跡",
+        "セミナリヨ跡"
+      ]
+    },
+    {
+      "row": 611,
+      "id": "sg2site-a-arima-kazusa-20261127",
+      "name": "加津佐コレジヨ・セミナリヨ跡（推定地）",
+      "municipality": "長崎県南島原市",
+      "codes": [
+        "42214"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点非公開",
+      "private_caution": true,
+      "aliases": [
+        "加津佐コレジヨ跡",
+        "加津佐セミナリヨ跡",
+        "加津佐コレジヨ"
+      ]
+    },
+    {
+      "row": 616,
+      "id": "sg2site-a-arima-exile-20261127",
+      "name": "有馬晴信謫居の跡（初鹿野・丸林）",
+      "municipality": "山梨県甲州市",
+      "codes": [
+        "19213"
+      ],
+      "existing_coordinate": false,
+      "legacy_precision": "市区町村確認・地点非公開",
+      "private_caution": true,
+      "aliases": [
+        "有馬晴信謫居の跡",
+        "有馬晴信謫居跡",
+        "有馬晴信幽閉地",
+        "有馬晴信配所"
+      ]
+    }
+  ],
+  "municipal_index_commit": "2303e533b4bf96d6e26d0fed7d68849e12c4be7d",
+  "goal": "same denominator 38 per bulk source; name/city identity and source provenance; do not accept private locations or approximate admin centroid; research only"
+}

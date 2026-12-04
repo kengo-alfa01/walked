@@ -1,0 +1,31 @@
+name: Expanded no-pin location source comparison
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/geo-expanded-20261204.yml','geo-support/trials/location-20261204/expanded/pilot.py']
+permissions:
+  contents: write
+concurrency:
+  group: geo-expanded-trial
+  cancel-in-progress: false
+jobs:
+  compare:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - run: python3 geo-support/trials/location-20261204/expanded/pilot.py
+      - if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add geo-support/trials/location-20261204/expanded/
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record expanded no-pin comparison results'
+          git fetch origin research/abr-geocoder-poc-20261203
+          git rebase origin/research/abr-geocoder-poc-20261203
+          git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203
