@@ -1,0 +1,245 @@
+{
+  "run_id": "47340060831",
+  "date": "2026-12-04",
+  "approved": false,
+  "municipal_miyazaki": {
+    "method": "municipal_open_csv",
+    "target": [
+      "家久",
+      "豊久",
+      "墓"
+    ],
+    "license_note": "CC BY 4.0 (dataset and resource page)",
+    "source": "https://data.bodik.jp/dataset/877e57b8-9ae9-46a6-a438-acc2ffdfb0fd/resource/04ef0f13-746d-4b69-8924-a9968aad5ffa/download/bunkazai20230215.csv",
+    "approved": false,
+    "url": "https://data.bodik.jp/dataset/877e57b8-9ae9-46a6-a438-acc2ffdfb0fd/resource/04ef0f13-746d-4b69-8924-a9968aad5ffa/download/bunkazai20230215.csv",
+    "bytes": 42078,
+    "sha256": "f6235a9e1754f6e5edd4267c903cfc504a84723b7dccb2db9c525a696f5c68ed",
+    "content_type": "text/csv",
+    "last_modified": "Wed, 15 Feb 2023 07:48:15 GMT",
+    "columns": [
+      "市区町村コード",
+      "NO",
+      "都道府県名",
+      "市区町村名",
+      "名称",
+      "名称_カナ",
+      "名称_通称",
+      "名称_英語",
+      "文化財分類",
+      "種類",
+      "場所名称",
+      "住所",
+      "方書",
+      "地区",
+      "緯度",
+      "経度",
+      "電話番号",
+      "員数（数）",
+      "員数（単位）",
+      "所有者等",
+      "文化財指定日",
+      "利用可能曜日",
+      "開始時間",
+      "終了時間",
+      "利用可能日時特記事項",
+      "画像",
+      "画像_ライセンス",
+      "概要",
+      "概要_英語",
+      "説明",
+      "説明_英語",
+      "URL",
+      "備考",
+      ""
+    ],
+    "row_count": 177,
+    "name_fields": [
+      "名称",
+      "名称_カナ",
+      "名称_通称",
+      "名称_英語",
+      "場所名称"
+    ],
+    "lat_fields": [
+      "緯度"
+    ],
+    "lon_fields": [
+      "経度"
+    ],
+    "matches": [
+      {
+        "name": "島津家久・豊久公墓二基 シマヅイエヒサ・トヨヒサコウボニキ   天昌寺跡",
+        "numeric_coordinate": true,
+        "latitude": 32.049977,
+        "longitude": 131.431273,
+        "location_fields": {
+          "市区町村コード": "452017",
+          "市区町村名": "宮崎市",
+          "住所": "宮崎県宮崎市佐土原町上田島西野久尾"
+        }
+      }
+    ],
+    "match_count": 1,
+    "status": "named_record_found"
+  },
+  "municipal_takayama": {
+    "dataset": "https://gifu-opendata.pref.gifu.lg.jp/api/3/action/package_show?id=c212032-008",
+    "license": "Creative Commons Attribution",
+    "resources": [
+      {
+        "name": "【高山市】文化財一覧(市町村指定)(csv)(202504)",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/13e48831-5500-4fc4-8ce6-e287fd0a0ca6/resource/445f6981-0cf2-4318-afd8-2f65c1442992/download/212032_cultural_property_municipality-specify_202504.csv",
+        "last_modified": "2025-10-14T08:22:53.630917"
+      },
+      {
+        "name": "【高山市】文化財一覧(市町村指定)(csv)(202204)",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/13e48831-5500-4fc4-8ce6-e287fd0a0ca6/resource/5ad2d036-0756-4b9e-83f7-18ba9055b4b8/download/212032_cultural_property_municipality-specify_202204.csv",
+        "last_modified": "2022-12-09T05:35:07.417161"
+      }
+    ],
+    "result": {
+      "method": "municipal_open_csv",
+      "target": [
+        "江馬",
+        "輝盛",
+        "墓"
+      ],
+      "license_note": "Creative Commons Attribution",
+      "source": "https://gifu-opendata.pref.gifu.lg.jp/dataset/13e48831-5500-4fc4-8ce6-e287fd0a0ca6/resource/445f6981-0cf2-4318-afd8-2f65c1442992/download/212032_cultural_property_municipality-specify_202504.csv",
+      "approved": false,
+      "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/13e48831-5500-4fc4-8ce6-e287fd0a0ca6/resource/445f6981-0cf2-4318-afd8-2f65c1442992/download/212032_cultural_property_municipality-specify_202504.csv",
+      "bytes": 111782,
+      "sha256": "6dbb43069bb771a44acb4ab178ca1ed9270f5a0c0d947674e3d01b7a3dec39a5",
+      "content_type": "text/csv",
+      "last_modified": "Tue, 14 Oct 2025 08:22:53 GMT",
+      "columns": [
+        "都道府県コード又は市区町村コード",
+        "NO",
+        "都道府県名",
+        "市区町村名",
+        "名称",
+        "名称_カナ",
+        "名称_通称",
+        "名称_英語",
+        "文化財分類",
+        "種類",
+        "場所名称",
+        "住所",
+        "方書",
+        "緯度",
+        "経度",
+        "電話番号",
+        "内線番号",
+        "員数（数）",
+        "員数（単位）",
+        "法人番号",
+        "所有者等",
+        "文化財指定日",
+        "利用可能曜日",
+        "開始時間",
+        "終了時間",
+        "利用可能日時特記事項",
+        "画像",
+        "画像_ライセンス",
+        "概要",
+        "概要_英語",
+        "説明",
+        "説明_英語",
+        "URL",
+        "備考"
+      ],
+      "row_count": 774,
+      "name_fields": [
+        "名称",
+        "名称_カナ",
+        "名称_通称",
+        "名称_英語",
+        "場所名称"
+      ],
+      "lat_fields": [
+        "緯度"
+      ],
+      "lon_fields": [
+        "経度"
+      ],
+      "matches": [
+        {
+          "name": "江馬輝盛の墓 エマテルモリノハカ   ",
+          "location_fields": {
+            "都道府県コード又は市区町村コード": "212032",
+            "市区町村名": "高山市",
+            "住所": "国府町八日町660"
+          }
+        }
+      ],
+      "match_count": 1,
+      "status": "named_record_found"
+    }
+  },
+  "parcel_takayama": {
+    "method": "parcel_geometry",
+    "source": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/4cb2a854-c978-440b-b706-271184325352/download/21203__7_r_2025.geojson",
+    "target": "市指定史跡 江馬輝盛の墓・国府町八日町660",
+    "approved": false,
+    "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/4cb2a854-c978-440b-b706-271184325352/download/21203__7_r_2025.geojson",
+    "bytes": 60940564,
+    "sha256": "88c11df16307c6e24bddeb08509cfac4d21e9522cb16e51d6bef01f2512f911d",
+    "content_type": "application/json",
+    "last_modified": "Tue, 29 Sep 2026 21:47:46 GMT",
+    "feature_count": 54585,
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC::CRS84"
+      }
+    },
+    "property_keys": [
+      "ID",
+      "市区町村C",
+      "大字コード",
+      "丁目コード",
+      "小字コード",
+      "予備コード",
+      "市区町村名",
+      "大字名",
+      "地番",
+      "精度区分",
+      "座標値種別",
+      "地図名",
+      "座標系",
+      "測地系判別"
+    ],
+    "matching_parcels": 0,
+    "status": "parcel_not_unique_or_missing"
+  },
+  "area_kyoto": {
+    "method": "area_weighted_centroid",
+    "site": "旧妙覚寺二条衣棚旧地",
+    "source": "https://geoshape.ex.nii.ac.jp/ka/",
+    "dataset_doi": "10.20676/00000450",
+    "license": "CC BY 4.0",
+    "inputs": [
+      {
+        "name": "上妙覚寺町",
+        "area": 8199.333,
+        "lat": 35.012758,
+        "lon": 135.757251
+      },
+      {
+        "name": "下妙覚寺町",
+        "area": 6065.374,
+        "lat": 35.0117,
+        "lon": 135.757246
+      }
+    ],
+    "area_m2": 14264.707,
+    "point": [
+      35.01230813687333,
+      135.75724887399278
+    ],
+    "status": "area_search_seed_only",
+    "approved": false,
+    "reason": "町域の加重中心の近似。旧寺域の範囲・公道・公開情報点を示すものではなく、住宅等へのピンは禁止。"
+  }
+}
