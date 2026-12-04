@@ -1,0 +1,241 @@
+{
+  "trial": "GEO-METHOD-TRIAL-20261204-v8",
+  "run_id": "47354923179",
+  "start_utc": "2026-12-04T14:32:16.317599+00:00",
+  "scope": "public city-designated grave row595; publicly available converted public-coordinate GeoJSON all catalogued years; photo GPS metadata presence only",
+  "official_source": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
+  "datasets": [
+    {
+      "name": "21203_高山市_公共座標7系_筆R_2022.geojson",
+      "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/df951235-0601-4bb2-86d3-ed82d335f23e/download/21203__7_r.geojson",
+      "year": "2022",
+      "status": "complete",
+      "features": 51792,
+      "target_town_features": 1714,
+      "koku_fu_town_features": 16122,
+      "same_number_elsewhere": 4,
+      "target_exact_matches": [],
+      "target_branch_count": 0,
+      "controls": {
+        "飛騨国分寺塔跡": 0,
+        "高山陣屋跡": 0,
+        "縄文式住居跡": 1
+      },
+      "target_town_labels": [
+        "国府町八日町"
+      ],
+      "content_length_header": "73677200",
+      "last_modified": "Wed, 30 Sep 2026 17:29:49 GMT",
+      "property_keys": [
+        "ID",
+        "市町村C",
+        "大字コード",
+        "丁目コード",
+        "小字コード",
+        "予備コード",
+        "市町村名",
+        "大字名",
+        "丁目名",
+        "小字名",
+        "予備名",
+        "地番",
+        "精度区分",
+        "座標値種別",
+        "version",
+        "地図名",
+        "座標系",
+        "測地判別",
+        "QGIS_ID"
+      ],
+      "bytes": 73677200,
+      "sha256": "5ef34b7250c1cd4013b3e667174cc1cb0caabad7a0d2fdf0d937cf28709636ed",
+      "seconds": 4.41
+    },
+    {
+      "name": "21203_高山市_公共座標7系_筆R_2023.geojson",
+      "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/0947ef74-7f9d-4d94-a228-c581d4e92e0c/download/21203__7_r_2023.geojson",
+      "year": "2023",
+      "status": "complete",
+      "features": 52553,
+      "target_town_features": 1714,
+      "koku_fu_town_features": 16317,
+      "same_number_elsewhere": 4,
+      "target_exact_matches": [],
+      "target_branch_count": 0,
+      "controls": {
+        "飛騨国分寺塔跡": 0,
+        "高山陣屋跡": 0,
+        "縄文式住居跡": 1
+      },
+      "target_town_labels": [
+        "国府町八日町"
+      ],
+      "content_length_header": "74799540",
+      "last_modified": "Thu, 01 Oct 2026 02:47:56 GMT",
+      "property_keys": [
+        "ID",
+        "市町村C",
+        "大字コード",
+        "丁目コード",
+        "小字コード",
+        "予備コード",
+        "市町村名",
+        "大字名",
+        "丁目名",
+        "小字名",
+        "予備名",
+        "地番",
+        "精度区分",
+        "座標値種別",
+        "version",
+        "地図名",
+        "座標系",
+        "測地判別",
+        "QGIS_ID"
+      ],
+      "bytes": 74799540,
+      "sha256": "00b1fe1f9d63bfa7bfcea1fcac13b92e9fc031196d7d07bd56f750acba3f8a1d",
+      "seconds": 18.57
+    },
+    {
+      "name": "21203_高山市_公共座標7系_筆R_2024.geojson",
+      "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/660bd2ea-5c79-441b-8604-d858443a24b4/download/21203__7_r_2024.geojson",
+      "year": "2024",
+      "status": "complete",
+      "features": 54578,
+      "target_town_features": 1725,
+      "koku_fu_town_features": 16321,
+      "same_number_elsewhere": 4,
+      "target_exact_matches": [],
+      "target_branch_count": 0,
+      "controls": {
+        "飛騨国分寺塔跡": 0,
+        "高山陣屋跡": 0,
+        "縄文式住居跡": 1
+      },
+      "target_town_labels": [
+        "国府町八日町"
+      ],
+      "content_length_header": "60934367",
+      "last_modified": "Tue, 29 Sep 2026 12:21:10 GMT",
+      "property_keys": [
+        "ID",
+        "市区町村C",
+        "大字コード",
+        "丁目コード",
+        "小字コード",
+        "予備コード",
+        "市区町村名",
+        "大字名",
+        "地番",
+        "精度区分",
+        "座標値種別",
+        "地図名",
+        "座標系",
+        "測地系判別"
+      ],
+      "bytes": 60934367,
+      "sha256": "1b71066a120e315b9ff58ee71f5a9998f0b629fe024cf626b4318f7bfd08c827",
+      "seconds": 12.45
+    },
+    {
+      "name": "21203_高山市_公共座標7系_筆R_2025.geojson",
+      "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/4cb2a854-c978-440b-b706-271184325352/download/21203__7_r_2025.geojson",
+      "year": "2025",
+      "status": "complete",
+      "features": 54585,
+      "target_town_features": 1725,
+      "koku_fu_town_features": 16321,
+      "same_number_elsewhere": 4,
+      "target_exact_matches": [],
+      "target_branch_count": 0,
+      "controls": {
+        "飛騨国分寺塔跡": 0,
+        "高山陣屋跡": 0,
+        "縄文式住居跡": 1
+      },
+      "target_town_labels": [
+        "国府町八日町"
+      ],
+      "content_length_header": "60940564",
+      "last_modified": "Tue, 29 Sep 2026 21:47:46 GMT",
+      "property_keys": [
+        "ID",
+        "市区町村C",
+        "大字コード",
+        "丁目コード",
+        "小字コード",
+        "予備コード",
+        "市区町村名",
+        "大字名",
+        "地番",
+        "精度区分",
+        "座標値種別",
+        "地図名",
+        "座標系",
+        "測地系判別"
+      ],
+      "bytes": 60940564,
+      "sha256": "88c11df16307c6e24bddeb08509cfac4d21e9522cb16e51d6bef01f2512f911d",
+      "seconds": 7.27
+    }
+  ],
+  "archive": {
+    "error": "<urlopen error timed out>"
+  },
+  "approved": false,
+  "catalog": {
+    "url": "https://www.geospatial.jp/ckan/api/3/action/package_show?id=aigid-moj-21203",
+    "bytes": 18282,
+    "sha256": "b7c611a68f502501ac9ada7400c053b74bd29d771689a218c56c534113fda421",
+    "last_modified": null,
+    "type": "application/json;charset=utf-8",
+    "license": "クリエイティブ・コモンズ 表示",
+    "license_url": "http://www.opendefinition.org/licenses/cc-by/",
+    "selected": [
+      {
+        "name": "21203_高山市_公共座標7系_筆R_2022.geojson",
+        "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/df951235-0601-4bb2-86d3-ed82d335f23e/download/21203__7_r.geojson",
+        "size": 73677200,
+        "year": "2022"
+      },
+      {
+        "name": "21203_高山市_公共座標7系_筆R_2023.geojson",
+        "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/0947ef74-7f9d-4d94-a228-c581d4e92e0c/download/21203__7_r_2023.geojson",
+        "size": 74799540,
+        "year": "2023"
+      },
+      {
+        "name": "21203_高山市_公共座標7系_筆R_2024.geojson",
+        "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/660bd2ea-5c79-441b-8604-d858443a24b4/download/21203__7_r_2024.geojson",
+        "size": 60934367,
+        "year": "2024"
+      },
+      {
+        "name": "21203_高山市_公共座標7系_筆R_2025.geojson",
+        "url": "https://www.geospatial.jp/ckan/dataset/9ca66a09-4715-472e-af2a-075ed6fc62f7/resource/4cb2a854-c978-440b-b706-271184325352/download/21203__7_r_2025.geojson",
+        "size": 60940564,
+        "year": "2025"
+      }
+    ],
+    "selected_count": 4
+  },
+  "summary": {
+    "selected": 4,
+    "completed": 4,
+    "exact_matches_by_year": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0
+    },
+    "bytes_completed": 270351671,
+    "features_completed": 213508,
+    "photos_checked": 0,
+    "photos_gps": 0
+  },
+  "end_utc": "2026-12-04T14:33:40.030417+00:00",
+  "seconds": 83.71,
+  "peak_rss_mib": 67.4,
+  "note": "Year snapshots overlap; feature total is processing volume, not unique parcels. No match in converted public coordinates is not absence of the parcel in original XML or current register. No precise geometry, coordinates or unrelated records exported."
+}
