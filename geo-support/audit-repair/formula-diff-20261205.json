@@ -1,0 +1,254 @@
+{
+  "trial": "GEO-C-AUDIT-REPAIR-20261205-v1",
+  "spreadsheet": "1KirrKgmmK6j9boIzsOGlGqFAGVK7t8K5yoDvWsxfSsw",
+  "baseline": {
+    "main": "2ae4ece9678bda71635aaa960acd2b1ea127e5ec",
+    "ledger": 2464,
+    "candidates": 2596,
+    "match": 2455,
+    "newer": 2,
+    "noCurrent": 7
+  },
+  "status": "before_write",
+  "changes": [
+    {
+      "sheetId": 2026111220,
+      "row": 5,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IFERROR(IF('C公開自動取込'!A1=\"kind\",COUNTA('C公開自動取込'!A2:A2500),\"未取得\"),\"未取得\")"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF('C公開自動取込'!A1=\"kind\",COUNTA('C公開自動取込'!A2:A2700),\"未取得\"),\"未取得\")"
+      }
+    },
+    {
+      "sheetId": 2026111220,
+      "row": 7,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IF(AND(B4=\"同一版\",ISNUMBER(B5),ISNUMBER(B6),B5=B6,B6>0),\"OK\",\"未確認\")"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF(AND(B4=\"同一版\",ISNUMBER(B5),ISNUMBER(B6),B5=B6,B6>0,B5<=2687,'C公開自動取込'!K1=\"release_version\",'C公開自動取込'!T1=\"release_version\",'C公開自動取込'!K2='C公開自動取込'!T2,VALUE('C公開自動取込'!R2)=B5,COUNTIF('C公開自動取込'!I2:I2700,'C公開自動取込'!K2)=B5,COUNTIF('C公開自動取込'!A2:A2700,\"人物紹介\")=VALUE('C公開自動取込'!N2),COUNTIF('C公開自動取込'!A2:A2700,\"経歴\")=VALUE('C公開自動取込'!O2),COUNTIF('C公開自動取込'!A2:A2700,\"史跡\")=VALUE('C公開自動取込'!P2),COUNTIFS('C公開自動取込'!A2:A2700,\"史跡\",'C公開自動取込'!H2:H2700,1)=VALUE('C公開自動取込'!Q2),'C公開自動取込'!N2='C公開自動取込'!W2,'C公開自動取込'!O2='C公開自動取込'!X2,'C公開自動取込'!P2='C公開自動取込'!Y2,'C公開自動取込'!Q2='C公開自動取込'!Z2),\"OK\",\"未確認\"),\"未確認\")"
+      }
+    },
+    {
+      "sheetId": 2026111220,
+      "row": 9,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IF(B7=\"OK\",SUM(J14:J2512),\"未確認\")"
+      },
+      "after": {
+        "formulaValue": "=IF(B7=\"OK\",SUM(J14:J2700),\"未確認\")"
+      }
+    },
+    {
+      "sheetId": 2026111220,
+      "row": 10,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IF(B7=\"OK\",MAX(0,B8-B9),\"未確認\")"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF(AND(B7=\"OK\",ISNUMBER(B8),ISNUMBER(B9),B8>=B9),B8-B9,\"未確認\"),\"未確認\")"
+      }
+    },
+    {
+      "sheetId": 2026111220,
+      "row": 12,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IF(B7<>\"OK\",\"【要確認】GitHubまたはPagesの公開CSVを照合できません。C待ちは未確認です。\",IF(B10>0,\"GitHub・Pages取得正常／⑥承認済みのうち\"&B10&\"件が未反映\",IF('C公開監査ゲート'!B2=\"自動照合OK\",\"GitHub・Pages配信一致／⑥最新版の公開反映を確認\",\"公開整合検査未完了。C公開監査ゲートの禁止データ・旧数値・安全ピンを確認\")))"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF(B7<>\"OK\",\"【要確認】CSV取得・版・件数・容量・種別を確認。C待ちは未確認です。\",\"取込台帳 \"&B5&\"件／現行一致 \"&B9&\"件／承認済未反映 \"&B10&\"件（候補差分）／公開中の要確認 \"&'C公開監査ゲート'!B28&\"件。正式なC着手・公開条件は監査ゲートで確認。\"),\"【要確認】照合異常\")"
+      }
+    },
+    {
+      "sheetId": 2026111220,
+      "row": 14,
+      "column": 1,
+      "before": {
+        "formulaValue": "=ARRAYFORMULA(IFERROR('C公開自動取込'!A2:I2500,\"\"))"
+      },
+      "after": {
+        "formulaValue": "=ARRAYFORMULA(IFERROR('C公開自動取込'!A2:I2688,\"\"))"
+      }
+    },
+    {
+      "sheetId": 2026111220,
+      "row": 14,
+      "column": 10,
+      "before": {
+        "formulaValue": "=MAP(A14:A2512,B14:B2512,D14:D2512,E14:E2512,LAMBDA(kind,item,r,ver,IF(kind=\"\",\"\",IFERROR(IF(AND(INDEX('⑥公開最終承認'!$F$1:$F,r)=\"公開OK\",INDEX('⑥公開最終承認'!$J$1:$J,r)=\"C候補（別途公開承認）\",INDEX('⑥公開最終承認'!$K$1:$K,r)=kind,IF(OR(kind=\"人物紹介\",kind=\"完成版ストーリー\"),INDEX('⑥公開最終承認'!$M$1:$M,r),INDEX('⑥公開最終承認'!$L$1:$L,r))=item,INDEX('⑥公開最終承認'!$O$1:$O,r)=ver,INDEX('⑥公開最終承認'!$P$1:$P,r)=\"一致\"),1,0),0))))"
+      },
+      "after": {
+        "formulaValue": "=MAP(A14:A2700,B14:B2700,D14:D2700,E14:E2700,LAMBDA(kind,item,r,ver,IF(kind=\"\",\"\",IFERROR(IF(AND(INDEX('⑥公開最終承認'!$F$1:$F,r)=\"公開OK\",INDEX('⑥公開最終承認'!$J$1:$J,r)=\"C候補（別途公開承認）\",INDEX('⑥公開最終承認'!$K$1:$K,r)=kind,IF(OR(kind=\"人物紹介\",kind=\"完成版ストーリー\"),INDEX('⑥公開最終承認'!$M$1:$M,r),INDEX('⑥公開最終承認'!$L$1:$L,r))=item,INDEX('⑥公開最終承認'!$O$1:$O,r)=ver,INDEX('⑥公開最終承認'!$P$1:$P,r)=\"一致\"),1,0),0))))"
+      }
+    },
+    {
+      "sheetId": 2026111220,
+      "row": 14,
+      "column": 11,
+      "before": {
+        "formulaValue": "=ARRAYFORMULA(IF(A14:A2512=\"\",\"\",IF(J14:J2512=1,\"公開一致\",\"⑥新版/未配信\")))"
+      },
+      "after": {
+        "formulaValue": "=ARRAYFORMULA(IF(A14:A2700=\"\",\"\",IF(J14:J2700=1,\"公開一致\",\"⑥新版/未配信\")))"
+      }
+    },
+    {
+      "sheetId": 2026111220,
+      "row": 14,
+      "column": 12,
+      "before": {
+        "formulaValue": "=MAP(A14:A2512,B14:B2512,D14:D2512,E14:E2512,J14:J2512,LAMBDA(kind,item,ar,ver,flag,IF(kind=\"\",\"\",IF(flag=1,\"現行一致\",IFERROR(LET(person,OR(kind=\"人物紹介\",kind=\"完成版ストーリー\"),n,IF(person,COUNTIFS('⑥公開最終承認'!$J$2:$J,\"C候補（別途公開承認）\",'⑥公開最終承認'!$K$2:$K,kind,'⑥公開最終承認'!$M$2:$M,item,'⑥公開最終承認'!$F$2:$F,\"公開OK\",'⑥公開最終承認'!$P$2:$P,\"一致\"),COUNTIFS('⑥公開最終承認'!$J$2:$J,\"C候補（別途公開承認）\",'⑥公開最終承認'!$K$2:$K,kind,'⑥公開最終承認'!$L$2:$L,item,'⑥公開最終承認'!$F$2:$F,\"公開OK\",'⑥公開最終承認'!$P$2:$P,\"一致\")),vn,VALUE(REGEXEXTRACT(ver,\"^v([0-9]+)$\")),newn,IF(person,COUNTIFS('⑥公開最終承認'!$J$2:$J,\"C候補（別途公開承認）\",'⑥公開最終承認'!$K$2:$K,kind,'⑥公開最終承認'!$M$2:$M,item,'⑥公開最終承認'!$F$2:$F,\"公開OK\",'⑥公開最終承認'!$P$2:$P,\"一致\",'⑥公開最終承認'!$V$2:$V,\">\"&vn),COUNTIFS('⑥公開最終承認'!$J$2:$J,\"C候補（別途公開承認）\",'⑥公開最終承認'!$K$2:$K,kind,'⑥公開最終承認'!$L$2:$L,item,'⑥公開最終承認'!$F$2:$F,\"公開OK\",'⑥公開最終承認'!$P$2:$P,\"一致\",'⑥公開最終承認'!$V$2:$V,\">\"&vn)),oldok,AND(INDEX('⑥公開最終承認'!$F:$F,ar)=\"公開OK\",INDEX('⑥公開最終承認'!$K:$K,ar)=kind,INDEX('⑥公開最終承認'!$O:$O,ar)=ver,IF(person,INDEX('⑥公開最終承認'!$M:$M,ar),INDEX('⑥公開最終承認'!$L:$L,ar))=item),IF(n=0,\"現行候補なし\",IF(n>1,\"候補重複\",IF(AND(oldok,newn=1),\"新版未反映\",\"版・承認識別不一致\")))),\"照合異常\")))))"
+      },
+      "after": {
+        "formulaValue": "=MAP(A14:A2700,B14:B2700,D14:D2700,E14:E2700,J14:J2700,LAMBDA(kind,item,ar,ver,flag,IF(kind=\"\",\"\",IF(flag=1,\"現行一致\",IFERROR(LET(person,OR(kind=\"人物紹介\",kind=\"完成版ストーリー\"),n,IF(person,COUNTIFS('⑥公開最終承認'!$J$2:$J,\"C候補（別途公開承認）\",'⑥公開最終承認'!$K$2:$K,kind,'⑥公開最終承認'!$M$2:$M,item,'⑥公開最終承認'!$F$2:$F,\"公開OK\",'⑥公開最終承認'!$P$2:$P,\"一致\"),COUNTIFS('⑥公開最終承認'!$J$2:$J,\"C候補（別途公開承認）\",'⑥公開最終承認'!$K$2:$K,kind,'⑥公開最終承認'!$L$2:$L,item,'⑥公開最終承認'!$F$2:$F,\"公開OK\",'⑥公開最終承認'!$P$2:$P,\"一致\")),vn,VALUE(REGEXEXTRACT(ver,\"^v([0-9]+)$\")),newn,IF(person,COUNTIFS('⑥公開最終承認'!$J$2:$J,\"C候補（別途公開承認）\",'⑥公開最終承認'!$K$2:$K,kind,'⑥公開最終承認'!$M$2:$M,item,'⑥公開最終承認'!$F$2:$F,\"公開OK\",'⑥公開最終承認'!$P$2:$P,\"一致\",'⑥公開最終承認'!$V$2:$V,\">\"&vn),COUNTIFS('⑥公開最終承認'!$J$2:$J,\"C候補（別途公開承認）\",'⑥公開最終承認'!$K$2:$K,kind,'⑥公開最終承認'!$L$2:$L,item,'⑥公開最終承認'!$F$2:$F,\"公開OK\",'⑥公開最終承認'!$P$2:$P,\"一致\",'⑥公開最終承認'!$V$2:$V,\">\"&vn)),oldok,AND(INDEX('⑥公開最終承認'!$F:$F,ar)=\"公開OK\",INDEX('⑥公開最終承認'!$K:$K,ar)=kind,INDEX('⑥公開最終承認'!$O:$O,ar)=ver,IF(person,INDEX('⑥公開最終承認'!$M:$M,ar),INDEX('⑥公開最終承認'!$L:$L,ar))=item),IF(n=0,\"現行候補なし\",IF(n>1,\"候補重複\",IF(AND(oldok,newn=1),\"新版未反映\",\"版・承認識別不一致\")))),\"照合異常\")))))"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 6,
+      "column": 1,
+      "before": {
+        "stringValue": "実測の未一致（理由付き保留を含む）"
+      },
+      "after": {
+        "stringValue": "承認済未反映（新規・新版の候補差分）"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 6,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IFERROR(ABS(B4-B5)+MAX(0,B11-B4),\"未確認\")"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF(AND(ISNUMBER(B4),ISNUMBER(B5),B4>=B5),B4-B5,\"未確認\"),\"未確認\")"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 15,
+      "column": 1,
+      "before": {
+        "stringValue": "前回監査台帳の内部整合（履歴・参考）"
+      },
+      "after": {
+        "stringValue": "監査基準・取込台帳の構造不一致"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 15,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IF('C公開自動照合'!$B$7<>\"OK\",1,ABS(B11-'C公開自動照合'!$B$5)+MAX(0,B11-B13)+IF(B22='C公開自動取込'!Q2,0,1)+IF(B21='C公開自動取込'!P2,0,1))"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF('C公開自動照合'!B7<>\"OK\",\"未確認\",ABS(B11-'C公開自動照合'!B5)+IF(B22='C公開自動取込'!Q2,0,1)+IF(B21='C公開自動取込'!P2,0,1)+IF(B10='C公開自動取込'!K2,0,1)+IF(B10='C公開自動取込'!T2,0,1)+ABS('C公開自動照合'!B5-COUNTUNIQUE(FILTER(ARRAYFORMULA('C公開自動照合'!A14:A2700&\"|\"&'C公開自動照合'!B14:B2700),'C公開自動照合'!A14:A2700<>\"\")))),\"未確認\")"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 28,
+      "column": 1,
+      "before": null,
+      "after": {
+        "stringValue": "公開中・現行承認／工程条件の要確認"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 28,
+      "column": 2,
+      "before": null,
+      "after": {
+        "formulaValue": "=IFERROR(IF(OR('C公開自動照合'!B7<>\"OK\",COUNTIF('C公開自動照合'!L14:L2700,\"?*\")<>'C公開自動照合'!B5),\"未確認\",'C公開自動照合'!B5-COUNTIF('C公開自動照合'!L14:L2700,\"現行一致\")-COUNTIF('C公開自動照合'!L14:L2700,\"新版未反映\")),\"未確認\")"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 2,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IF('C公開自動照合'!$B$7<>\"OK\",\"ライブ未確認\",IF($B$15<>0,\"公開停止・台帳不整合\",IF(AND('C公開自動照合'!$B$2=$B$9,'C公開自動照合'!$B$3=$B$9,'C公開自動照合'!$B$5=$B$11),\"自動照合OK\",\"版不一致\")))"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF(OR('C公開自動照合'!B7<>\"OK\",NOT(ISNUMBER(B15)),NOT(ISNUMBER(B28))),\"ライブ未確認\",IF(B15<>0,\"公開停止・台帳不整合\",IF(NOT(AND('C公開自動照合'!B2=B9,'C公開自動照合'!B3=B9,'C公開自動照合'!B5=B11)),\"版不一致\",IF(B28<>0,\"公開停止・承認／工程不整合\",\"自動照合OK\")))),\"ライブ未確認\")"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 16,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IF(B2=\"自動照合OK\",\"GitHub・Pagesの公開台帳\"&'C公開自動照合'!B5&\"件取得。有効なC候補\"&B4&\"件＝現行版配信一致\"&'C公開自動照合'!B9&\"＋C未反映\"&'C公開自動照合'!B10&\"。別枠：旧公開処置待ち\"&'担当管理_制御'!B94&\"件。\",\"ライブ取得または台帳整合の確認ができません。C待ちは未確認です。\")"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF('C公開自動照合'!B7<>\"OK\",\"CSV照合未確認。C待ちは未確認です。\",\"取込台帳 \"&'C公開自動照合'!B5&\"件、現行一致 \"&B5&\"件、新規／新版候補差分 \"&B6&\"件、公開中の要確認 \"&B28&\"件。\"&IF(B2=\"自動照合OK\",\"正式作業数は個別工程で確認。\",\"公開停止条件を維持。C着手可否は個別条件と管理判断を確認。\")),\"照合異常・公開停止\")"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 18,
+      "column": 1,
+      "before": {
+        "stringValue": "実測台帳の未一致・参考"
+      },
+      "after": {
+        "stringValue": "承認済未反映・参考（C実作業数と別）"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 19,
+      "column": 2,
+      "before": {
+        "stringValue": "ライブ未確認・⑥変更・台帳不整合の場合は現在のC待ちを推測しない。前回監査の0件を現在値として再利用しない。"
+      },
+      "after": {
+        "stringValue": "取込台帳の構造整合、承認済の新規・新版候補、公開中の承認／工程不整合を分離。CSV取得停止・版ずれ・重複・容量超過・照合異常は未確認／停止。公開中の要確認が残る間は停止維持。過去件数を現在値に流用しない。"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 20,
+      "column": 2,
+      "before": {
+        "formulaValue": "=IF(NOT(ISNUMBER(B14)),\"⑥承認数の再計算待ち。完了判定不可\",IF(B14<>0,\"⑥最新C候補が監査基準から\"&B14&\"件変化。C追加整合検査が必要\",IF(B2=\"自動照合OK\",\"⑥最新版・GitHub main・Pages実配信を照合済み\",IF(B2=\"ライブ未確認\",\"外部CSV取得停止。現在のC待ちは未確認\",B2&\"：公開停止または再監査が必要\"))))"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF(B2<>\"自動照合OK\",B2&\"／公開中の要確認 \"&B28&\"件（候補差分 \"&B6&\"件とは別）\",IF(NOT(ISNUMBER(B6)),\"候補差分未確認\",IF(B6>0,\"承認済未反映 \"&B6&\"件。C追加QAが必要\",\"公開照合一致。個別QA・本人公開指示は別確認。\"))),\"ライブ未確認\")"
+      }
+    },
+    {
+      "sheetId": 2026111301,
+      "row": 25,
+      "column": 8,
+      "before": {
+        "formulaValue": "=IF(E25=\"OK\",MAX(0,F25-G25),\"未確認\")"
+      },
+      "after": {
+        "formulaValue": "=IFERROR(IF(AND(E25=\"OK\",ISNUMBER(F25),ISNUMBER(G25),ISNUMBER('C公開自動照合'!B10)),MAX(0,F25-G25)-'C公開自動照合'!B10,\"未確認\"),\"未確認\")"
+      }
+    },
+    {
+      "sheetId": 2026110901,
+      "row": 7,
+      "column": 1,
+      "before": {
+        "formulaValue": "=\"実配信：最新候補 \"&'C公開監査ゲート'!B4&\"＝一致 \"&'C公開監査ゲート'!B5&\"＋未一致 \"&'C公開監査ゲート'!B17&\"。ピン \"&'公開ピン工程_全件自動'!L1&\"／未公開 \"&('公開ピン工程_全件自動'!B1-'公開ピン工程_全件自動'!L1)&\"（根拠・条件待ちを含む）。旧公開処置待ち \"&'担当管理_制御'!B94&\"。\""
+      },
+      "after": {
+        "formulaValue": "=IFERROR(\"実配信監査：\"&'C公開監査ゲート'!B2&\"／台帳一致 \"&'C公開監査ゲート'!B5&\"件／承認済候補差分 \"&'C公開監査ゲート'!B6&\"件／公開中要確認 \"&'C公開監査ゲート'!B28&\"件。ピン \"&IF(ISNUMBER('公開ピン工程_全件自動'!L1),'公開ピン工程_全件自動'!L1&\"／未公開 \"&('公開ピン工程_全件自動'!B1-'公開ピン工程_全件自動'!L1),\"未確認（公開停止条件を確認）\")&\"。旧公開処置待ち \"&'担当管理_制御'!B94&\"。\",\"実配信監査：未確認\")"
+      }
+    }
+  ],
+  "note": "L13:L14 classification helper already created and verified 2455/2/7; no user approval or source content changed. Gate must remain closed while current-condition exceptions exist."
+}
