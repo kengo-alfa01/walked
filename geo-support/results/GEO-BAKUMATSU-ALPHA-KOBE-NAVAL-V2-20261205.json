@@ -1,0 +1,108 @@
+{
+  "address_match_level": null,
+  "approved": false,
+  "attribution": [
+    {
+      "source": "国土交通省「位置参照情報」を加工",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    {
+      "source": "国土地理院「電子国土基本図住居表示住所」を加工",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+    },
+    {
+      "source": "Geolonia Inc.「Geolonia 住所データ」を加工",
+      "url": "https://geolonia.github.io/japanese-addresses/"
+    },
+    {
+      "source": "「アドレス・ベース・レジストリ」を加工",
+      "url": "https://www.digital.go.jp/policies/base_registry_address"
+    },
+    {
+      "source": "「登記所備付地図データ」をデジタル庁が加工したデータを再加工",
+      "url": "https://front.geospatial.jp/moj-chizu-xml-readme/"
+    }
+  ],
+  "candidate_count": 2,
+  "coordinate_origin_level": null,
+  "coordinate_origin_verified": false,
+  "coordinates_level": null,
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "752685a1c7e59abedab77ee33043eef4ef2f396d4d1f4191f8d7ce573521ed82",
+  "dictionary_url": "https://www.info-proto.com/static/jageocoder/latest/jukyo_all_v22.20260417.zip",
+  "elapsed_ms": 1.673,
+  "engine": "jageocoder 2.2.1.1",
+  "failure_reason": "multiple_distinct_best_verified_candidates",
+  "latitude": null,
+  "license_readme_sha256": "5f8d70c4f3806c3a4ea09567aab300494254f49cd6d5a256ffba6b0f50c1ed28",
+  "longitude": null,
+  "matched": "兵庫県神戸市中央区新港町16",
+  "pin_decision": null,
+  "processed_at_utc": "2026-12-05T05:05:10.365712+00:00",
+  "queue_version": "GEO-QUEUE-20261203-v2",
+  "request": {
+    "address": "兵庫県神戸市中央区新港町16",
+    "department": "bakumatsu",
+    "expected_city": "中央区",
+    "expected_pref": "兵庫県",
+    "municipality_code": "28110",
+    "request_id": "GEO-BAKUMATSU-ALPHA-KOBE-NAVAL-V2-20261205",
+    "role": "alpha",
+    "site_id": "bkm-place-000061",
+    "site_version": "v2",
+    "source_url": "https://www.city.kobe.lg.jp/documents/19965/20240827hogoshinshiryo.pdf"
+  },
+  "request_id": "GEO-BAKUMATSU-ALPHA-KOBE-NAVAL-V2-20261205",
+  "request_sha256": "d710ac07524a9fe1a684986fd25cd003413527f800ca907410732110ed89d67c",
+  "reused_in_run": false,
+  "run_id": "47481769046-1",
+  "search_attempts": [
+    {
+      "candidate_checks": [
+        {
+          "id": 184191154,
+          "level": 7,
+          "municipality_code": "28110",
+          "reason": "address_reference_only; site_identity_and_actual_precision_require_independent_review",
+          "status": "research_reference_only"
+        },
+        {
+          "id": 184191155,
+          "level": 7,
+          "municipality_code": "28110",
+          "reason": "address_reference_only; site_identity_and_actual_precision_require_independent_review",
+          "status": "research_reference_only"
+        }
+      ],
+      "matched": "兵庫県神戸市中央区新港町16",
+      "raw_candidate_count": 2,
+      "require_coordinates": false,
+      "valid_candidate_count": 2
+    },
+    {
+      "candidate_checks": [
+        {
+          "id": 184191154,
+          "level": 7,
+          "municipality_code": "28110",
+          "reason": "address_reference_only; site_identity_and_actual_precision_require_independent_review",
+          "status": "research_reference_only"
+        },
+        {
+          "id": 184191155,
+          "level": 7,
+          "municipality_code": "28110",
+          "reason": "address_reference_only; site_identity_and_actual_precision_require_independent_review",
+          "status": "research_reference_only"
+        }
+      ],
+      "matched": "兵庫県神戸市中央区新港町16",
+      "raw_candidate_count": 2,
+      "require_coordinates": true,
+      "valid_candidate_count": 2
+    }
+  ],
+  "status": "rejected",
+  "terms_url": "https://jageocoder.info-proto.com/license",
+  "unmatched_address": ""
+}
