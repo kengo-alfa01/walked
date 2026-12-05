@@ -1,0 +1,24 @@
+{
+  "schema": "NihonKenfuroku-OSM-research-layer-v1",
+  "status": "RESEARCH_ONLY_NOT_FOR_GAME",
+  "approved": false,
+  "attribution": "© OpenStreetMap contributors",
+  "copyright_url": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "source_result_sha256": "e5d404840b7e06a8d9166dae6c0e322e1fad7a2e85568717cad738bbcd53c8fb",
+  "records": [
+    {
+      "osm_type": "way",
+      "osm_id": 778183077,
+      "name": "徳川慶喜墓所",
+      "latitude": 35.723408250000006,
+      "longitude": 139.7718530342413,
+      "point_kind": "polygon_interior_representative",
+      "source_url": "https://www.openstreetmap.org/way/778183077",
+      "snapshot_utc": "2026-06-01T08:52:28Z",
+      "response_sha256": "df6b7c4ad131d980459fd57e33933ee1cefe5ea0acad2c9cf43da29283ef6d2b"
+    }
+  ],
+  "note": "OSM-derived candidate data under ODbL. Separate research extract, not an approved position or a determination that a mixed geographic database is license-compatible."
+}

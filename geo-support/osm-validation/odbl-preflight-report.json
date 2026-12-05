@@ -1,0 +1,25 @@
+{
+  "trial": "ODBL-PREFLIGHT-20261205-v1",
+  "test_count": 14,
+  "test_pass": true,
+  "layer_records": 1,
+  "layer_file_sha256": "24e2353da06b5162460fb945147bc2c3a0f7def3b5abc713cee2aeed6ffef438",
+  "layer_canonical_sha256": "16909bbb7c58d3ffe3eaaf7e5a03eb56199c92e4999420da1f5b747660840786",
+  "source_result_sha256": "e5d404840b7e06a8d9166dae6c0e322e1fad7a2e85568717cad738bbcd53c8fb",
+  "release_gate": {
+    "preflight_checklist_pass": false,
+    "issues": [
+      "raw_candidates_in_runtime_forbidden",
+      "share_alike_scope_unresolved",
+      "mixed_source_compatibility_unverified",
+      "content_boundary_unverified",
+      "downloadable_database_unverified",
+      "map_credit_unverified",
+      "versioned_approval_unverified"
+    ],
+    "can_publish": false,
+    "note": "Prototype never grants publication. Verify actual license scope, approved versions, data availability and production UI in separate gates."
+  },
+  "approved": false,
+  "production_changes": false
+}
