@@ -1,0 +1,103 @@
+{
+  "trial": "ABR-DIRECT-20261205-v1",
+  "run_id": "47469359864",
+  "started_utc": "2026-12-05T02:45:17.620854+00:00",
+  "scope": "five distinct official public ZIP links; no full prefecture import or local dictionary replacement",
+  "upstream_release": "3.0.52",
+  "upstream_commit": "8215e09e805713f97f65604a8acd9e6dbf5d0bf5",
+  "license_page": "https://www.digital.go.jp/policies/base_registry_address_tos",
+  "feed": {
+    "url": "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json",
+    "http": 200,
+    "host": "dataset.address-br.digital.go.jp",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified": null,
+    "content_length": null,
+    "bytes": 13077529,
+    "sha256": "85606ef67665d53b9e99c75720671680affbeb62ac17522bc1ca5a26b7f9dc6c",
+    "datasets": 9345
+  },
+  "files": [
+    {
+      "name": "mt_pref_all.csv.zip",
+      "feed_link_count": 1,
+      "feed_modified": "2024-03-12T07:09:33.000Z",
+      "fetch": {
+        "url": "https://data.address-br.digital.go.jp/mt_pref/mt_pref_all.csv.zip",
+        "http": 403,
+        "host": "data.address-br.digital.go.jp",
+        "error": "HTTP 403",
+        "server": "CloudFront",
+        "content_type": "text/html"
+      },
+      "status": "access_denied"
+    },
+    {
+      "name": "mt_city_pref13.csv.zip",
+      "feed_link_count": 1,
+      "feed_modified": "2025-05-22T09:20:16.000Z",
+      "fetch": {
+        "url": "https://data.address-br.digital.go.jp/mt_city/pref/mt_city_pref13.csv.zip",
+        "http": 403,
+        "host": "data.address-br.digital.go.jp",
+        "error": "HTTP 403",
+        "server": "CloudFront",
+        "content_type": "text/html"
+      },
+      "status": "access_denied"
+    },
+    {
+      "name": "mt_town_fullset_city131067.csv.zip",
+      "feed_link_count": 1,
+      "feed_modified": "2026-03-10T11:58:17.000Z",
+      "fetch": {
+        "url": "https://data.address-br.digital.go.jp/mt_town_fullset/city/mt_town_fullset_city131067.csv.zip",
+        "http": 403,
+        "host": "data.address-br.digital.go.jp",
+        "error": "HTTP 403",
+        "server": "CloudFront",
+        "content_type": "text/html"
+      },
+      "status": "access_denied"
+    },
+    {
+      "name": "mt_town_pos_pref13.csv.zip",
+      "feed_link_count": 1,
+      "feed_modified": "2025-10-27T09:30:04.000Z",
+      "fetch": {
+        "url": "https://data.address-br.digital.go.jp/mt_town_pos/pref/mt_town_pos_pref13.csv.zip",
+        "http": 403,
+        "host": "data.address-br.digital.go.jp",
+        "error": "HTTP 403",
+        "server": "CloudFront",
+        "content_type": "text/html"
+      },
+      "status": "access_denied"
+    },
+    {
+      "name": "mt_rsdtdsp_blk_pos_pref13.csv.zip",
+      "feed_link_count": 1,
+      "feed_modified": "2025-10-27T09:30:21.000Z",
+      "fetch": {
+        "url": "https://data.address-br.digital.go.jp/mt_rsdtdsp_blk_pos/pref/mt_rsdtdsp_blk_pos_pref13.csv.zip",
+        "http": 403,
+        "host": "data.address-br.digital.go.jp",
+        "error": "HTTP 403",
+        "server": "CloudFront",
+        "content_type": "text/html"
+      },
+      "status": "access_denied"
+    }
+  ],
+  "approved": false,
+  "summary": {
+    "requested": 5,
+    "attempted": 5,
+    "http200": 0,
+    "http403": 5,
+    "parsed": 0,
+    "rows_parsed": 0
+  },
+  "ended_utc": "2026-12-05T02:45:30.171239+00:00",
+  "note": "403 means retrieval failure, not absent records. No attempt to bypass access restrictions. ZIP metadata may be obtainable while contents are inaccessible. No individual coordinate records or private addresses exported. PDL1.0 general terms; parcel additional terms and source-specific requirements remain. No official engine full-data import tested."
+}
