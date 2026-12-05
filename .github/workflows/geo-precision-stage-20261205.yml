@@ -30,7 +30,8 @@ jobs:
           node-version: '22'
       - name: Verify adapter and prepare isolated game
         run: |
-          node --test geo-support/integration/precision-runtime.test.cjs
+          set -o pipefail
+          node --test geo-support/integration/precision-runtime.test.cjs | tee /tmp/geo-stage-unit.log
           node geo-support/integration/prepare-stage.cjs
       - name: Install pinned assets
         working-directory: baseline
@@ -50,7 +51,7 @@ jobs:
         shell: bash
         run: |
           python3 - <<'PY'
-          import pathlib,json,hashlib,os
+          import pathlib,json,hashlib,os,re
           p=pathlib.Path('geo-support/integration')
           j=json.loads((p/'stage-plan.json').read_text())
           log=pathlib.Path('/tmp/geo-stage-browser.log').read_text()
@@ -59,7 +60,10 @@ jobs:
           assert '# fail 0' in log
           b=pathlib.Path('baseline/sengoku/v2/approved-c-20261128-cv3-94.json').read_bytes()
           assert hashlib.sha256(b).hexdigest()==j['catalogSHA256']
-          j.update(run_id=os.getenv('GITHUB_RUN_ID'),unit_checks_passed=17,browser_checks_passed=2,full_catalog_preserved=True,synthetic_precision_test_only=True,production_changes=False)
+          ulog=pathlib.Path('/tmp/geo-stage-unit.log').read_text()
+          passes=re.findall(r'^# pass (\d+)',ulog,re.M)
+          assert passes and '# fail 0' in ulog
+          j.update(run_id=os.getenv('GITHUB_RUN_ID'),unit_checks_passed=int(passes[-1]),browser_checks_passed=2,full_catalog_preserved=True,synthetic_precision_test_only=True,production_changes=False)
           j['browser_evidence']=[s for s in log.splitlines() if 'GEO_STAGE_INTEGRATION_PASS' in s or 'C_V13_BROWSER_PASS' in s]
           (p/'stage-qa-report.json').write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
           PY

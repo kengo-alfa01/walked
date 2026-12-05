@@ -35,14 +35,14 @@ test=test.replace(anchor,anchor+`
    const all=sengokuPins.getLayers(),halos=sengokuPinHalos.getLayers();
    const legacy=all.every(m=>m.options.geoPrecision==='legacy')&&halos.every(m=>m.options.geoPrecision==='legacy');
    const sourceUnchanged=geoPrecisionManifest.entries.length===0;
-   const pos=[139,35],sid='SYNTHETIC-TEST-ONLY',s={siteId:sid,publicPin:true,point:pos,locationReviewed:true,rightsReviewed:true,bStatus:'合格',pinApproval:{user:'公開OK',quality:'品質合格',sourceMatch:'一致',kind:'史跡',sourceId:sid,rights:'地点確認済・権利OK',sheetRow:2,version:'TEST',sha256:'a'.repeat(64)},pinReview:{decision:'可',accessStatus:'red',sourceSheetRow:2}};
+   const center=map.getCenter(),pos=[center.lng,center.lat],sid='SYNTHETIC-TEST-ONLY',s={siteId:sid,publicPin:true,point:pos,locationReviewed:true,rightsReviewed:true,bStatus:'合格',pinApproval:{user:'公開OK',quality:'品質合格',sourceMatch:'一致',kind:'史跡',sourceId:sid,rights:'地点確認済・権利OK',sheetRow:2,version:'TEST',sha256:'a'.repeat(64)},pinReview:{decision:'可',accessStatus:'red',sourceSheetRow:2}};
    const catalog={version:'TEST',sites:new Map([[sid,s]])};
    const entry={siteId:sid,classification:'approximate',bDecision:'B合格',userDecision:'公開OK',approvalRow:2,approvalVersion:'TEST',approvalSHA256:'a'.repeat(64),positionReviewRow:2,point:pos.slice(),reviewEvidenceSHA256:'b'.repeat(64)};
    const manifest={schema:'GEO-PRECISION-RELEASE-v1',catalogVersion:'TEST',catalogSHA256:'c'.repeat(64),entries:[entry]};
    const a=GeoPrecisionRuntime.create(L,GeoPrecisionPreview,PublicationRuntime.sha256);
    a.load(catalog,manifest,'c'.repeat(64),PublicationRuntime.sha256(JSON.stringify(manifest)));
-   const m=a.marker(s,[35,139],{renderer:sengokuPinRenderer,radius:7});m.addTo(map);
-   const curved=(m.getElement()?.getAttribute('d')||'').includes('Q');m.remove();
+   const m=a.marker(s,[pos[1],pos[0]],{renderer:sengokuPinRenderer,radius:7});m.addTo(map);
+   const d=m.getElement()?.getAttribute('d')||'',curved=m.options.geoPrecision==='approximate'&&d.includes('Q');if(!curved)console.error('GEO_SYNTHETIC_PATH',JSON.stringify({d,center:pos,kind:m.options.geoPrecision}));m.remove();
    const notice=a.addNotice(document.createElement('div'),s,document).textContent.includes('概略位置');
    return {legacy,sourceUnchanged,triangle:curved,notice,legend:!!document.querySelector('.geo-shape-legend'),pins:sengokuPins.getLayers().length};
   });
