@@ -1,0 +1,40 @@
+{
+  "trial": "GEO-C-AUDIT-LIVE-20261205-v1",
+  "run_id": "47476688979",
+  "baseline": "2ae4ece9678bda71635aaa960acd2b1ea127e5ec",
+  "checked_utc": "2026-12-05T04:05:03.051999+00:00",
+  "files": [
+    {
+      "path": "data/c-release/records.csv",
+      "expected_sha256": "aa89d4c387ec56262f1c4072d80edc7dd725a609b458fbd89befd005d03d978b",
+      "expected_bytes": 523269,
+      "url": "https://kengo-alfa01.github.io/walked/data/c-release/records.csv?audit=47476688979",
+      "match": true,
+      "http": 200,
+      "actual_bytes": 523269,
+      "actual_sha256": "aa89d4c387ec56262f1c4072d80edc7dd725a609b458fbd89befd005d03d978b"
+    },
+    {
+      "path": "data/c-release/status.csv",
+      "expected_sha256": "c3446bfb41e4caab7a9d0b1519d5f315025e5067868cd3fb3f7aa2435fef96fa",
+      "expected_bytes": 229,
+      "url": "https://kengo-alfa01.github.io/walked/data/c-release/status.csv?audit=47476688979",
+      "match": true,
+      "http": 200,
+      "actual_bytes": 229,
+      "actual_sha256": "c3446bfb41e4caab7a9d0b1519d5f315025e5067868cd3fb3f7aa2435fef96fa"
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261128-cv3-94.json",
+      "expected_sha256": "cfac22daffecf53ab00cd866196f533e2e1bc4c72ee7d1d406bafb770a77c679",
+      "expected_bytes": 6120133,
+      "url": "https://kengo-alfa01.github.io/walked/sengoku/v2/approved-c-20261128-cv3-94.json?audit=47476688979",
+      "match": true,
+      "http": 200,
+      "actual_bytes": 6120133,
+      "actual_sha256": "cfac22daffecf53ab00cd866196f533e2e1bc4c72ee7d1d406bafb770a77c679"
+    }
+  ],
+  "all_match": true,
+  "production_changes": false
+}
