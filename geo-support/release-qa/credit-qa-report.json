@@ -8,6 +8,10 @@
     "legacy non-OSM pin unchanged",
     "missing OSM registry fails closed",
     "unapproved rejected",
+    "B status unverified rejected",
+    "quality unverified rejected",
+    "rights unverified rejected",
+    "source ID mismatch rejected",
     "wrong approval version rejected",
     "wrong approval row rejected",
     "wrong SHA rejected",
@@ -409,6 +413,17 @@
     "explicitOSMTextInPinReview": [
       "sg2site-a-sorin-funai-residence-20261114"
     ],
+    "osmReferenceReview": [
+      {
+        "siteId": "sg2site-a-sorin-funai-residence-20261114",
+        "name": "大友氏館跡（豊後府内）",
+        "positionReviewRow": 419,
+        "approvalRow": 3599,
+        "sourceNoteContainsComparisonOnly": true,
+        "sourceNoteDeniesTransfer": true,
+        "sourceNoteIdentifiesUserPlusCode": true
+      }
+    ],
     "explicitOSMTextAnywhereInPinnedSite": [
       "sg2site-a-sorin-funai-residence-20261114"
     ],
@@ -437,12 +452,12 @@
       "runtimeIncludesNewRegistry": false
     }
   },
-  "completedAtUTC": "2026-12-05T02:29:40.912Z",
-  "unitPass": 19,
+  "completedAtUTC": "2026-12-05T02:32:46.581Z",
+  "unitPass": 23,
   "browserPass": 2,
   "releaseReady": false,
   "limits": [
-    "synthetic approval registry only",
+    "synthetic approval registry only; exact current pinApproval field names verified",
     "no actual main runtime integration",
     "legal scope and source-rights review remain",
     "derivative download link visual test only; no real database publication",
