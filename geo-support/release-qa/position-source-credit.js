@@ -20,7 +20,10 @@
   if(!site||!entry||!release||release.kind!=="position-source-release"||release.state!=="verified_release_input"||
      !hash(release.evidenceSHA256)||release.rightsDecision!=="cleared_for_this_release"||release.licenseScope!=="documented"||
      !["selective_lookup","derivative_db"].includes(release.scopeMode)||
-     site.publicPin!==true||site.pinApproval?.user!=="公開OK"||site.pinApproval?.bReview!=="B合格"||
+     site.publicPin!==true||site.locationReviewed!==true||site.rightsReviewed!==true||site.bStatus!=="合格"||
+     site.pinApproval?.user!=="公開OK"||site.pinApproval?.quality!=="品質合格"||site.pinApproval?.sourceMatch!=="一致"||
+     site.pinApproval?.kind!=="史跡"||site.pinApproval?.sourceId!==site.siteId||
+     !["地点確認済・権利OK","自治体確認済・権利OK"].includes(site.pinApproval?.rights)||
      site.pinReview?.decision!=="可"||!["green","yellow","red"].includes(site.pinReview?.accessStatus)||
      entry.siteId!==site.siteId||entry.sourceKind!=="osm"||
      entry.approvalRow!==site.pinApproval.sheetRow||entry.approvalVersion!==site.pinApproval.version||
