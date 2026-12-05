@@ -1,0 +1,30 @@
+name: GEO ODbL research layer preflight
+on:
+  push:
+    branches: [research/abr-geocoder-poc-20261203]
+    paths: ['.github/workflows/geo-odbl-preflight-20261205.yml','geo-support/osm-validation/odbl_preflight.py']
+permissions:
+  contents: write
+concurrency:
+  group: geo-odbl-preflight-20261205
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/abr-geocoder-poc-20261203'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/abr-geocoder-poc-20261203
+          fetch-depth: 0
+      - run: python3 geo-support/osm-validation/odbl_preflight.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add geo-support/osm-validation/odbl-research-layer.json geo-support/osm-validation/odbl-preflight-report.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record ODbL standalone research layer and preflight tests'
+          git fetch origin refs/heads/research/abr-geocoder-poc-20261203
+          git rebase FETCH_HEAD
+          git push origin HEAD:refs/heads/research/abr-geocoder-poc-20261203
