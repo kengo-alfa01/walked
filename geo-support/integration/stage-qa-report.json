@@ -1,0 +1,30 @@
+{
+  "baselineCommit": "2ae4ece9678bda71635aaa960acd2b1ea127e5ec",
+  "catalogSHA256": "cfac22daffecf53ab00cd866196f533e2e1bc4c72ee7d1d406bafb770a77c679",
+  "runtimeCatalogSHA256": "624d3f123613c4d7ec661790df7ef88b8a2287d6eb435bcac569b103b13048be",
+  "manifestSHA256": "b50d9ef8ce48428f14ae62f5af71ac22ac2dc20d44580415b4d65af13bd186df",
+  "approvedPrecisionEntries": 0,
+  "edits": [
+    "runtime script",
+    "adapter initialization",
+    "approved catalog binding",
+    "detail note",
+    "halo shape",
+    "foreground shape",
+    "color and shape legend"
+  ],
+  "approved": false,
+  "productionChanges": false,
+  "run_id": "47469959113",
+  "unit_checks_passed": 16,
+  "browser_checks_passed": 2,
+  "full_catalog_preserved": true,
+  "synthetic_precision_test_only": true,
+  "production_changes": false,
+  "browser_evidence": [
+    "# GEO_STAGE_INTEGRATION_PASS Desktop Chromium {\"legacy\":true,\"sourceUnchanged\":true,\"triangle\":true,\"notice\":true,\"legend\":true,\"pins\":556}",
+    "# C_V13_BROWSER_PASS Desktop Chromium {\"counts\":[94,1682,594,556,556],\"sourceRequests\":[{\"url\":\"http://127.0.0.1:8765/sengoku/v2/approved-c-20261128-cv3-94.json\",\"status\":200}],\"pinChecks\":26,\"sharedChecks\":10,\"relatedChecks\":6,\"grave\":{\"before\":false,\"after\":true,\"same\":true,\"site\":\"sg2site-satomi-enmeiji\",\"frames\":1,\"halo\":\"\\#151515\",\"codes\":[\"12234\"]},\"target\":{\"birthFirst\":true,\"owned\":true,\"storyLocked\":true}}",
+    "# GEO_STAGE_INTEGRATION_PASS iPhone WebKit {\"legacy\":true,\"sourceUnchanged\":true,\"triangle\":true,\"notice\":true,\"legend\":true,\"pins\":556}",
+    "# C_V13_BROWSER_PASS iPhone WebKit {\"counts\":[94,1682,594,556,556],\"sourceRequests\":[{\"url\":\"http://127.0.0.1:8765/sengoku/v2/approved-c-20261128-cv3-94.json\",\"status\":200}],\"pinChecks\":26,\"sharedChecks\":10,\"relatedChecks\":6,\"grave\":{\"before\":false,\"after\":true,\"same\":true,\"site\":\"sg2site-satomi-enmeiji\",\"frames\":1,\"halo\":\"\\#151515\",\"codes\":[\"12234\"]},\"target\":{\"birthFirst\":true,\"owned\":true,\"storyLocked\":true}}"
+  ]
+}
