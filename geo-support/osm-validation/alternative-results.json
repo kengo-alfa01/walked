@@ -1,0 +1,79 @@
+{
+  "trial": "OSM-ALTERNATIVE-20261205-v1",
+  "run_id": "47461540054",
+  "scope": "three public destinations, single bounded request per destination; no nationwide query or repeated fallback",
+  "attribution": "© OpenStreetMap contributors",
+  "copyright_url": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "source_terms": "https://overpass.private.coffee/",
+  "results": [
+    {
+      "key": "yoshinobu",
+      "site": "徳川慶喜の墓",
+      "official_context": "https://t-navi.city.taito.lg.jp/spot/1282",
+      "endpoint": "https://overpass.private.coffee/api/interpreter",
+      "query_sha256": "be6a2ac4122c936949b85a192a39e385a5bb0b18264014d01acc07d1a6323080",
+      "checked_at": "2026-12-05T01:28:44.721501+00:00",
+      "approved": false,
+      "candidates": [
+        {
+          "osm_type": "way",
+          "osm_id": 778183077,
+          "name": "徳川慶喜墓所",
+          "source_url": "https://www.openstreetmap.org/way/778183077",
+          "point_kind": "polygon_interior_representative",
+          "latitude": 35.723408250000006,
+          "longitude": 139.7718530342413,
+          "distance_from_reference_m": 21.8,
+          "precision_candidate": "approximate_only",
+          "approved": false,
+          "license": "ODbL-1.0"
+        }
+      ],
+      "http": 200,
+      "response_bytes": 1243,
+      "sha256": "df6b7c4ad131d980459fd57e33933ee1cefe5ea0acad2c9cf43da29283ef6d2b",
+      "timestamp_osm_base": "2026-06-01T08:52:28Z",
+      "returned": 1,
+      "status": "research_candidates",
+      "seconds": 2.25
+    },
+    {
+      "key": "unshoji",
+      "site": "運正寺",
+      "official_context": "https://otera.jodo.or.jp/temple/27-010/",
+      "endpoint": "https://overpass.private.coffee/api/interpreter",
+      "query_sha256": "a2cb42e640c755dd425bc83d1446296505d59a6fc2585505859d1af950417310",
+      "checked_at": "2026-12-05T01:28:49.968241+00:00",
+      "approved": false,
+      "candidates": [],
+      "http": 200,
+      "response_bytes": 287,
+      "sha256": "abe419a5484fa6e4a796492f8c6afc570c9fcdf95c0075d33a8835dde7a3895a",
+      "timestamp_osm_base": "2026-07-24T11:04:51Z",
+      "returned": 0,
+      "status": "no_usable_named_geometry",
+      "seconds": 1.19
+    },
+    {
+      "key": "sekigahara",
+      "site": "岐阜関ケ原古戦場記念館",
+      "official_context": "https://sekigahara.pref.gifu.lg.jp/guide/",
+      "endpoint": "https://overpass.private.coffee/api/interpreter",
+      "query_sha256": "1a502f57d656df821046fe2967c39ae5e1fafe60e80742311355563f879c686d",
+      "checked_at": "2026-12-05T01:28:54.158298+00:00",
+      "approved": false,
+      "candidates": [],
+      "http": 200,
+      "response_bytes": 287,
+      "sha256": "abe419a5484fa6e4a796492f8c6afc570c9fcdf95c0075d33a8835dde7a3895a",
+      "timestamp_osm_base": "2026-07-24T11:04:51Z",
+      "returned": 0,
+      "status": "no_usable_named_geometry",
+      "seconds": 1.1
+    }
+  ],
+  "approved": false,
+  "note": "Candidates not adopted. Query uses geometry, not bounding center. Relation polygon completeness needs independent validation. No full source records or unrelated locations stored."
+}
