@@ -1,0 +1,110 @@
+{
+  "actual_municipality_code": "25203",
+  "address_match_level": 5,
+  "approved": false,
+  "attribution": [
+    {
+      "source": "国土交通省「位置参照情報」を加工",
+      "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+    },
+    {
+      "source": "国土地理院「電子国土基本図住居表示住所」を加工",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+    },
+    {
+      "source": "Geolonia Inc.「Geolonia 住所データ」を加工",
+      "url": "https://geolonia.github.io/japanese-addresses/"
+    },
+    {
+      "source": "「アドレス・ベース・レジストリ」を加工",
+      "url": "https://www.digital.go.jp/policies/base_registry_address"
+    },
+    {
+      "source": "「登記所備付地図データ」をデジタル庁が加工したデータを再加工",
+      "url": "https://front.geospatial.jp/moj-chizu-xml-readme/"
+    }
+  ],
+  "candidate_count": 1,
+  "candidate_id": 165850408,
+  "coordinate_match_shorter_than_text": true,
+  "coordinate_origin_level": 5,
+  "coordinate_origin_verified": true,
+  "coordinates_level": null,
+  "datum_status": "source_specific_confirmation_required",
+  "dictionary_date": "2026-04-17",
+  "dictionary_sha256": "752685a1c7e59abedab77ee33043eef4ef2f396d4d1f4191f8d7ce573521ed82",
+  "dictionary_url": "https://www.info-proto.com/static/jageocoder/latest/jukyo_all_v22.20260417.zip",
+  "elapsed_ms": 7.732,
+  "engine": "jageocoder 2.2.1.1",
+  "failure_reason": "unmatched_suffix_requires_review",
+  "latitude": 35.513572,
+  "license_readme_sha256": "5f8d70c4f3806c3a4ea09567aab300494254f49cd6d5a256ffba6b0f50c1ed28",
+  "location_kind": "address_reference",
+  "longitude": 136.2136,
+  "matched": "滋賀県長浜市木之本町黒田",
+  "normalized_address": "滋賀県長浜市木之本町黒田",
+  "pin_decision": null,
+  "precision_candidate": "approximate",
+  "processed_at_utc": "2026-12-06T09:20:19.256238+00:00",
+  "queue_version": "GEO-QUEUE-20261203-v2",
+  "request": {
+    "address": "滋賀県長浜市木之本町黒田729番地",
+    "department": "sengoku",
+    "expected_city": "長浜市",
+    "expected_pref": "滋賀県",
+    "municipality_code": "25203",
+    "request_id": "GEO-SENGOKU-A-HIDENAGA-666-V1-20261206-729",
+    "role": "A",
+    "site_id": "sg2site-a-hidenaga-kuroda-20261206",
+    "site_version": "v1",
+    "source_url": "https://www.pref.shiga.lg.jp/file/attachment/5281987.pdf#page=13"
+  },
+  "request_id": "GEO-SENGOKU-A-HIDENAGA-666-V1-20261206-729",
+  "request_sha256": "dfb190f192dfc5e21e9e965cfde2979d88f1ce05df38789d0afe978510b2cf3c",
+  "reused_in_run": false,
+  "run_id": "47632367799-1",
+  "search_attempts": [
+    {
+      "candidate_checks": [
+        {
+          "id": 165855495,
+          "level": 7,
+          "municipality_code": "25203",
+          "reason": "invalid_coordinate",
+          "status": "rejected"
+        }
+      ],
+      "matched": "滋賀県長浜市木之本町黒田729番地",
+      "raw_candidate_count": 1,
+      "require_coordinates": false,
+      "valid_candidate_count": 0
+    },
+    {
+      "candidate_checks": [
+        {
+          "id": 165850408,
+          "level": 5,
+          "municipality_code": "25203",
+          "reason": "unmatched_suffix_requires_review",
+          "status": "research_reference_only"
+        }
+      ],
+      "matched": "滋賀県長浜市木之本町黒田",
+      "raw_candidate_count": 1,
+      "require_coordinates": true,
+      "valid_candidate_count": 1
+    }
+  ],
+  "source_dataset": {
+    "id": 2,
+    "title": "Geolonia 住所データ",
+    "url": "https://geolonia.github.io/japanese-addresses/"
+  },
+  "source_note": "aza_id:0062000/postcode:5290426",
+  "source_priority": 2,
+  "status": "research_reference_only",
+  "terms_url": "https://jageocoder.info-proto.com/license",
+  "text_match_longest": "滋賀県長浜市木之本町黒田729番地",
+  "text_match_unmatched_address": "",
+  "unmatched_address": "729番地"
+}
