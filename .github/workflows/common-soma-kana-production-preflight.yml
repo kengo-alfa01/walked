@@ -1,0 +1,42 @@
+name: Normal Soma production preflight exact old Pages bytes
+on:
+  push:
+    branches: [common/production-soma-kana-20261206-01]
+    paths: ['.github/workflows/common-soma-kana-production-preflight.yml']
+permissions:
+  contents: read
+concurrency:
+  group: production-soma-kana-20261206-01
+  cancel-in-progress: false
+jobs:
+  preflight:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/production-soma-kana-20261206-01'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6d1f89e265f3497b6a536bef19d6677703e2d0d6
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Direct live baseline and full ledger byte comparison
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          mkdir -p /tmp/live-old
+          for file in index.html assets/icon-32.png assets/icon-180.png assets/icon-192.png manifest.webmanifest regional.css sengoku-pin-sheet.css walked-core.js publication-runtime.js sengoku-v2-core.js sengoku/v2/candidate-delta-20261128.js sengoku/v2/related-site-presentation-cv3.js sengoku-card-cleanup.js sengoku-source-links.js sengoku-pin-approved-v2.js sengoku-pin-display.js sengoku-pin-sheet.js geo-precision-shape.js geo-precision-runtime.js sengoku-chronology.js regional-core.js regional-ui.js map-coloring.js sengoku/v2/chronology-release.json sengoku/v2/approved-c-20261206-recovery-v2-94.json data/title-registry.json data/c-release/records.csv data/c-release/status.csv regional/catalog.json; do
+            mkdir -p "/tmp/live-old/$(dirname "$file")"
+            curl --fail --silent --show-error --location --max-time 30 --retry 2 -H 'Cache-Control: no-cache' "https://kengo-alfa01.github.io/walked/$file?preflight=$GITHUB_RUN_ID" -o "/tmp/live-old/$file"
+            cmp "$file" "/tmp/live-old/$file"
+            echo "PRE_LIVE_BYTES_EQUAL $file"
+          done
+          for file in data/c-release/status.csv data/c-release/records.csv; do
+            curl --fail --silent --show-error --location --max-time 30 "https://raw.githubusercontent.com/kengo-alfa01/walked/main/$file?preflight=$GITHUB_RUN_ID" -o /tmp/raw.csv
+            cmp "$file" /tmp/raw.csv
+          done
+          test "$(wc -l </tmp/live-old/data/c-release/records.csv)" = 2465
+          sha256sum /tmp/live-old/data/c-release/status.csv /tmp/live-old/data/c-release/records.csv /tmp/live-old/sengoku/v2/approved-c-20261206-recovery-v2-94.json
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          echo 'PRE_SOMA_KANA_PRODUCTION_29_PASS 6d1f89e265f3497b6a536bef19d6677703e2d0d6'
