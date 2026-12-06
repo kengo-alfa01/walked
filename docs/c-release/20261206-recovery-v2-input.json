@@ -1,0 +1,236 @@
+{
+  "schema": "RELEASE-RECOVERY-20261206-v2",
+  "lotId": "RECOVERY-C-20261206-01",
+  "baseCommit": "2ae4ece9678bda71635aaa960acd2b1ea127e5ec",
+  "baseBlob": "6a2f3e3163d1545e11eb359aeda69f8a213d5fd6",
+  "basePath": "sengoku/v2/approved-c-20261128-cv3-94.json",
+  "baseByteSHA256": "cfac22daffecf53ab00cd866196f533e2e1bc4c72ee7d1d406bafb770a77c679",
+  "baseRuntimeSHA256": "624d3f123613c4d7ec661790df7ef88b8a2287d6eb435bcac569b103b13048be",
+  "geoCommit": "70a78ba47682e7fb38924fe2667b830972e28095",
+  "candidatePath": "sengoku/v2/approved-c-20261206-recovery-v2-94.json",
+  "candidateVersion": "v2-approved-c-20261206-recovery-v2-94",
+  "expectedCandidateByteSHA256": "e09a0d63212f95c853c4fd89a4e239df6a9f87b739af18ac281ffac13ba5f5e3",
+  "records": {
+    "site": {
+      "row": 4860,
+      "personName": "北条氏照",
+      "yearText": "東京都八王子市［13201］",
+      "title": "八王子城跡（北条氏照の居城）",
+      "body": "滝山城の後に北条氏照が新たに築いた八王子城は、深沢山の険しい地形を生かした巨大な山城である。山麓の御主殿で暮らしながら、山上には戦いに備えた曲輪や堀を置いた。1590年旧暦6月23日、前田利家・上杉景勝らの豊臣軍が攻め寄せ、氏照が小田原城にいる間に落城した。今も残る御主殿跡や石垣から、後北条氏最後の戦いをたどることができる。",
+      "approvedConditions": "【八王子城跡v4｜公開承認対象：北条氏照】史跡本文・座標・自治体13201は変更しません。B独立審査（2026-12-05）により、見学色は黄から赤、位置精度は城域参照点（概略位置・おにぎり三角）へ改めます。赤は全域閉鎖ではなく、危険・部分立入制限を示します。整備された御主殿散策路・本丸登山道は見学可能と案内されていますが、未整備箇所は危険、夜間深夜の来場は禁止、山頂トイレ閉鎖・クマ目撃情報に注意が必要です。公開点は入口や実測遺構一点ではなく、接近・訪問を促しません。現地の案内を優先してください。公式案内：https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html　クマ情報：https://www.city.hachioji.tokyo.jp/kurashi/sangyo/004/jyugai/p037505.html\n【承認範囲】既存北条氏照の「八王子城を築き新拠点へ移る」「氏照不在の八王子城が落城する」の2経歴・史跡表示・自治体制覇による獲得条件・既得記録を維持。上杉景勝は調査工程の人物であり、今回の公開対象・帰属・獲得条件には追加しません。景勝の小田原征伐の経歴は別の人物別承認と公開QAに委ねます。CODH帰属・加工明示、写真・地図画像・本文原文は転載しません。\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-ujiteru-hachioji-20261113｜人物ID=sg-fc948f16832f｜版=v4\n工程人物ID=sg-334f0ad961e2\n精度区分=approximate｜位置種別=城域参照点｜形状=おにぎり三角\n緯度=35.652617｜経度=139.256515｜見学色=赤\n住所等から取得した概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-b-pin-unified-387-20261114｜データ版=CODH施設・地点項目2025-05-15版公表個別項目130000433500（原典東京都の地名2002-07-10）｜測地系=WGS84相当\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0 https://creativecommons.org/licenses/by/4.0/、概略区分は日本見風録\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+      "approval": {
+        "sheetRow": 4860,
+        "version": "v4",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059",
+        "kind": "史跡",
+        "personId": "sg-fc948f16832f",
+        "sourceId": "sg2site-a-ujiteru-hachioji-20261113"
+      },
+      "sourceIds": [
+        "sg2src-a-ujiteru-hachioji-20261113",
+        "sg2src-a-ujiteru-kanagawa-20261113",
+        "sg2src-b-pin-unified-387-20261114"
+      ]
+    },
+    "history": {
+      "row": 4859,
+      "personName": "河野通宣",
+      "yearText": "天文12～13年（1543～1544）頃、または天文22年（1553）頃",
+      "title": "晴通没後、河野氏の家督を継ぐ",
+      "body": "晴通の死後、1543～44年頃に通宣が跡を継ぎ、先代の通直が後見したとする説がある。一方、晴通没後に通直が家督へ復帰し、通宣が1553年頃に家督を掌握したとする研究もある。両者の発給文書が残ることからも、家督継承の時期には異説がある。",
+      "approvedConditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "approval": {
+        "sheetRow": 4859,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "d3407d97ef8ee48e211a3849ed7b811adb81924e14c1f5a3f52fb4428f5f815a",
+        "kind": "経歴",
+        "personId": "sg-added-kono-michinobu-20261126",
+        "sourceId": "sg2hist-a-kono-succession-20261126"
+      },
+      "sourceIds": [
+        "sg2src-a-kono-person-20261126",
+        "sg2src-a-kono-clan-20261126",
+        "sg2src-a-kono-ndlfather-20261126",
+        "sg2src-a-kono-yuzuki-20261126",
+        "sg2src-a-kono-chron-20261126",
+        "sg2src-a-kono-citychron-20261126",
+        "sg2src-a-kono-succession-rekihaku-20261202"
+      ]
+    },
+    "story": {
+      "row": 4874,
+      "personName": "河野通宣",
+      "yearText": "生没年不詳（没年異説）",
+      "title": "河野通宣｜完成版ストーリー",
+      "body": "城を受け継ぐことと、国を治めることは同じではなかった。\n\n瀬戸内海に面する伊予には、海を越えて諸勢力と結ぶ武家があり、領内にもそれぞれの土地を支配する有力な家臣がいた。湯築城を本拠とする河野氏にとって、そうした人々をまとめることは、外敵を退けるのと同じほど重要だった。その難しい時代に河野家を率いたのが、宗三郎、のちの左京大夫通宣である。\n\n通宣は伊予の河野氏に生まれたが、生年は伝わっていない。1543年、兄と伝わる河野晴通が亡くなった。その前後の1543～44年ごろに幼い通宣が家督を継ぎ、先代の弾正少弼通直が後見したとする説がある。一方、晴通の死後に通直が家督に復帰し、通宣がその地位を掌握したのは1553年ごろとする研究もある。通宣が受け継いだのは城と所領ばかりではない。家臣たちの利害が入り組んだ領国だった。\n\n家督継承の時期には異説があるが、通宣が政務に関わっていたことは、1550年代初めの文書からもうかがえる。1550年、友近与一左衛門に寅菊作職内の土地を与えた。1552年には粟井郷の段役職を安堵し、二神衆に鴨部郷の新田の一部を与えるなど、家臣の所領や役職を調整する。同じころ、先代の通直も知行に関する文書を発給していた。複数の有力者が政治に関わる河野家では、誰がどの土地から収益を得られるのか、どの権利を認められるのかが、家中の秩序を左右していた。\n\nしかし、文書で秩序を定めても、争いがなくなるわけではない。1553年、大野氏と戒能氏の対立は花山城をめぐる事件へと発展した。同じ年、通宣は河野氏ゆかりの善応寺の権利を安堵している。家臣同士の対立に揺れるなかでも、地域の寺院との関係を保つ政務は続いていた。\n\n翌1554年には和田通興をめぐって争いが起こった。通宣は家臣の平岡房実に岩伽羅城をめぐる争いへの対応を命じたと伝わる。外から大軍が攻めてくるのを待つまでもなく、領国の内側に戦いの火種があったのである。同年十月には仙遊寺の住持職に関する文書を出した。家臣を統制することも、寺院の運営に関わることも、当主にとっては国を治める仕事だった。\n\n1555年、通宣は正岡重辰に祭祀を支える田地の権利を認めた。その年の秋、海の向こうの厳島で毛利元就が陶晴賢を破る。瀬戸内の勢力関係は変わり、村上氏など伊予の海上勢力と毛利氏との結びつきも深まっていく。伊予の領主は四国の内側だけを見ていては国を保てなかった。その年の暮れ、通宣は五明の崇福寺に禁制を出している。\n\n1557年には観念寺の寺領を安堵した。翌1558年、大三島の三島宮、現在の大山祇神社に関わる争いにも裁決を下す。籠物をめぐって、大祝安忠と神大夫の間に訴えが起こったのである。祭祀を担う人々の間の争いを裁くことは、所領を与えたり寺院を保護したりする仕事とはまた違う、領主としての権限の行使だった。\n\n1559年には伊予郡の長円寺の境内の範囲を定め、同じ月には友近氏の桑原郷内の作職などを安堵した。九年前に土地を与えた家臣との関係は、領国を取り巻く情勢が変わるなかでも続いていた。誰がどの土地を治め、そこからどのような収益を得るのか。通宣が日々向き合ったのは、城の外に広がる領国の具体的な問題だった。\n\nやがて左京大夫の名で幕府との外交に関わる通宣に、中国地方の争いをめぐる役割が求められた。1561年、将軍足利義輝は毛利氏と尼子氏の講和を進めるため、通宣や村上元吉らに仲立ちを求めたと記録されている。海を隔てて向かい合う大きな勢力の争いに、伊予の領主も関わることになった。\n\nだが、諸大名の間を取り持とうとした将軍自身も、畿内の争いから自由ではなかった。1562年、義輝を慰問するため、通宣は石清水八幡宮へ使者を送ったとされる。翌1563年にも毛利・尼子の講和の仲立ちを求める同趣旨の記事が残る。同年五月には伊予の宇都宮遠江守とともに、将軍に近侍する当参衆・御供衆に加わったと伝わる。遠い伊予と幕府をつないだのは、軍勢ばかりではなく、こうした使者と書状だった。\n\n1564年、通宣は仙遊寺の本堂造営にあたり、諸公役を免除した。十年前に住持職に関わる文書を出した寺院を、今度は造営の負担を軽くすることで支えた。幕府との交渉が続く間も、伊予の領主としての仕事は積み重ねられていた。\n\nしかし1565年、通宣が外交を重ねてきた将軍足利義輝が殺害された。その死を通宣に伝える旧暦五月二十六日付の書状が残る。毛利と尼子の間を取り持つよう求めた将軍も、石清水への慰問使を受ける立場だった将軍も、もういない。伊予では豊後の大友氏との緊張も続いていた。幕府を介した外交の相手が失われても、海の向こうの勢力と向き合わねばならない状況は変わらなかった。\n\n晩年には、毛利氏とつながる安芸の宍戸隆家の娘との婚姻関係が伝わる。婚姻の時期や河野家の後継をめぐる事情には異説が残るが、瀬戸内の向こう側との結びつきは、一族の将来にも関わるものだった。\n\n1568年ごろ、病を得た通宣は牛福丸に家督を譲ったとされる。後の河野通直である。交代のころには伊予で鳥坂峠の戦いも起きていた。新しい当主に引き渡されたのは、家中の利害も、他国との対立もなお残る領国だった。\n\n家督を譲った通宣は、その後に世を去った。愛媛県史では1581年没とされるが、1570年ごろとする説もあり、正確な没年は定まらない。河野氏が豊臣秀吉の四国平定に直面するのは、後継の通直の代のことである。\n\n通宣が残したのは、天下を目指す大軍の足跡ではなかった。家臣に土地を与え、寺社の権利を守り、神職の争いを裁き、海を越えて幕府と交渉した数々の文書である。城を継いだ宗三郎は、家中と領国を治める責任を担い、次の世代へ家をつないだ。一通の文書が土地の秩序を支え、一つの外交が海の向こうとの関係を結ぶ。そこにも、戦国を生きた領主の姿が残っている。",
+      "approvedConditions": "完成版ストーリー。公開・解放は承認済み経歴カードの取得状況に従い、未公開経歴や未承認史跡の取得を条件にしません。",
+      "approval": {
+        "sheetRow": 4874,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "28af1a414db2cb734fbb387fe9ce7ebebba2c18ae14ad90ae3b0f69e651d32dc",
+        "kind": "完成版ストーリー",
+        "personId": "sg-added-kono-michinobu-20261126",
+        "sourceId": null
+      },
+      "sourceIds": [
+        "sg2src-a-kono-person-20261126",
+        "sg2src-a-kono-clan-20261126",
+        "sg2src-a-kono-ndlfather-20261126",
+        "sg2src-a-kono-yuzuki-20261126",
+        "sg2src-a-kono-chron-20261126",
+        "sg2src-a-kono-zennoji-20261126",
+        "sg2src-a-kono-iwagara-20261126",
+        "sg2src-a-kono-senyuji-20261126",
+        "sg2src-a-kono-surround-20261126",
+        "sg2src-a-kono-citychron-20261126",
+        "sg2src-a-kono-ndldip-20261126",
+        "sg2src-a-kono-diplomacy-20261126",
+        "sg2src-a-kono-iwashimizu-20261126",
+        "sg2src-a-kono-nishio-20261126",
+        "sg2src-a-kono-batsu140-20261126",
+        "sg2src-a-kono-deathlead-20261126",
+        "sg2src-a-kono-kannenji-20261126",
+        "sg2src-a-kono-oyamazumi-20261126",
+        "sg2src-a-kono-succession-rekihaku-20261202"
+      ]
+    }
+  },
+  "precision": {
+    "siteId": "sg2site-a-ujiteru-hachioji-20261113",
+    "classification": "approximate",
+    "positionType": "城域参照点",
+    "bDecision": "B合格",
+    "userDecision": "公開OK",
+    "approvalRow": 4860,
+    "approvalVersion": "v4",
+    "approvalSHA256": "4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059",
+    "positionReviewRow": 387,
+    "point": [
+      139.256515,
+      35.652617
+    ],
+    "reviewEvidenceSHA256": "0587e6e93cc87c3bc931bc91a5c61e447bb439befb61097258856f94541f0fbb"
+  },
+  "publicPacketSHA256": {
+    "site": "95954a137fee55a4ab1408c602ede720ce6a953afc388de8f7902cdebe34be4d",
+    "history": "fdc9a9059656e514552e9b487d7729326d7e2ee7a310a42d6b3d2aa7e1b6b8a9",
+    "story": "c21a6edb0e8fe04d8f816fd98737adebb463d8ec379d3c64609df4a1e014e388"
+  },
+  "sources": [
+    {
+      "id": "sg2src-a-kono-chron-20261126",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/67/view/8389"
+    },
+    {
+      "id": "sg2src-a-kono-citychron-20261126",
+      "url": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/rekishi/muromachi-azuchi.html"
+    },
+    {
+      "id": "sg2src-a-kono-succession-rekihaku-20261202",
+      "url": "https://i-rekihaku.jp/research/monogatari/article/086.html"
+    }
+  ],
+  "subjects": [
+    {
+      "kind": "史跡",
+      "id": "sg2site-a-ujiteru-hachioji-20261113",
+      "oldRow": 4166,
+      "oldVersion": "v3",
+      "oldSHA256": "4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059",
+      "personIds": [
+        "sg-fc948f16832f"
+      ],
+      "approvedPersonId": "sg-fc948f16832f",
+      "disposition": "版更新",
+      "newRow": 4860,
+      "newVersion": "v4"
+    },
+    {
+      "kind": "経歴",
+      "id": "sg2hist-a-kono-succession-20261126",
+      "oldRow": 4592,
+      "oldVersion": "v2",
+      "oldSHA256": "0274e65945e1bb8b1154611f762b80a2fdb76b4c98ced18c95da1d158d9de91b",
+      "personIds": [
+        "sg-added-kono-michinobu-20261126"
+      ],
+      "approvedPersonId": "sg-added-kono-michinobu-20261126",
+      "disposition": "版更新",
+      "newRow": 4859,
+      "newVersion": "v3"
+    },
+    {
+      "kind": "完成版ストーリー",
+      "id": "sg-added-kono-michinobu-20261126",
+      "oldRow": 4590,
+      "oldVersion": "v2",
+      "oldSHA256": "daa0a5f09cf2af97c64fe189958bcf72cf004a67e1d0127078a57893a82538d0",
+      "personIds": [
+        "sg-added-kono-michinobu-20261126"
+      ],
+      "approvedPersonId": "sg-added-kono-michinobu-20261126",
+      "disposition": "版更新",
+      "newRow": 4874,
+      "newVersion": "v3"
+    },
+    {
+      "kind": "史跡",
+      "id": "sg2site-hideyoshi-tottori",
+      "oldRow": 4129,
+      "oldVersion": "v4",
+      "oldSHA256": "561c87f12d007d943ec07151b3c936bffa982bfa47b9f1b530789ac69aed0230",
+      "personIds": [
+        "sg-f47391608dbb",
+        "sg-49819a572b8c",
+        "sg-added-yamana-toyokuni-20261119",
+        "sg-added-kikkawa-tsuneie-20261119",
+        "sg-596de9e9d2c2"
+      ],
+      "approvedPersonId": "sg-f47391608dbb",
+      "disposition": "既存版照合復旧",
+      "newRow": 4129,
+      "newVersion": "v4"
+    },
+    {
+      "kind": "史跡",
+      "id": "sg2site-a-junkei-koriyama-20261112",
+      "oldRow": 4165,
+      "oldVersion": "v2",
+      "oldSHA256": "0b5ff0de9458cf2edd98d111a3ba2f20d3099e06456bb9187408cc0650b623c8",
+      "personIds": [
+        "sg-master-1337"
+      ],
+      "approvedPersonId": "sg-master-1337",
+      "disposition": "既存版照合復旧",
+      "newRow": 4165,
+      "newVersion": "v2"
+    }
+  ],
+  "approvalInheritedPreserve": [
+    "sg-added-matsumae-yoshihiro-20261125",
+    "sg-added-anegakoji-yoritsuna-20261125",
+    "sg2hist-a-hirotsuna-father1549-20261125",
+    "sg2hist-a-hirotsuna-flight1549-20261125"
+  ],
+  "otherCandidatesPreserve": [
+    "sg2hist-a51-yamana-death-1626-20261121",
+    "sg2site-a-junkei-shigisan-20261112"
+  ],
+  "productionInstruction": false,
+  "managementExecutionGrant": false
+}

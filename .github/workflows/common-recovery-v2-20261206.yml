@@ -1,0 +1,62 @@
+name: Common recovery v2 restricted candidate build and QA
+on:
+  push:
+    branches: [common/recovery-v2-20261206]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: common-recovery-v2-20261206
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/recovery-v2-20261206'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate restricted candidate and freeze commit (only isolated branch)
+        shell: bash
+        run: |
+          set -o pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git diff --exit-code 2ae4ece9678bda71635aaa960acd2b1ea127e5ec -- sengoku/v2/approved-c-20261128-cv3-94.json regional/catalog.json walked-core.js
+          if [ ! -f 'docs/c-release/20261206-recovery-v2-manifest.json' ]; then
+            node scripts/materialize-common-recovery-v2.cjs
+            git add -- 'sengoku/v2/approved-c-20261206-recovery-v2-94.json' 'docs/c-release/20261206-recovery-v2-manifest.json' index.html data/c-release/records.csv data/c-release/status.csv
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Freeze generated limited recovery candidate and ledger'
+            git push origin HEAD:refs/heads/common/recovery-v2-20261206
+          fi
+          echo "FIXED_CANDIDATE_COMMIT=$(git rev-parse HEAD)"
+          sha256sum 'sengoku/v2/approved-c-20261206-recovery-v2-94.json' 'docs/c-release/20261206-recovery-v2-manifest.json'
+      - name: Candidate byte and independent regression
+        shell: bash
+        run: |
+          set -o pipefail
+          git diff --exit-code 2ae4ece9678bda71635aaa960acd2b1ea127e5ec -- sengoku/v2/approved-c-20261128-cv3-94.json regional/catalog.json walked-core.js
+          node scripts/export-c-release-ledger.cjs --check
+          node --test tests/common-recovery-v2.test.cjs tests/common-geo-precision.test.cjs tests/title-backup.test.cjs
+      - name: Install pinned browser assets
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          curl --fail --location --max-time 35 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/municipalities.topojson' --output .qa-assets/municipalities.topojson
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: PC and iPhone local browser QA
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/common-recovery-http.log 2>&1 &
+          node --test tests/common-recovery-v2.browser.cjs | tee /tmp/common-recovery-browser.log
+          test "$(grep -c RECOVERY_ACTUAL_PASS /tmp/common-recovery-browser.log)" = 2
+          test "$(grep -c C_V13_BROWSER_PASS /tmp/common-recovery-browser.log)" = 2

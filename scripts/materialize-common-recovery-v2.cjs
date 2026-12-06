@@ -1,0 +1,43 @@
+'use strict';
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict'),cp=require('node:child_process');
+const sha=s=>crypto.createHash('sha256').update(s).digest('hex'),same=(a,b)=>assert.deepEqual(a,b),read=p=>fs.readFileSync(p,'utf8');
+const inputPath="docs/c-release/20261206-recovery-v2-input.json",manifestPath="docs/c-release/20261206-recovery-v2-manifest.json";
+assert.equal(sha(read(inputPath)),"5678dad07e473b68f23d12135a80aa4f85c15f479218e676045ccfba3fc938cf");
+const i=JSON.parse(read(inputPath)),a=JSON.parse(read(i.basePath)),b=structuredClone(a);
+assert.equal(sha(read(i.basePath)),i.baseByteSHA256);assert.equal(sha(JSON.stringify(a)),i.baseRuntimeSHA256);
+const sr=i.records.site,hr=i.records.history,pr=i.records.story,siteId=sr.approval.sourceId,hid=hr.approval.sourceId,pid=pr.approval.personId;
+for(const r of [sr,hr,pr]){assert.equal(sha(r.body),r.approval.sha256);assert.equal(r.approval.user,'公開OK');assert.equal(r.approval.sourceMatch,'一致');}
+const s=b.sites.find(x=>x.siteId===siteId),h=b.histories.find(x=>x.historyId===hid),p=b.people.find(x=>x.personId===pid),oldS=structuredClone(s),oldStory=p.story;
+assert.equal(s.approval.sheetRow,4166);assert.equal(s.pinApproval.sheetRow,3595);assert.equal(h.approval.sheetRow,4592);assert.equal(p.story.approval.sheetRow,4590);same(s.personIds,[sr.approval.personId]);same(s.point,i.precision.point);assert.equal(s.description,sr.body);
+const urls=new Map();for(const r of [p.story,h,s]){assert.equal(r.sourceIds.length,r.sourceUrls.length);r.sourceIds.forEach((id,j)=>{if(urls.has(id))assert.equal(urls.get(id),r.sourceUrls[j]);urls.set(id,r.sourceUrls[j])})}for(const r of i.sources){if(urls.has(r.id))assert.equal(urls.get(r.id),r.url);urls.set(r.id,r.url)}
+const source=r=>{assert(r.sourceIds.every(x=>urls.has(x)));return {sourceIds:r.sourceIds,sourceUrls:r.sourceIds.map(x=>urls.get(x))}};
+Object.assign(h,{title:hr.title,yearText:hr.yearText,eventYear:1543,eventYearEnd:1553,text:hr.body,approval:hr.approval,...source(hr)});
+p.story={...p.story,text:pr.body,yearText:pr.yearText,approval:pr.approval,...source(pr)};
+s.approval={...sr.approval};s.pinApproval={...sr.approval};s.pinApprovalText=sr.body;s.locationAccuracy='概略位置';delete s.pinOwnerEvidence;
+const position=s.pinReview.positionEvidenceUrl,restriction=sr.approvedConditions.split('赤は全域閉鎖ではなく、')[1].split('公式案内：')[0];assert(restriction&&position);
+s.pinReview={...s.pinReview,accessStatus:'red',locationKind:'城域参照点',checkedAt:'2026-12-05',restriction:'赤は全域閉鎖ではなく、'+restriction,approvedE:sr.approvedConditions,attributions:[{label:'『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456（CC BY 4.0、概略区分は日本見風録）',url:position},{label:'CC BY 4.0 利用条件',url:'https://creativecommons.org/licenses/by/4.0/'},{label:'八王子市クマ情報',url:'https://www.city.hachioji.tokyo.jp/kurashi/sangyo/004/jyugai/p037505.html'}]};delete s.pinReview.pinProcessId;Object.assign(s,source(sr));
+for(const f of ['personIds','approvedPersonIds','pinPersonIds','point','municipalityCodes'])same(s[f],oldS[f]);same(p.story.unlock,oldStory.unlock);assert.equal(h.kind,'nonplace');assert.equal(h.displayOrder,10);assert(!b.relations.some(r=>r.historyId===hid));
+const pack=xs=>xs.map(x=>String(x??'').length+':'+String(x??'')).join('␞');
+const inner=pack([p.name,h.yearText,h.title,h.text,h.eventYear,h.eventYearEnd,h.personId,h.displayOrder]);
+const packets={history:['PUBLIC-v1','経歴|'+hid+'|'+h.approval.version,pack([inner,''])].join('␝'),story:['PUBLIC-v1','完成版ストーリー|'+pid+'|'+p.story.approval.version,pack([p.name,p.story.text])].join('␝'),site:['PUBLIC-v1','史跡|'+siteId+'|'+s.approval.version,pack([s.name,s.description,s.municipalityCode,s.municipalityCodes.join(','),s.point[1],s.point[0],s.publicPin?'公開ピン可':'ピンなし獲得可',({red:'赤',yellow:'黄',green:'緑'})[s.pinReview.accessStatus]])].join('␝')};
+for(const [k,v] of Object.entries(packets))assert.equal(sha(v),i.publicPacketSHA256[k],k+' independent PUBLIC-v1 mismatch');
+b.version=i.candidateVersion;const changes=[];for(const [f,k] of [['people','personId'],['histories','historyId'],['sites','siteId']]){assert.equal(a[f].length,b[f].length);b[f].forEach((x,j)=>{if(JSON.stringify(x)!==JSON.stringify(a[f][j]))changes.push([f,x[k]])})}same(changes,[['people',pid],['histories',hid],['sites',siteId]]);for(const k of Object.keys(a))if(!['version','people','histories','sites'].includes(k))same(a[k],b[k]);
+const json=JSON.stringify(b,null,2)+'\n',runtime=sha(JSON.stringify(b));assert.equal(sha(json),i.expectedCandidateByteSHA256,'candidate differs from independent preflight');
+const gm={schema:'GEO-PRECISION-RELEASE-v1',catalogVersion:b.version,catalogSHA256:runtime,entries:[i.precision]},gmHash=sha(JSON.stringify(gm));
+let html=read('index.html');
+function rep(x,y){assert.equal(html.split(x).length,2,'unexpected index anchor '+x);html=html.replace(x,y)}
+rep(i.basePath,i.candidatePath);
+rep("doc.version!==SengokuCandidateDelta.VERSION||PublicationRuntime.sha256(JSON.stringify(doc))!=='624d3f123613c4d7ec661790df7ef88b8a2287d6eb435bcac569b103b13048be'","doc.version!=="+JSON.stringify(i.candidateVersion)+"||PublicationRuntime.sha256(JSON.stringify(doc))!=="+JSON.stringify(runtime));
+rep("SengokuCandidateDelta.presentation(typeof SengokuRelatedSitePresentation==='undefined'?null:SengokuRelatedSitePresentation)","{...SengokuCandidateDelta.presentation(typeof SengokuRelatedSitePresentation==='undefined'?null:SengokuRelatedSitePresentation),catalogVersion:doc.version}");
+rep('const geoPrecisionManifest={"schema":"GEO-PRECISION-RELEASE-v1","catalogVersion":"v2-approved-c-20261128-cv3-94","catalogSHA256":"624d3f123613c4d7ec661790df7ef88b8a2287d6eb435bcac569b103b13048be","entries":[]};','const geoPrecisionManifest='+JSON.stringify(gm)+';');
+rep('const geoPrecisionManifestSHA="b50d9ef8ce48428f14ae62f5af71ac22ac2dc20d44580415b4d65af13bd186df";','const geoPrecisionManifestSHA='+JSON.stringify(gmHash)+';');
+rep('sengoku-v2-core.js?v=c20261128-candidate94','sengoku-v2-core.js?v=c20261206-recovery-v2');
+const core=require('../sengoku-v2-core.js'),registry=require('../data/title-registry.json'),known=new Set(registry.areas.map(x=>x.code));core.validate(a,known,sha);const now=core.validate(b,known,sha);
+const presentation=require('../sengoku/v2/candidate-delta-20261128.js').presentation(require('../sengoku/v2/related-site-presentation-cv3.js'));const displayed=core.withRelatedSitePresentation(now,{...presentation,catalogVersion:b.version});assert.equal([...displayed.sites.values()].filter(x=>x.relatedOnly).length,98);
+fs.writeFileSync(i.candidatePath,json);fs.writeFileSync('index.html',html);cp.execFileSync(process.execPath,['scripts/export-c-release-ledger.cjs'],{stdio:'inherit'});
+const lookup=(d,k,id)=>k==='史跡'?d.sites.find(x=>x.siteId===id):k==='経歴'?d.histories.find(x=>x.historyId===id):d.people.find(x=>x.personId===id).story;
+const subjects=i.subjects.map(x=>{const old=lookup(a,x.kind,x.id),n=lookup(b,x.kind,x.id);assert.equal(old.approval.sheetRow,x.oldRow);assert.equal(old.approval.version,x.oldVersion);assert.equal(old.approval.sha256,x.oldSHA256);assert.equal(n.approval.sheetRow,x.newRow);assert.equal(n.approval.version,x.newVersion);if(x.disposition==='既存版照合復旧')same(old,n);return {...x,newSHA256:n.approval.sha256}});
+const bytes=fs.readFileSync(i.candidatePath),blob=crypto.createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex');
+const changedFiles=[...new Set([...cp.execFileSync('git',['diff','--name-only',i.baseCommit],{encoding:'utf8'}).trim().split('\n'),i.candidatePath,manifestPath])].filter(Boolean).sort();
+const m={schema:i.schema,lotId:i.lotId,baseCommit:i.baseCommit,baseBlob:i.baseBlob,restoreCommit:i.baseCommit,geoImplementationCommit:i.geoCommit,inputPath,inputSHA256:sha(read(inputPath)),candidatePath:i.candidatePath,candidateVersion:b.version,candidateBlob:blob,candidateJSONSHA256:sha(bytes),candidateRuntimeSHA256:runtime,precisionManifestSHA256:gmHash,recordsSHA256:sha(fs.readFileSync('data/c-release/records.csv')),statusSHA256:sha(fs.readFileSync('data/c-release/status.csv')),subjects,actualChangedRecords:3,unchangedRestoredRecords:2,approvalInheritedPreserve:i.approvalInheritedPreserve,otherCandidatesPreserve:i.otherCandidatesPreserve,allCounts:[94,1682,594,556,2464],protectedRelationCount:b.relations.length,files:changedFiles,productionInstruction:false,managementExecutionGrant:false};
+fs.writeFileSync(manifestPath,JSON.stringify(m,null,2)+'\n');console.log('RECOVERY_CANDIDATE',JSON.stringify({blob,jsonSHA256:m.candidateJSONSHA256,manifestSHA256:sha(read(manifestPath)),subjects,counts:m.allCounts}));
