@@ -1,0 +1,102 @@
+name: GEO public designated site candidate extraction (2 cases)
+on:
+  push:
+    branches: [research/geo-extract-two-public-sites-20261206]
+    paths: ['.github/workflows/geo-extract-two-public-sites-20261206.yml']
+permissions:
+  contents: read
+concurrency:
+  group: geo-extract-two-public-sites-20261206
+  cancel-in-progress: false
+jobs:
+  extract:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/research/geo-extract-two-public-sites-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        site: [iwate, saga]
+    env:
+      SITE: ${{ matrix.site }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned GIS tools
+        run: python -m pip install --disable-pip-version-check pyshp==2.3.1 ijson==3.4.0 shapely==2.1.2 pyproj==3.7.2
+      - name: Extract only the public designated feature from the verified source
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, tempfile, urllib.request, zipfile, io, unicodedata, re
+          import shapefile, ijson
+          from pyproj import CRS, Transformer
+          from shapely.geometry import shape
+          from shapely.ops import transform
+          site=os.environ['SITE']
+          cfg={
+            'iwate':dict(url='https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/006/815/20260331.zip',sha256='e61d3821c0e4365351fa1192adb93f300f86bf46f693f81bec00e931a3098d8f',limit=60000000,area=29082.6,id='sg2site-a-kunohe-anetai-20261114',city='03524',name='姉帯城跡',crs='EPSG:2452',licence='CC BY 4.0 (岩手県遺跡GIS)'),
+            'saga':dict(url='https://www.geospatial.jp/ckan/dataset/44ac8364-db99-442b-a1e0-c55b8dd0b648/resource/ef38fdee-05e5-41b5-b6b9-a0ae30c184f1/download/41201__2_r_2025.geojson',sha256='43aad6ad6e95104fa31c42ac775538de755f007ac698e4e4174f7112c8ff49a5',limit=450000000,area=73.1,id='sg2site-a26-nabe-korean-potter-memorial-20261121',city='41201',name='高麗人の墓碑・逆修碑',crs='OGC:CRS84',licence='CC BY (G空間情報センター 法務省登記所備付地図データ公開変換済み)')
+          }[site]
+          def norm(x):
+            return re.sub(r'\s+', '', unicodedata.normalize('NFKC',str(x or ''))).replace('城址','城跡')
+          with tempfile.TemporaryFile() as f:
+            digest=hashlib.sha256(); size=0
+            req=urllib.request.Request(cfg['url'],headers={'User-Agent':'NihonKenfurokuGeoResearch/1.0 (public cultural property candidate extraction)','Accept-Encoding':'identity'})
+            with urllib.request.urlopen(req,timeout=60) as res:
+              print('HTTP',res.status,res.headers.get('Last-Modified'),flush=True)
+              if res.status!=200: raise RuntimeError('HTTP not 200')
+              while True:
+                b=res.read(1024*1024)
+                if not b: break
+                size+=len(b)
+                if size>cfg['limit']: raise RuntimeError('size cap')
+                digest.update(b);f.write(b)
+            actual=digest.hexdigest()
+            print('SOURCE_BYTES',size,'SHA256',actual,flush=True)
+            if actual!=cfg['sha256']: raise RuntimeError('source version/hash changed; no candidate emitted')
+            f.seek(0)
+            matches=[]; count=0
+            if site=='iwate':
+              with zipfile.ZipFile(f) as z:
+                files={n.lower():n for n in z.namelist()}
+                names=[n for n in files if n.endswith('/bunka.shp') or n=='bunka.shp']
+                if len(names)!=1: raise RuntimeError('unexpected BUNKA layer count')
+                base=names[0][:-4]
+                def mem(ext): return z.read(files[base+ext])
+                crs=CRS.from_wkt(mem('.prj').decode('ascii','replace'))
+                if crs.to_epsg()!=2452: raise RuntimeError('unexpected source CRS '+crs.to_string())
+                rd=shapefile.Reader(shp=io.BytesIO(mem('.shp')),shx=io.BytesIO(mem('.shx')),dbf=io.BytesIO(mem('.dbf')),encoding='cp932',encodingErrors='replace')
+                for rec in rd.iterShapeRecords():
+                  count+=1
+                  d=rec.record.as_dict()
+                  if norm(d.get('ISEKIMEI')) not in ('姉帯城跡','姉帯城'): continue
+                  if not any('一戸町' in norm(v) for v in d.values()): continue
+                  if any('\ufffd' in str(d.get(k,'')) for k in ('ISEKIMEI','SHITYOUSON','BANGOU')): raise RuntimeError('replacement in identity field')
+                  p=transform(Transformer.from_crs(crs,4326,always_xy=True).transform,shape(rec.shape.__geo_interface__))
+                  matches.append((p,{k:str(d.get(k,'')) for k in ('BANGOU','ID','ISEKIMEI','SHITYOUSON','SHITYOU_0')}))
+                if count!=13078: raise RuntimeError('record count changed')
+            else:
+              for feature in ijson.items(f,'features.item',use_float=True):
+                count+=1
+                d=feature.get('properties',{})
+                if norm(d.get('市区町村名'))!='佐賀市' or norm(d.get('大字名'))!='金立町大字金立' or norm(d.get('地番'))!='3101': continue
+                if norm(d.get('市区町村C'))!='41201': raise RuntimeError('municipality code mismatch')
+                p=shape(feature['geometry'])
+                matches.append((p,{k:str(d.get(k,'')) for k in ('ID','市区町村C','大字コード','丁目コード','小字コード','市区町村名','大字名','地番','精度区分','座標値種別','地図名','座標系','測地系判別')}))
+              if count!=351832: raise RuntimeError('record count changed')
+            if len(matches)!=1: raise RuntimeError('identity not unique: '+str(len(matches)))
+            p,attrs=matches[0]
+            if p.is_empty or not p.is_valid or p.geom_type not in ('Polygon','MultiPolygon'): raise RuntimeError('invalid geometry')
+            x1,y1,x2,y2=p.bounds
+            if not (122<=x1<=x2<=154 and 20<=y1<=y2<=46): raise RuntimeError('unexpected coordinate range')
+            pt=p.representative_point()
+            x,y=pt.coords[0]
+            if not p.covers(pt): raise RuntimeError('point outside polygon')
+            epsg=32600+int((x+180)//6)+1
+            area=round(transform(Transformer.from_crs(4326,epsg,always_xy=True).transform,p).area,1)
+            if abs(area-cfg['area'])>0.2: raise RuntimeError('area differs from verified research: '+str(area))
+            print('GEO_PUBLIC_CANDIDATE '+json.dumps(dict(siteId=cfg['id'],name=cfg['name'],municipalityCode=cfg['city'],source=cfg['url'],sourceSha256=actual,bytes=size,features=count,matchCount=1,sourceCRS=cfg['crs'],outputCRS='EPSG:4326',method='Shapely representative_point on WGS84 polygon; inside checked; area in UTM',areaM2=area,inside=True,longitude=x,latitude=y,attributes=attrs,licence=cfg['licence'],candidateOnly=True,approved=False,positionKind='public designated area reference point; not entrance, monument, or access permission',remaining='A checks public-area/physical-site correspondence and rights; B independently reviews precision/safety/rights; owner version approval and release separate'),ensure_ascii=False),flush=True)
+          PY
