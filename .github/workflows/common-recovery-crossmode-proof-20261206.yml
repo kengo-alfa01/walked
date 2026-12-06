@@ -1,0 +1,60 @@
+name: Fixed candidate cross-mode and baseline Pages proof
+on:
+  push:
+    branches: [qa/common-recovery-v2-20261206]
+permissions:
+  contents: read
+jobs:
+  crossmode:
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 6d1f89e265f3497b6a536bef19d6677703e2d0d6
+          path: candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test exact candidate in isolated browser
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp tests/common-recovery-crossmode-proof.browser.cjs candidate/tests/
+          cd candidate
+          test "$(git rev-parse HEAD)" = '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          node scripts/export-c-release-ledger.cjs --check
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          curl --fail --location --max-time 35 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/municipalities.topojson' --output .qa-assets/municipalities.topojson
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/qa-http.log 2>&1 &
+          node --test tests/common-recovery-crossmode-proof.browser.cjs | tee /tmp/qa-browser.log
+          test "$(grep -c CROSSMODE_RESTORE_PASS /tmp/qa-browser.log)" = 2
+  baseline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2ae4ece9678bda71635aaa960acd2b1ea127e5ec
+          persist-credentials: false
+      - name: Directly compare old published files with frozen baseline (read only)
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = '2ae4ece9678bda71635aaa960acd2b1ea127e5ec'
+          files=(index.html sengoku-v2-core.js sengoku-pin-display.js sengoku-pin-sheet.js sengoku-pin-sheet.css sengoku-pin-approved-v2.js publication-runtime.js walked-core.js sengoku-source-links.js sengoku-card-cleanup.js sengoku-chronology.js sengoku/v2/candidate-delta-20261128.js sengoku/v2/related-site-presentation-cv3.js sengoku/v2/approved-c-20261128-cv3-94.json data/title-registry.json data/c-release/records.csv data/c-release/status.csv regional/catalog.json regional-ui.js)
+          for file in "${files[@]}"; do
+            curl --fail --location --silent --show-error --max-time 20 -H 'Cache-Control: no-cache' "https://kengo-alfa01.github.io/walked/$file?v=2ae4ece9678bda71635aaa960acd2b1ea127e5ec" -o /tmp/live-recovery-old
+            cmp "$file" /tmp/live-recovery-old
+            echo "OLD_LIVE_BYTES_EQUAL $file"
+            sha256sum /tmp/live-recovery-old
+          done
+          echo OLD_LIVE_BASELINE_PASS
