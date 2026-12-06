@@ -1,0 +1,2310 @@
+{
+  "schema": "NORMAL-RELEASE-PREFLIGHT-v1",
+  "lotId": "NORMAL-C-20261206-01-SOMA",
+  "baseCommit": "6d1f89e265f3497b6a536bef19d6677703e2d0d6",
+  "baseBlob": "380101377e5de4cd864907e267da226d22a4e516",
+  "personId": "sg-added-soma-moritane-20261128",
+  "personSetRow": 736,
+  "personSetVersion": "v7",
+  "expectedContentCount": 31,
+  "personName": "相馬盛胤",
+  "records": [
+    {
+      "row": 4663,
+      "name": "相馬盛胤",
+      "yearText": "享禄2年（1529）",
+      "title": "陸奥相馬氏の家に生まれる",
+      "body": "相馬顕胤の子として生まれた。母は伊達稙宗の娘と伝わり、伊達氏との深い血縁を持つ相馬氏の後継者となった。出生の正確な場所は分かっていない。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-birth-2026-11-28",
+      "sourceId": "sg2hist-a-soma-birth-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 592,
+      "master": {
+        "row": 1894,
+        "name": "相馬盛胤",
+        "yearText": "享禄2年（1529）",
+        "title": "陸奥相馬氏の家に生まれる",
+        "body": "相馬顕胤の子として生まれた。母は伊達稙宗の娘と伝わり、伊達氏との深い血縁を持つ相馬氏の後継者となった。出生の正確な場所は分かっていない。",
+        "adoption": "採用候補",
+        "start": "1529",
+        "end": "",
+        "id": "sg2hist-a-soma-birth-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-shinchi-2026-11-28",
+          "sg2src-a-soma-family-2026-11-28",
+          "sg2src-a-soma-bio-2026-11-28",
+          "sg2src-a-soma-minami-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-birth-2026-11-28|v1␝156:4:相馬盛胤␞10:享禄2年（1529）␞12:陸奥相馬氏の家に生まれる␞68:相馬顕胤の子として生まれた。母は伊達稙宗の娘と伝わり、伊達氏との深い血縁を持つ相馬氏の後継者となった。出生の正確な場所は分かっていない。␞4:1529␞0:␞31:sg-added-soma-moritane-20261128␞0:␞0:"
+    },
+    {
+      "row": 4664,
+      "name": "相馬盛胤",
+      "yearText": "永禄8年（1565）前後",
+      "title": "伊具郡方面で伊達氏との対立が深まる",
+      "body": "伊達稙宗の隠居領だった丸森・金山・小斎などをめぐり、相馬氏と伊達氏の対立が深まった。稙宗の死去前後に領有関係が大きく変化したとされる。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-igu-2026-11-28",
+      "sourceId": "sg2hist-a-soma-igu-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-kaneyama-2026-11-28",
+        "sg2src-a-soma-kosai-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 599,
+      "master": {
+        "row": 1901,
+        "name": "相馬盛胤",
+        "yearText": "永禄8年（1565）前後",
+        "title": "伊具郡方面で伊達氏との対立が深まる",
+        "body": "伊達稙宗の隠居領だった丸森・金山・小斎などをめぐり、相馬氏と伊達氏の対立が深まった。稙宗の死去前後に領有関係が大きく変化したとされる。",
+        "adoption": "採用候補",
+        "start": "1565",
+        "end": "",
+        "id": "sg2hist-a-soma-igu-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-maruyama-2026-11-28",
+          "sg2src-a-soma-kaneyama-2026-11-28",
+          "sg2src-a-soma-kosai-2026-11-28",
+          "sg2src-a-soma-bio-2026-11-28"
+        ],
+        "order": "10",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-igu-2026-11-28|v1␝164:4:相馬盛胤␞12:永禄8年（1565）前後␞17:伊具郡方面で伊達氏との対立が深まる␞67:伊達稙宗の隠居領だった丸森・金山・小斎などをめぐり、相馬氏と伊達氏の対立が深まった。稙宗の死去前後に領有関係が大きく変化したとされる。␞4:1565␞0:␞31:sg-added-soma-moritane-20261128␞2:10␞0:"
+    },
+    {
+      "row": 4665,
+      "name": "相馬盛胤",
+      "yearText": "永禄年間を中心に（1560年代頃・築城年未詳）",
+      "title": "新地・駒ヶ嶺に北辺の守りを築く",
+      "body": "伊達氏との緊張が続くなか、新地と駒ヶ嶺に防衛拠点を整えた。駒ヶ嶺は当初の屋敷だけでは不十分と考え、城を築いたと伝えられる。両城は北の領境を守る要となった。",
+      "conditions": "【経歴の直接獲得史跡】\n新地城跡（福島県相馬郡新地町［07561］／史跡ID:sg2site-a-soma-shinchi-2026-11-28）\n駒ヶ嶺城跡（福島県相馬郡新地町［07561］／史跡ID:sg2site-a-soma-koma-2026-11-28）\n上記の対象自治体のいずれかを制覇したとき、同一経歴IDにつき一度だけ獲得。ピンへの接近は不要。未承認史跡・見学制限への接近を促さない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-border-2026-11-28",
+      "sourceId": "sg2hist-a-soma-border-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 600,
+      "master": {
+        "row": 1902,
+        "name": "相馬盛胤",
+        "yearText": "永禄年間を中心に（1560年代頃・築城年未詳）",
+        "title": "新地・駒ヶ嶺に北辺の守りを築く",
+        "body": "伊達氏との緊張が続くなか、新地と駒ヶ嶺に防衛拠点を整えた。駒ヶ嶺は当初の屋敷だけでは不十分と考え、城を築いたと伝えられる。両城は北の領境を守る要となった。",
+        "adoption": "採用候補",
+        "start": "1565",
+        "end": "",
+        "id": "sg2hist-a-soma-border-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-shinchi-2026-11-28",
+          "sg2src-a-soma-maruyama-2026-11-28"
+        ],
+        "order": "10",
+        "review": "B合格"
+      },
+      "links": [
+        {
+          "row": 1236,
+          "personId": "sg-added-soma-moritane-20261128",
+          "historyId": "sg2hist-a-soma-border-2026-11-28",
+          "siteId": "sg2site-a-soma-shinchi-2026-11-28",
+          "sourceIds": [
+            "sg2src-a-soma-shinchi-2026-11-28"
+          ],
+          "classification": "出来事直接（公的伝承）",
+          "bStatus": "合格",
+          "linkDecision": "関係上対象",
+          "adoption": "採用候補"
+        },
+        {
+          "row": 1237,
+          "personId": "sg-added-soma-moritane-20261128",
+          "historyId": "sg2hist-a-soma-border-2026-11-28",
+          "siteId": "sg2site-a-soma-koma-2026-11-28",
+          "sourceIds": [
+            "sg2src-a-soma-shinchi-2026-11-28"
+          ],
+          "classification": "出来事直接（公的伝承）",
+          "bStatus": "合格",
+          "linkDecision": "関係上対象",
+          "adoption": "採用候補"
+        }
+      ],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-border-2026-11-28|v1␝183:4:相馬盛胤␞23:永禄年間を中心に（1560年代頃・築城年未詳）␞15:新地・駒ヶ嶺に北辺の守りを築く␞77:伊達氏との緊張が続くなか、新地と駒ヶ嶺に防衛拠点を整えた。駒ヶ嶺は当初の屋敷だけでは不十分と考え、城を築いたと伝えられる。両城は北の領境を守る要となった。␞4:1565␞0:␞31:sg-added-soma-moritane-20261128␞2:10␞206:sg-added-soma-moritane-20261128>sg2hist-a-soma-border-2026-11-28>sg2site-a-soma-koma-2026-11-28>07561\nsg-added-soma-moritane-20261128>sg2hist-a-soma-border-2026-11-28>sg2site-a-soma-shinchi-2026-11-28>07561"
+    },
+    {
+      "row": 4666,
+      "name": "相馬盛胤",
+      "yearText": "天正6年（1578）",
+      "title": "義胤へ家督を譲り隠居する",
+      "body": "盛胤は嫡子義胤に家督を譲った。父子が別々の城館を拠点とし、連署書状を発給していたことから、支配権は段階的に引き継がれたと研究されている。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-retire-2026-11-28",
+      "sourceId": "sg2hist-a-soma-retire-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-okada-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 604,
+      "master": {
+        "row": 1906,
+        "name": "相馬盛胤",
+        "yearText": "天正6年（1578）",
+        "title": "義胤へ家督を譲り隠居する",
+        "body": "盛胤は嫡子義胤に家督を譲った。父子が別々の城館を拠点とし、連署書状を発給していたことから、支配権は段階的に引き継がれたと研究されている。",
+        "adoption": "採用候補",
+        "start": "1578",
+        "end": "",
+        "id": "sg2hist-a-soma-retire-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-shinchi-2026-11-28",
+          "sg2src-a-soma-minami-2026-11-28",
+          "sg2src-a-soma-okada-2026-11-28",
+          "sg2src-a-soma-family-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-retire-2026-11-28|v1␝156:4:相馬盛胤␞10:天正6年（1578）␞12:義胤へ家督を譲り隠居する␞68:盛胤は嫡子義胤に家督を譲った。父子が別々の城館を拠点とし、連署書状を発給していたことから、支配権は段階的に引き継がれたと研究されている。␞4:1578␞0:␞31:sg-added-soma-moritane-20261128␞0:␞0:"
+    },
+    {
+      "row": 4667,
+      "name": "相馬盛胤",
+      "yearText": "福島県南相馬市［07212］",
+      "title": "小高城跡（相馬小高神社）",
+      "body": "相馬氏が長く本拠とした城跡。盛胤の家督・領国経営を考える上で重要な場所。現地は相馬小高神社などを含む。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：福島県南相馬市［07212］。\n公開参照点：北緯37.568151、東経140.990557。見学色：緑。位置種別：公表史跡POI。\n【見学・利用上の注意】一般公開の城域・神社境内の案内範囲のみ。出生地・家督儀式地点ではない。\n位置出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0、帰属表示必須。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。人物経歴の獲得は④のB合格関係と別の公開承認に従います。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-odaka-2026-11-28",
+      "sourceId": "sg2site-a-soma-odaka-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-odaka-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 612,
+      "master": {
+        "row": 618,
+        "title": "小高城跡（相馬小高神社）",
+        "municipality": "福島県南相馬市",
+        "body": "相馬氏が長く本拠とした城跡。盛胤の家督・領国経営を考える上で重要な場所。現地は相馬小高神社などを含む。",
+        "accuracy": "実地点確認済",
+        "review": "地点確認済",
+        "id": "sg2site-a-soma-odaka-2026-11-28",
+        "representative": "07212",
+        "lat": "37.568151",
+        "lon": "140.990557",
+        "sourceIds": [
+          "sg2src-a-soma-odaka-2026-11-28",
+          "sg2src-a-soma-family-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28",
+          "sg2src-a-soma-poi-20261128"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "07212"
+        ]
+      },
+      "links": [],
+      "pin": {
+        "lat": 37.568151,
+        "lon": 140.990557,
+        "color": "緑",
+        "positionKind": "公表史跡POI"
+      },
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-odaka-2026-11-28|v1␝12:小高城跡（相馬小高神社）␞51:相馬氏が長く本拠とした城跡。盛胤の家督・領国経営を考える上で重要な場所。現地は相馬小高神社などを含む。␞5:07212␞5:07212␞9:37.568151␞10:140.990557␞5:公開ピン可␞1:緑"
+    },
+    {
+      "row": 4668,
+      "name": "相馬盛胤",
+      "yearText": "福島県相馬郡新地町［07561］",
+      "title": "新地城跡",
+      "body": "相馬氏の北辺防衛拠点。盛胤の代に整備されたとされ、1589年に伊達方に移った。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：福島県相馬郡新地町［07561］。\n公開参照点：北緯37.880348、東経140.922909。見学色：黄。位置種別：公表史跡POI。\n【見学・利用上の注意】丘陵・濠・私有区画へ立ち入らず、公表案内の範囲から情報を閲覧。\n位置出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0、帰属表示必須。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。人物経歴の獲得は④のB合格関係と別の公開承認に従います。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-shinchi-2026-11-28",
+      "sourceId": "sg2site-a-soma-shinchi-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 614,
+      "master": {
+        "row": 620,
+        "title": "新地城跡",
+        "municipality": "福島県相馬郡新地町",
+        "body": "相馬氏の北辺防衛拠点。盛胤の代に整備されたとされ、1589年に伊達方に移った。",
+        "accuracy": "実地点確認済",
+        "review": "地点確認済",
+        "id": "sg2site-a-soma-shinchi-2026-11-28",
+        "representative": "07561",
+        "lat": "37.880348",
+        "lon": "140.922909",
+        "sourceIds": [
+          "sg2src-a-soma-shinchi-2026-11-28",
+          "sg2src-a-soma-maruyama-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28",
+          "sg2src-a-soma-poi-20261128"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "07561"
+        ]
+      },
+      "links": [],
+      "pin": {
+        "lat": 37.880348,
+        "lon": 140.922909,
+        "color": "黄",
+        "positionKind": "公表史跡POI"
+      },
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-shinchi-2026-11-28|v1␝4:新地城跡␞39:相馬氏の北辺防衛拠点。盛胤の代に整備されたとされ、1589年に伊達方に移った。␞5:07561␞5:07561␞9:37.880348␞10:140.922909␞5:公開ピン可␞1:黄"
+    },
+    {
+      "row": 4669,
+      "name": "相馬盛胤",
+      "yearText": "福島県相馬郡新地町［07561］",
+      "title": "駒ヶ嶺城跡",
+      "body": "新地城を支えるため盛胤が築いたと伝わる城。白鳥神社北東の丘陵に郭跡があると町の資料が紹介する。1589年伊達方へ。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：福島県相馬郡新地町［07561］。\n公開参照点：北緯37.851835、東経140.916483。見学色：黄。位置種別：公表史跡POI。\n【見学・利用上の注意】丘陵・土塁・私有区画への立入を促さない。白鳥神社本殿と区別。\n位置出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0、帰属表示必須。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。人物経歴の獲得は④のB合格関係と別の公開承認に従います。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-koma-2026-11-28",
+      "sourceId": "sg2site-a-soma-koma-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 615,
+      "master": {
+        "row": 621,
+        "title": "駒ヶ嶺城跡",
+        "municipality": "福島県相馬郡新地町",
+        "body": "新地城を支えるため盛胤が築いたと伝わる城。白鳥神社北東の丘陵に郭跡があると町の資料が紹介する。1589年伊達方へ。",
+        "accuracy": "実地点確認済",
+        "review": "地点確認済",
+        "id": "sg2site-a-soma-koma-2026-11-28",
+        "representative": "07561",
+        "lat": "37.851835",
+        "lon": "140.916483",
+        "sourceIds": [
+          "sg2src-a-soma-shinchi-2026-11-28",
+          "sg2src-a-soma-maruyama-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28",
+          "sg2src-a-soma-poi-20261128"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "07561"
+        ]
+      },
+      "links": [],
+      "pin": {
+        "lat": 37.851835,
+        "lon": 140.916483,
+        "color": "黄",
+        "positionKind": "公表史跡POI"
+      },
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-koma-2026-11-28|v1␝5:駒ヶ嶺城跡␞57:新地城を支えるため盛胤が築いたと伝わる城。白鳥神社北東の丘陵に郭跡があると町の資料が紹介する。1589年伊達方へ。␞5:07561␞5:07561␞9:37.851835␞10:140.916483␞5:公開ピン可␞1:黄"
+    },
+    {
+      "row": 4670,
+      "name": "相馬盛胤",
+      "yearText": "宮城県伊具郡丸森町［04341］",
+      "title": "柴小屋館跡（小斎城跡）",
+      "body": "旧相馬領にあり、金山城とともに伊達方との抗争で重要な拠点となった。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：宮城県伊具郡丸森町［04341］。\n公開参照点：北緯37.92077、東経140.827905。見学色：黄。位置種別：公表史跡POI。\n【見学・利用上の注意】神社の案内範囲のみ。斜面・私有区画へ入らない。\n位置出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0、帰属表示必須。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。人物経歴の獲得は④のB合格関係と別の公開承認に従います。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-kosai-2026-11-28",
+      "sourceId": "sg2site-a-soma-kosai-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-kosai-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 619,
+      "master": {
+        "row": 625,
+        "title": "柴小屋館跡（小斎城跡）",
+        "municipality": "宮城県伊具郡丸森町",
+        "body": "旧相馬領にあり、金山城とともに伊達方との抗争で重要な拠点となった。",
+        "accuracy": "実地点確認済",
+        "review": "地点確認済",
+        "id": "sg2site-a-soma-kosai-2026-11-28",
+        "representative": "04341",
+        "lat": "37.92077",
+        "lon": "140.827905",
+        "sourceIds": [
+          "sg2src-a-soma-kosai-2026-11-28",
+          "sg2src-a-soma-maruyama-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28",
+          "sg2src-a-soma-poi-20261128"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "04341"
+        ]
+      },
+      "links": [],
+      "pin": {
+        "lat": 37.92077,
+        "lon": 140.827905,
+        "color": "黄",
+        "positionKind": "公表史跡POI"
+      },
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-kosai-2026-11-28|v1␝11:柴小屋館跡（小斎城跡）␞33:旧相馬領にあり、金山城とともに伊達方との抗争で重要な拠点となった。␞5:04341␞5:04341␞8:37.92077␞10:140.827905␞5:公開ピン可␞1:黄"
+    },
+    {
+      "row": 4671,
+      "name": "相馬盛胤",
+      "yearText": "天文18年（1549）",
+      "title": "父顕胤の死を受け家督を継ぐ",
+      "body": "顕胤の死後、小高城を本拠とする陸奥相馬氏を継いだ。伊達氏との縁戚関係を背景にしつつ、南奥羽での領国経営と防衛を担う立場となった。",
+      "conditions": "【経歴の直接獲得史跡】\n小高城跡（相馬小高神社）（福島県南相馬市［07212］／史跡ID:sg2site-a-soma-odaka-2026-11-28）\n上記の対象自治体のいずれかを制覇したとき、同一経歴IDにつき一度だけ獲得。ピンへの接近は不要。未承認史跡・見学制限への接近を促さない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-inherit-2026-11-28",
+      "sourceId": "sg2hist-a-soma-inherit-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-odaka-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 653,
+      "master": {
+        "row": 1895,
+        "name": "相馬盛胤",
+        "yearText": "天文18年（1549）",
+        "title": "父顕胤の死を受け家督を継ぐ",
+        "body": "顕胤の死後、小高城を本拠とする陸奥相馬氏を継いだ。伊達氏との縁戚関係を背景にしつつ、南奥羽での領国経営と防衛を担う立場となった。",
+        "adoption": "採用候補",
+        "start": "1549",
+        "end": "",
+        "id": "sg2hist-a-soma-inherit-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-family-2026-11-28",
+          "sg2src-a-soma-bio-2026-11-28",
+          "sg2src-a-soma-odaka-2026-11-28",
+          "sg2src-a-soma-minami-2026-11-28"
+        ],
+        "order": "10",
+        "review": "B合格"
+      },
+      "links": [
+        {
+          "row": 1233,
+          "personId": "sg-added-soma-moritane-20261128",
+          "historyId": "sg2hist-a-soma-inherit-2026-11-28",
+          "siteId": "sg2site-a-soma-odaka-2026-11-28",
+          "sourceIds": [
+            "sg2src-a-soma-odaka-2026-11-28",
+            "sg2src-a-soma-family-2026-11-28",
+            "sg2src-a-soma-bio-2026-11-28"
+          ],
+          "classification": "出来事直接（史料）",
+          "bStatus": "合格",
+          "linkDecision": "関係上対象",
+          "adoption": "採用候補"
+        }
+      ],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-inherit-2026-11-28|v2␝156:4:相馬盛胤␞11:天文18年（1549）␞13:父顕胤の死を受け家督を継ぐ␞64:顕胤の死後、小高城を本拠とする陸奥相馬氏を継いだ。伊達氏との縁戚関係を背景にしつつ、南奥羽での領国経営と防衛を担う立場となった。␞4:1549␞0:␞31:sg-added-soma-moritane-20261128␞2:10␞103:sg-added-soma-moritane-20261128>sg2hist-a-soma-inherit-2026-11-28>sg2site-a-soma-odaka-2026-11-28>07212"
+    },
+    {
+      "row": 4672,
+      "name": "相馬盛胤",
+      "yearText": "天文18年（1549）頃説（年次未確定）",
+      "title": "妹の婚姻を通じて田村氏との縁を結ぶ",
+      "body": "顕胤の娘で盛胤の妹が田村清顕の正室となった。二次資料では1549年頃に盛胤が縁組を進めたとされる。後に夫妻の娘・愛姫は伊達政宗の正室となり、相馬・田村・伊達の三氏は婚姻によって結ばれた。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-tamura-2026-11-28",
+      "sourceId": "sg2hist-a-soma-tamura-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-miharu-20261128"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 654,
+      "master": {
+        "row": 1896,
+        "name": "相馬盛胤",
+        "yearText": "天文18年（1549）頃説（年次未確定）",
+        "title": "妹の婚姻を通じて田村氏との縁を結ぶ",
+        "body": "顕胤の娘で盛胤の妹が田村清顕の正室となった。二次資料では1549年頃に盛胤が縁組を進めたとされる。後に夫妻の娘・愛姫は伊達政宗の正室となり、相馬・田村・伊達の三氏は婚姻によって結ばれた。",
+        "adoption": "採用候補",
+        "start": "1549",
+        "end": "",
+        "id": "sg2hist-a-soma-tamura-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-family-2026-11-28",
+          "sg2src-a-soma-bio-2026-11-28",
+          "sg2src-a-soma-minami-2026-11-28",
+          "sg2src-a-soma-miharu-20261128"
+        ],
+        "order": "20",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-tamura-2026-11-28|v2␝198:4:相馬盛胤␞20:天文18年（1549）頃説（年次未確定）␞17:妹の婚姻を通じて田村氏との縁を結ぶ␞93:顕胤の娘で盛胤の妹が田村清顕の正室となった。二次資料では1549年頃に盛胤が縁組を進めたとされる。後に夫妻の娘・愛姫は伊達政宗の正室となり、相馬・田村・伊達の三氏は婚姻によって結ばれた。␞4:1549␞0:␞31:sg-added-soma-moritane-20261128␞2:20␞0:"
+    },
+    {
+      "row": 4673,
+      "name": "相馬盛胤",
+      "yearText": "永禄6年（1563）",
+      "title": "中村城代の離反を鎮める",
+      "body": "中村城代の草野氏らが伊達方に通じて離反した際、盛胤は嫡子義胤とともにこれを鎮めた。次男隆胤を中村城代に置き、北方の備えを固めた。",
+      "conditions": "【経歴の直接獲得史跡】\n中村城跡（西館・西二ノ丸を含む）（福島県相馬市［07209］／史跡ID:sg2site-a-soma-nakamura-2026-11-28）\n上記の対象自治体のいずれかを制覇したとき、同一経歴IDにつき一度だけ獲得。ピンへの接近は不要。未承認史跡・見学制限への接近を促さない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-nakamura1563-2026-11-28",
+      "sourceId": "sg2hist-a-soma-nakamura1563-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-west-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 657,
+      "master": {
+        "row": 1899,
+        "name": "相馬盛胤",
+        "yearText": "永禄6年（1563）",
+        "title": "中村城代の離反を鎮める",
+        "body": "中村城代の草野氏らが伊達方に通じて離反した際、盛胤は嫡子義胤とともにこれを鎮めた。次男隆胤を中村城代に置き、北方の備えを固めた。",
+        "adoption": "採用候補",
+        "start": "1563",
+        "end": "",
+        "id": "sg2hist-a-soma-nakamura1563-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-nakamura-2026-11-28",
+          "sg2src-a-soma-family-2026-11-28",
+          "sg2src-a-soma-west-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [
+        {
+          "row": 1234,
+          "personId": "sg-added-soma-moritane-20261128",
+          "historyId": "sg2hist-a-soma-nakamura1563-2026-11-28",
+          "siteId": "sg2site-a-soma-nakamura-2026-11-28",
+          "sourceIds": [
+            "sg2src-a-soma-nakamura-2026-11-28",
+            "sg2src-a-soma-west-2026-11-28",
+            "sg2src-a-soma-family-2026-11-28"
+          ],
+          "classification": "出来事直接（史料）",
+          "bStatus": "合格",
+          "linkDecision": "関係上対象",
+          "adoption": "採用候補"
+        }
+      ],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-nakamura1563-2026-11-28|v2␝151:4:相馬盛胤␞10:永禄6年（1563）␞11:中村城代の離反を鎮める␞64:中村城代の草野氏らが伊達方に通じて離反した際、盛胤は嫡子義胤とともにこれを鎮めた。次男隆胤を中村城代に置き、北方の備えを固めた。␞4:1563␞0:␞31:sg-added-soma-moritane-20261128␞0:␞111:sg-added-soma-moritane-20261128>sg2hist-a-soma-nakamura1563-2026-11-28>sg2site-a-soma-nakamura-2026-11-28>07209"
+    },
+    {
+      "row": 4674,
+      "name": "相馬盛胤",
+      "yearText": "永禄12年（1569）",
+      "title": "亡妻の菩提のため錦繍寺を開く",
+      "body": "1569年、妻の掛田御前を亡くした盛胤は、その菩提を弔うため堂前に錦繍寺を開いたと伝わる。後の金性寺である。寺は江戸時代以降に移転を重ねており、現在の寺地と創建地は異なる。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-temple-2026-11-28",
+      "sourceId": "sg2hist-a-soma-temple-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-odaka-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 659,
+      "master": {
+        "row": 1903,
+        "name": "相馬盛胤",
+        "yearText": "永禄12年（1569）",
+        "title": "亡妻の菩提のため錦繍寺を開く",
+        "body": "1569年、妻の掛田御前を亡くした盛胤は、その菩提を弔うため堂前に錦繍寺を開いたと伝わる。後の金性寺である。寺は江戸時代以降に移転を重ねており、現在の寺地と創建地は異なる。",
+        "adoption": "採用候補",
+        "start": "1569",
+        "end": "",
+        "id": "sg2hist-a-soma-temple-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-kinsyoji-2026-11-28",
+          "sg2src-a-soma-odaka-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-temple-2026-11-28|v2␝177:4:相馬盛胤␞11:永禄12年（1569）␞14:亡妻の菩提のため錦繍寺を開く␞86:1569年、妻の掛田御前を亡くした盛胤は、その菩提を弔うため堂前に錦繍寺を開いたと伝わる。後の金性寺である。寺は江戸時代以降に移転を重ねており、現在の寺地と創建地は異なる。␞4:1569␞0:␞31:sg-added-soma-moritane-20261128␞0:␞0:"
+    },
+    {
+      "row": 4675,
+      "name": "相馬盛胤",
+      "yearText": "隠居後（1590年前後説）",
+      "title": "中村城西館で晩年を過ごす",
+      "body": "次男隆胤が城代を務めた中村城には、隠居した盛胤が住んだ西館があった。西館は現在の西二ノ丸にあたるとされる。盛胤の居所と、利胤が1611年に本拠を移した出来事は異なる。",
+      "conditions": "【経歴の直接獲得史跡】\n中村城跡（西館・西二ノ丸を含む）（福島県相馬市［07209］／史跡ID:sg2site-a-soma-nakamura-2026-11-28）\n上記の対象自治体のいずれかを制覇したとき、同一経歴IDにつき一度だけ獲得。ピンへの接近は不要。未承認史跡・見学制限への接近を促さない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-west1590-2026-11-28",
+      "sourceId": "sg2hist-a-soma-west1590-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-west-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 662,
+      "master": {
+        "row": 1910,
+        "name": "相馬盛胤",
+        "yearText": "隠居後（1590年前後説）",
+        "title": "中村城西館で晩年を過ごす",
+        "body": "次男隆胤が城代を務めた中村城には、隠居した盛胤が住んだ西館があった。西館は現在の西二ノ丸にあたるとされる。盛胤の居所と、利胤が1611年に本拠を移した出来事は異なる。",
+        "adoption": "採用候補",
+        "start": "1590",
+        "end": "",
+        "id": "sg2hist-a-soma-west1590-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-west-2026-11-28",
+          "sg2src-a-soma-nakamura-2026-11-28",
+          "sg2src-a-soma-family-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [
+        {
+          "row": 1243,
+          "personId": "sg-added-soma-moritane-20261128",
+          "historyId": "sg2hist-a-soma-west1590-2026-11-28",
+          "siteId": "sg2site-a-soma-nakamura-2026-11-28",
+          "sourceIds": [
+            "sg2src-a-soma-west-2026-11-28",
+            "sg2src-a-soma-nakamura-2026-11-28"
+          ],
+          "classification": "本人直接",
+          "bStatus": "合格",
+          "linkDecision": "関係上対象",
+          "adoption": "採用候補"
+        }
+      ],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-west1590-2026-11-28|v2␝174:4:相馬盛胤␞13:隠居後（1590年前後説）␞12:中村城西館で晩年を過ごす␞83:次男隆胤が城代を務めた中村城には、隠居した盛胤が住んだ西館があった。西館は現在の西二ノ丸にあたるとされる。盛胤の居所と、利胤が1611年に本拠を移した出来事は異なる。␞4:1590␞0:␞31:sg-added-soma-moritane-20261128␞0:␞107:sg-added-soma-moritane-20261128>sg2hist-a-soma-west1590-2026-11-28>sg2site-a-soma-nakamura-2026-11-28>07209"
+    },
+    {
+      "row": 4676,
+      "name": "相馬盛胤",
+      "yearText": "福島県相馬市［07209］",
+      "title": "中村城跡（西館・西二ノ丸を含む）",
+      "body": "1563年の中村城代離反後、隆胤が城代となり、隠居した盛胤は西館で過ごしたとされる。のちの中村藩の居城。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：福島県相馬市［07209］。\n公開参照点：北緯37.798046、東経140.914716。見学色：緑。位置種別：公表史跡POI。\n【見学・利用上の注意】城跡公園の公開範囲。西館・死去地点の一点を示さない。\n位置出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0、帰属表示必須。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。人物経歴の獲得は④のB合格関係と別の公開承認に従います。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-nakamura-2026-11-28",
+      "sourceId": "sg2site-a-soma-nakamura-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-west-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-codh-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 665,
+      "master": {
+        "row": 619,
+        "title": "中村城跡（西館・西二ノ丸を含む）",
+        "municipality": "福島県相馬市",
+        "body": "1563年の中村城代離反後、隆胤が城代となり、隠居した盛胤は西館で過ごしたとされる。のちの中村藩の居城。",
+        "accuracy": "実地点確認済",
+        "review": "地点確認済",
+        "id": "sg2site-a-soma-nakamura-2026-11-28",
+        "representative": "07209",
+        "lat": "37.798046",
+        "lon": "140.914716",
+        "sourceIds": [
+          "sg2src-a-soma-nakamura-2026-11-28",
+          "sg2src-a-soma-west-2026-11-28",
+          "sg2src-a-soma-kinsyoji-2026-11-28",
+          "sg2src-a-soma-codh-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "07209"
+        ]
+      },
+      "links": [],
+      "pin": {
+        "lat": 37.798046,
+        "lon": 140.914716,
+        "color": "緑",
+        "positionKind": "公表史跡POI"
+      },
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-nakamura-2026-11-28|v2␝16:中村城跡（西館・西二ノ丸を含む）␞52:1563年の中村城代離反後、隆胤が城代となり、隠居した盛胤は西館で過ごしたとされる。のちの中村藩の居城。␞5:07209␞5:07209␞9:37.798046␞10:140.914716␞5:公開ピン可␞1:緑"
+    },
+    {
+      "row": 4677,
+      "name": "相馬盛胤",
+      "yearText": "福島県南相馬市［07212］",
+      "title": "金性寺（現寺院）",
+      "body": "1569年に盛胤が亡妻の菩提を弔うため堂前に開いた錦繍寺の後身。1840年に小高城跡へ移り、1876年の火災後の移転を経て1889年に別の寺地へ移った。創建地と現在の寺地は異なる。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：福島県南相馬市［07212］。\n公開位置：座標なし（ピンなし自治体獲得可）。見学色は確定対象外。\n【見学・利用上の注意】創建地・旧寺地・現寺地・仮寺務所を区別。適法な座標未確定、一般見学は保証しない。\n公表史実の独自叙述・自治体コードのみ。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。経歴末尾の関連史跡として独立収集。通常の直接経歴獲得には使用しない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-kinsyoji-2026-11-28",
+      "sourceId": "sg2site-a-soma-kinsyoji-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-odaka-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 666,
+      "master": {
+        "row": 622,
+        "title": "金性寺（現寺院）",
+        "municipality": "福島県南相馬市",
+        "body": "1569年に盛胤が亡妻の菩提を弔うため堂前に開いた錦繍寺の後身。1840年に小高城跡へ移り、1876年の火災後の移転を経て1889年に別の寺地へ移った。創建地と現在の寺地は異なる。",
+        "accuracy": "市区町村確認・地点不明",
+        "review": "自治体確認済",
+        "id": "sg2site-a-soma-kinsyoji-2026-11-28",
+        "representative": "07212",
+        "lat": "",
+        "lon": "",
+        "sourceIds": [
+          "sg2src-a-soma-kinsyoji-2026-11-28",
+          "sg2src-a-soma-odaka-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "07212"
+        ]
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": true,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-kinsyoji-2026-11-28|v2␝8:金性寺（現寺院）␞90:1569年に盛胤が亡妻の菩提を弔うため堂前に開いた錦繍寺の後身。1840年に小高城跡へ移り、1876年の火災後の移転を経て1889年に別の寺地へ移った。創建地と現在の寺地は異なる。␞5:07212␞5:07212␞0:␞0:␞7:ピンなし獲得可␞9:未確定（ピンなし）"
+    },
+    {
+      "row": 4678,
+      "name": "相馬盛胤",
+      "yearText": "福島県相馬市［07209］",
+      "title": "円応寺（相馬盛胤墓所）",
+      "body": "真光寺を前身とする寺院。盛胤が葬られたと金性寺の寺伝にあり、南相馬市の歴代当主墓所一覧も円応寺を示す。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：福島県相馬市［07209］。\n公開位置：座標なし（ピンなし自治体獲得可）。見学色は確定対象外。\n【見学・利用上の注意】死去地と墓所を区別。墓域・個別墓標への接近不要。適法な座標未確定。墓所特例は別審査・未発効。\n公表史実の独自叙述・自治体コードのみ。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。経歴末尾の関連史跡として独立収集。通常の直接経歴獲得には使用しない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-ennouji-2026-11-28",
+      "sourceId": "sg2site-a-soma-ennouji-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-miidera-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 667,
+      "master": {
+        "row": 626,
+        "title": "円応寺（相馬盛胤墓所）",
+        "municipality": "福島県相馬市",
+        "body": "真光寺を前身とする寺院。盛胤が葬られたと金性寺の寺伝にあり、南相馬市の歴代当主墓所一覧も円応寺を示す。",
+        "accuracy": "市区町村確認・地点不明",
+        "review": "自治体確認済",
+        "id": "sg2site-a-soma-ennouji-2026-11-28",
+        "representative": "07209",
+        "lat": "",
+        "lon": "",
+        "sourceIds": [
+          "sg2src-a-soma-minami-2026-11-28",
+          "sg2src-a-soma-kinsyoji-2026-11-28",
+          "sg2src-a-soma-miidera-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "07209"
+        ]
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": true,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-ennouji-2026-11-28|v2␝11:円応寺（相馬盛胤墓所）␞51:真光寺を前身とする寺院。盛胤が葬られたと金性寺の寺伝にあり、南相馬市の歴代当主墓所一覧も円応寺を示す。␞5:07209␞5:07209␞0:␞0:␞7:ピンなし獲得可␞9:未確定（ピンなし）"
+    },
+    {
+      "row": 4679,
+      "name": "相馬盛胤",
+      "yearText": "茨城県日立市［08202］",
+      "title": "相馬碑（孫沢原の戦い）",
+      "body": "1562年、相馬盛胤の勢力と佐竹氏が孫沢原で戦った。その戦いで亡くなった将士の供養碑と伝えられ、日立市の指定史跡となっている。碑の建立時期は中世末期と推定される。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：茨城県日立市［08202］。\n公開位置：座標なし（ピンなし自治体獲得可）。見学色は確定対象外。\n【見学・利用上の注意】公表された供養碑の所在自治体のみ。戦場中心・個別碑の位置・通行可否を推測しない。\n日立市指定文化財一覧（CC BY 4.0）を根拠に自治体のみ表示、出典表示必須。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。経歴末尾の関連史跡として独立収集。通常の直接経歴獲得には使用しない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-somahi-2026-11-28",
+      "sourceId": "sg2site-a-soma-somahi-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-hitachi-plan-2026-11-28",
+        "sg2src-a-soma-hitachi-list-2026-11-28",
+        "sg2src-a-soma-hitachi-local-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 681,
+      "master": {
+        "row": 627,
+        "title": "相馬碑（孫沢原の戦い）",
+        "municipality": "茨城県日立市",
+        "body": "1562年、相馬盛胤の勢力と佐竹氏が孫沢原で戦った。その戦いで亡くなった将士の供養碑と伝えられ、日立市の指定史跡となっている。碑の建立時期は中世末期と推定される。",
+        "accuracy": "市区町村確認・地点不明",
+        "review": "自治体確認済",
+        "id": "sg2site-a-soma-somahi-2026-11-28",
+        "representative": "08202",
+        "lat": "",
+        "lon": "",
+        "sourceIds": [
+          "sg2src-a-soma-hitachi-plan-2026-11-28",
+          "sg2src-a-soma-hitachi-list-2026-11-28",
+          "sg2src-a-soma-hitachi-local-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "08202"
+        ]
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": true,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-somahi-2026-11-28|v1␝11:相馬碑（孫沢原の戦い）␞81:1562年、相馬盛胤の勢力と佐竹氏が孫沢原で戦った。その戦いで亡くなった将士の供養碑と伝えられ、日立市の指定史跡となっている。碑の建立時期は中世末期と推定される。␞5:08202␞5:08202␞0:␞0:␞7:ピンなし獲得可␞9:未確定（ピンなし）"
+    },
+    {
+      "row": 4680,
+      "name": "相馬盛胤",
+      "yearText": "永禄11年（1568）4月（旧暦3日説）",
+      "title": "伊達輝宗と小島で戦う",
+      "body": "1568年4月、盛胤は伊達輝宗方と伊達郡小島で戦った。現在の福島県川俣町にあたる。伊達方の瀬上景康がこの戦いで功績を挙げ、御代田郷の一部を与えられたと記録される。相馬と伊達の争いは伊具郡だけでなく内陸の領境にも及んでいた。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-ojima1568-2026-11-28",
+      "sourceId": "sg2hist-a-soma-ojima1568-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-miyoda-2026-11-28",
+        "sg2src-a-soma-terumune-record-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 698,
+      "master": {
+        "row": 1917,
+        "name": "相馬盛胤",
+        "yearText": "永禄11年（1568）4月（旧暦3日説）",
+        "title": "伊達輝宗と小島で戦う",
+        "body": "1568年4月、盛胤は伊達輝宗方と伊達郡小島で戦った。現在の福島県川俣町にあたる。伊達方の瀬上景康がこの戦いで功績を挙げ、御代田郷の一部を与えられたと記録される。相馬と伊達の争いは伊具郡だけでなく内陸の領境にも及んでいた。",
+        "adoption": "採用候補",
+        "start": "1568",
+        "end": "",
+        "id": "sg2hist-a-soma-ojima1568-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-miyoda-2026-11-28",
+          "sg2src-a-soma-terumune-record-2026-11-28",
+          "sg2src-a-soma-family-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-ojima1568-2026-11-28|v1␝208:4:相馬盛胤␞20:永禄11年（1568）4月（旧暦3日説）␞10:伊達輝宗と小島で戦う␞111:1568年4月、盛胤は伊達輝宗方と伊達郡小島で戦った。現在の福島県川俣町にあたる。伊達方の瀬上景康がこの戦いで功績を挙げ、御代田郷の一部を与えられたと記録される。相馬と伊達の争いは伊具郡だけでなく内陸の領境にも及んでいた。␞4:1568␞0:␞31:sg-added-soma-moritane-20261128␞0:␞0:"
+    },
+    {
+      "row": 4681,
+      "name": "相馬盛胤",
+      "yearText": "宮城県仙台市太白区［04104］",
+      "title": "北目城跡（粟野氏の居城）",
+      "body": "戦国期に粟野氏が居城したとされる平城跡。相馬氏と亘理氏をめぐる北目の合戦の伝承が残る地域で、後に伊達政宗も一時居城とした。発掘調査で堀などが見つかっている。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：宮城県仙台市太白区［04104］。\n公開参照点：北緯38.22331、東経140.89724。見学色：黄。位置種別：公表史跡POI。\n【見学・利用上の注意】住宅・道路が混在する広域遺跡。住宅への進入・道路上の停車・戦場への接近を促さない。\n位置出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0、帰属表示必須。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。経歴末尾の関連史跡として独立収集。通常の直接経歴獲得には使用しない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-kitame-2026-11-28",
+      "sourceId": "sg2site-a-soma-kitame-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-kitame-report-2026-11-28",
+        "sg2src-a-soma-kitame-poi-2026-11-28",
+        "sg2src-a-soma-sawaki-variant-2026-11-28",
+        "sg2src-a-soma-natori-local-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "version": "v1",
+      "sourceMatch": "一致",
+      "engineRow": 699,
+      "master": {
+        "row": 629,
+        "title": "北目城跡（粟野氏の居城）",
+        "municipality": "宮城県仙台市太白区",
+        "body": "戦国期に粟野氏が居城したとされる平城跡。相馬氏と亘理氏をめぐる北目の合戦の伝承が残る地域で、後に伊達政宗も一時居城とした。発掘調査で堀などが見つかっている。",
+        "accuracy": "実地点確認済",
+        "review": "地点確認済",
+        "id": "sg2site-a-soma-kitame-2026-11-28",
+        "representative": "04104",
+        "lat": "38.22331",
+        "lon": "140.89724",
+        "sourceIds": [
+          "sg2src-a-soma-kitame-report-2026-11-28",
+          "sg2src-a-soma-kitame-poi-2026-11-28",
+          "sg2src-a-soma-sawaki-variant-2026-11-28",
+          "sg2src-a-soma-natori-local-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "04104"
+        ]
+      },
+      "links": [],
+      "pin": {
+        "lat": 38.22331,
+        "lon": 140.89724,
+        "color": "黄",
+        "positionKind": "公表史跡POI"
+      },
+      "relatedOnly": true,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-kitame-2026-11-28|v1␝12:北目城跡（粟野氏の居城）␞78:戦国期に粟野氏が居城したとされる平城跡。相馬氏と亘理氏をめぐる北目の合戦の伝承が残る地域で、後に伊達政宗も一時居城とした。発掘調査で堀などが見つかっている。␞5:04104␞5:04104␞8:38.22331␞9:140.89724␞5:公開ピン可␞1:黄"
+    },
+    {
+      "row": 4682,
+      "name": "相馬盛胤",
+      "yearText": "天文22年（1553）頃",
+      "title": "懸田氏滅亡後、妻方の藤田氏が相馬家に仕える",
+      "body": "1553年頃、伊達氏との争いで懸田氏が滅びた。南相馬市の藤田家所蔵文書の解説によれば、懸田氏に連なる藤田氏の人物は、盛胤の妻である姉を頼って相馬家の家臣となった。藤田家はその後も代々相馬家に仕えた。伊達氏との対立が、婚姻によって結ばれた一族の行く末にも影響したことがうかがえる。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-kaketa-2026-11-28",
+      "sourceId": "sg2hist-a-soma-kaketa-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a59-ashina-date-civilwar-20261121",
+        "sg2src-a-soma-kaketa-castle-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-fujita-city-20261128",
+        "sg2src-a-soma-kaketa-npo-20261128"
+      ],
+      "version": "v4",
+      "sourceMatch": "一致",
+      "engineRow": 711,
+      "master": {
+        "row": 1897,
+        "name": "相馬盛胤",
+        "yearText": "天文22年（1553）頃",
+        "title": "懸田氏滅亡後、妻方の藤田氏が相馬家に仕える",
+        "body": "1553年頃、伊達氏との争いで懸田氏が滅びた。南相馬市の藤田家所蔵文書の解説によれば、懸田氏に連なる藤田氏の人物は、盛胤の妻である姉を頼って相馬家の家臣となった。藤田家はその後も代々相馬家に仕えた。伊達氏との対立が、婚姻によって結ばれた一族の行く末にも影響したことがうかがえる。",
+        "adoption": "採用候補",
+        "start": "1553",
+        "end": "",
+        "id": "sg2hist-a-soma-kaketa-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-bio-2026-11-28",
+          "sg2src-a-soma-family-2026-11-28",
+          "sg2src-a59-ashina-date-civilwar-20261121",
+          "sg2src-a-soma-kaketa-castle-2026-11-28",
+          "sg2src-a-soma-kinsyoji-2026-11-28",
+          "sg2src-a-soma-fujita-city-20261128",
+          "sg2src-a-soma-kaketa-npo-20261128"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-kaketa-2026-11-28|v4␝239:4:相馬盛胤␞12:天文22年（1553）頃␞21:懸田氏滅亡後、妻方の藤田氏が相馬家に仕える␞139:1553年頃、伊達氏との争いで懸田氏が滅びた。南相馬市の藤田家所蔵文書の解説によれば、懸田氏に連なる藤田氏の人物は、盛胤の妻である姉を頼って相馬家の家臣となった。藤田家はその後も代々相馬家に仕えた。伊達氏との対立が、婚姻によって結ばれた一族の行く末にも影響したことがうかがえる。␞4:1553␞0:␞31:sg-added-soma-moritane-20261128␞0:␞0:"
+    },
+    {
+      "row": 4683,
+      "name": "相馬盛胤",
+      "yearText": "天正17年（1589）5月頃",
+      "title": "新地・駒ヶ嶺を伊達氏に奪われる",
+      "body": "伊達政宗が北辺へ進出し、新地城と駒ヶ嶺城が相馬氏の手を離れた。隠居後の盛胤にも援軍の動きがあったとする二次資料があり、父子の領国防衛は大きな転機を迎えた。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-loss1589-2026-11-28",
+      "sourceId": "sg2hist-a-soma-loss1589-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 717,
+      "master": {
+        "row": 1909,
+        "name": "相馬盛胤",
+        "yearText": "天正17年（1589）5月頃",
+        "title": "新地・駒ヶ嶺を伊達氏に奪われる",
+        "body": "伊達政宗が北辺へ進出し、新地城と駒ヶ嶺城が相馬氏の手を離れた。隠居後の盛胤にも援軍の動きがあったとする二次資料があり、父子の領国防衛は大きな転機を迎えた。",
+        "adoption": "採用候補",
+        "start": "1589",
+        "end": "",
+        "id": "sg2hist-a-soma-loss1589-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-shinchi-2026-11-28",
+          "sg2src-a-soma-family-2026-11-28",
+          "sg2src-a-soma-bio-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-loss1589-2026-11-28|v2␝172:4:相馬盛胤␞14:天正17年（1589）5月頃␞15:新地・駒ヶ嶺を伊達氏に奪われる␞77:伊達政宗が北辺へ進出し、新地城と駒ヶ嶺城が相馬氏の手を離れた。隠居後の盛胤にも援軍の動きがあったとする二次資料があり、父子の領国防衛は大きな転機を迎えた。␞4:1589␞0:␞31:sg-added-soma-moritane-20261128␞0:␞0:"
+    },
+    {
+      "row": 4684,
+      "name": "相馬盛胤",
+      "yearText": "宮城県伊具郡丸森町［04341］",
+      "title": "丸山城跡（丸森城）",
+      "body": "伊達稙宗の晩年の居所。旧隠居領をめぐる相馬・伊達の領有争いの背景を伝える。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：宮城県伊具郡丸森町［04341］。\n公開参照点：北緯37.91057、東経140.774372。見学色：黄。位置種別：公表史跡POI。\n【見学・利用上の注意】山城につき公表案内・安全な範囲のみ。盛胤本人の滞在地点ではない。\n位置出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0、帰属表示必須。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。経歴末尾の関連史跡として独立収集。通常の直接経歴獲得には使用しない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-maruyama-2026-11-28",
+      "sourceId": "sg2site-a-soma-maruyama-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 718,
+      "master": {
+        "row": 623,
+        "title": "丸山城跡（丸森城）",
+        "municipality": "宮城県伊具郡丸森町",
+        "body": "伊達稙宗の晩年の居所。旧隠居領をめぐる相馬・伊達の領有争いの背景を伝える。",
+        "accuracy": "実地点確認済",
+        "review": "地点確認済",
+        "id": "sg2site-a-soma-maruyama-2026-11-28",
+        "representative": "04341",
+        "lat": "37.91057",
+        "lon": "140.774372",
+        "sourceIds": [
+          "sg2src-a-soma-maruyama-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28",
+          "sg2src-a-soma-poi-20261128"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "04341"
+        ]
+      },
+      "links": [],
+      "pin": {
+        "lat": 37.91057,
+        "lon": 140.774372,
+        "color": "黄",
+        "positionKind": "公表史跡POI"
+      },
+      "relatedOnly": true,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-maruyama-2026-11-28|v2␝9:丸山城跡（丸森城）␞37:伊達稙宗の晩年の居所。旧隠居領をめぐる相馬・伊達の領有争いの背景を伝える。␞5:04341␞5:04341␞8:37.91057␞10:140.774372␞5:公開ピン可␞1:黄"
+    },
+    {
+      "row": 4685,
+      "name": "相馬盛胤",
+      "yearText": "宮城県伊具郡丸森町［04341］",
+      "title": "金山城跡",
+      "body": "相馬家臣によって築かれたとされる城。伊達・相馬の抗争を経て1584年に伊達方へ移った。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：宮城県伊具郡丸森町［04341］。\n公開参照点：北緯37.89655、東経140.800358。見学色：赤。位置種別：公表史跡POI。\n【見学・利用上の注意】石垣崩落による立入自粛。立入・現地接近・登城を促さない。\n位置出典：『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0、帰属表示必須。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。人物経歴の獲得は④のB合格関係と別の公開承認に従います。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-kaneyama-2026-11-28",
+      "sourceId": "sg2site-a-soma-kaneyama-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-kaneyama-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 719,
+      "master": {
+        "row": 624,
+        "title": "金山城跡",
+        "municipality": "宮城県伊具郡丸森町",
+        "body": "相馬家臣によって築かれたとされる城。伊達・相馬の抗争を経て1584年に伊達方へ移った。",
+        "accuracy": "実地点確認済",
+        "review": "地点確認済",
+        "id": "sg2site-a-soma-kaneyama-2026-11-28",
+        "representative": "04341",
+        "lat": "37.89655",
+        "lon": "140.800358",
+        "sourceIds": [
+          "sg2src-a-soma-kaneyama-2026-11-28",
+          "sg2src-a-soma-maruyama-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28",
+          "sg2src-a-soma-poi-20261128"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "04341"
+        ]
+      },
+      "links": [],
+      "pin": {
+        "lat": 37.89655,
+        "lon": 140.800358,
+        "color": "赤",
+        "positionKind": "公表史跡POI"
+      },
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-kaneyama-2026-11-28|v2␝4:金山城跡␞43:相馬家臣によって築かれたとされる城。伊達・相馬の抗争を経て1584年に伊達方へ移った。␞5:04341␞5:04341␞8:37.89655␞10:140.800358␞5:公開ピン可␞1:赤"
+    },
+    {
+      "row": 4686,
+      "name": "相馬盛胤",
+      "yearText": null,
+      "title": "相馬盛胤｜人物紹介",
+      "body": "小高城を本拠とした陸奥相馬氏の戦国大名。父顕胤の跡を継ぎ、義胤とともに伊具郡や北辺をめぐって伊達氏と争った。1578年に隠居した後も家の防衛を支え、中村城西館で晩年を過ごしたとされる。1601年に死去したと伝わる（1602年説もある）。",
+      "conditions": "人物紹介のみ。史跡・経歴カードの取得条件と公開位置は、それぞれの独立承認データに従います。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "人物紹介",
+      "id": "sg-added-soma-moritane-20261128",
+      "sourceId": null,
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-okada-2026-11-28"
+      ],
+      "version": "v3",
+      "sourceMatch": "一致",
+      "engineRow": 723,
+      "master": {
+        "row": 131,
+        "personId": "sg-added-soma-moritane-20261128",
+        "name": "相馬盛胤"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝人物紹介|sg-added-soma-moritane-20261128|v3␝4:相馬盛胤␞118:小高城を本拠とした陸奥相馬氏の戦国大名。父顕胤の跡を継ぎ、義胤とともに伊具郡や北辺をめぐって伊達氏と争った。1578年に隠居した後も家の防衛を支え、中村城西館で晩年を過ごしたとされる。1601年に死去したと伝わる（1602年説もある）。"
+    },
+    {
+      "row": 4687,
+      "name": "相馬盛胤",
+      "yearText": "天正4～12年（1576～1584）",
+      "title": "金山・小斎をめぐる伊達氏との抗争",
+      "body": "相馬氏は伊達氏との抗争の中で、伊具郡の金山・小斎などをめぐって攻防を続けた。盛胤が1578年に義胤へ家督を譲った後も対立は続き、1584年には田村清顕の仲介で和睦が成立した。後半の戦いや和平を盛胤一人の事績とはしない。",
+      "conditions": "【経歴の直接獲得史跡】\n金山城跡（宮城県伊具郡丸森町［04341］／史跡ID:sg2site-a-soma-kaneyama-2026-11-28）\n柴小屋館跡（小斎城跡）（宮城県伊具郡丸森町［04341］／史跡ID:sg2site-a-soma-kosai-2026-11-28）\n上記の対象自治体のいずれかを制覇したとき、同一経歴IDにつき一度だけ獲得。ピンへの接近は不要。未承認史跡・見学制限への接近を促さない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-war-2026-11-28",
+      "sourceId": "sg2hist-a-soma-war-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-kaneyama-2026-11-28",
+        "sg2src-a-soma-kosai-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "version": "v3",
+      "sourceMatch": "一致",
+      "engineRow": 724,
+      "master": {
+        "row": 1905,
+        "name": "相馬盛胤",
+        "yearText": "天正4～12年（1576～1584）",
+        "title": "金山・小斎をめぐる伊達氏との抗争",
+        "body": "相馬氏は伊達氏との抗争の中で、伊具郡の金山・小斎などをめぐって攻防を続けた。盛胤が1578年に義胤へ家督を譲った後も対立は続き、1584年には田村清顕の仲介で和睦が成立した。後半の戦いや和平を盛胤一人の事績とはしない。",
+        "adoption": "採用候補",
+        "start": "1576",
+        "end": "1584",
+        "id": "sg2hist-a-soma-war-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-maruyama-2026-11-28",
+          "sg2src-a-soma-kaneyama-2026-11-28",
+          "sg2src-a-soma-kosai-2026-11-28",
+          "sg2src-a-soma-minami-2026-11-28",
+          "sg2src-a-soma-bio-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [
+        {
+          "row": 1239,
+          "personId": "sg-added-soma-moritane-20261128",
+          "historyId": "sg2hist-a-soma-war-2026-11-28",
+          "siteId": "sg2site-a-soma-kaneyama-2026-11-28",
+          "sourceIds": [
+            "sg2src-a-soma-kaneyama-2026-11-28",
+            "sg2src-a-soma-maruyama-2026-11-28",
+            "sg2src-a-soma-bio-2026-11-28"
+          ],
+          "classification": "出来事直接（公的伝承）",
+          "bStatus": "合格",
+          "linkDecision": "関係上対象",
+          "adoption": "採用候補"
+        },
+        {
+          "row": 1240,
+          "personId": "sg-added-soma-moritane-20261128",
+          "historyId": "sg2hist-a-soma-war-2026-11-28",
+          "siteId": "sg2site-a-soma-kosai-2026-11-28",
+          "sourceIds": [
+            "sg2src-a-soma-kosai-2026-11-28",
+            "sg2src-a-soma-maruyama-2026-11-28",
+            "sg2src-a-soma-bio-2026-11-28"
+          ],
+          "classification": "出来事直接（公的伝承）",
+          "bStatus": "合格",
+          "linkDecision": "関係上対象",
+          "adoption": "採用候補"
+        }
+      ],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-war-2026-11-28|v3␝214:4:相馬盛胤␞18:天正4～12年（1576～1584）␞16:金山・小斎をめぐる伊達氏との抗争␞109:相馬氏は伊達氏との抗争の中で、伊具郡の金山・小斎などをめぐって攻防を続けた。盛胤が1578年に義胤へ家督を譲った後も対立は続き、1584年には田村清顕の仲介で和睦が成立した。後半の戦いや和平を盛胤一人の事績とはしない。␞4:1576␞4:1584␞31:sg-added-soma-moritane-20261128␞0:␞202:sg-added-soma-moritane-20261128>sg2hist-a-soma-war-2026-11-28>sg2site-a-soma-kaneyama-2026-11-28>04341\nsg-added-soma-moritane-20261128>sg2hist-a-soma-war-2026-11-28>sg2site-a-soma-kosai-2026-11-28>04341"
+    },
+    {
+      "row": 4688,
+      "name": "相馬盛胤",
+      "yearText": "慶長6年（1601）説／1602年説あり",
+      "title": "中村城で死去し、円応寺に葬られる",
+      "body": "盛胤は1601年に中村城で死去したと金性寺の由緒に伝わる。没年には1602年説もある。真光寺、現在の円応寺に葬られたとされ、息子義胤が眠る同慶寺とは墓所が異なる。",
+      "conditions": "【経歴の直接獲得史跡】\n中村城跡（西館・西二ノ丸を含む）（福島県相馬市［07209］／史跡ID:sg2site-a-soma-nakamura-2026-11-28）\n上記の対象自治体のいずれかを制覇したとき、同一経歴IDにつき一度だけ獲得。ピンへの接近は不要。未承認史跡・見学制限への接近を促さない。\n【B墓所特例・経歴v3】TOMB-SOMA-MORITANE-A-20261128：円応寺（相馬盛胤墓所）（福島県相馬市［07209］／史跡ID:sg2site-a-soma-ennouji-2026-11-28／史跡v2・⑥4678）。通常取得自治体と同一のため追加自治体なし、OR集合は07209のみ。死去経歴1枚限り。墓所はピンなし、墓域・個別墓標への接近不要。本人承認・C QA前は未発効。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-death-2026-11-28",
+      "sourceId": "sg2hist-a-soma-death-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-miidera-2026-11-28"
+      ],
+      "version": "v3",
+      "sourceMatch": "一致",
+      "engineRow": 725,
+      "master": {
+        "row": 1913,
+        "name": "相馬盛胤",
+        "yearText": "慶長6年（1601）説／1602年説あり",
+        "title": "中村城で死去し、円応寺に葬られる",
+        "body": "盛胤は1601年に中村城で死去したと金性寺の由緒に伝わる。没年には1602年説もある。真光寺、現在の円応寺に葬られたとされ、息子義胤が眠る同慶寺とは墓所が異なる。",
+        "adoption": "採用候補",
+        "start": "1601",
+        "end": "",
+        "id": "sg2hist-a-soma-death-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-shinchi-2026-11-28",
+          "sg2src-a-soma-kinsyoji-2026-11-28",
+          "sg2src-a-soma-minami-2026-11-28",
+          "sg2src-a-soma-nakamura-2026-11-28",
+          "sg2src-a-soma-miidera-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [
+        {
+          "row": 1244,
+          "personId": "sg-added-soma-moritane-20261128",
+          "historyId": "sg2hist-a-soma-death-2026-11-28",
+          "siteId": "sg2site-a-soma-nakamura-2026-11-28",
+          "sourceIds": [
+            "sg2src-a-soma-kinsyoji-2026-11-28",
+            "sg2src-a-soma-shinchi-2026-11-28",
+            "sg2src-a-soma-nakamura-2026-11-28"
+          ],
+          "classification": "出来事直接（公的伝承）",
+          "bStatus": "合格",
+          "linkDecision": "関係上対象",
+          "adoption": "採用候補"
+        }
+      ],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-death-2026-11-28|v3␝183:4:相馬盛胤␞20:慶長6年（1601）説／1602年説あり␞16:中村城で死去し、円応寺に葬られる␞81:盛胤は1601年に中村城で死去したと金性寺の由緒に伝わる。没年には1602年説もある。真光寺、現在の円応寺に葬られたとされ、息子義胤が眠る同慶寺とは墓所が異なる。␞4:1601␞0:␞31:sg-added-soma-moritane-20261128␞0:␞104:sg-added-soma-moritane-20261128>sg2hist-a-soma-death-2026-11-28>sg2site-a-soma-nakamura-2026-11-28>07209"
+    },
+    {
+      "row": 4689,
+      "name": "相馬盛胤",
+      "yearText": "永禄5年（1562）",
+      "title": "佐竹領へ進出し孫沢原で戦う",
+      "body": "盛胤は常陸の佐竹氏の領域へ兵を進め、孫沢原で戦った。現在の茨城県日立市多賀町のあたりである。この戦いで命を落とした将士を供養する碑と伝わる相馬碑が残り、相馬氏の南方への勢力拡大と抗争の歴史を伝えている。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-magosawa1562-2026-11-28",
+      "sourceId": "sg2hist-a-soma-magosawa1562-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-hitachi-plan-2026-11-28",
+        "sg2src-a-soma-hitachi-list-2026-11-28",
+        "sg2src-a-soma-hitachi-local-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 726,
+      "master": {
+        "row": 1914,
+        "name": "相馬盛胤",
+        "yearText": "永禄5年（1562）",
+        "title": "佐竹領へ進出し孫沢原で戦う",
+        "body": "盛胤は常陸の佐竹氏の領域へ兵を進め、孫沢原で戦った。現在の茨城県日立市多賀町のあたりである。この戦いで命を落とした将士を供養する碑と伝わる相馬碑が残り、相馬氏の南方への勢力拡大と抗争の歴史を伝えている。",
+        "adoption": "採用候補",
+        "start": "1562",
+        "end": "",
+        "id": "sg2hist-a-soma-magosawa1562-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-hitachi-plan-2026-11-28",
+          "sg2src-a-soma-hitachi-list-2026-11-28",
+          "sg2src-a-soma-hitachi-local-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-magosawa1562-2026-11-28|v2␝191:4:相馬盛胤␞10:永禄5年（1562）␞13:佐竹領へ進出し孫沢原で戦う␞101:盛胤は常陸の佐竹氏の領域へ兵を進め、孫沢原で戦った。現在の茨城県日立市多賀町のあたりである。この戦いで命を落とした将士を供養する碑と伝わる相馬碑が残り、相馬氏の南方への勢力拡大と抗争の歴史を伝えている。␞4:1562␞0:␞31:sg-added-soma-moritane-20261128␞0:␞0:"
+    },
+    {
+      "row": 4690,
+      "name": "相馬盛胤",
+      "yearText": "天正8年（1580）伝承",
+      "title": "郷胤とともに宝蔵寺を保護する",
+      "body": "鹿島町史に収められた寺の伝承によると、隠居後の盛胤は子の郷胤とともに宝蔵寺などを保護した。1580年には父子が古い梵鐘の鋳直しに関わったと伝わる。家督を譲った後も地域の寺院と関わりを持っていたことを伝える話である。",
+      "conditions": "【経歴の直接獲得史跡】\n宝蔵寺（北海老）（福島県南相馬市［07212］／史跡ID:sg2site-a-soma-hozouji-2026-11-28）\n上記の対象自治体のいずれかを制覇したとき、同一経歴IDにつき一度だけ獲得。ピンへの接近は不要。未承認史跡・見学制限への接近を促さない。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-hozouji1580-2026-11-28",
+      "sourceId": "sg2hist-a-soma-hozouji1580-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-kashima-history-2026-11-28",
+        "sg2src-a-soma-hozouji-city-2026-11-28"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 727,
+      "master": {
+        "row": 1915,
+        "name": "相馬盛胤",
+        "yearText": "天正8年（1580）伝承",
+        "title": "郷胤とともに宝蔵寺を保護する",
+        "body": "鹿島町史に収められた寺の伝承によると、隠居後の盛胤は子の郷胤とともに宝蔵寺などを保護した。1580年には父子が古い梵鐘の鋳直しに関わったと伝わる。家督を譲った後も地域の寺院と関わりを持っていたことを伝える話である。",
+        "adoption": "採用候補",
+        "start": "1580",
+        "end": "",
+        "id": "sg2hist-a-soma-hozouji1580-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-kashima-history-2026-11-28",
+          "sg2src-a-soma-hozouji-city-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [
+        {
+          "row": 1247,
+          "personId": "sg-added-soma-moritane-20261128",
+          "historyId": "sg2hist-a-soma-hozouji1580-2026-11-28",
+          "siteId": "sg2site-a-soma-hozouji-2026-11-28",
+          "sourceIds": [
+            "sg2src-a-soma-kashima-history-2026-11-28",
+            "sg2src-a-soma-hozouji-city-2026-11-28"
+          ],
+          "classification": "出来事直接（公的伝承）",
+          "bStatus": "合格",
+          "linkDecision": "関係上対象",
+          "adoption": "採用候補"
+        }
+      ],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-hozouji1580-2026-11-28|v2␝200:4:相馬盛胤␞12:天正8年（1580）伝承␞14:郷胤とともに宝蔵寺を保護する␞107:鹿島町史に収められた寺の伝承によると、隠居後の盛胤は子の郷胤とともに宝蔵寺などを保護した。1580年には父子が古い梵鐘の鋳直しに関わったと伝わる。家督を譲った後も地域の寺院と関わりを持っていたことを伝える話である。␞4:1580␞0:␞31:sg-added-soma-moritane-20261128␞0:␞109:sg-added-soma-moritane-20261128>sg2hist-a-soma-hozouji1580-2026-11-28>sg2site-a-soma-hozouji-2026-11-28>07212"
+    },
+    {
+      "row": 4691,
+      "name": "相馬盛胤",
+      "yearText": "福島県南相馬市［07212］",
+      "title": "宝蔵寺（北海老）",
+      "body": "北海老の古刹。鹿島町史によれば、盛胤・郷胤父子による寺領寄進や1580年の梵鐘改鋳に関する伝承がある。市指定天然記念物の楓と大モミも伝わる。",
+      "conditions": "【史跡の公開位置・収集】\n所在地：福島県南相馬市［07212］。\n公開参照点：北緯37.708721、東経140.995441。見学色：黄。位置種別：公表案内地点（宝蔵寺駐車場）。\n【見学・利用上の注意】寺院管理者・現地案内を優先。寺域・梵鐘・本人立位とは異なる公表駐車場。近接・駐車・立入を促さない。災害時の避難活動を妨げない。\n位置出典：国土地理院「指定緊急避難場所（津波）データ」をもとに日本見風録が史跡情報点として表示。https://cyberjapandata.gsi.go.jp/xyz/skhb05/10/913/396.geojson（確認日2026-11-28、PDL1.0、出典・加工明示）。Cは最新市公式指定・配布データ再確認、災害種別・利用上の注意を表示し、避難案内・安全保証と混同しない。条件未充足なら配信禁止。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。人物経歴の獲得は④のB合格関係と別の公開承認に従います。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "史跡",
+      "id": "sg2site-a-soma-hozouji-2026-11-28",
+      "sourceId": "sg2site-a-soma-hozouji-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-kashima-history-2026-11-28",
+        "sg2src-a-soma-hozouji-city-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-hozouji-gsi-20261128"
+      ],
+      "version": "v2",
+      "sourceMatch": "一致",
+      "engineRow": 728,
+      "master": {
+        "row": 628,
+        "title": "宝蔵寺（北海老）",
+        "municipality": "福島県南相馬市",
+        "body": "北海老の古刹。鹿島町史によれば、盛胤・郷胤父子による寺領寄進や1580年の梵鐘改鋳に関する伝承がある。市指定天然記念物の楓と大モミも伝わる。",
+        "accuracy": "実地点確認済",
+        "review": "地点確認済",
+        "id": "sg2site-a-soma-hozouji-2026-11-28",
+        "representative": "07212",
+        "lat": "37.708721",
+        "lon": "140.995441",
+        "sourceIds": [
+          "sg2src-a-soma-kashima-history-2026-11-28",
+          "sg2src-a-soma-hozouji-city-2026-11-28",
+          "sg2src-a-soma-code-2026-11-28",
+          "sg2src-a-soma-hozouji-gsi-20261128"
+        ],
+        "rights": "条件付き",
+        "adoption": "採用候補",
+        "codes": [
+          "07212"
+        ]
+      },
+      "links": [],
+      "pin": {
+        "lat": 37.708721,
+        "lon": 140.995441,
+        "color": "黄",
+        "positionKind": "公表案内地点（宝蔵寺駐車場）"
+      },
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝史跡|sg2site-a-soma-hozouji-2026-11-28|v2␝8:宝蔵寺（北海老）␞70:北海老の古刹。鹿島町史によれば、盛胤・郷胤父子による寺領寄進や1580年の梵鐘改鋳に関する伝承がある。市指定天然記念物の楓と大モミも伝わる。␞5:07212␞5:07212␞9:37.708721␞10:140.995441␞5:公開ピン可␞1:黄"
+    },
+    {
+      "row": 4692,
+      "name": "相馬盛胤",
+      "yearText": "永禄7年（1564）説／1563年・1557年説あり",
+      "title": "名取郡北目をめぐる抗争に関わる",
+      "body": "後世の相馬側の記録によれば、盛胤の代に相馬勢は亘理元宗と関係して名取郡北目の粟野氏と争った。合戦の年には1557年、1563年、1564年など異なる記述があり、盛胤本人が城にいたかは分かっていない。相馬氏が北方の勢力関係にも関わっていたことを伝える。",
+      "conditions": "人物獲得時に閲覧（直接獲得史跡なし）。史跡への訪問や接近は不要。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-natori-2026-11-28",
+      "sourceId": "sg2hist-a-soma-natori-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-natori-study-2026-11-28",
+        "sg2src-a-soma-sawaki-variant-2026-11-28",
+        "sg2src-a-soma-natori-local-2026-11-28",
+        "sg2src-a-soma-kitame-report-2026-11-28"
+      ],
+      "version": "v5",
+      "sourceMatch": "一致",
+      "engineRow": 730,
+      "master": {
+        "row": 1900,
+        "name": "相馬盛胤",
+        "yearText": "永禄7年（1564）説／1563年・1557年説あり",
+        "title": "名取郡北目をめぐる抗争に関わる",
+        "body": "後世の相馬側の記録によれば、盛胤の代に相馬勢は亘理元宗と関係して名取郡北目の粟野氏と争った。合戦の年には1557年、1563年、1564年など異なる記述があり、盛胤本人が城にいたかは分かっていない。相馬氏が北方の勢力関係にも関わっていたことを伝える。",
+        "adoption": "採用候補",
+        "start": "1564",
+        "end": "",
+        "id": "sg2hist-a-soma-natori-2026-11-28",
+        "personId": "sg-added-soma-moritane-20261128",
+        "sourceIds": [
+          "sg2src-a-soma-bio-2026-11-28",
+          "sg2src-a-soma-natori-study-2026-11-28",
+          "sg2src-a-soma-sawaki-variant-2026-11-28",
+          "sg2src-a-soma-natori-local-2026-11-28",
+          "sg2src-a-soma-kitame-report-2026-11-28"
+        ],
+        "order": "",
+        "review": "B合格"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝経歴|sg2hist-a-soma-natori-2026-11-28|v5␝233:4:相馬盛胤␞26:永禄7年（1564）説／1563年・1557年説あり␞15:名取郡北目をめぐる抗争に関わる␞125:後世の相馬側の記録によれば、盛胤の代に相馬勢は亘理元宗と関係して名取郡北目の粟野氏と争った。合戦の年には1557年、1563年、1564年など異なる記述があり、盛胤本人が城にいたかは分かっていない。相馬氏が北方の勢力関係にも関わっていたことを伝える。␞4:1564␞0:␞31:sg-added-soma-moritane-20261128␞0:␞0:"
+    },
+    {
+      "row": 4694,
+      "name": "相馬盛胤",
+      "yearText": "1529年〜1601年（1602年説）",
+      "title": "相馬盛胤｜完成版ストーリー",
+      "body": "南奥羽に大きな勢力を築いた伊達稙宗。その外孫にあたると伝わるのが、相馬盛胤である。盛胤は、やがて伊達家と長く戦い続けることになる。血縁で結ばれた二つの家が、領土をめぐって敵味方に分かれる。盛胤の生涯は、戦国の婚姻がもたらす絆と、国を守るための争いが交錯するところにあった。\n\n1529年、盛胤は陸奥の相馬顕胤の子として生まれた。母は伊達稙宗の娘と伝わる。相馬氏の本拠は、太平洋に面する浜通りの小高城。北に伊達氏、南には常陸の佐竹氏という勢力があり、いずれの方面にも自家の領国を越えて争いが広がり得る土地だった。\n\n1549年、父顕胤が没し、盛胤は相馬家を継いだ。家督を得たばかりの頃、妹と三春の田村清顕との縁組を進めたとされる。この夫妻の娘が、のちに伊達政宗の正室となる愛姫である。相馬と伊達、そして田村。三つの家を結ぶ婚姻は、争いをなくすものではなかったが、やがて戦いを収めるためにも重要な意味を持つことになる。\n\n一方、1553年頃、伊達氏との争いで懸田氏が滅びると、その一族に連なる藤田氏の人物が、姉にあたる盛胤の妻を頼った。藤田家は相馬家に仕え、以後も代々家臣となった。滅びる家がある一方で、その血筋や家臣は別の家で命脈を保つ。戦国の婚姻は、城を失った者の行く末にも深く関わっていた。\n\n盛胤の戦いは北方だけではない。1562年には常陸の佐竹領へ兵を進め、孫沢原で戦った。現在の日立市多賀町には、この戦いで命を落とした将士を供養する碑と伝わる相馬碑がある。勢力を伸ばそうとする相馬家の歩みには、それだけの犠牲も伴っていた。\n\n翌1563年、今度は領国内が揺らいだ。北の重要な拠点である中村城で、城代の草野氏らが伊達方に通じて離反したのである。城を預けた家臣が敵に通じることは、国境での敗北にも劣らぬ危機だった。盛胤は嫡子義胤とともにこれを鎮め、次男隆胤を中村城代に据えた。父と子がともに戦い、もう一人の子が要衝を守る。相馬家の防衛は、次の世代も担うものとなっていった。\n\nこの前後には、相馬勢が亘理元宗に関わって名取郡北目の粟野氏と争ったことも伝えられる。しかし、より長く相馬家の命運を左右したのは、伊達氏と領地を接する伊具郡だった。1565年前後、稙宗が没する頃、稙宗の隠居領であった丸森・金山・小斎などをめぐる領有関係が変わり、両家の対立は深まった。\n\n同じ頃、盛胤は海に近い北の領境にも備えを整えていく。新地と駒ヶ嶺である。駒ヶ嶺では当初の屋敷だけでは守りに足りず、城を築いたと伝わる。山側の伊具郡だけでなく、海側からの侵攻にも備える必要があった。1568年4月には内陸の伊達郡小島でも伊達輝宗方と戦った。伊達方の瀬上景康はこの戦いの功によって恩賞を得ている。争いは一つの城や郡だけでは収まらなかった。\n\n合戦の続くなか、盛胤は大切な家族を失う。1569年、妻の掛田御前が亡くなると、その菩提を弔うために堂前に錦繍寺を開いたと伝わる。のちの金性寺である。妻方の一族が相馬家を頼ったことも、妻のために寺が建てられたことも、武家同士の婚姻が政治だけでは語り尽くせないものであったことを物語っている。\n\n1576年頃から、伊具郡の金山や小斎をめぐる伊達・相馬の攻防が続く。戦いのさなかの1578年、盛胤は義胤へ家督を譲った。しかし、家督を譲ることは、直ちに家の政務や防衛から離れることを意味しなかった。父子が別々の城館を拠点とし、連名の書状を出していたことは、相馬家の支配が段階を踏んで次代へ引き継がれたことを示している。\n\n隠居後の盛胤には、戦場とは異なる足跡も残る。1580年には子の郷胤とともに宝蔵寺を保護し、古い梵鐘の鋳直しに関わったと伝わる。その一方、伊達方では若き政宗が相馬との争いのなかで初陣を迎えた。両家とも当主の世代が移り変わろうとしていたが、領境をめぐる争いは終わらなかった。\n\nようやく1584年、田村清顕の仲介によって伊達・相馬間に和睦が成立した。盛胤の妹婿である田村家の当主が、二つの家の間に立ったのである。同じ年、金山城は伊達領となった。争いはひとまず収まったが、領国の姿は変わっていた。\n\nそして1589年、伊達政宗の勢力拡大が、相馬家の北辺を襲った。かつて盛胤が防衛のために整えた新地城と駒ヶ嶺城が、相次いで相馬の手を離れた。隠居した盛胤にも援軍の動きがあったと伝わるが、両城の喪失を防ぐことはできなかった。自らの代に築いた守りの要が、息子の代に失われる。長年にわたり伊達氏と対峙してきた盛胤にとって、領国防衛の大きな転機であった。\n\nだが、相馬の命運は、もはや奥羽の武将同士の力だけでは決まらない時代を迎えていた。1590年、当主の義胤は豊臣秀吉に服属し、所領を認められた。伊達氏との抗争を軸としてきた相馬家も、天下を統べる政権のもとで存続を図ることになった。\n\n盛胤は晩年、中村城の西館で暮らしたとされる。かつて草野氏の離反を鎮め、隆胤を城代に据えた城である。やがて1600年、関ヶ原の戦いを経て、天下の主が変わった。\n\n1601年、盛胤は中村城で世を去ったと伝わる。1602年とする説もある。亡骸は真光寺、現在の円応寺に葬られたという。\n\n1602年には相馬家が領地没収の危機に直面し、義胤や、その子の利胤たちが家の存続に奔走した。\n\n天下を奪った武将ではない。守ろうとした城をすべて守り抜いたわけでもない。それでも盛胤は、伊達氏との長い抗争のなかで相馬家を支え、義胤へと家を引き継いだ。相馬家はその後も存続し、利胤の代には中村城が新たな本拠となる。血縁があっても争い、領土を失っても家をつなぐ。その歩みには、天下統一の陰で自らの土地と家の存続をかけて生きた、もう一つの戦国の姿がある。",
+      "conditions": "完成版ストーリー。公開・解放は承認済み経歴カードの取得状況に従い、未公開経歴や未承認史跡の取得を条件にしません。",
+      "user": "公開OK",
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "handoff": "C候補（別途公開承認）",
+      "kind": "完成版ストーリー",
+      "id": "sg-added-soma-moritane-20261128",
+      "sourceId": null,
+      "personId": "sg-added-soma-moritane-20261128",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-odaka-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-west-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-kaneyama-2026-11-28",
+        "sg2src-a-soma-kosai-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-okada-2026-11-28",
+        "sg2src-a-soma-miidera-2026-11-28",
+        "sg2src-a-soma-miharu-20261128",
+        "sg2src-a-soma-hitachi-plan-2026-11-28",
+        "sg2src-a-soma-hitachi-list-2026-11-28",
+        "sg2src-a-soma-hitachi-local-2026-11-28",
+        "sg2src-a-soma-kashima-history-2026-11-28",
+        "sg2src-a-soma-hozouji-city-2026-11-28",
+        "sg2src-a-soma-natori-study-2026-11-28",
+        "sg2src-a-soma-sawaki-variant-2026-11-28",
+        "sg2src-a-soma-natori-local-2026-11-28",
+        "sg2src-a-soma-kitame-report-2026-11-28",
+        "sg2src-a-soma-miyoda-2026-11-28",
+        "sg2src-a-soma-terumune-record-2026-11-28",
+        "sg2src-a59-ashina-date-civilwar-20261121",
+        "sg2src-a-soma-kaketa-castle-2026-11-28",
+        "sg2src-a-soma-fujita-city-20261128",
+        "sg2src-a-soma-kaketa-npo-20261128"
+      ],
+      "version": "v7",
+      "sourceMatch": "一致",
+      "engineRow": 735,
+      "master": {
+        "row": 131,
+        "personId": "sg-added-soma-moritane-20261128",
+        "name": "相馬盛胤"
+      },
+      "links": [],
+      "pin": null,
+      "relatedOnly": false,
+      "packet": "PUBLIC-v1␝完成版ストーリー|sg-added-soma-moritane-20261128|v7␝4:相馬盛胤␞2366:南奥羽に大きな勢力を築いた伊達稙宗。その外孫にあたると伝わるのが、相馬盛胤である。盛胤は、やがて伊達家と長く戦い続けることになる。血縁で結ばれた二つの家が、領土をめぐって敵味方に分かれる。盛胤の生涯は、戦国の婚姻がもたらす絆と、国を守るための争いが交錯するところにあった。\n\n1529年、盛胤は陸奥の相馬顕胤の子として生まれた。母は伊達稙宗の娘と伝わる。相馬氏の本拠は、太平洋に面する浜通りの小高城。北に伊達氏、南には常陸の佐竹氏という勢力があり、いずれの方面にも自家の領国を越えて争いが広がり得る土地だった。\n\n1549年、父顕胤が没し、盛胤は相馬家を継いだ。家督を得たばかりの頃、妹と三春の田村清顕との縁組を進めたとされる。この夫妻の娘が、のちに伊達政宗の正室となる愛姫である。相馬と伊達、そして田村。三つの家を結ぶ婚姻は、争いをなくすものではなかったが、やがて戦いを収めるためにも重要な意味を持つことになる。\n\n一方、1553年頃、伊達氏との争いで懸田氏が滅びると、その一族に連なる藤田氏の人物が、姉にあたる盛胤の妻を頼った。藤田家は相馬家に仕え、以後も代々家臣となった。滅びる家がある一方で、その血筋や家臣は別の家で命脈を保つ。戦国の婚姻は、城を失った者の行く末にも深く関わっていた。\n\n盛胤の戦いは北方だけではない。1562年には常陸の佐竹領へ兵を進め、孫沢原で戦った。現在の日立市多賀町には、この戦いで命を落とした将士を供養する碑と伝わる相馬碑がある。勢力を伸ばそうとする相馬家の歩みには、それだけの犠牲も伴っていた。\n\n翌1563年、今度は領国内が揺らいだ。北の重要な拠点である中村城で、城代の草野氏らが伊達方に通じて離反したのである。城を預けた家臣が敵に通じることは、国境での敗北にも劣らぬ危機だった。盛胤は嫡子義胤とともにこれを鎮め、次男隆胤を中村城代に据えた。父と子がともに戦い、もう一人の子が要衝を守る。相馬家の防衛は、次の世代も担うものとなっていった。\n\nこの前後には、相馬勢が亘理元宗に関わって名取郡北目の粟野氏と争ったことも伝えられる。しかし、より長く相馬家の命運を左右したのは、伊達氏と領地を接する伊具郡だった。1565年前後、稙宗が没する頃、稙宗の隠居領であった丸森・金山・小斎などをめぐる領有関係が変わり、両家の対立は深まった。\n\n同じ頃、盛胤は海に近い北の領境にも備えを整えていく。新地と駒ヶ嶺である。駒ヶ嶺では当初の屋敷だけでは守りに足りず、城を築いたと伝わる。山側の伊具郡だけでなく、海側からの侵攻にも備える必要があった。1568年4月には内陸の伊達郡小島でも伊達輝宗方と戦った。伊達方の瀬上景康はこの戦いの功によって恩賞を得ている。争いは一つの城や郡だけでは収まらなかった。\n\n合戦の続くなか、盛胤は大切な家族を失う。1569年、妻の掛田御前が亡くなると、その菩提を弔うために堂前に錦繍寺を開いたと伝わる。のちの金性寺である。妻方の一族が相馬家を頼ったことも、妻のために寺が建てられたことも、武家同士の婚姻が政治だけでは語り尽くせないものであったことを物語っている。\n\n1576年頃から、伊具郡の金山や小斎をめぐる伊達・相馬の攻防が続く。戦いのさなかの1578年、盛胤は義胤へ家督を譲った。しかし、家督を譲ることは、直ちに家の政務や防衛から離れることを意味しなかった。父子が別々の城館を拠点とし、連名の書状を出していたことは、相馬家の支配が段階を踏んで次代へ引き継がれたことを示している。\n\n隠居後の盛胤には、戦場とは異なる足跡も残る。1580年には子の郷胤とともに宝蔵寺を保護し、古い梵鐘の鋳直しに関わったと伝わる。その一方、伊達方では若き政宗が相馬との争いのなかで初陣を迎えた。両家とも当主の世代が移り変わろうとしていたが、領境をめぐる争いは終わらなかった。\n\nようやく1584年、田村清顕の仲介によって伊達・相馬間に和睦が成立した。盛胤の妹婿である田村家の当主が、二つの家の間に立ったのである。同じ年、金山城は伊達領となった。争いはひとまず収まったが、領国の姿は変わっていた。\n\nそして1589年、伊達政宗の勢力拡大が、相馬家の北辺を襲った。かつて盛胤が防衛のために整えた新地城と駒ヶ嶺城が、相次いで相馬の手を離れた。隠居した盛胤にも援軍の動きがあったと伝わるが、両城の喪失を防ぐことはできなかった。自らの代に築いた守りの要が、息子の代に失われる。長年にわたり伊達氏と対峙してきた盛胤にとって、領国防衛の大きな転機であった。\n\nだが、相馬の命運は、もはや奥羽の武将同士の力だけでは決まらない時代を迎えていた。1590年、当主の義胤は豊臣秀吉に服属し、所領を認められた。伊達氏との抗争を軸としてきた相馬家も、天下を統べる政権のもとで存続を図ることになった。\n\n盛胤は晩年、中村城の西館で暮らしたとされる。かつて草野氏の離反を鎮め、隆胤を城代に据えた城である。やがて1600年、関ヶ原の戦いを経て、天下の主が変わった。\n\n1601年、盛胤は中村城で世を去ったと伝わる。1602年とする説もある。亡骸は真光寺、現在の円応寺に葬られたという。\n\n1602年には相馬家が領地没収の危機に直面し、義胤や、その子の利胤たちが家の存続に奔走した。\n\n天下を奪った武将ではない。守ろうとした城をすべて守り抜いたわけでもない。それでも盛胤は、伊達氏との長い抗争のなかで相馬家を支え、義胤へと家を引き継いだ。相馬家はその後も存続し、利胤の代には中村城が新たな本拠となる。血縁があっても争い、領土を失っても家をつなぐ。その歩みには、天下統一の陰で自らの土地と家の存続をかけて生きた、もう一つの戦国の姿がある。"
+    }
+  ],
+  "sources": [
+    {
+      "row": 2658,
+      "id": "sg2src-a-soma-shinchi-2026-11-28",
+      "name": "城趾について",
+      "url": "https://www.shinchi-town.jp/site/library/kyodo-jouseki.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2659,
+      "id": "sg2src-a-soma-minami-2026-11-28",
+      "name": "同慶寺にねむる相馬家当主エピソード集",
+      "url": "https://www.city.minamisoma.lg.jp/portal/culture/geijutsu_bunka/3/23034.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2660,
+      "id": "sg2src-a-soma-odaka-2026-11-28",
+      "name": "小高城跡",
+      "url": "https://www.city.minamisoma.lg.jp/portal/culture/geijutsu_bunka/3/3647.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2661,
+      "id": "sg2src-a-soma-nakamura-2026-11-28",
+      "name": "中村城跡（日本歴史地名大系）",
+      "url": "https://kotobank.jp/word/%E4%B8%AD%E6%9D%91%E5%9F%8E%E8%B7%A1-3029895",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2662,
+      "id": "sg2src-a-soma-west-2026-11-28",
+      "name": "中村城 西二ノ丸",
+      "url": "https://www.city.soma.fukushima.jp/shinososhiki/shogaigakushuka/bunka/1/893.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2663,
+      "id": "sg2src-a-soma-kinsyoji-2026-11-28",
+      "name": "金性寺の由来",
+      "url": "https://www.kinsyoji.com/history.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2664,
+      "id": "sg2src-a-soma-family-2026-11-28",
+      "name": "相馬盛胤（奥州相馬氏系譜研究）",
+      "url": "https://chibasi.net/soryo314.htm",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2665,
+      "id": "sg2src-a-soma-bio-2026-11-28",
+      "name": "相馬盛胤",
+      "url": "https://www7a.biglobe.ne.jp/echigoya/jin/SoumaMoritane15.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2666,
+      "id": "sg2src-a-soma-okada-2026-11-28",
+      "name": "相馬氏の受給文書と「相馬西殿」―戦国期・家督相続に関する基礎作業―",
+      "url": "https://cir.nii.ac.jp/crid/1390574876234457088",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2667,
+      "id": "sg2src-a-soma-maruyama-2026-11-28",
+      "name": "丸山城跡",
+      "url": "https://marumori.jp/spot/marumori-jyoshi/",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2668,
+      "id": "sg2src-a-soma-kaneyama-2026-11-28",
+      "name": "金山城址",
+      "url": "https://marumori.jp/spot/kaneyamajyoshi/",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2669,
+      "id": "sg2src-a-soma-kosai-2026-11-28",
+      "name": "柴小屋館跡",
+      "url": "https://marumori.jp/spot/shibagoya-ato/",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2670,
+      "id": "sg2src-a-soma-miidera-2026-11-28",
+      "name": "新羅三郎義光と三井寺（相馬の円応寺）",
+      "url": "https://www.shiga-miidera.or.jp/serialization/shinra/108.htm",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2672,
+      "id": "sg2src-a-soma-code-2026-11-28",
+      "name": "地方公共団体コードリスト",
+      "url": "https://www.mlit.go.jp/plateaudocument01-01/Contents/%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AA%E3%82%B9%E3%83%88/Common_localPublicAuthorities.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2673,
+      "id": "sg2src-a-soma-codh-2026-11-28",
+      "name": "藩代表点（居城・陣屋）データセット",
+      "url": "https://codh.rois.ac.jp/han/point/",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2674,
+      "id": "sg2src-a-soma-poi-20261128",
+      "name": "『日本歴史地名大系』施設・地点項目データセット",
+      "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2675,
+      "id": "sg2src-a-soma-miharu-20261128",
+      "name": "田村氏は何代？",
+      "url": "https://www.town.miharu.fukushima.jp/soshiki/19/nandai.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2676,
+      "id": "sg2src-a-soma-hitachi-plan-2026-11-28",
+      "name": "日立市文化財保存活用地域計画 第3章",
+      "url": "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/005/239/04sansho.pdf",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2677,
+      "id": "sg2src-a-soma-hitachi-list-2026-11-28",
+      "name": "日立市指定文化財一覧",
+      "url": "https://www.city.hitachi.lg.jp/museum/manabu_tanoshimu/1005344/1005345.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2678,
+      "id": "sg2src-a-soma-hitachi-local-2026-11-28",
+      "name": "寺社・相馬の碑",
+      "url": "https://www.kirara-hitachi.net/chiiki/yunago/jisya/jisya.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2679,
+      "id": "sg2src-a-soma-kashima-history-2026-11-28",
+      "name": "鹿島町史 第六巻 民俗編",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/57926.pdf",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2680,
+      "id": "sg2src-a-soma-hozouji-city-2026-11-28",
+      "name": "鹿島区の文化財",
+      "url": "https://www.city.minamisoma.lg.jp/portal/culture/geijutsu_bunka/3/3671.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2681,
+      "id": "sg2src-a-soma-kaketa-castle-2026-11-28",
+      "name": "懸田城",
+      "url": "https://kojousi.sakura.ne.jp/kojousi.kakeda.htm",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2683,
+      "id": "sg2src-a-soma-natori-study-2026-11-28",
+      "name": "調査ノート 相馬から見た仙台平野",
+      "url": "https://sugainstitute.blog.fc2.com/blog-entry-41.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2684,
+      "id": "sg2src-a-soma-sawaki-variant-2026-11-28",
+      "name": "岩磐史料叢書 中巻（茶話記異説改選集）",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/NDL1885900_%E5%B2%A9%E7%A3%90%E5%8F%B2%E6%96%99%E5%8F%A2%E6%9B%B8_%E4%B8%AD%E5%B7%BB_part4.pdf",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2685,
+      "id": "sg2src-a-soma-kitame-report-2026-11-28",
+      "name": "仙台市文化財調査報告書 第490集 北目城跡ほか",
+      "url": "https://sitereports.nabunken.go.jp/files/attach/45/45158/115782_1_%E5%8C%97%E7%9B%AE%E5%9F%8E%E8%B7%A1%E3%81%BB%E3%81%8B.pdf",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2686,
+      "id": "sg2src-a-soma-kitame-poi-2026-11-28",
+      "name": "日本歴史地名大系 施設・地点項目 北目城跡",
+      "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/04/040000103200.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2687,
+      "id": "sg2src-a-soma-miyoda-2026-11-28",
+      "name": "日本歴史地名大系 御代田村（旧月舘町）",
+      "url": "https://kotobank.jp/word/%E5%BE%A1%E4%BB%A3%E7%94%B0%E6%9D%91-3030386",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2688,
+      "id": "sg2src-a-soma-terumune-record-2026-11-28",
+      "name": "歴史の目的をめぐって 伊達輝宗",
+      "url": "https://rekimoku.xsrv.jp/2-zinbutu-16-date-terumune.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2691,
+      "id": "sg2src-a-soma-natori-local-2026-11-28",
+      "name": "伊達と相馬の五十年戦争（はらのまち100年史）",
+      "url": "https://domingo.haramachi.net/haramachi-100year/document-somanomaoi/78%E3%80%80%E4%BC%8A%E9%81%94%E3%81%A8%E7%9B%B8%E9%A6%AC%E3%81%AE%E4%BA%94%E5%8D%81%E5%B9%B4%E6%88%A6%E4%BA%89/",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2692,
+      "id": "sg2src-a-soma-fujita-city-20261128",
+      "name": "原町区の文化財2（17 藤田家所蔵文書）",
+      "url": "https://www.city.minamisoma.lg.jp/portal/sections/61/6150/61501/4/1271.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2693,
+      "id": "sg2src-a-soma-kaketa-npo-20261128",
+      "name": "伊達市霊山町の懸田城",
+      "url": "https://satobatake.fc2.net/blog-entry-1543.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2694,
+      "id": "sg2src-a-soma-hozouji-gsi-20261128",
+      "name": "国土地理院・指定緊急避難場所（津波）GeoJSON：宝蔵寺駐車場",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/skhb05/10/913/396.geojson",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    },
+    {
+      "row": 2445,
+      "id": "sg2src-a59-ashina-date-civilwar-20261121",
+      "name": "伊達市『伊達氏天文の乱』（公的説明）",
+      "url": "https://www.city.fukushima-date.lg.jp/soshiki/87/1145.html",
+      "checked": "本文確認済",
+      "rights": "条件付き"
+    }
+  ],
+  "directRelations": [
+    {
+      "row": 1233,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-inherit-2026-11-28",
+      "siteId": "sg2site-a-soma-odaka-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-odaka-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "classification": "出来事直接（史料）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1234,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-nakamura1563-2026-11-28",
+      "siteId": "sg2site-a-soma-nakamura-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-west-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28"
+      ],
+      "classification": "出来事直接（史料）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1236,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-border-2026-11-28",
+      "siteId": "sg2site-a-soma-shinchi-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28"
+      ],
+      "classification": "出来事直接（公的伝承）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1237,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-border-2026-11-28",
+      "siteId": "sg2site-a-soma-koma-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28"
+      ],
+      "classification": "出来事直接（公的伝承）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1239,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-war-2026-11-28",
+      "siteId": "sg2site-a-soma-kaneyama-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-kaneyama-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "classification": "出来事直接（公的伝承）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1240,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-war-2026-11-28",
+      "siteId": "sg2site-a-soma-kosai-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-kosai-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "classification": "出来事直接（公的伝承）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1243,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-west1590-2026-11-28",
+      "siteId": "sg2site-a-soma-nakamura-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-west-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28"
+      ],
+      "classification": "本人直接",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1244,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-death-2026-11-28",
+      "siteId": "sg2site-a-soma-nakamura-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28"
+      ],
+      "classification": "出来事直接（公的伝承）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1247,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-hozouji1580-2026-11-28",
+      "siteId": "sg2site-a-soma-hozouji-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-kashima-history-2026-11-28",
+        "sg2src-a-soma-hozouji-city-2026-11-28"
+      ],
+      "classification": "出来事直接（公的伝承）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "adoption": "採用候補"
+    }
+  ],
+  "excludedRelations": [
+    {
+      "row": 1235,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-igu-2026-11-28",
+      "siteId": "sg2site-a-soma-maruyama-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "classification": "間接関連",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象外",
+      "adoption": "保留"
+    },
+    {
+      "row": 1238,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-temple-2026-11-28",
+      "siteId": "sg2site-a-soma-kinsyoji-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-odaka-2026-11-28"
+      ],
+      "classification": "間接関連",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象外",
+      "adoption": "保留"
+    },
+    {
+      "row": 1241,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-loss1589-2026-11-28",
+      "siteId": "sg2site-a-soma-shinchi-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "classification": "間接関連",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象外",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1242,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-loss1589-2026-11-28",
+      "siteId": "sg2site-a-soma-koma-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "classification": "間接関連",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象外",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1245,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-death-2026-11-28",
+      "siteId": "sg2site-a-soma-ennouji-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-miidera-2026-11-28"
+      ],
+      "classification": "間接関連",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象外",
+      "adoption": "保留"
+    },
+    {
+      "row": 1246,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-magosawa1562-2026-11-28",
+      "siteId": "sg2site-a-soma-somahi-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-hitachi-plan-2026-11-28",
+        "sg2src-a-soma-hitachi-list-2026-11-28",
+        "sg2src-a-soma-hitachi-local-2026-11-28"
+      ],
+      "classification": "間接関連",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象外",
+      "adoption": "採用候補"
+    },
+    {
+      "row": 1248,
+      "personId": "sg-added-soma-moritane-20261128",
+      "historyId": "sg2hist-a-soma-natori-2026-11-28",
+      "siteId": "sg2site-a-soma-kitame-2026-11-28",
+      "sourceIds": [
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-natori-study-2026-11-28",
+        "sg2src-a-soma-sawaki-variant-2026-11-28",
+        "sg2src-a-soma-natori-local-2026-11-28",
+        "sg2src-a-soma-kitame-report-2026-11-28"
+      ],
+      "classification": "間接関連",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象外",
+      "adoption": "採用候補"
+    }
+  ],
+  "excludedHistories": [
+    {
+      "row": 1898,
+      "id": "sg2hist-a-soma-pilgrim-2026-11-28",
+      "adoption": "保留"
+    },
+    {
+      "row": 1904,
+      "id": "sg2hist-a-soma-nakano-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1907,
+      "id": "sg2hist-a-soma-masamune1581-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1908,
+      "id": "sg2hist-a-soma-peace1584-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1911,
+      "id": "sg2hist-a-soma-hideyoshi1590-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1912,
+      "id": "sg2hist-a-soma-sekigahara-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1916,
+      "id": "sg2hist-a-soma-kandoku1565-2026-11-28",
+      "adoption": "保留"
+    }
+  ],
+  "grave": {
+    "sheetRow": 106,
+    "siteId": "sg2site-a-soma-ennouji-2026-11-28",
+    "historyId": "sg2hist-a-soma-death-2026-11-28",
+    "code": "07209",
+    "review": "墓所として合格",
+    "user": "ユーザー公開OK",
+    "id": "TOMB-SOMA-MORITANE-A-20261128",
+    "sameMunicipalityNoExtraAward": true
+  },
+  "conditionalPin": {
+    "row": 4691,
+    "siteId": "sg2site-a-soma-hozouji-2026-11-28",
+    "cityURL": "https://www.city.minamisoma.lg.jp/portal/sections/12/1240/12401/hinanjo/943.html",
+    "gsiURL": "https://cyberjapandata.gsi.go.jp/xyz/skhb05/10/913/396.geojson",
+    "expected": [
+      140.995441,
+      37.708721
+    ],
+    "name": "宝蔵寺駐車場",
+    "disaster": "津波",
+    "publicationBlockedUntilLiveSourceProof": true
+  },
+  "status": "31 current approvals, PUBLIC-v1 exact; draft input only; no runtime candidate/production approval",
+  "noPublication": true
+}

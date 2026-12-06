@@ -1,0 +1,31 @@
+name: Normal C 20261206 Soma input and conditional original data
+on:
+  push:
+    branches: [common/normal-release-20261206-01]
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Exact source master projection and approvals
+        run: node scripts/check-normal-soma-preflight.cjs
+      - name: Original GSI and city conditional approved source
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error --max-time 30 'https://www.city.minamisoma.lg.jp/portal/sections/12/1240/12401/hinanjo/943.html' -o /tmp/city.html
+          curl --fail --location --silent --show-error --max-time 30 'https://cyberjapandata.gsi.go.jp/xyz/skhb05/10/913/396.geojson' -o /tmp/gsi.json
+          node - <<'NODE'
+          const fs=require('node:fs'),a=require('node:assert/strict'),crypto=require('node:crypto');
+          const city=fs.readFileSync('/tmp/city.html','utf8'),buf=fs.readFileSync('/tmp/gsi.json'),g=JSON.parse(buf);
+          a(city.includes('宝蔵寺駐車場')&&city.includes('北海老字北畑20')&&city.includes('津波'));
+          const f=g.features.filter(f=>JSON.stringify(f.properties).includes('宝蔵寺駐車場'));
+          a.equal(f.length,1);a.deepEqual(f[0].geometry.coordinates,[140.995441,37.708721]);a.equal(Number(f[0].properties.disaster5),1);
+          console.log('ORIGINAL_SOURCE_CONDITION_PASS '+JSON.stringify({coords:f[0].geometry.coordinates,properties:f[0].properties,sha256:crypto.createHash('sha256').update(buf).digest('hex'),bytes:buf.length}));
+          NODE
+          date -u +'%Y-%m-%dT%H:%M:%SZ'
