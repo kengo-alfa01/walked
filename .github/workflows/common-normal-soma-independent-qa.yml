@@ -1,0 +1,116 @@
+name: Independent normal Soma fixed-candidate QA
+on:
+  push:
+    branches: [common/qa-normal-soma-20261206-01]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/qa-normal-soma-20261206-01'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 708b87c271f3cf74564631d32ee03c4ba0718053
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fixed bytes and independent approval and acquisition graph checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          test "$(git rev-parse HEAD)" = "708b87c271f3cf74564631d32ee03c4ba0718053"
+          git diff --exit-code 6d1f89e265f3497b6a536bef19d6677703e2d0d6 -- regional/catalog.json walked-core.js
+          node scripts/export-c-release-ledger.cjs --check
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict'),crypto=require('crypto');
+          const read=p=>fs.readFileSync(p),j=p=>JSON.parse(read(p)),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+          const m=j('docs/c-release/20261206-normal-soma-candidate.json'),s=j('docs/c-release/20261206-normal-soma-preflight.json'),base=j('sengoku/v2/approved-c-20261206-recovery-v2-94.json'),doc=j(m.sourcePath);
+          a.equal(sha(read(m.sourcePath)),m.sourceSHA256);a.equal(sha(JSON.stringify(doc)),m.runtimeSHA256);
+          a.equal(sha(read('data/c-release/records.csv')),m.recordsSHA256);a.equal(sha(read('data/c-release/status.csv')),m.statusSHA256);
+          a.equal(sha(read('docs/c-release/20261206-normal-soma-preflight.json')),m.sourceSnapshotSHA256);
+          a.equal(sha(read('sengoku/v2/approved-c-20261206-recovery-v2-94.json')),'e09a0d63212f95c853c4fd89a4e239df6a9f87b739af18ac281ffac13ba5f5e3');
+          for(const k of ['people','histories','sites','relations','municipalityAwards'])a.deepEqual(doc[k].slice(0,base[k].length),base[k],k);
+          const core=require('./sengoku-v2-core.js'),known=new Set(j('data/title-registry.json').areas.map(x=>x.code)),old=core.validate(base,known,sha),now=core.validate(doc,known,sha);
+          for(const [id,codes] of old.codes)a.deepEqual([...now.codes.get(id)],[...codes],id);
+          a.deepEqual([now.people.size,now.histories.size,now.sites.size,doc.sites.filter(x=>x.publicPin).length,doc.relations.length],[95,1699,606,565,931]);
+          const p=now.people.get(s.personId),newH=doc.histories.slice(base.histories.length),newS=doc.sites.slice(base.sites.length);
+          a.equal(p.name,s.personName);a.equal(newH.length,17);a.equal(newS.length,12);a.equal(newS.filter(x=>x.publicPin).length,9);a.equal(newS.filter(x=>x.relatedOnly).length,5);
+          for(const x of s.records){const v=x.kind==='経歴'?now.histories.get(x.id):x.kind==='史跡'?now.sites.get(x.id):x.kind==='人物紹介'?p.introduction:p.story;
+            a.equal(v.approval.sheetRow,x.row);a.equal(v.approval.version,x.version);a.equal(v.approval.sha256,sha(x.body));a.equal(v.approval.user,'公開OK');a.equal(v.approval.sourceMatch,'一致');
+            a.equal(x.kind==='史跡'?v.description:v.text,x.body);
+            if(x.kind==='史跡'){a.equal(v.publicPin,!!x.pin);if(x.pin){a.deepEqual(v.point,[x.pin.lon,x.pin.lat]);a.equal(v.pinReview.accessStatus,{'緑':'green','黄':'yellow','赤':'red'}[x.pin.color]);a.equal(v.pinReview.approvedE,x.conditions);}else a.equal(v.point,null);}}
+          for(const x of s.excludedHistories)a.equal(now.histories.has(x.id),false,x.id);
+          a.deepEqual([...now.codes.get(s.grave.historyId)],['07209']);a.equal(now.linkSites.get(s.grave.historyId).size,1);a.equal(now.municipalityAwards.get(s.grave.historyId).relatedSiteId,s.grave.siteId);
+          a.equal(p.story.unlock.requiredHistoryCount,17);a.equal(p.story.unlock.requiredPlaceHistoryCount,7);
+          console.log('SOMA_FIXED_BYTES_AND_31_APPROVALS_PASS',JSON.stringify(m.counts));
+          NODE
+          node --test tests/common-geo-precision.test.cjs tests/title-backup.test.cjs
+      - name: Pinned local browser assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          curl --fail --location --max-time 35 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/municipalities.topojson' --output .qa-assets/municipalities.topojson
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: PC and iPhone local isolated browser regressions and Soma
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          let t=fs.readFileSync('tests/common-recovery-v2.browser.cjs','utf8');
+          t=t.replaceAll('approved-c-20261206-recovery-v2-94','approved-c-20261206-normal-soma-95').replaceAll('556','565').replaceAll('555','564').replace('[94,1682,594,565,565]','[95,1699,606,565,565]').replace('base.related,98','base.related,103');
+          const anchor='assert.deepEqual(errors,[]);';
+          a.equal(t.split(anchor).length,2);
+          t=t.replace(anchor,`
+          await page.locator('#sengokuPinSheet .sps-close').click();
+          const input=require('../docs/c-release/20261206-normal-soma-preflight.json');
+          const result=await page.evaluate(s=>{
+            const pid=s.personId,death=s.grave.historyId;
+            const p=sengokuV2Catalog.people.get(pid);
+            const before=!!sengokuFound[death];
+            state.visited['07209']={first:'2020-01-01',last:'2020-01-01',source:'QA'};
+            reconcileSengokuVisits();
+            const saved=JSON.stringify(sengokuFound[death]);
+            reconcileSengokuVisits();
+            showSengokuPerson({id:pid,name:p.name});
+            const hs=[...sengokuV2Catalog.histories.values()].filter(h=>h.personId===pid);
+            const ss=[...sengokuV2Catalog.sites.values()].filter(x=>x.personIds.includes(pid));
+            const pins=sengokuPins.getLayers(),halos=sengokuPinHalos.getLayers();
+            const match=(l,x)=>Math.abs(l.getLatLng().lat-x.point[1])<1e-9&&Math.abs(l.getLatLng().lng-x.point[0])<1e-9;
+            const pinChecks=ss.filter(x=>x.publicPin).every(x=>pins.some(l=>match(l,x)&&l.options.fillColor===SengokuV2.pinPresentation(SengokuPinDisplay.statusFor(x,SengokuPinApprovedV2)).fill)&&halos.some(l=>match(l,x)));
+            const birthFirst=document.querySelector('#sengokuDetail .sengoku-era')?.textContent.includes('陸奥相馬氏の家に生まれる')||document.querySelector('#sengokuDetail .sengoku-era .sengoku-year')?.textContent.includes('1529');
+            const locked=document.querySelector('#sengokuDetail').textContent.includes('全経歴カードを集めると解放されます。');
+            const backup=currentBackup(),round=WalkedCore.parseBackup(JSON.parse(JSON.stringify(backup)));
+            const preserved=JSON.stringify(round.cards[death])===JSON.stringify(sengokuFound[death])&&!!round.visited['07209'];
+            const graveCodes=[...sengokuV2Catalog.codes.get(death)];
+            const noPins=ss.filter(x=>!x.publicPin).every(x=>x.point===null);
+            const codes=[...unpinnedMunicipalityCodes(pid)];
+            return {before,owned:!!sengokuFound[death],stable:saved===JSON.stringify(sengokuFound[death]),graveCodes,hs:hs.length,ss:ss.length,pins:pins.length,halos:halos.length,pinChecks,birthFirst,locked,preserved,noPins,highlight:codes.includes('07209')&&codes.includes('07212')&&codes.includes('08202'),overflow:document.documentElement.scrollWidth>window.innerWidth+4};
+          },input);
+          assert.deepEqual(result,{before:false,owned:true,stable:true,graveCodes:['07209'],hs:17,ss:12,pins:9,halos:9,pinChecks:true,birthFirst:true,locked:true,preserved:true,noPins:true,highlight:true,overflow:false});
+          await page.locator('#sengokuSearch').fill('相馬盛胤');
+          assert.match(await page.locator('#sengokuList').textContent(),/相馬盛胤/);
+          await page.locator('#sengokuSearch').fill('');
+          await page.locator('[data-collection-mode="regional"]').click();
+          assert.equal(await page.evaluate(()=>!document.querySelector('#regionalPanel').hidden&&document.querySelector('#sengokuPanel').hidden&&sengokuPins.getLayers().length===0),true);
+          await page.locator('[data-collection-mode="sengoku"]').click();
+          assert.equal(await page.evaluate(()=>!document.querySelector('#sengokuPanel').hidden&&sengokuPins.getLayers().length===565),true);
+          assert.deepEqual(errors,[]);
+          console.log('SOMA_BROWSER_PASS',label,JSON.stringify(result));
+          `);
+          fs.writeFileSync('tests/normal-soma-isolated.browser.cjs',t);
+          NODE
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/soma-http.log 2>&1 &
+          node --test tests/normal-soma-isolated.browser.cjs | tee /tmp/soma-browser.log
+          test "$(grep -c SOMA_BROWSER_PASS /tmp/soma-browser.log)" = 2
+          test "$(grep -c RECOVERY_ACTUAL_PASS /tmp/soma-browser.log)" = 2
+          test "$(grep -c C_V13_BROWSER_PASS /tmp/soma-browser.log)" = 2
