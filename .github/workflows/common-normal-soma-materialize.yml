@@ -1,0 +1,31 @@
+name: Materialize normal Soma candidate (isolated branch only)
+on:
+  push:
+    branches: [common/normal-release-20261206-01]
+permissions:
+  contents: write
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build isolated candidate; never publish main
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = 'refs/heads/common/normal-release-20261206-01'
+          if test -f docs/c-release/20261206-normal-soma-candidate.json; then
+            node scripts/export-c-release-ledger.cjs --check
+            exit 0
+          fi
+          node scripts/materialize-normal-soma.cjs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add sengoku-v2-core.js index.html sengoku/v2/approved-c-20261206-normal-soma-95.json data/c-release/records.csv data/c-release/status.csv docs/c-release/20261206-normal-soma-candidate.json
+          git commit -m 'Freeze normal Soma 95-person runtime candidate (not authorized for publication)'
+          git push origin HEAD:refs/heads/common/normal-release-20261206-01
