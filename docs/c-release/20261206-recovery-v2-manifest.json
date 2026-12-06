@@ -1,0 +1,140 @@
+{
+  "schema": "RELEASE-RECOVERY-20261206-v2",
+  "lotId": "RECOVERY-C-20261206-01",
+  "baseCommit": "2ae4ece9678bda71635aaa960acd2b1ea127e5ec",
+  "baseBlob": "6a2f3e3163d1545e11eb359aeda69f8a213d5fd6",
+  "restoreCommit": "2ae4ece9678bda71635aaa960acd2b1ea127e5ec",
+  "geoImplementationCommit": "70a78ba47682e7fb38924fe2667b830972e28095",
+  "inputPath": "docs/c-release/20261206-recovery-v2-input.json",
+  "inputSHA256": "5678dad07e473b68f23d12135a80aa4f85c15f479218e676045ccfba3fc938cf",
+  "candidatePath": "sengoku/v2/approved-c-20261206-recovery-v2-94.json",
+  "candidateVersion": "v2-approved-c-20261206-recovery-v2-94",
+  "candidateBlob": "380101377e5de4cd864907e267da226d22a4e516",
+  "candidateJSONSHA256": "e09a0d63212f95c853c4fd89a4e239df6a9f87b739af18ac281ffac13ba5f5e3",
+  "candidateRuntimeSHA256": "2c3ade7ec62efe160c5cd08324d72fa1aecf272132298f0bc82fddd41b78ae92",
+  "precisionManifestSHA256": "887d83a22e18d0c88d9265195cfcda658ea228a145e8d58bef458b92a5db727b",
+  "recordsSHA256": "75f174bd52ec5f643e49efb6bb518cf114b0fca411e7ca79748c16daa5570b35",
+  "statusSHA256": "927f842dd500e7a6a786a5cd6665b1ae264d3cf08f7bc24af6f14dfdc374db27",
+  "subjects": [
+    {
+      "kind": "史跡",
+      "id": "sg2site-a-ujiteru-hachioji-20261113",
+      "oldRow": 4166,
+      "oldVersion": "v3",
+      "oldSHA256": "4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059",
+      "personIds": [
+        "sg-fc948f16832f"
+      ],
+      "approvedPersonId": "sg-fc948f16832f",
+      "disposition": "版更新",
+      "newRow": 4860,
+      "newVersion": "v4",
+      "newSHA256": "4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059"
+    },
+    {
+      "kind": "経歴",
+      "id": "sg2hist-a-kono-succession-20261126",
+      "oldRow": 4592,
+      "oldVersion": "v2",
+      "oldSHA256": "0274e65945e1bb8b1154611f762b80a2fdb76b4c98ced18c95da1d158d9de91b",
+      "personIds": [
+        "sg-added-kono-michinobu-20261126"
+      ],
+      "approvedPersonId": "sg-added-kono-michinobu-20261126",
+      "disposition": "版更新",
+      "newRow": 4859,
+      "newVersion": "v3",
+      "newSHA256": "d3407d97ef8ee48e211a3849ed7b811adb81924e14c1f5a3f52fb4428f5f815a"
+    },
+    {
+      "kind": "完成版ストーリー",
+      "id": "sg-added-kono-michinobu-20261126",
+      "oldRow": 4590,
+      "oldVersion": "v2",
+      "oldSHA256": "daa0a5f09cf2af97c64fe189958bcf72cf004a67e1d0127078a57893a82538d0",
+      "personIds": [
+        "sg-added-kono-michinobu-20261126"
+      ],
+      "approvedPersonId": "sg-added-kono-michinobu-20261126",
+      "disposition": "版更新",
+      "newRow": 4874,
+      "newVersion": "v3",
+      "newSHA256": "28af1a414db2cb734fbb387fe9ce7ebebba2c18ae14ad90ae3b0f69e651d32dc"
+    },
+    {
+      "kind": "史跡",
+      "id": "sg2site-hideyoshi-tottori",
+      "oldRow": 4129,
+      "oldVersion": "v4",
+      "oldSHA256": "561c87f12d007d943ec07151b3c936bffa982bfa47b9f1b530789ac69aed0230",
+      "personIds": [
+        "sg-f47391608dbb",
+        "sg-49819a572b8c",
+        "sg-added-yamana-toyokuni-20261119",
+        "sg-added-kikkawa-tsuneie-20261119",
+        "sg-596de9e9d2c2"
+      ],
+      "approvedPersonId": "sg-f47391608dbb",
+      "disposition": "既存版照合復旧",
+      "newRow": 4129,
+      "newVersion": "v4",
+      "newSHA256": "561c87f12d007d943ec07151b3c936bffa982bfa47b9f1b530789ac69aed0230"
+    },
+    {
+      "kind": "史跡",
+      "id": "sg2site-a-junkei-koriyama-20261112",
+      "oldRow": 4165,
+      "oldVersion": "v2",
+      "oldSHA256": "0b5ff0de9458cf2edd98d111a3ba2f20d3099e06456bb9187408cc0650b623c8",
+      "personIds": [
+        "sg-master-1337"
+      ],
+      "approvedPersonId": "sg-master-1337",
+      "disposition": "既存版照合復旧",
+      "newRow": 4165,
+      "newVersion": "v2",
+      "newSHA256": "0b5ff0de9458cf2edd98d111a3ba2f20d3099e06456bb9187408cc0650b623c8"
+    }
+  ],
+  "actualChangedRecords": 3,
+  "unchangedRestoredRecords": 2,
+  "approvalInheritedPreserve": [
+    "sg-added-matsumae-yoshihiro-20261125",
+    "sg-added-anegakoji-yoritsuna-20261125",
+    "sg2hist-a-hirotsuna-father1549-20261125",
+    "sg2hist-a-hirotsuna-flight1549-20261125"
+  ],
+  "otherCandidatesPreserve": [
+    "sg2hist-a51-yamana-death-1626-20261121",
+    "sg2site-a-junkei-shigisan-20261112"
+  ],
+  "allCounts": [
+    94,
+    1682,
+    594,
+    556,
+    2464
+  ],
+  "protectedRelationCount": 922,
+  "files": [
+    ".github/workflows/common-geo-integration-20261206.yml",
+    ".github/workflows/common-recovery-v2-20261206.yml",
+    "data/c-release/records.csv",
+    "data/c-release/status.csv",
+    "docs/c-release/20261206-recovery-v2-input.json",
+    "docs/c-release/20261206-recovery-v2-manifest.json",
+    "docs/common-geo-integration-20261206.md",
+    "geo-precision-runtime.js",
+    "geo-precision-shape.js",
+    "index.html",
+    "scripts/materialize-common-recovery-v2.cjs",
+    "sengoku-v2-core.js",
+    "sengoku/v2/approved-c-20261206-recovery-v2-94.json",
+    "tests/common-geo-precision.browser.cjs",
+    "tests/common-geo-precision.test.cjs",
+    "tests/common-recovery-v2.browser.cjs",
+    "tests/common-recovery-v2.test.cjs"
+  ],
+  "productionInstruction": false,
+  "managementExecutionGrant": false
+}
