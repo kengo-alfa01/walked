@@ -1,0 +1,105 @@
+{
+  "lotId": "NORMAL-C-20261206-01-SOMA",
+  "baseCommit": "6d1f89e265f3497b6a536bef19d6677703e2d0d6",
+  "baseBlob": "380101377e5de4cd864907e267da226d22a4e516",
+  "sourceSnapshotSHA256": "7013c544a750024fe8ba1a681edea02b43f48b27cfa0892386abc56c84a8e794",
+  "sourceProofRun": "47650460393",
+  "sourceGeoJSONSHA256": "5e46b7237a5763bb4989092558f20ef49365184b643d52a1461d1871e557ee2f",
+  "version": "v2-approved-c-20261206-normal-soma-95",
+  "sourcePath": "sengoku/v2/approved-c-20261206-normal-soma-95.json",
+  "sourceSHA256": "bb2dcd87b0788ee46fac88ef2ed7659d083f53064655d88f53e05c4f092fe0f0",
+  "runtimeSHA256": "fef164ac35d4ba1e3b420ad6506ef9c3428d1ef2057d6c106193f0fabdaabb76",
+  "recordsSHA256": "b51460dca26ff9fae45badc50aa9cf20189c97d63ef217d5ab626a14c9fc0fb7",
+  "statusSHA256": "a2fbb97866efb55c896f4f07a8aaed0806076b17299c3c9ead98daa09cde8aeb",
+  "counts": {
+    "people": 95,
+    "histories": 1699,
+    "sites": 606,
+    "pins": 565,
+    "ledger": 2495,
+    "relations": 931
+  },
+  "approvedRows": [
+    4663,
+    4664,
+    4665,
+    4666,
+    4667,
+    4668,
+    4669,
+    4670,
+    4671,
+    4672,
+    4673,
+    4674,
+    4675,
+    4676,
+    4677,
+    4678,
+    4679,
+    4680,
+    4681,
+    4682,
+    4683,
+    4684,
+    4685,
+    4686,
+    4687,
+    4688,
+    4689,
+    4690,
+    4691,
+    4692,
+    4694
+  ],
+  "excludedHistoryIds": [
+    {
+      "row": 1898,
+      "id": "sg2hist-a-soma-pilgrim-2026-11-28",
+      "adoption": "保留"
+    },
+    {
+      "row": 1904,
+      "id": "sg2hist-a-soma-nakano-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1907,
+      "id": "sg2hist-a-soma-masamune1581-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1908,
+      "id": "sg2hist-a-soma-peace1584-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1911,
+      "id": "sg2hist-a-soma-hideyoshi1590-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1912,
+      "id": "sg2hist-a-soma-sekigahara-2026-11-28",
+      "adoption": "統合"
+    },
+    {
+      "row": 1916,
+      "id": "sg2hist-a-soma-kandoku1565-2026-11-28",
+      "adoption": "保留"
+    }
+  ],
+  "graveException": {
+    "sheetRow": 106,
+    "siteId": "sg2site-a-soma-ennouji-2026-11-28",
+    "historyId": "sg2hist-a-soma-death-2026-11-28",
+    "code": "07209",
+    "review": "墓所として合格",
+    "user": "ユーザー公開OK",
+    "id": "TOMB-SOMA-MORITANE-A-20261128",
+    "sameMunicipalityNoExtraAward": true
+  },
+  "geoPrecisionEntries": 1,
+  "qa": "runtime validation and baseline preservation only; PC/iPhone and A/B verified readings outstanding",
+  "publicationAuthorized": false
+}
