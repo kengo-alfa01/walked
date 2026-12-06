@@ -1,0 +1,3779 @@
+{
+  "schema": "NORMAL-RELEASE-INVENTORY-v1",
+  "workKey": "COM-01-NORMAL-20261206-01",
+  "date": "2026-12-06 JST",
+  "decision": "NORMAL-RELEASE-RESUME-20261206-v1",
+  "baseCommit": "6d1f89e265f3497b6a536bef19d6677703e2d0d6",
+  "baseBlob": "380101377e5de4cd864907e267da226d22a4e516",
+  "release": "v2-approved-c-20261206-recovery-v2-94",
+  "baselineCount": 2464,
+  "approvedCount": 2656,
+  "approvedInheritedCount": 4,
+  "deltaCount": 198,
+  "notReleaseAuthorization": true,
+  "source": "⑥公開最終承認 F:P / current records.csv, exact kind|id|row|version. 34 legacy shared sites with blank M match existing ledger; no owner inference or change.",
+  "byType": {
+    "経歴": 143,
+    "史跡": 45,
+    "人物紹介": 6,
+    "完成版ストーリー": 4
+  },
+  "byChange": {
+    "新規": 196,
+    "新版": 2
+  },
+  "groups": [
+    {
+      "pid": "sg-added-soma-moritane-20261128",
+      "count": 31,
+      "byType": {
+        "経歴": 17,
+        "史跡": 12,
+        "人物紹介": 1,
+        "完成版ストーリー": 1
+      },
+      "rows": [
+        4663,
+        4664,
+        4665,
+        4666,
+        4667,
+        4668,
+        4669,
+        4670,
+        4671,
+        4672,
+        4673,
+        4674,
+        4675,
+        4676,
+        4677,
+        4678,
+        4679,
+        4680,
+        4681,
+        4682,
+        4683,
+        4684,
+        4685,
+        4686,
+        4687,
+        4688,
+        4689,
+        4690,
+        4691,
+        4692,
+        4694
+      ]
+    },
+    {
+      "pid": "sg-added-yamana-toyokuni-20261119",
+      "count": 1,
+      "byType": {
+        "経歴": 1
+      },
+      "rows": [
+        4693
+      ]
+    },
+    {
+      "pid": "sg-added-ito-yoshisuke-20261129",
+      "count": 31,
+      "byType": {
+        "人物紹介": 1,
+        "経歴": 23,
+        "史跡": 6,
+        "完成版ストーリー": 1
+      },
+      "rows": [
+        4695,
+        4696,
+        4697,
+        4698,
+        4699,
+        4700,
+        4701,
+        4702,
+        4703,
+        4704,
+        4705,
+        4706,
+        4707,
+        4708,
+        4709,
+        4710,
+        4711,
+        4712,
+        4713,
+        4714,
+        4715,
+        4716,
+        4717,
+        4791,
+        4792,
+        4793,
+        4794,
+        4795,
+        4809,
+        4855,
+        4856
+      ]
+    },
+    {
+      "pid": "sg-added-arima-harunobu-20261127",
+      "count": 2,
+      "byType": {
+        "経歴": 2
+      },
+      "rows": [
+        4719,
+        4720
+      ]
+    },
+    {
+      "pid": "sg-master-1781",
+      "count": 44,
+      "byType": {
+        "経歴": 36,
+        "史跡": 6,
+        "人物紹介": 1,
+        "完成版ストーリー": 1
+      },
+      "rows": [
+        4721,
+        4722,
+        4723,
+        4724,
+        4725,
+        4726,
+        4727,
+        4728,
+        4729,
+        4730,
+        4731,
+        4732,
+        4733,
+        4734,
+        4735,
+        4736,
+        4737,
+        4738,
+        4739,
+        4740,
+        4741,
+        4742,
+        4743,
+        4744,
+        4745,
+        4746,
+        4747,
+        4748,
+        4749,
+        4750,
+        4751,
+        4752,
+        4753,
+        4754,
+        4755,
+        4756,
+        4757,
+        4796,
+        4797,
+        4798,
+        4799,
+        4800,
+        4801,
+        4852
+      ]
+    },
+    {
+      "pid": "sg-6f62edf23a38",
+      "count": 41,
+      "byType": {
+        "人物紹介": 1,
+        "経歴": 30,
+        "史跡": 9,
+        "完成版ストーリー": 1
+      },
+      "rows": [
+        4758,
+        4760,
+        4761,
+        4762,
+        4763,
+        4764,
+        4765,
+        4766,
+        4767,
+        4768,
+        4769,
+        4770,
+        4771,
+        4772,
+        4773,
+        4774,
+        4775,
+        4776,
+        4777,
+        4778,
+        4779,
+        4780,
+        4781,
+        4782,
+        4783,
+        4784,
+        4785,
+        4786,
+        4787,
+        4788,
+        4789,
+        4790,
+        4802,
+        4806,
+        4807,
+        4808,
+        4850,
+        4851,
+        4854,
+        4857,
+        4858
+      ]
+    },
+    {
+      "pid": "sg-master-1337",
+      "count": 1,
+      "byType": {
+        "史跡": 1
+      },
+      "rows": [
+        4810
+      ]
+    },
+    {
+      "pid": "sg-334f0ad961e2",
+      "count": 38,
+      "byType": {
+        "人物紹介": 1,
+        "経歴": 26,
+        "史跡": 11
+      },
+      "rows": [
+        4811,
+        4812,
+        4813,
+        4814,
+        4815,
+        4816,
+        4817,
+        4818,
+        4819,
+        4820,
+        4821,
+        4822,
+        4823,
+        4824,
+        4825,
+        4826,
+        4827,
+        4828,
+        4829,
+        4830,
+        4831,
+        4833,
+        4834,
+        4835,
+        4836,
+        4837,
+        4838,
+        4839,
+        4840,
+        4841,
+        4842,
+        4843,
+        4844,
+        4845,
+        4846,
+        4847,
+        4848,
+        4849
+      ]
+    },
+    {
+      "pid": "sg-0dde8259f8df",
+      "count": 9,
+      "byType": {
+        "人物紹介": 1,
+        "経歴": 8
+      },
+      "rows": [
+        4861,
+        4862,
+        4863,
+        4864,
+        4865,
+        4866,
+        4871,
+        4872,
+        4873
+      ]
+    }
+  ],
+  "items": [
+    {
+      "row": 4663,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-birth-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4664,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-igu-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-kaneyama-2026-11-28",
+        "sg2src-a-soma-kosai-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4665,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-border-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4666,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-retire-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-okada-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4667,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-odaka-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-odaka-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4668,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-shinchi-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4669,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-koma-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4670,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-kosai-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-kosai-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4671,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-inherit-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-odaka-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4672,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-tamura-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-miharu-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4673,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-nakamura1563-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-west-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4674,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-temple-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-odaka-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4675,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-west1590-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-west-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4676,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-nakamura-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-west-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-codh-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4677,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-kinsyoji-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-odaka-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4678,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-ennouji-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-miidera-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4679,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-somahi-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-hitachi-plan-2026-11-28",
+        "sg2src-a-soma-hitachi-list-2026-11-28",
+        "sg2src-a-soma-hitachi-local-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4680,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-ojima1568-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-miyoda-2026-11-28",
+        "sg2src-a-soma-terumune-record-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4681,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-kitame-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-soma-kitame-report-2026-11-28",
+        "sg2src-a-soma-kitame-poi-2026-11-28",
+        "sg2src-a-soma-sawaki-variant-2026-11-28",
+        "sg2src-a-soma-natori-local-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4682,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-kaketa-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v4",
+      "sourceIds": [
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a59-ashina-date-civilwar-20261121",
+        "sg2src-a-soma-kaketa-castle-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-fujita-city-20261128",
+        "sg2src-a-soma-kaketa-npo-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4683,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-loss1589-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4684,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-maruyama-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4685,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-kaneyama-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-kaneyama-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-poi-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4686,
+      "kind": "人物紹介",
+      "id": "sg-added-soma-moritane-20261128",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-okada-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4687,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-war-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-kaneyama-2026-11-28",
+        "sg2src-a-soma-kosai-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4688,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-death-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-miidera-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4689,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-magosawa1562-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-hitachi-plan-2026-11-28",
+        "sg2src-a-soma-hitachi-list-2026-11-28",
+        "sg2src-a-soma-hitachi-local-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4690,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-hozouji1580-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-kashima-history-2026-11-28",
+        "sg2src-a-soma-hozouji-city-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4691,
+      "kind": "史跡",
+      "id": "sg2site-a-soma-hozouji-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-soma-kashima-history-2026-11-28",
+        "sg2src-a-soma-hozouji-city-2026-11-28",
+        "sg2src-a-soma-code-2026-11-28",
+        "sg2src-a-soma-hozouji-gsi-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4692,
+      "kind": "経歴",
+      "id": "sg2hist-a-soma-natori-2026-11-28",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v5",
+      "sourceIds": [
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-natori-study-2026-11-28",
+        "sg2src-a-soma-sawaki-variant-2026-11-28",
+        "sg2src-a-soma-natori-local-2026-11-28",
+        "sg2src-a-soma-kitame-report-2026-11-28"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4693,
+      "kind": "経歴",
+      "id": "sg2hist-a51-yamana-death-1626-20261121",
+      "personId": "sg-added-yamana-toyokuni-20261119",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a51-yamana-ndl-birth-death-20261121",
+        "sg2src-a51-yamana-kodansha-bio-20261121",
+        "sg2src-a51-yamana-kami-hitoi-tomb-20261121",
+        "sg2src-a10-yamana-sakaishishi-burial-20261127",
+        "sg2src-a51-yamana-family-memorial-20261121"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新版",
+      "old": {
+        "row": 3793,
+        "version": "v1",
+        "sha256": "1de474f04912a8aa5c55e04433022ae7aa51ba4b81374beddcab6e493a29a830",
+        "personIds": "sg-added-yamana-toyokuni-20261119",
+        "pin": "0"
+      }
+    },
+    {
+      "row": 4694,
+      "kind": "完成版ストーリー",
+      "id": "sg-added-soma-moritane-20261128",
+      "personId": "sg-added-soma-moritane-20261128",
+      "version": "v7",
+      "sourceIds": [
+        "sg2src-a-soma-shinchi-2026-11-28",
+        "sg2src-a-soma-family-2026-11-28",
+        "sg2src-a-soma-bio-2026-11-28",
+        "sg2src-a-soma-minami-2026-11-28",
+        "sg2src-a-soma-odaka-2026-11-28",
+        "sg2src-a-soma-nakamura-2026-11-28",
+        "sg2src-a-soma-west-2026-11-28",
+        "sg2src-a-soma-maruyama-2026-11-28",
+        "sg2src-a-soma-kaneyama-2026-11-28",
+        "sg2src-a-soma-kosai-2026-11-28",
+        "sg2src-a-soma-kinsyoji-2026-11-28",
+        "sg2src-a-soma-okada-2026-11-28",
+        "sg2src-a-soma-miidera-2026-11-28",
+        "sg2src-a-soma-miharu-20261128",
+        "sg2src-a-soma-hitachi-plan-2026-11-28",
+        "sg2src-a-soma-hitachi-list-2026-11-28",
+        "sg2src-a-soma-hitachi-local-2026-11-28",
+        "sg2src-a-soma-kashima-history-2026-11-28",
+        "sg2src-a-soma-hozouji-city-2026-11-28",
+        "sg2src-a-soma-natori-study-2026-11-28",
+        "sg2src-a-soma-sawaki-variant-2026-11-28",
+        "sg2src-a-soma-natori-local-2026-11-28",
+        "sg2src-a-soma-kitame-report-2026-11-28",
+        "sg2src-a-soma-miyoda-2026-11-28",
+        "sg2src-a-soma-terumune-record-2026-11-28",
+        "sg2src-a59-ashina-date-civilwar-20261121",
+        "sg2src-a-soma-kaketa-castle-2026-11-28",
+        "sg2src-a-soma-fujita-city-20261128",
+        "sg2src-a-soma-kaketa-npo-20261128"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4695,
+      "kind": "人物紹介",
+      "id": "sg-added-ito-yoshisuke-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-sado-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4696,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-birth-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-sakai-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4697,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-succfight-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-chron-20261129",
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-sakai-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4698,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-rank-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4699,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-med-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-med-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4700,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-retire-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-sadodict-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4701,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-kitahara-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4702,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-return-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4703,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-death-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-jikou-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4704,
+      "kind": "史跡",
+      "id": "sg2site-a-ito-miya-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-miyapoi-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4705,
+      "kind": "史跡",
+      "id": "sg2site-a-ito-tono-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-tono-20261129",
+        "sg2src-a-ito-tonocity-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-tonopoi-20261129",
+        "sg2src-a-ito-sadodict-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4706,
+      "kind": "史跡",
+      "id": "sg2site-a-ito-koba-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-kobayashi-20261129",
+        "sg2src-a-ito-kobapoi-20261129",
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-yoshihiro-ebino-battle"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4707,
+      "kind": "史跡",
+      "id": "sg2site-a-ito-hoki-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-hoki-20261129",
+        "sg2src-a-ito-hokipoi-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4708,
+      "kind": "史跡",
+      "id": "sg2site-a-ito-jikou-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-jikou-20261129",
+        "sg2src-a-ito-jikoupoi-20261129",
+        "sg2src-a-ito-bio-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4709,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-tono1554-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-sadodict-20261129",
+        "sg2src-a-ito-tono-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4710,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-koba-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-kobayashi-20261129",
+        "sg2src-a-ito-kitahara-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4711,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-obi1568-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-yoshihiro-nichinan-obi"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4712,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-kizaki-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-yoshihiro-ebino-battle",
+        "sg2src-a-ito-bio-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4713,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-nagakura-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4714,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-iino1568-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-a-ito-ebino-tabara-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4715,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-mimi-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-iehisa-mimikawa-kagoshima-20261109",
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4716,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-wander-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-jikou-20261129",
+        "sg2src-a-ito-tono-honmaru-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4717,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-obi1562-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-ito-chron-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-obi-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4719,
+      "kind": "経歴",
+      "id": "sg2hist-a-arima-okita1584-20261127",
+      "personId": "sg-added-arima-harunobu-20261127",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-iehisa-shimabara-okitanawate-20261109",
+        "sg2src-iehisa-mlit-okitanawate-20261109",
+        "sg2src-a-arima-nagasakichron-20261127",
+        "sg2src-a-arima-dict-20261127",
+        "sg2src-a-arima-otomo-20261127"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4720,
+      "kind": "経歴",
+      "id": "sg2hist-a-arima-hara-20261127",
+      "personId": "sg-added-arima-harunobu-20261127",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-arima-hara-20261127",
+        "sg2src-a-arima-haraexc-20261127",
+        "sg2src-a-arima-kirishitan2-20261127"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4721,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-birth-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-ndl-20261129",
+        "sg2src-a-yusai-yamakawa-20261129",
+        "sg2src-a-yusai-aichi-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4722,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-heir-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-ndl-20261129",
+        "sg2src-a-yusai-chron1-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4723,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-wakasa-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-chron1-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4724,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-gifu-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-chron1-20261129",
+        "sg2src-a-yusai-ndl-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4725,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-shogun-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-chron1-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4726,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-nagaoka-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129",
+        "sg2src-a-yusai-yamakawa-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4727,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-echizen-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4728,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-grant-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129",
+        "sg2src-a-yusai-yamakawa-20261129",
+        "sg2src-a-yusai-hachi-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4729,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-nagoya-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4730,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-satsuma-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4731,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-ieyasu-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4732,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-death-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-ndl-20261129",
+        "sg2src-a-yusai-yamakawa-20261129",
+        "sg2src-a-yusai-aichi-20261129",
+        "sg2src-a-yusai-hyogo-20261129",
+        "sg2src-a-yusai-taisho-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4733,
+      "kind": "史跡",
+      "id": "sg2site-a-yusai-yumi-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-yumin-20261129",
+        "sg2src-a-yusai-yumib-20261129",
+        "sg2src-a-yusai-yumip-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4734,
+      "kind": "史跡",
+      "id": "sg2site-a-yusai-miya-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-miya-20261129",
+        "sg2src-a-yusai-miyab-20261129",
+        "sg2src-a-yusai-miyap-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4735,
+      "kind": "史跡",
+      "id": "sg2site-a-yusai-taisho-20261129",
+      "personId": "sg-master-1781",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-yusai-taisho-20261129",
+        "sg2src-a-yusai-taishop-20261129",
+        "sg2src-a-yusai-taishos-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4736,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-reconcile-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4737,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-waka-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4738,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-ishiyama-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4739,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-saika-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4740,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-kenchi-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4741,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-honnoji-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129",
+        "sg2src-a-yusai-yamakawa-20261129",
+        "sg2src-a-yusai-ndl-20261129",
+        "sg2src-a-yusai-chron2-20261129",
+        "sg2src-a-yusai-nagaoka-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4742,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-hideyoshi-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4743,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-kyushu-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4744,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-ming-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4745,
+      "kind": "人物紹介",
+      "id": "sg-master-1781",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-ndl-20261129",
+        "sg2src-a-yusai-yamakawa-20261129",
+        "sg2src-a-yusai-aichi-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4746,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-escape-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron1-20261129",
+        "sg2src-a-yusai-ndl-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4747,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-maki-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4748,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-tango-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129",
+        "sg2src-a-yusai-yumin-20261129",
+        "sg2src-a-yusai-yumib-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4749,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-miyazu-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron3-20261129",
+        "sg2src-a-yusai-miya-20261129",
+        "sg2src-a-yusai-miyab-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4750,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-tenju-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-tenju-20261129",
+        "sg2src-a-yusai-hyogo-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4751,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-retire-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-tanabe-20261129",
+        "sg2src-a-yusai-tanabem-20261129",
+        "sg2src-a-yusai-chron3-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4752,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-siege-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron4-20261129",
+        "sg2src-a-yusai-tanabe-20261129",
+        "sg2src-a-yusai-tanabewar-20261129",
+        "sg2src-a-yusai-yamakawa-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4753,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-kokin1600-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron4-20261129",
+        "sg2src-a-yusai-hyogo-20261129",
+        "sg2src-a-yusai-tanabewar-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4754,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-open-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron4-20261129",
+        "sg2src-a-yusai-tanabewar-20261129",
+        "sg2src-a-yusai-hyogo-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4755,
+      "kind": "史跡",
+      "id": "sg2site-a-yusai-tanabe-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-tanabe-20261129",
+        "sg2src-a-yusai-tanabep-20261129",
+        "sg2src-a-yusai-tanabem-20261129",
+        "sg2src-a-yusai-tanabewar-20261129",
+        "sg2src-b-yusai-tanabe-h296-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4756,
+      "kind": "史跡",
+      "id": "sg2site-a-yusai-tenju-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-tenju-20261129",
+        "sg2src-a-yusai-hyogo-20261129",
+        "sg2src-b-yusai-tenju-commons-gps-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4757,
+      "kind": "完成版ストーリー",
+      "id": "sg-master-1781",
+      "personId": "sg-master-1781",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-yusai-ndl-20261129",
+        "sg2src-a-yusai-yamakawa-20261129",
+        "sg2src-a-yusai-aichi-20261129",
+        "sg2src-a-yusai-chron1-20261129",
+        "sg2src-a-yusai-nagaoka-20261129",
+        "sg2src-a-yusai-chron2-20261129",
+        "sg2src-a-yusai-shoryu-20261129",
+        "sg2src-a-yusai-kokin-20261129",
+        "sg2src-a-yusai-yumin-20261129",
+        "sg2src-a-yusai-yumib-20261129",
+        "sg2src-a-yusai-chron3-20261129",
+        "sg2src-a-yusai-hachi-20261129",
+        "sg2src-a-yusai-miya-20261129",
+        "sg2src-a-yusai-miyab-20261129",
+        "sg2src-a-yusai-tanabe-20261129",
+        "sg2src-a-yusai-tanabem-20261129",
+        "sg2src-a-yusai-chron4-20261129",
+        "sg2src-a-yusai-tanabewar-20261129",
+        "sg2src-a-yusai-hyogo-20261129",
+        "sg2src-a-yusai-tenju-20261129",
+        "sg2src-a-yusai-taisho-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4758,
+      "kind": "人物紹介",
+      "id": "sg-6f62edf23a38",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-ndl-20261130",
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-wakasa-20261130",
+        "sg2src-a-niwa-otsu-20261130",
+        "sg2src-a-niwa-fief-20261130",
+        "sg2src-a-niwa-exhibit-20261130",
+        "sg2src-a-niwa-shincho-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4760,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-service-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-museum-20261130",
+        "sg2src-a-niwa-bio-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4761,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-admin-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-admin-20261130",
+        "sg2src-a-niwa-chron25-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4762,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-shipping-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-chron24-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4763,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-shikoku-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-museum-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4764,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-survey-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-survey-20261130",
+        "sg2src-a-niwa-chron25-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4765,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-death-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-ndl-20261130",
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-death-20261130",
+        "sg2src-a-niwa-chron25-20261130",
+        "sg2src-a-niwa-grave-20261130",
+        "sg2src-a-niwa-histdeath-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4766,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-kaji-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-tomika-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4767,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-meibutsu-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4768,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-mutoh-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4769,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-ranja-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4770,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-kuge-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4771,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-alias-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-ndl-20261130",
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-grave-20261130",
+        "sg2src-a-niwa-museum-20261130",
+        "sg2src-a-niwa-todaiki-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4772,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-kanki-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-wakasa-20261130",
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-kankicity-20261130",
+        "sg2src-a-niwa-kankitour-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4773,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-kita-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-fief-20261130",
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-kitanosho-20261130",
+        "sg2src-a-niwa-grave-20261130",
+        "sg2src-a-niwa-histdeath-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4774,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-komaki-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-komaki-paper-20261130",
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-nisshin-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4775,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-saru-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-saru-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4776,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-imakatata-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4777,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-asakura-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-wakasa-20261130",
+        "sg2src-a-niwa-museum-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4778,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-nagashima-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4779,
+      "kind": "史跡",
+      "id": "sg2site-a-niwa-obama-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-obama-20261130",
+        "sg2src-a-niwa-wakasa-20261130",
+        "sg2src-a-niwa-pos-obama-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4780,
+      "kind": "史跡",
+      "id": "sg2site-a-niwa-grave-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-grave-20261130",
+        "sg2src-a-niwa-death-20261130",
+        "sg2src-a-niwa-pos-grave-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4781,
+      "kind": "史跡",
+      "id": "sg2site-a-niwa-kaji-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-tomika-20261130",
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-pos-kaji-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4782,
+      "kind": "史跡",
+      "id": "sg2site-a-niwa-saru-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-saru-20261130",
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-pos-saru-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4783,
+      "kind": "史跡",
+      "id": "sg2site-a-niwa-kanki-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-kankicity-20261130",
+        "sg2src-a-niwa-kankitour-20261130",
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-pos-kanki-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4784,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-wakasa-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-wakasa-20261130",
+        "sg2src-a-niwa-obama-20261130",
+        "sg2src-a-niwa-exhibit-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4785,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-yamazaki-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-chron25-20261130",
+        "sg2src-a-niwa-otsu-20261130",
+        "sg2src-a-niwa-exhibit-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4786,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-sakamoto-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-otsu-20261130",
+        "sg2src-a-niwa-sakamoto-20261130",
+        "sg2src-a-niwa-kiyosu-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4787,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-shizu-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-exhibit-20261130",
+        "sg2src-a-niwa-fief-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4788,
+      "kind": "完成版ストーリー",
+      "id": "sg-6f62edf23a38",
+      "personId": "sg-6f62edf23a38",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-niwa-admin-20261130",
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-chron24-20261130",
+        "sg2src-a-niwa-chron25-20261130",
+        "sg2src-a-niwa-death-20261130",
+        "sg2src-a-niwa-exhibit-20261130",
+        "sg2src-a-niwa-fief-20261130",
+        "sg2src-a-niwa-grave-20261130",
+        "sg2src-a-niwa-hikone-20261130",
+        "sg2src-a-niwa-histdeath-20261130",
+        "sg2src-a-niwa-kankicity-20261130",
+        "sg2src-a-niwa-kankitour-20261130",
+        "sg2src-a-niwa-kitanosho-20261130",
+        "sg2src-a-niwa-kiyosu-20261130",
+        "sg2src-a-niwa-komaki-paper-20261130",
+        "sg2src-a-niwa-mitsu-20261130",
+        "sg2src-a-niwa-museum-20261130",
+        "sg2src-a-niwa-ndl-20261130",
+        "sg2src-a-niwa-nisshin-20261130",
+        "sg2src-a-niwa-obama-20261130",
+        "sg2src-a-niwa-otsu-20261130",
+        "sg2src-a-niwa-sakamoto-20261130",
+        "sg2src-a-niwa-saru-20261130",
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-survey-20261130",
+        "sg2src-a-niwa-todaiki-20261130",
+        "sg2src-a-niwa-tomika-20261130",
+        "sg2src-a-niwa-wakasa-20261130",
+        "sg2src-a-niwa-omizo-pref-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4789,
+      "kind": "史跡",
+      "id": "sg2site-a-niwa-mitsu-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-niwa-mitsu-20261130",
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-pos-mitsu-20261130",
+        "sg2src-a-niwa-mitsu-walk-20261130",
+        "sg2src-a-niwa-mitsu-shiga-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4790,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-mitsu-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v4",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-mitsu-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4791,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-obi-kikou-1562-20261130",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-kikou-kibana-20261130",
+        "sg2src-a-ito-kikou-library-20261130",
+        "sg2src-a-ito-kikou-furnari-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4792,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-inherit-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-sado-20261129",
+        "sg2src-a-ito-sadodict-20261129",
+        "sg2src-a-ito-miyazaki-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4793,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-fire-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-sadodict-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4794,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-taka-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-iehisa-takaharu-town-chron-20261109",
+        "sg2src-a-iehisa-takaharu-castle-excav-20261109",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4795,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-flight-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-chron-20261129",
+        "sg2src-a-ito-sado-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4796,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-yakami-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4797,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-arioka-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4798,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-ichidani-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron1-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4799,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-shoryu-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron1-20261129",
+        "sg2src-a-yusai-nagaoka-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4800,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-rebuild-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-chron2-20261129",
+        "sg2src-a-yusai-shoryu-20261129",
+        "sg2src-a-yusai-nagaoka-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4801,
+      "kind": "経歴",
+      "id": "sg2hist-a-yusai-kokin-20261129",
+      "personId": "sg-master-1781",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-yusai-kokin-20261129",
+        "sg2src-a-yusai-ndl-20261129",
+        "sg2src-a-yusai-chron2-20261129"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4802,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-ane-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-bio-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4806,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-ohkawachi-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4807,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-sawayama-siege-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-museum-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4808,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-makishima-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4809,
+      "kind": "完成版ストーリー",
+      "id": "sg-added-ito-yoshisuke-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-iehisa-takaharu-castle-excav-20261109",
+        "sg2src-a-iehisa-takaharu-town-chron-20261109",
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-chron-20261129",
+        "sg2src-a-ito-ebino-tabara-20261129",
+        "sg2src-a-ito-jikou-20261129",
+        "sg2src-a-ito-kikou-furnari-20261130",
+        "sg2src-a-ito-kikou-kibana-20261130",
+        "sg2src-a-ito-kikou-library-20261130",
+        "sg2src-a-ito-kinpaku-museum-20261130",
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-a-ito-kobayashi-20261129",
+        "sg2src-a-ito-med-20261129",
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-sado-20261129",
+        "sg2src-a-ito-sadodict-20261129",
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-tono-20261129",
+        "sg2src-a-ito-tono-honmaru-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-iehisa-mimikawa-kagoshima-20261109",
+        "sg2src-yoshihiro-ebino-battle",
+        "sg2src-yoshihiro-nichinan-obi"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4810,
+      "kind": "史跡",
+      "id": "sg2site-a-junkei-shigisan-20261112",
+      "personId": "sg-master-1337",
+      "version": "v4",
+      "sourceIds": [
+        "sg2src-a-junkei-shigisan-castle-20261112",
+        "sg2src-a-junkei-tsutsui-castle-20261112",
+        "sg2src-a-junkei-city-yearbook-20261112",
+        "sg2src-b-pin-unified-378-20261114"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新版",
+      "old": {
+        "row": 3575,
+        "version": "v3",
+        "sha256": "72a1e9ecdeb2392d0e04d4a6c25146b7a9bdd2b3ebfef405933596bf500d5ace",
+        "personIds": "sg-master-1337;sg-40aa320a08e4",
+        "pin": "1"
+      }
+    },
+    {
+      "row": 4811,
+      "kind": "人物紹介",
+      "id": "sg-334f0ad961e2",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-nbz-20261130",
+        "sg2src-a-kagekatsu-den-20261130",
+        "sg2src-a-kagekatsu-aizu-20261130",
+        "sg2src-a-kagekatsu-yone-map-20261130",
+        "sg2src-kanetsugu-nagaoka-chron"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4812,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-adopt-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-kenshin-kagekatsu"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4813,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-name-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4814,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-takeda-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-katsuyori-niigata-20261111"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4815,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-kiku-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a16-katsuyori-kikuhime-1579-20261121"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4816,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-oda-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4817,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-kyoto-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-den-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4818,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-oshu-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4819,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-land-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-den-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4820,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-tairo-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-den-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4821,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-ieyasu-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-ieyasu-niigata-kagekatsu-1600",
+        "sg2src-kanetsugu-culture-naoejo"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4822,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-law-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4823,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-summer-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4824,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-kaba-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-kaba-20261130",
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-pos-1357-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4825,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-otate-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-otate-20261130",
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-pos-1360-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4826,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-same-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-same-20261130",
+        "sg2src-a-kagekatsu-samegov-20261130",
+        "sg2src-a-kagekatsu-pos-1362-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4827,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-shibata-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-shibata-20261130",
+        "sg2src-a-kagekatsu-shibata2-20261130",
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-pos-1363-20261201",
+        "sg2src-a-kagekatsu-shibata-castle-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4828,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-tsuruko-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-tsuruko-20261130",
+        "sg2src-a-kagekatsu-tsuruko2-20261130",
+        "sg2src-a-kagekatsu-sado-20261130",
+        "sg2src-a-kagekatsu-pos-1365-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4829,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-houon-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-houon-20261130",
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-pos-1375-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4830,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-tokusei-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4831,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-hostage-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4833,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-fushimi-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4834,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-rank-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-den-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4835,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-will-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-will-20261130",
+        "sg2src-a-kagekatsu-jk-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4836,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-matsuida-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-matsuida-20261130",
+        "sg2src-a-kagekatsu-pos-1472-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4837,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-birth-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-nbz-20261130",
+        "sg2src-a-kagekatsu-kaba-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4838,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-win-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-otate-20261130",
+        "sg2src-a-kagekatsu-same-20261130",
+        "sg2src-a-kagekatsu-samegov-20261130",
+        "sg2src-a-kagekatsu-otate-letter-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4839,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-shibata-start-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-shibata-20261130",
+        "sg2src-a-kagekatsu-shibata2-20261130",
+        "sg2src-a-kagekatsu-shibata-castle-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4840,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-hideyoshi-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-nbz-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4841,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-shibata-end-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-shibata-20261130",
+        "sg2src-a-kagekatsu-shibata2-20261130",
+        "sg2src-a-kagekatsu-shibata-letter-20261130",
+        "sg2src-a-kagekatsu-shibata-castle-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4842,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-sado-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-sado-20261130",
+        "sg2src-a-kagekatsu-tsuruko-20261130",
+        "sg2src-a-kagekatsu-tsuruko2-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4843,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-kozashi-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-kozashi-20261130",
+        "sg2src-ieyasu-niigata-kagekatsu-1600"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4844,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-dewa-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-kanetsugu-yamagata-hasedo"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4845,
+      "kind": "経歴",
+      "id": "sg2hist-a-kagekatsu-winter-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-shigino-20261130",
+        "sg2src-kanetsugu-nagaoka-chron"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4846,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-kozashi-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-kozashi-20261130",
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-ieyasu-niigata-kagekatsu-1600",
+        "sg2src-a-kagekatsu-pos-1370-20261201",
+        "sg2src-a-kagekatsu-takase-db-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4847,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-shigino-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-shigino-20261130",
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-pos-1373-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4848,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-grave-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-grave-20261130",
+        "sg2src-a-kagekatsu-funeral-20261130",
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-pos-1374-20261201",
+        "sg2src-a-kagekatsu-grave-city-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4849,
+      "kind": "史跡",
+      "id": "sg2site-a-kagekatsu-koya-20261130",
+      "personId": "sg-334f0ad961e2",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-kagekatsu-koya-20261130",
+        "sg2src-a-kagekatsu-koyagov-20261130",
+        "sg2src-a-kagekatsu-koyapref-20261130",
+        "sg2src-a-kagekatsu-funeral-20261130",
+        "sg2src-a-kagekatsu-jk-20261130",
+        "sg2src-a-kagekatsu-pos-1376-20261201",
+        "sg2src-a-kagekatsu-koya-tower-20261201"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4850,
+      "kind": "史跡",
+      "id": "sg2site-a-niwa-omizo-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-niwa-omizo-20261130",
+        "sg2src-a-niwa-otsu-20261130",
+        "sg2src-a-niwa-kiyosu-20261130",
+        "sg2src-a-niwa-omizo-pref-20261130",
+        "sg2src-a-niwa-omizo-wiki-pos-20261202"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4851,
+      "kind": "史跡",
+      "id": "sg2site-a-niwa-dodo-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-niwa-tomika-20261130",
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-dodo-minokamo-20261130",
+        "sg2src-a-niwa-dodo-herica-20261130",
+        "sg2src-a-niwa-dodo-wiki-pos-20261202"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4852,
+      "kind": "史跡",
+      "id": "sg2site-a-yusai-suizen-20261129",
+      "personId": "sg-master-1781",
+      "version": "v4",
+      "sourceIds": [
+        "sg2src-a-yusai-suizen-20261129",
+        "sg2src-a-yusai-suizenb-20261129",
+        "sg2src-a-yusai-suizen-commons-gps-20261202",
+        "sg2src-a-yusai-suizen-jageocoder-20261203"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4854,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-mino-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v4",
+      "sourceIds": [
+        "sg2src-a-niwa-shincho-20261130",
+        "sg2src-a-niwa-tomika-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4855,
+      "kind": "史跡",
+      "id": "sg2site-a-ito-kinpaku-20261130",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-ito-kinpaku-museum-20261130",
+        "sg2src-a-ito-kinpaku-jageocoder-20261203"
+      ],
+      "quality": "品質合格",
+      "rights": "自治体確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4856,
+      "kind": "経歴",
+      "id": "sg2hist-a-ito-kinpaku-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-ito-kinpaku-museum-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4857,
+      "kind": "史跡",
+      "id": "sg2site-a-niwa-kodama-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v3",
+      "sourceIds": [
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-kodama-pei-20261130",
+        "sg2src-a-niwa-kodama-walk-20261130",
+        "sg2src-a-niwa-kodama-fukushima-20261130",
+        "sg2src-a-niwa-kodama-post-20261130",
+        "sg2src-a-niwa-kodama-commons-20261203"
+      ],
+      "quality": "品質合格",
+      "rights": "地点確認済・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4858,
+      "kind": "経歴",
+      "id": "sg2hist-a-niwa-birth-20261130",
+      "personId": "sg-6f62edf23a38",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-niwa-ndl-20261130",
+        "sg2src-a-niwa-bio-20261130",
+        "sg2src-a-niwa-museum-20261130"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4861,
+      "kind": "人物紹介",
+      "id": "sg-0dde8259f8df",
+      "personId": "sg-0dde8259f8df",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-hidenaga-nara-20261206",
+        "sg2src-a-hidenaga-osakamuseum-20261206",
+        "sg2src-a-hidenaga-bio-20261206",
+        "sg2src-a-hidenaga-koriyama-20261206",
+        "sg2src-a-hidenaga-diplomacy-20261206"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4862,
+      "kind": "経歴",
+      "id": "sg2hist-a-hidenaga-omi-20261206",
+      "personId": "sg-0dde8259f8df",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-hidenaga-nagahama-20261206"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4863,
+      "kind": "経歴",
+      "id": "sg2hist-a-hidenaga-komaki-20261206",
+      "personId": "sg-0dde8259f8df",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-hidenaga-gifu-20261206",
+        "sg2src-a-hidenaga-fukui-20261206"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4864,
+      "kind": "経歴",
+      "id": "sg2hist-a-hidenaga-town-20261206",
+      "personId": "sg-0dde8259f8df",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-hidenaga-koriyama-20261206",
+        "sg2src-a-hidenaga-hakomoto-20261206"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4865,
+      "kind": "経歴",
+      "id": "sg2hist-a-hidenaga-dainagon-20261206",
+      "personId": "sg-0dde8259f8df",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-hidenaga-nara-20261206",
+        "sg2src-a-hidenaga-bio-20261206",
+        "sg2src-a-hidenaga-diplomacy-20261206"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4866,
+      "kind": "経歴",
+      "id": "sg2hist-a-hidenaga-illness-20261206",
+      "personId": "sg-0dde8259f8df",
+      "version": "v1",
+      "sourceIds": [
+        "sg2src-a-hidenaga-diplomacy-20261206",
+        "sg2src-a-hidenaga-birthdoc-20261206"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4871,
+      "kind": "経歴",
+      "id": "sg2hist-a-hidenaga-takeda-20261206",
+      "personId": "sg-0dde8259f8df",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-hidenaga-takeda-20261206",
+        "sg2src-a-hidenaga-nagahama-20261206"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4872,
+      "kind": "経歴",
+      "id": "sg2hist-a-hidenaga-arikoyama-20261206",
+      "personId": "sg-0dde8259f8df",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-hidenaga-toyooka-20261206",
+        "sg2src-a-hidenaga-arikoyama-20261206",
+        "sg2src-a-hidenaga-nagahama-20261206"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    },
+    {
+      "row": 4873,
+      "kind": "経歴",
+      "id": "sg2hist-a-hidenaga-shikoku-20261206",
+      "personId": "sg-0dde8259f8df",
+      "version": "v2",
+      "sourceIds": [
+        "sg2src-a-hidenaga-nara-20261206",
+        "sg2src-a-hidenaga-bio-20261206",
+        "sg2src-a-hidenaga-shikoku-study-20261206",
+        "sg2src-a-hidenaga-shikoku-20261206",
+        "sg2src-a-hidenaga-shikoku-kobe-20261206"
+      ],
+      "quality": "品質合格",
+      "rights": "位置不要・権利OK",
+      "gate": "C候補（別途公開承認）",
+      "change": "新規",
+      "old": null
+    }
+  ]
+}
