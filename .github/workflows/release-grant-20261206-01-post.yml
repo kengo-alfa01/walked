@@ -1,0 +1,74 @@
+name: RELEASE-GRANT-20261206-01 production proof
+on:
+  push:
+    branches: [qa/release-grant-20261206-01-post]
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 6d1f89e265f3497b6a536bef19d6677703e2d0d6
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify published bytes and full ledger directly from Pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp tests/release-grant-post-proof.cjs tests/release-grant-crossmode.browser.cjs candidate/tests/
+          cd candidate
+          git config --global --add safe.directory "$GITHUB_WORKSPACE/candidate"
+          test "$(git rev-parse HEAD)" = '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          files=(index.html assets/icon-32.png assets/icon-180.png assets/icon-192.png manifest.webmanifest regional.css sengoku-pin-sheet.css walked-core.js publication-runtime.js sengoku-v2-core.js sengoku/v2/candidate-delta-20261128.js sengoku/v2/related-site-presentation-cv3.js sengoku-card-cleanup.js sengoku-source-links.js sengoku-pin-approved-v2.js sengoku-pin-display.js sengoku-pin-sheet.js geo-precision-shape.js geo-precision-runtime.js sengoku-chronology.js regional-core.js regional-ui.js map-coloring.js sengoku/v2/chronology-release.json sengoku/v2/approved-c-20261206-recovery-v2-94.json data/title-registry.json data/c-release/records.csv data/c-release/status.csv regional/catalog.json)
+          mkdir -p /tmp/live-post
+          ok=0
+          for attempt in $(seq 1 18); do
+            pass=1
+            for file in "${files[@]}"; do
+              mkdir -p "/tmp/live-post/$(dirname "$file")"
+              if ! curl --fail --location --silent --show-error --max-time 25 -H 'Cache-Control: no-cache' "https://kengo-alfa01.github.io/walked/$file?v=6d1f89e265f3497b6a536bef19d6677703e2d0d6&grant=$GITHUB_RUN_ID" -o "/tmp/live-post/$file"; then pass=0; break; fi
+              if ! cmp -s "$file" "/tmp/live-post/$file"; then pass=0; break; fi
+            done
+            if [[ "$pass" == 1 ]]; then ok=1; break; fi
+            sleep 8
+          done
+          test "$ok" = 1
+          for file in "${files[@]}"; do
+            echo "POST_LIVE_BYTES_EQUAL $file"
+            sha256sum "/tmp/live-post/$file"
+            cp "/tmp/live-post/$file" "$file"
+          done
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          node tests/release-grant-post-proof.cjs
+      - name: Pinned browser assets
+        working-directory: candidate
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          curl --fail --location --max-time 35 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/municipalities.topojson' --output .qa-assets/municipalities.topojson
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: Actual production PC and iPhone equivalent browsers
+        working-directory: candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          sed -i 's|http://127.0.0.1:8765/index.html|https://kengo-alfa01.github.io/walked/index.html?grant=RELEASE-GRANT-20261206-01|' tests/common-recovery-v2.browser.cjs
+          node --test tests/common-recovery-v2.browser.cjs tests/release-grant-crossmode.browser.cjs | tee /tmp/post-browser.log
+          test "$(grep -c RECOVERY_ACTUAL_PASS /tmp/post-browser.log)" = 2
+          test "$(grep -c C_V13_BROWSER_PASS /tmp/post-browser.log)" = 2
+          test "$(grep -c CROSSMODE_RESTORE_PASS /tmp/post-browser.log)" = 2
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          echo POST_RELEASE_GRANT_20261206_01_PASS
