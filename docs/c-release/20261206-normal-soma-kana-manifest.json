@@ -500,7 +500,7 @@
   "previousCandidateManifest": "docs/c-release/20261206-normal-soma-candidate.json",
   "unchangedSourceBlob": "42dcd9cfbedb9afea99ae4f3d3e6bcdb198044d1",
   "unchangedSourceSHA256": "bb2dcd87b0788ee46fac88ef2ed7659d083f53064655d88f53e05c4f092fe0f0",
-  "indexBlob": "354d8b81db39dd9e50fa0ab9817fdcbb617745f7",
+  "indexBlob": "933ddabd0fbc145b644e4763b24f44d38e79ef03",
   "changedFiles": [
     "index.html",
     "sengoku-kana-order.js",
@@ -514,5 +514,6 @@
     "remove": "shared map finder only"
   },
   "publicationAuthorized": false,
-  "qa": "new independent fixed-commit QA required"
+  "qa": "new independent fixed-commit QA required",
+  "changesVerified": "Only shared finder markup, dedicated CSS, listeners, calls and related text removed; renderSengoku sorts union of existing visible persons; no content changes."
 }
