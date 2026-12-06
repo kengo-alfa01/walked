@@ -1,0 +1,42 @@
+name: RELEASE-GRANT-20261206-01 immediate old Pages verification
+on:
+  push:
+    branches: [qa/release-grant-20261206-01-preflight]
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6d1f89e265f3497b6a536bef19d6677703e2d0d6
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fixed candidate and manifest verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          git merge-base --is-ancestor '2ae4ece9678bda71635aaa960acd2b1ea127e5ec' '6d1f89e265f3497b6a536bef19d6677703e2d0d6'
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = '2ae4ece9678bda71635aaa960acd2b1ea127e5ec'
+          echo 'abc41cf520dc396ba71f4ddb48524fbbd840518e32cdd0d03faac018d27a27c0  docs/c-release/20261206-recovery-v2-manifest.json' | sha256sum -c -
+          echo 'e09a0d63212f95c853c4fd89a4e239df6a9f87b739af18ac281ffac13ba5f5e3  sengoku/v2/approved-c-20261206-recovery-v2-94.json' | sha256sum -c -
+          node scripts/export-c-release-ledger.cjs --check
+          node -e "const m=require('./docs/c-release/20261206-recovery-v2-manifest.json'),c=require('child_process'),a=require('node:assert/strict');a.deepEqual(c.execFileSync('git',['diff','--name-only',m.baseCommit,'HEAD'],{encoding:'utf8'}).trim().split('\n').sort(),m.files.slice().sort());a.equal(m.actualChangedRecords,3);a.equal(m.unchangedRestoredRecords,2);console.log('EXACT_DIFF_MANIFEST_PASS')"
+      - name: Immediate read-only live byte comparison against old main
+        shell: bash
+        run: |
+          set -euo pipefail
+          files=(index.html sengoku-v2-core.js sengoku-pin-display.js sengoku-pin-sheet.js sengoku-pin-sheet.css sengoku-pin-approved-v2.js publication-runtime.js walked-core.js sengoku-source-links.js sengoku-card-cleanup.js sengoku-chronology.js sengoku/v2/candidate-delta-20261128.js sengoku/v2/related-site-presentation-cv3.js sengoku/v2/approved-c-20261128-cv3-94.json data/title-registry.json data/c-release/records.csv data/c-release/status.csv regional/catalog.json regional-ui.js regional-core.js)
+          for file in "${files[@]}"; do
+            git show '2ae4ece9678bda71635aaa960acd2b1ea127e5ec':"$file" > /tmp/recovery-old-expected
+            curl --fail --location --silent --show-error --max-time 20 -H 'Cache-Control: no-cache' "https://kengo-alfa01.github.io/walked/$file?v=2ae4ece9678bda71635aaa960acd2b1ea127e5ec&grant=$GITHUB_RUN_ID" -o /tmp/recovery-old-live
+            cmp /tmp/recovery-old-expected /tmp/recovery-old-live
+            echo "OLD_LIVE_BYTES_EQUAL $file"
+            sha256sum /tmp/recovery-old-live
+          done
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = '2ae4ece9678bda71635aaa960acd2b1ea127e5ec'
+          echo 'PRE_RELEASE_GRANT_20261206_01_PASS'
+          date -u +'%Y-%m-%dT%H:%M:%SZ'
