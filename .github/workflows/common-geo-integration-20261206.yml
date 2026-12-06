@@ -1,0 +1,52 @@
+name: Common GEO isolated integration QA
+on:
+  push:
+    branches: [common/geo-integration-20261206]
+    paths:
+      - 'index.html'
+      - 'geo-precision-*.js'
+      - 'tests/common-geo-precision*'
+      - '.github/workflows/common-geo-integration-20261206.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: common-geo-integration-20261206
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/geo-integration-20261206'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify baseline catalogue and unit gate
+        shell: bash
+        run: |
+          set -o pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git diff --exit-code 2ae4ece9678bda71635aaa960acd2b1ea127e5ec -- sengoku/v2 data/c-release regional/catalog.json walked-core.js sengoku-v2-core.js
+          echo 'cfac22daffecf53ab00cd866196f533e2e1bc4c72ee7d1d406bafb770a77c679  sengoku/v2/approved-c-20261128-cv3-94.json' | sha256sum -c -
+          node --test tests/common-geo-precision.test.cjs
+      - name: Install pinned browser assets
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          curl --fail --location --max-time 35 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/municipalities.topojson' --output .qa-assets/municipalities.topojson
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: PC and iPhone local browser QA
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/common-geo-http.log 2>&1 &
+          node --test tests/common-geo-precision.browser.cjs | tee /tmp/common-geo-browser.log
+          test "$(grep -c COMMON_GEO_INTEGRATION_PASS /tmp/common-geo-browser.log)" = 2
+          test "$(grep -c C_V13_BROWSER_PASS /tmp/common-geo-browser.log)" = 2
