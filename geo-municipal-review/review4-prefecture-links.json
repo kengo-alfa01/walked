@@ -1,0 +1,266 @@
+{
+  "schema": "GEO-MUNICIPAL-OFFICIAL-PREFECTURE-LINKS-v1",
+  "catalog": "https://github.com/ytsubo8426/japan-municipal-offices/blob/main/catalog.csv",
+  "purpose": "Public catalogue used as discovery only. Fetch and match official prefectural originals. No third-party address records are adopted.",
+  "entries": [
+    {
+      "code": "04",
+      "pref": "宮城県",
+      "url": "https://www.pref.miyagi.jp/soshiki/sichouson/syozaiti.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "06",
+      "pref": "山形県",
+      "url": "https://www.pref.yamagata.jp/020024/kensei/information/gaiyo/murayama/index.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "07",
+      "pref": "福島県",
+      "url": "https://www.pref.fukushima.lg.jp/sec/01145a/yakuba.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "08",
+      "pref": "茨城県",
+      "url": "https://www.pref.ibaraki.jp/towns/",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "09",
+      "pref": "栃木県",
+      "url": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "10",
+      "pref": "群馬県",
+      "url": "https://www.pref.gunma.jp/page/14524.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "12",
+      "pref": "千葉県",
+      "url": "https://www.pref.chiba.lg.jp/kouhou/ichiran.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "13",
+      "pref": "東京都",
+      "url": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "14",
+      "pref": "神奈川県",
+      "url": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "16",
+      "pref": "富山県",
+      "url": "https://www.pref.toyama.jp/1021/kensei/kenseiunei/kensei/gaiyou/profile/city.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "17",
+      "pref": "石川県",
+      "url": "https://www.pref.ishikawa.lg.jp/sichousien/kennaiichiran2.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "18",
+      "pref": "福井県",
+      "url": "https://www.pref.fukui.lg.jp/doc/sityousinkou/renrakusaki.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "20",
+      "pref": "長野県",
+      "url": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/gappei/gappei/mejiiko/ichiran/index.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "21",
+      "pref": "岐阜県",
+      "url": "https://www.pref.gifu.lg.jp/page/6058.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "22",
+      "pref": "静岡県",
+      "url": "https://www.pref.shizuoka.jp/kensei/shichozaisei/1044883/1012124.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "23",
+      "pref": "愛知県",
+      "url": "https://www.pref.aichi.jp/soshiki/shichoson/0000000276.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "24",
+      "pref": "三重県",
+      "url": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "25",
+      "pref": "滋賀県",
+      "url": "https://www.pref.shiga.lg.jp/kensei/gaiyou/shicyou/320154.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "26",
+      "pref": "京都府",
+      "url": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "27",
+      "pref": "大阪府",
+      "url": "https://www.pref.osaka.lg.jp/o070050/koho/links/city.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "28",
+      "pref": "兵庫県",
+      "url": "https://web.pref.hyogo.lg.jp/link/pref.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "29",
+      "pref": "奈良県",
+      "url": "https://www.pref.nara.jp/9686.htm",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "30",
+      "pref": "和歌山県",
+      "url": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "31",
+      "pref": "鳥取県",
+      "url": "https://www.pref.tottori.lg.jp/12510.htm",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "33",
+      "pref": "岡山県",
+      "url": "https://www.pref.okayama.jp/page/965881.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "35",
+      "pref": "山口県",
+      "url": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "36",
+      "pref": "徳島県",
+      "url": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "38",
+      "pref": "愛媛県",
+      "url": "https://www.pref.ehime.jp/page/14990.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "39",
+      "pref": "高知県",
+      "url": "https://www.pref.kochi.lg.jp/doc/shozaichi-2/",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "40",
+      "pref": "福岡県",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/shichoson01.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "41",
+      "pref": "佐賀県",
+      "url": "https://www.pref.saga.lg.jp/kiji0034791/index.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "42",
+      "pref": "長崎県",
+      "url": "https://www.pref.nagasaki.jp/pages/page-31.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "43",
+      "pref": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/1/177925.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "44",
+      "pref": "大分県",
+      "url": "https://www.pref.oita.jp/soshiki/75008/kennai-sityoson.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "45",
+      "pref": "宮崎県",
+      "url": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "46",
+      "pref": "鹿児島県",
+      "url": "https://www.pref.kagoshima.jp/ab08/kensei/shityoson/gyosei/sityosonitiran.html",
+      "format": "HTML",
+      "readable": "yes"
+    },
+    {
+      "code": "47",
+      "pref": "沖縄県",
+      "url": "https://www.pref.okinawa.lg.jp/kensei/shinko/1016703/1016705/1027026/1016768.html",
+      "format": "HTML",
+      "readable": "yes"
+    }
+  ]
+}
