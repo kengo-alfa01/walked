@@ -1,40 +1,16 @@
-name: G4 authorized finite archive cleanup (no deployment)
+# Completed finite cleanup: run 47837436280; evidence artifact 16067822506.
+# 31 removed refs independently confirmed, 10 preserved dependencies, 2 removed artifacts.
+# This branch's maintenance entrypoint is closed. No push trigger or write permissions.
+name: G4 archive cleanup closed (read only)
 on:
-  push:
-    branches: [qa/rights-archive-cleanup-20261207-v1]
-    paths:
-      - .github/workflows/rights-archive-cleanup-20261207.yml
-      - scripts/rights-archive-cleanup-20261207.py
-      - docs/rights-recovery/20261207-archive-cleanup-authorized-scope.json
+  workflow_dispatch:
 permissions:
-  contents: write
-  actions: write
-  pull-requests: read
-  pages: read
-  deployments: read
-concurrency:
-  group: rights-archive-cleanup-20261207-v1
-  cancel-in-progress: false
+  contents: read
+  actions: read
 jobs:
-  cleanup:
+  closed:
     if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/rights-archive-cleanup-20261207-v1'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          persist-credentials: false
-      - name: Conditional approved ref and artifact cleanup
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/rights-archive-cleanup-20261207.py
-      - name: Save metadata-only result (even on block)
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: rights-archive-cleanup-result-metadata-only
-          path: .archive-cleanup-proof/archive-cleanup-result.json
-          include-hidden-files: true
-          if-no-files-found: warn
-          retention-days: 7
+      - name: Closed maintenance notice
+        run: echo 'Finite authorized cleanup is closed. No deletions or deployment. See run 47837436280.'
