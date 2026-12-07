@@ -1,0 +1,217 @@
+name: GEO municipal review8 verify selected office sources
+on:
+  push:
+    branches: [common/geo-municipal-pin-20261207]
+    paths: ['.github/workflows/geo-municipal-pin-review8-validation.yml']
+permissions:
+  contents: write
+jobs:
+  validate:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/geo-municipal-pin-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate 14 selected original sources and build exact isolation delta
+        shell: bash
+        run: |
+          python -m pip install --disable-pip-version-check mapbox-vector-tile==2.2.0 shapely==2.0.7 beautifulsoup4==4.13.4
+          npm install --no-save --no-package-lock --ignore-scripts topojson-client@3.1.0
+          curl --fail --location --max-time 60 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/municipalities.topojson' -o /tmp/boundaries.topojson
+          echo 'ba8e92bcb091e4afe1160bdc26868d2fb6616cc3cee138b3d973854eb7662333  /tmp/boundaries.topojson' | sha256sum -c
+          node -e "const fs=require('fs'),t=JSON.parse(fs.readFileSync('/tmp/boundaries.topojson'));fs.writeFileSync('/tmp/municipal-boundaries.geojson',JSON.stringify(require('topojson-client').feature(t,t.objects.municipalities||Object.values(t.objects)[0])))"
+          python - <<'PY'
+          import datetime,csv,io,json,re,unicodedata,hashlib,urllib.request,urllib.parse,math
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          from collections import defaultdict,Counter
+          from email.utils import parsedate_to_datetime
+          from shapely.geometry import shape,Point
+          from shapely.ops import unary_union
+          from shapely.validation import make_valid
+          import mapbox_vector_tile
+          from bs4 import BeautifulSoup
+          R=Path('geo-municipal-review')
+          def read(n):return json.loads((R/n).read_text())
+          master=read('national-office-master.json')
+          assert master['version']=='20261207-review7' and master['counts']=={'hold':1569,'missing':6,'verified-prototype':317}
+          rows={r['code']:r for r in master['rows']}
+          shapes=defaultdict(list)
+          for f in json.loads(Path('/tmp/municipal-boundaries.geojson').read_text())['features']:
+              c=str(f.get('id') or f.get('properties',{}).get('code') or f.get('properties',{}).get('id') or '').zfill(5)
+              if c in rows:shapes[c].append(make_valid(shape(f['geometry'])))
+          poly={c:unary_union(v) for c,v in shapes.items()}
+          assert set(poly)==set(rows) and len(rows)==1892
+          def inside(c,p):return len(p)==2 and all(isinstance(x,(int,float)) and math.isfinite(x) for x in p) and poly[c].covers(Point(*p))
+          def dist(p,q):
+              a,b=map(math.radians,[p[1],q[1]])
+              return 2*6371008.8*math.asin(math.sqrt(math.sin((b-a)/2)**2+math.cos(a)*math.cos(b)*math.sin(math.radians(q[0]-p[0])/2)**2))
+          kanji={'一':1,'二':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9,'〇':0,'零':0}
+          def num(m):
+              s=m.group(1)
+              if '十' in s:
+                  a,b=s.split('十');n=(kanji.get(a,1) if a else 1)*10+(kanji.get(b,0) if b else 0)
+              else:n=int(''.join(str(kanji[x]) for x in s))
+              return str(n)+m.group(2)
+          def norm(s):
+              s=unicodedata.normalize('NFKC',str(s));s=re.sub(r'[\s　]','',s)
+              s=re.sub(r'([一二三四五六七八九十〇零]+)(丁目|番地|番|号)',num,s)
+              s=re.sub('[‐‑‒–—―−－ー]','-',s);s=re.sub(r'丁目|番地の|番地|番|号','-',s)
+              s=re.sub(r'大字|字(?=[^\d])','',s);return re.sub('-+','-',s).strip('-')
+          def addr(s,name):
+              a=norm(s);nn=norm(name);i=a.find(nn);return a[i:] if i>=0 else a
+          def tile(p,z):
+              n=2**z;return int((p[0]+180)/360*n),int((1-math.asinh(math.tan(math.radians(p[1])))/math.pi)/2*n)
+          def fromtile(x,y,z,px,py,ext):
+              n=2**z;return [(x+px/ext)/n*360-180,math.degrees(math.atan(math.sinh(math.pi*(1-2*(y+py/ext)/n))))]
+          def get(u,maxlen=16*1024*1024):
+              req=urllib.request.Request(u,headers={'User-Agent':'NihonKenfuroku official office verification/1.0','Accept':'*/*'})
+              with urllib.request.urlopen(req,timeout=15) as res:
+                  b=res.read(maxlen+1);assert len(b)<=maxlen
+                  return b,{'url':res.geturl(),'sha256':hashlib.sha256(b).hexdigest(),'lastModified':res.headers.get('Last-Modified')}
+          def getpf(key):
+              x,y=key;u=f'https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/{x}/{y}.geojson'
+              try:
+                  b,m=get(u);assert m['url']==u
+                  hits=[]
+                  for f in json.loads(b).get('features',[]):
+                      a=f.get('properties',{});g=f.get('geometry',{})
+                      if g.get('type')=='Point' and a.get('class')=='PFPt' and a.get('type')=='地方の機関':
+                          hits.append({'name':a.get('pfName'),'code':a.get('admCode'),'address':a.get('Address'),'point':g['coordinates'],'featureDate':a.get('lfSpanFr')})
+                  return key,{'source':m,'hits':hits}
+              except Exception as e:return key,{'source':{'url':u,'error':str(e)},'hits':[]}
+          def keys(p):
+              # Exact tile plus only tiles intersecting 25m search rectangle.
+              dx=30/(111320*math.cos(math.radians(p[1])));dy=30/110540
+              return {tile([p[0]+a*dx,p[1]+b*dy],15) for a in (-1,0,1) for b in (-1,0,1)}
+          import copy
+          from subprocess import check_output
+          data=read('review8-selected-input.json')
+          assert len(data['allPairs'])==45 and len(data['selected'])==14
+          assert len({x['code'] for x in data['selected']})==14
+          prior=copy.deepcopy(master);P=read('prototype-office-points.json');oldP=copy.deepcopy(P);F=read('office-followup.json')
+          oldrows={x['code']:x for x in prior['rows']};oldentries={x['code']:x for x in oldP['entries']}
+          assert len(oldentries)==317
+          def inspect(v):
+              c=v['code'];url,address,note=v['official'];rec={'code':c,'name':v['name'],'facility':v['facility'],'officialURL':url,'officialAddress':address,'officialNote':note,'decision':'hold'}
+              try:
+                  assert rows[c]['status'] in ('hold','missing') and c not in oldentries
+                  b,m=get(url);rec['officialSource']=m
+                  assert urllib.parse.urlparse(m['url']).hostname==urllib.parse.urlparse(url).hostname
+                  text=' '.join(BeautifulSoup(b,'html.parser').stripped_strings)
+                  # Normalize spelling and numeric notation only. No inferred addresses.
+                  t=norm(text);a=norm(address)
+                  assert re.search(re.escape(a)+r'(?![0-9])',t), 'individual office page exact address not found'
+                  assert re.search(r'役場|役所|庁舎|本所|本庁',text), 'office identity not present'
+                  rec['officialAddressMatched']=True
+                  s=v['source'];raw,fm=get(s['url']);assert fm['url']==s['url'] and fm['sha256']==s['sha256'],'facility original bytes differ'
+                  rec['facilitySource']=fm
+                  p=v['point'];match=[]
+                  for f in json.loads(raw).get('features',[]):
+                      pr=f.get('properties',{});g=f.get('geometry',{})
+                      if pr.get('class')!='PFPt' or pr.get('type')!='地方の機関' or pr.get('admCode')!=c or pr.get('pfName')!=v['facility'] or g.get('type')!='Point':continue
+                      sa=addr(pr.get('Address',''),v['name']);pa=addr(v['address'],v['name']);oa=addr(address,v['name'])
+                      if sa!=pa and sa!=oa:continue
+                      if g['coordinates']!=p:continue
+                      match.append({'sourceName':pr['pfName'],'sourceCode':pr['admCode'],'sourceAddress':pr['Address'],'featureDate':pr.get('lfSpanFr'),'point':p})
+                  assert len(match)==1,'facility exact name/code/address/point not unique'
+                  rec.update(match[0])
+                  vc=v['vector'];raw,vm=get(vc['url']);assert vm['url']==vc['url'] and vm['sha256']==vc['sha256'],'vector original bytes differ'
+                  rec['vectorSource']=vm
+                  assert datetime.date(2026,7,1)<=parsedate_to_datetime(vm['lastModified']).date()<=datetime.date(2026,12,7),'vector update evidence not current'
+                  mm=re.fullmatch(r'/xyz/experimental_bvmap/14/(\d+)/(\d+)\.pbf',urllib.parse.urlparse(vm['url']).path);assert mm
+                  x,y=map(int,mm.groups());d=mapbox_vector_tile.decode(raw,default_options={'y_coord_down':True}).get('label',{})
+                  q=vc['matchedFeature']['point'];hits=[]
+                  for f in d.get('features',[]):
+                      a=f.get('properties',{});g=f.get('geometry',{})
+                      if a.get('knj')==v['facility'] and a.get('annoCtg')==881 and g.get('type')=='Point':
+                          z=fromtile(x,y,14,*g['coordinates'],d.get('extent',4096))
+                          if dist(z,q)<0.01:hits.append(z)
+                  assert len(hits)==1,'vector exact label not unique'
+                  assert inside(c,p) and inside(c,q) and dist(p,q)<=25,'boundary or proximity mismatch'
+                  rec.update(vectorPoint=q,distanceMeters=round(dist(p,q),2),insideBoundary=True,vectorInsideBoundary=True,decision='verified-prototype')
+              except Exception as e:rec['reason']=str(e)
+              return rec
+          with ThreadPoolExecutor(max_workers=3) as ex:results=list(ex.map(inspect,data['selected']))
+          added=[]
+          for rec in results:
+              if rec['decision']!='verified-prototype':continue
+              c=rec['code'];r=rows[c];s=rec['facilitySource'];v=rec['vectorSource']
+              entry={'code':c,'name':r['name'],'prefecture':r['prefecture'],'facility':rec['facility'],'facilityClass':'1','point':rec['point'],'crs':'EPSG:4326','officialEvidence':rec['officialURL'],'sourceURL':s['url'],'sourceVersion':'experimental_pfpt; review8 source re-fetch 2026-12-07','sourceSHA256':s['sha256'],'checkedAt':'2026-12-07','license':'国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）','attribution':'国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html','state':'verified-prototype'}
+              ev={'method':'GSI-public-facility-exact-code-address-and-current-vector-corroboration','currentOfficeEvidence':rec['officialURL'],'officialAddress':rec['officialAddress'],'officialNote':rec['officialNote'],'officialSourceSHA256':rec['officialSource']['sha256'],'sourceAddress':rec['sourceAddress'],'sourceCode':c,'sourceLastModified':s['lastModified'],'sourceFeatureDate':rec['featureDate'],'sourceSpec':'https://github.com/gsi-cyberjapan/experimental_pni','sourceTerms':'https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html','sourceDescription':'https://maps.gsi.go.jp/development/vt_expt.html','sourceCRS':'GeoJSON longitude/latitude (RFC 7946)','corroborationURL':v['url'],'corroborationSHA256':v['sha256'],'corroborationLastModified':v['lastModified'],'apparentDistanceMeters':rec['distanceMeters'],'maximumPrototypeDistanceMeters':25,'insideBoundary':True,'boundarySourceSHA256':master['boundarySourceSHA256'],'qualification':'現行役場の個別公式施設・行政案内と施設点の名称、コード、住所を照合。原典2タイル再取得、行政界と同名注記25m以内を確認。GSI2データは共通原典の可能性があり独立測量とは扱わない。提供実験、史跡位置・獲得条件には不使用、隔離検証のみ。'}
+              r.update(status='verified-prototype',reason='個別公式本庁住所・GSI施設名コード住所・2026年地図注記・行政界照合（review8）',representativePoint=entry['point'],supplementReview=ev,selectedSource={k:entry[k] for k in ('sourceURL','sourceVersion','sourceSHA256','license','attribution','crs')})
+              P['entries'].append(entry);added.append(c)
+          added=sorted(added);yes={x['code'] for x in P['entries']}
+          assert len(yes)==len(P['entries'])==317+len(added)
+          for c,r in rows.items():
+              if c not in added:assert r==oldrows[c]
+          for e in P['entries']:
+              if e['code'] in oldentries:assert e==oldentries[e['code']]
+          P['entries'].sort(key=lambda x:x['code'])
+          master['counts']=dict(Counter(r['status'] for r in master['rows']))
+          master['version']='20261207-review8'
+          F['verifiedPrototypeTargetCodes']=sorted(set(F['targetCodes'])&yes)
+          F['remainingTargetCodes']=sorted(set(F['targetCodes'])-yes)
+          F['missing']=[{'code':r['code'],'name':r['name'],'reason':r['reason']} for r in master['rows'] if r['status']=='missing']
+          F['officialAddressMismatch']=[x for x in F['officialAddressMismatch'] if x['code'] not in yes]
+          report={'schema':'GEO-MUNICIPAL-REVIEW8-RESULT-v1','baseline':'14d9f028a3ca15b39abfc2fe02151c2f9d50cf67','candidateRun':data['sourceRun'],'candidateArtifact':data['sourceArtifact'],'candidatePairs':45,'selectedCount':14,'results':results,'addedCodes':added,'counts':master['counts'],'prior317Preserved':True,'unchangedOtherRows':1892-len(added),'targetVerified':len(F['verifiedPrototypeTargetCodes']),'remainingTargetCodes':F['remainingTargetCodes'],'sourceNotes':data['sourceNotes']}
+          dest=Path('.qa-artifacts');dest.mkdir(exist_ok=True);(dest/'review8-result.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          master['review8Summary']=report;F['review8']=report
+          assert added, 'No confirmed points, do not advance master'
+          def write(n,x):(R/n).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+          write('national-office-master.json',master);write('prototype-office-points.json',P);write('office-followup.json',F);write('review8-validation-results.json',report)
+          # Re-run historical exact-snapshot tests against frozen review7 instead of
+          # removing them; add a separate exact-delta test for the new master.
+          path=Path('tests/municipal-representative.test.cjs');t=path.read_text()
+          old="a.equal(P.entries.length,317);\n a.equal(N.version,'20261207-review7');a.deepEqual(N.counts,{hold:1569,missing:6,'verified-prototype':317});"
+          new="a.equal(P.entries.length,"+str(len(yes))+");\n a.equal(N.version,'20261207-review8');a.deepEqual(N.counts,"+json.dumps(master['counts'],ensure_ascii=False,separators=(',',':'))+");"
+          assert t.count(old)==1;t=t.replace(old,new)
+          marker="test('review5 strict three-source verification and all 121 prior points preserved'"
+          assert t.count(marker)==1
+          start=t.index(marker);a,b=t[:start],t[start:]
+          b=re.sub(r'\bN\b','N7',b);b=re.sub(r'\bP\b','P7',b)
+          # Snapshot declarations are immutable, test conditions remain identical.
+          fixture="const read7=name=>JSON.parse(require('node:child_process').execFileSync('git',['show','14d9f028a3ca15b39abfc2fe02151c2f9d50cf67:geo-municipal-review/'+name],{encoding:'utf8',maxBuffer:32*1024*1024}));\nconst N7=read7('national-office-master.json'),P7=read7('prototype-office-points.json');\n\n"
+          t=a+fixture+b
+          t+="""
+          test('review8 exact verified delta, historical master unchanged outside added codes',()=>{
+           const v=require('../geo-municipal-review/review8-validation-results.json'),input=require('../geo-municipal-review/review8-selected-input.json');
+           a.deepEqual(v,N.review8Summary);a.equal(v.candidatePairs,45);a.equal(v.selectedCount,14);a.equal(input.allPairs.length,45);
+           const add=new Set(v.addedCodes),old=new Map(N7.rows.map(x=>[x.code,x])),rows=new Map(N.rows.map(x=>[x.code,x])),entries=new Map(P.entries.map(x=>[x.code,x]));
+           a.equal(N7.rows.length,1892);a.equal(P7.entries.length,317);a.equal(rows.size,1892);a.equal(entries.size,317+add.size);
+           a.deepEqual(v.addedCodes,v.results.filter(x=>x.decision==='verified-prototype').map(x=>x.code).sort());a.equal(v.unchangedOtherRows,1892-add.size);
+           for(const p of P7.entries)a.deepEqual(entries.get(p.code),p);
+           for(const [c,r] of rows){if(!add.has(c)){a.deepEqual(r,old.get(c));continue;}const x=v.results.find(y=>y.code===c),p=entries.get(c),q=input.selected.find(y=>y.code===c);a.ok(['hold','missing'].includes(old.get(c).status));a.equal(r.status,'verified-prototype');a.equal(x.officialAddressMatched,true);a.equal(x.insideBoundary,true);a.equal(x.vectorInsideBoundary,true);a.equal(x.sourceCode,c);a.deepEqual(p.point,q.point);a.deepEqual(r.representativePoint,p.point);a.equal(p.sourceSHA256,q.source.sha256);a.equal(x.vectorSource.sha256,q.vector.sha256);a.equal(x.officialURL,q.official[0]);a.ok(x.distanceMeters<=25);a.match(p.license,/PDL1.0/);}
+           a.equal(N.counts['verified-prototype'],317+add.size);a.equal(v.targetVerified,34);a.deepEqual(v.remainingTargetCodes,['41202']);for(const c of ['41202','32206','46303','46304','47381'])a.equal(entries.has(c),false);
+          });
+          """
+          path.write_text(t)
+          print('REVIEW8_VALIDATED',json.dumps({'addedCodes':added,'counts':report['counts'],'results':[{k:x.get(k) for k in ('code','name','decision','reason','distanceMeters','featureDate')} for x in results]},ensure_ascii=False))
+          PY
+          git diff --exit-code 16846973d8c40b4ac219fec1837a2c68472c967d -- sengoku/v2 data/c-release regional walked-core.js sengoku-v2-core.js regional-ui.js data/title-registry.json
+          git diff --exit-code 14d9f028a3ca15b39abfc2fe02151c2f9d50cf67 -- index.html municipal-representative-pins.js municipal-representative-pins.css sengoku-pin-sheet.js
+          node --test tests/common-geo-precision.test.cjs tests/title-backup.test.cjs tests/municipal-representative.test.cjs
+      - name: Preserve validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: review8-validation
+          path: .qa-artifacts/review8-result.json
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Save exact isolation delta only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = 'common/geo-municipal-pin-20261207'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add geo-municipal-review/national-office-master.json geo-municipal-review/prototype-office-points.json geo-municipal-review/office-followup.json geo-municipal-review/review8-validation-results.json tests/municipal-representative.test.cjs
+          git commit -m 'Extend isolated review8 office master with verified exact delta'
+          git push origin HEAD:refs/heads/common/geo-municipal-pin-20261207
+          echo "REVIEW8_VALIDATION_COMMIT=$(git rev-parse HEAD)"
