@@ -1,6 +1,6 @@
 {
   "schema": "GEO-MUNICIPAL-OFFICE-MASTER-v1",
-  "version": "20261207-review5b",
+  "version": "20261207-review7",
   "prototypeOnly": true,
   "catalogRegistry": "municipalities-2025-stage1",
   "registrySHA256": "fbbdc633b2538d7cb9b40ad5bc08595a03653b5c26cd6b676cabe2a4692bc0ad",
@@ -13,9 +13,9 @@
   "license": "CC BY 4.0 (2022版のみ)",
   "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
   "counts": {
-    "hold": 1575,
-    "verified-prototype": 311,
-    "missing": 6
+    "hold": 1569,
+    "missing": 6,
+    "verified-prototype": 317
   },
   "structuralCounts": {
     "unique-structural": 1868,
@@ -17688,10 +17688,13 @@
       "code": "13102",
       "name": "中央区",
       "prefecture": "東京都",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "GSI公共施設点・公式現行庁舎住所・自治体コード・行政界・2026年地図注記一致（review5証跡再検証）",
+      "representativePoint": [
+        139.772235,
+        35.670725
+      ],
       "officeChecks": [
         {
           "facility": "中央区役所",
@@ -17706,7 +17709,40 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "GSI-public-facility-exact-code-address-and-current-vector-corroboration",
+        "currentOfficeEvidence": "https://www.city.chuo.lg.jp/shisetsu/index.html",
+        "officialAddress": "中央区築地1-1-1",
+        "facility": "中央区役所",
+        "sourceAddress": "中央区築地1-1-1",
+        "sourceCode": "13102",
+        "sourceLastModified": "Fri, 14 Feb 2025 12:47:53 GMT",
+        "sourceSpec": "https://github.com/gsi-cyberjapan/experimental_pni",
+        "sourceTerms": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+        "sourceDescription": "https://maps.gsi.go.jp/development/vt_expt.html",
+        "sourceCRS": "GeoJSON longitude/latitude (RFC 7946)",
+        "sourceEvidenceRef": "https://github.com/kengo-alfa01/walked/blob/55a9817d06b9a024c8b222c34486d76246e47fdd/geo-municipal-review/review5-validation-results.json",
+        "sourceEvidenceBlob": "db59ea819e28f5e10114ee442887357379a939ec",
+        "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14553/6452.pbf",
+        "corroborationSHA256": "ef870281c65ab3d81f89b654f49034e29d22e3c4b1114c3c24e0f2ffeccc965c",
+        "corroborationBaseline": "2026-07-01",
+        "corroborationLastModified": "Thu, 19 Nov 2026 00:16:09 GMT",
+        "apparentDistanceMeters": 24.54,
+        "maximumPrototypeDistanceMeters": 25,
+        "insideBoundary": true,
+        "boundaryBlob": "cca5895a1dce27f31799216099b8bfa95a14ae24",
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超",
+        "qualification": "review5で取得・固定済のGSI公開施設点と地図注記を再計算し公式現行本庁住所・コード・行政界と照合。P05点と地図注記は採用しない。原典タイルの新規再取得は未実施。提供実験で基本測量成果ではなく測量精度・史跡位置・取得条件には使用しない。"
+      },
+      "selectedSource": {
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29106/12904.geojson",
+        "sourceVersion": "experimental_pfpt; review5 fixed source 2026-12-07",
+        "sourceSHA256": "0252d949a187863edbc1b4a92b355461324c247df69f6b0dc2e45fba82aadb8b",
+        "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+        "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+        "crs": "EPSG:4326"
+      }
     },
     {
       "code": "13103",
@@ -35524,7 +35560,7 @@
               34.884444
             ]
           },
-          "distanceMeters": 21.0
+          "distanceMeters": 21
         },
         "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14372/6496.pbf",
         "corroborationSHA256": "0118ae862d37b1b0bbb9889a88984ef9b5e99b5779d3de4d523688810f7fcd58",
@@ -39983,7 +40019,7 @@
         "corroborationSHA256": "44c53504441e9dd1d1289be405f3f50183237818c467b6b26fb68fcc9c36aedc",
         "corroborationLastModified": "Thu, 19 Nov 2026 00:11:13 GMT",
         "corroborationBaseline": "2026-07-01 (provider update announcement; individual features can be stale)",
-        "apparentDistanceMeters": 12.0,
+        "apparentDistanceMeters": 12,
         "maximumPrototypeDistanceMeters": 25,
         "qualification": "P05点のみ採用。現行公式住所と2026年公開地図施設注記の照合。新旧庁舎の法的同一性・現地測量を保証しない。",
         "insideBoundary": true
@@ -41846,7 +41882,7 @@
               34.03
             ]
           },
-          "distanceMeters": 5.0
+          "distanceMeters": 5
         },
         "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14343/6543.pbf",
         "corroborationSHA256": "78566665953d7a5f23c31b7d7bee71cec08981d8e32497559fe2a2c6c1bb4126",
@@ -42035,10 +42071,13 @@
       "code": "30383",
       "name": "由良町",
       "prefecture": "和歌山県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "GSI公共施設点・公式現行庁舎住所・自治体コード・行政界・2026年地図注記一致（review5証跡再検証）",
+      "representativePoint": [
+        135.118333,
+        33.959444
+      ],
       "officeChecks": [
         {
           "facility": "由良町役場",
@@ -42053,7 +42092,40 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "GSI-public-facility-exact-code-address-and-current-vector-corroboration",
+        "currentOfficeEvidence": "https://www.town.yura.lg.jp/tyousei/11/2026-1127-1359-13.html",
+        "officialAddress": "由良町里1220-1",
+        "facility": "由良町役場",
+        "sourceAddress": "由良町里1220-1",
+        "sourceCode": "30383",
+        "sourceLastModified": "Fri, 14 Feb 2025 12:37:01 GMT",
+        "sourceSpec": "https://github.com/gsi-cyberjapan/experimental_pni",
+        "sourceTerms": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+        "sourceDescription": "https://maps.gsi.go.jp/development/vt_expt.html",
+        "sourceCRS": "GeoJSON longitude/latitude (RFC 7946)",
+        "sourceEvidenceRef": "https://github.com/kengo-alfa01/walked/blob/55a9817d06b9a024c8b222c34486d76246e47fdd/geo-municipal-review/review5-validation-results.json",
+        "sourceEvidenceBlob": "db59ea819e28f5e10114ee442887357379a939ec",
+        "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14341/6547.pbf",
+        "corroborationSHA256": "ab8913361ab3e7738d5c06856854eab01c8729e72135b5646ad362d2662e3557",
+        "corroborationBaseline": "2026-07-01",
+        "corroborationLastModified": "Thu, 19 Nov 2026 00:18:17 GMT",
+        "apparentDistanceMeters": 21.19,
+        "maximumPrototypeDistanceMeters": 25,
+        "insideBoundary": true,
+        "boundaryBlob": "cca5895a1dce27f31799216099b8bfa95a14ae24",
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超",
+        "qualification": "review5で取得・固定済のGSI公開施設点と地図注記を再計算し公式現行本庁住所・コード・行政界と照合。P05点と地図注記は採用しない。原典タイルの新規再取得は未実施。提供実験で基本測量成果ではなく測量精度・史跡位置・取得条件には使用しない。"
+      },
+      "selectedSource": {
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28682/13094.geojson",
+        "sourceVersion": "experimental_pfpt; review5 fixed source 2026-12-07",
+        "sourceSHA256": "cd91e03e95c1d7b7ede69c13ff5f6279b4a2e8f23432dce2b48a09e2be031dbb",
+        "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+        "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+        "crs": "EPSG:4326"
+      }
     },
     {
       "code": "30390",
@@ -42580,10 +42652,13 @@
       "code": "30424",
       "name": "古座川町",
       "prefecture": "和歌山県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "GSI公共施設点・公式現行庁舎住所・自治体コード・行政界・2026年地図注記一致（review5証跡再検証）",
+      "representativePoint": [
+        135.814722,
+        33.531944
+      ],
       "officeChecks": [
         {
           "facility": "古座川町役場",
@@ -42598,7 +42673,40 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "GSI-public-facility-exact-code-address-and-current-vector-corroboration",
+        "currentOfficeEvidence": "https://www.town.kozagawa.lg.jp/homepage/sub008.html",
+        "officialAddress": "古座川町高池673-2",
+        "facility": "古座川町役場",
+        "sourceAddress": "古座川町高池673-2",
+        "sourceCode": "30424",
+        "sourceLastModified": "Fri, 14 Feb 2025 12:38:34 GMT",
+        "sourceSpec": "https://github.com/gsi-cyberjapan/experimental_pni",
+        "sourceTerms": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+        "sourceDescription": "https://maps.gsi.go.jp/development/vt_expt.html",
+        "sourceCRS": "GeoJSON longitude/latitude (RFC 7946)",
+        "sourceEvidenceRef": "https://github.com/kengo-alfa01/walked/blob/55a9817d06b9a024c8b222c34486d76246e47fdd/geo-municipal-review/review5-validation-results.json",
+        "sourceEvidenceBlob": "db59ea819e28f5e10114ee442887357379a939ec",
+        "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14373/6570.pbf",
+        "corroborationSHA256": "7ea7a7bf5a905d78dfe7bfbf0f7fe171c54558d709b70102d119c8cc6cd452f2",
+        "corroborationBaseline": "2026-07-01",
+        "corroborationLastModified": "Thu, 19 Nov 2026 00:18:47 GMT",
+        "apparentDistanceMeters": 17,
+        "maximumPrototypeDistanceMeters": 25,
+        "insideBoundary": true,
+        "boundaryBlob": "cca5895a1dce27f31799216099b8bfa95a14ae24",
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超",
+        "qualification": "review5で取得・固定済のGSI公開施設点と地図注記を再計算し公式現行本庁住所・コード・行政界と照合。P05点と地図注記は採用しない。原典タイルの新規再取得は未実施。提供実験で基本測量成果ではなく測量精度・史跡位置・取得条件には使用しない。"
+      },
+      "selectedSource": {
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28746/13141.geojson",
+        "sourceVersion": "experimental_pfpt; review5 fixed source 2026-12-07",
+        "sourceSHA256": "30b5ff547ad31467867a0a07836e62ffcc5665ae086ebd849abd2d48df334099",
+        "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+        "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+        "crs": "EPSG:4326"
+      }
     },
     {
       "code": "30427",
@@ -43363,10 +43471,13 @@
       "code": "31384",
       "name": "日吉津村",
       "prefecture": "鳥取県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "GSI公共施設点・公式現行庁舎住所・自治体コード・行政界・2026年地図注記一致（review5証跡再検証）",
+      "representativePoint": [
+        133.380556,
+        35.440278
+      ],
       "officeChecks": [
         {
           "facility": "日吉津村役場",
@@ -43381,7 +43492,40 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "GSI-public-facility-exact-code-address-and-current-vector-corroboration",
+        "currentOfficeEvidence": "https://www.hiezu.jp/%E6%9C%9F%E6%97%A5%E5%89%8D%E6%8A%95%E7%A5%A8/",
+        "officialAddress": "日吉津村大字日吉津872-15",
+        "facility": "日吉津村役場",
+        "sourceAddress": "日吉津村大字日吉津872-15",
+        "sourceCode": "31384",
+        "sourceLastModified": "Fri, 14 Feb 2025 12:35:00 GMT",
+        "sourceSpec": "https://github.com/gsi-cyberjapan/experimental_pni",
+        "sourceTerms": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+        "sourceDescription": "https://maps.gsi.go.jp/development/vt_expt.html",
+        "sourceCRS": "GeoJSON longitude/latitude (RFC 7946)",
+        "sourceEvidenceRef": "https://github.com/kengo-alfa01/walked/blob/55a9817d06b9a024c8b222c34486d76246e47fdd/geo-municipal-review/review5-validation-results.json",
+        "sourceEvidenceBlob": "db59ea819e28f5e10114ee442887357379a939ec",
+        "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14262/6465.pbf",
+        "corroborationSHA256": "3b9aafc75e76617b89c35d12a9bb152d19f53b24c6ecd1de788a80100de0b26b",
+        "corroborationBaseline": "2026-07-01",
+        "corroborationLastModified": "Wed, 18 Nov 2026 23:54:07 GMT",
+        "apparentDistanceMeters": 20.34,
+        "maximumPrototypeDistanceMeters": 25,
+        "insideBoundary": true,
+        "boundaryBlob": "cca5895a1dce27f31799216099b8bfa95a14ae24",
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超",
+        "qualification": "review5で取得・固定済のGSI公開施設点と地図注記を再計算し公式現行本庁住所・コード・行政界と照合。P05点と地図注記は採用しない。原典タイルの新規再取得は未実施。提供実験で基本測量成果ではなく測量精度・史跡位置・取得条件には使用しない。"
+      },
+      "selectedSource": {
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28524/12930.geojson",
+        "sourceVersion": "experimental_pfpt; review5 fixed source 2026-12-07",
+        "sourceSHA256": "51dd71ba614499cf6009fba1aadfb6c31b23e229d5393644afc5a7ef0d231f56",
+        "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+        "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+        "crs": "EPSG:4326"
+      }
     },
     {
       "code": "31386",
@@ -43600,10 +43744,13 @@
       "code": "31401",
       "name": "日南町",
       "prefecture": "鳥取県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "GSI公共施設点・公式現行庁舎住所・自治体コード・行政界・2026年地図注記一致（review5証跡再検証）",
+      "representativePoint": [
+        133.306111,
+        35.163056
+      ],
       "officeChecks": [
         {
           "facility": "日南町役場",
@@ -43618,7 +43765,40 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "GSI-public-facility-exact-code-address-and-current-vector-corroboration",
+        "currentOfficeEvidence": "https://www.town.nichinan.lg.jp/",
+        "officialAddress": "日南町霞800",
+        "facility": "日南町役場",
+        "sourceAddress": "日南町霞800",
+        "sourceCode": "31401",
+        "sourceLastModified": "Fri, 14 Feb 2025 12:34:58 GMT",
+        "sourceSpec": "https://github.com/gsi-cyberjapan/experimental_pni",
+        "sourceTerms": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+        "sourceDescription": "https://maps.gsi.go.jp/development/vt_expt.html",
+        "sourceCRS": "GeoJSON longitude/latitude (RFC 7946)",
+        "sourceEvidenceRef": "https://github.com/kengo-alfa01/walked/blob/55a9817d06b9a024c8b222c34486d76246e47fdd/geo-municipal-review/review5-validation-results.json",
+        "sourceEvidenceBlob": "db59ea819e28f5e10114ee442887357379a939ec",
+        "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14258/6480.pbf",
+        "corroborationSHA256": "33d9004ec9f251677d89a308f6779b77a93ad84bb1359930695ac6e026176ad1",
+        "corroborationBaseline": "2026-07-01",
+        "corroborationLastModified": "Mon, 14 Sep 2026 04:40:02 GMT",
+        "apparentDistanceMeters": 24.01,
+        "maximumPrototypeDistanceMeters": 25,
+        "insideBoundary": true,
+        "boundaryBlob": "cca5895a1dce27f31799216099b8bfa95a14ae24",
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超",
+        "qualification": "review5で取得・固定済のGSI公開施設点と地図注記を再計算し公式現行本庁住所・コード・行政界と照合。P05点と地図注記は採用しない。原典タイルの新規再取得は未実施。提供実験で基本測量成果ではなく測量精度・史跡位置・取得条件には使用しない。"
+      },
+      "selectedSource": {
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28517/12961.geojson",
+        "sourceVersion": "experimental_pfpt; review5 fixed source 2026-12-07",
+        "sourceSHA256": "1ff455a33500294d515b805f448345b44b0827e8c2732cb1f2707397350e4d78",
+        "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+        "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+        "crs": "EPSG:4326"
+      }
     },
     {
       "code": "31402",
@@ -46667,10 +46847,13 @@
       "code": "36203",
       "name": "小松島市",
       "prefecture": "徳島県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "GSI公共施設点・公式現行庁舎住所・自治体コード・行政界・2026年地図注記一致（review5証跡再検証）",
+      "representativePoint": [
+        134.590666,
+        34.004469
+      ],
       "officeChecks": [
         {
           "facility": "小松島市役所",
@@ -46685,7 +46868,40 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "GSI-public-facility-exact-code-address-and-current-vector-corroboration",
+        "currentOfficeEvidence": "https://www.city.komatsushima.lg.jp/docs/6478370.html",
+        "officialAddress": "小松島市横須町1-1",
+        "facility": "小松島市役所",
+        "sourceAddress": "小松島市横須町1-1",
+        "sourceCode": "36203",
+        "sourceLastModified": "Fri, 14 Feb 2025 12:36:32 GMT",
+        "sourceSpec": "https://github.com/gsi-cyberjapan/experimental_pni",
+        "sourceTerms": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+        "sourceDescription": "https://maps.gsi.go.jp/development/vt_expt.html",
+        "sourceCRS": "GeoJSON longitude/latitude (RFC 7946)",
+        "sourceEvidenceRef": "https://github.com/kengo-alfa01/walked/blob/55a9817d06b9a024c8b222c34486d76246e47fdd/geo-municipal-review/review5-validation-results.json",
+        "sourceEvidenceBlob": "db59ea819e28f5e10114ee442887357379a939ec",
+        "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14317/6544.pbf",
+        "corroborationSHA256": "0fd86ee203b1d86d2fdacd15ee8d715fdd2fb30986843b34c4617ac95184946f",
+        "corroborationBaseline": "2026-07-01",
+        "corroborationLastModified": "Wed, 18 Nov 2026 23:58:42 GMT",
+        "apparentDistanceMeters": 21.92,
+        "maximumPrototypeDistanceMeters": 25,
+        "insideBoundary": true,
+        "boundaryBlob": "cca5895a1dce27f31799216099b8bfa95a14ae24",
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超",
+        "qualification": "review5で取得・固定済のGSI公開施設点と地図注記を再計算し公式現行本庁住所・コード・行政界と照合。P05点と地図注記は採用しない。原典タイルの新規再取得は未実施。提供実験で基本測量成果ではなく測量精度・史跡位置・取得条件には使用しない。"
+      },
+      "selectedSource": {
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28634/13089.geojson",
+        "sourceVersion": "experimental_pfpt; review5 fixed source 2026-12-07",
+        "sourceSHA256": "2c9ce75089225dec426ea555ee178d45335eae930b41aca93cc5513e8302973f",
+        "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+        "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+        "crs": "EPSG:4326"
+      }
     },
     {
       "code": "36204",
@@ -47024,7 +47240,7 @@
               33.888956
             ]
           },
-          "distanceMeters": 0.0
+          "distanceMeters": 0
         },
         "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14308/6550.pbf",
         "corroborationSHA256": "0540a1d546ba2bfffa5837d4b4cce03a7ee8da467229075545f266b26f5c25cf",
@@ -54673,7 +54889,7 @@
         "corroborationURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14160/6641.pbf",
         "corroborationSHA256": "bf590a7b3de2edf92d48e9061f3655067ecd016dfde51ae723a12e74b2fcc405",
         "corroborationLastModified": "Wed, 18 Nov 2026 23:57:39 GMT",
-        "apparentDistanceMeters": 4.0,
+        "apparentDistanceMeters": 4,
         "maximumPrototypeDistanceMeters": 25,
         "qualification": "隔離用。公式都道府県一覧の取得時住所＋GSI公共施設名/自治体コード/住所＋2026年7月以降更新タイルの同名役場注記＋P05座標との近接照合。ページ更新日不明はそのまま保持。GSI個別施設の更新日・庁舎現地測量は保証しない。P05点のみ採用、GSI座標は転用しない。",
         "insideBoundary": true
@@ -60388,5 +60604,322 @@
       }
     ],
     "previous310Preserved": true
+  },
+  "review7Summary": {
+    "schema": "GEO-MUNICIPAL-REVIEW7-RESULT-v1",
+    "baseline": "55a9817d06b9a024c8b222c34486d76246e47fdd",
+    "review5EvidenceBlob": "db59ea819e28f5e10114ee442887357379a939ec",
+    "boundaryBlob": "cca5895a1dce27f31799216099b8bfa95a14ae24",
+    "boundaryVersion": "78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713",
+    "counts": {
+      "hold": 1569,
+      "missing": 6,
+      "verified-prototype": 317
+    },
+    "review5Held": 128,
+    "pairedRecalculated": 18,
+    "pairedAudit": [
+      {
+        "code": "30424",
+        "name": "古座川町",
+        "p05VectorMeters": 18.24,
+        "p05FacilityMeters": 26.18,
+        "facilityVectorMeters": 17
+      },
+      {
+        "code": "31384",
+        "name": "日吉津村",
+        "p05VectorMeters": 5.7,
+        "p05FacilityMeters": 25.34,
+        "facilityVectorMeters": 20.34
+      },
+      {
+        "code": "30383",
+        "name": "由良町",
+        "p05VectorMeters": 5.38,
+        "p05FacilityMeters": 25.34,
+        "facilityVectorMeters": 21.19
+      },
+      {
+        "code": "36203",
+        "name": "小松島市",
+        "p05VectorMeters": 11.43,
+        "p05FacilityMeters": 27.75,
+        "facilityVectorMeters": 21.92
+      },
+      {
+        "code": "31401",
+        "name": "日南町",
+        "p05VectorMeters": 4.17,
+        "p05FacilityMeters": 25.97,
+        "facilityVectorMeters": 24.01
+      },
+      {
+        "code": "13102",
+        "name": "中央区",
+        "p05VectorMeters": 1.72,
+        "p05FacilityMeters": 25.72,
+        "facilityVectorMeters": 24.54
+      },
+      {
+        "code": "30382",
+        "name": "日高町",
+        "p05VectorMeters": 1.02,
+        "p05FacilityMeters": 25.83,
+        "facilityVectorMeters": 26.49
+      },
+      {
+        "code": "24442",
+        "name": "明和町",
+        "p05VectorMeters": 15.32,
+        "p05FacilityMeters": 43.13,
+        "facilityVectorMeters": 28.2
+      },
+      {
+        "code": "30341",
+        "name": "かつらぎ町",
+        "p05VectorMeters": 5.21,
+        "p05FacilityMeters": 33.66,
+        "facilityVectorMeters": 28.46
+      },
+      {
+        "code": "08564",
+        "name": "利根町",
+        "p05VectorMeters": 6.08,
+        "p05FacilityMeters": 30.95,
+        "facilityVectorMeters": 29.46
+      },
+      {
+        "code": "30209",
+        "name": "岩出市",
+        "p05VectorMeters": 9.26,
+        "p05FacilityMeters": 34.07,
+        "facilityVectorMeters": 31.57
+      },
+      {
+        "code": "13204",
+        "name": "三鷹市",
+        "p05VectorMeters": 5.05,
+        "p05FacilityMeters": 39.68,
+        "facilityVectorMeters": 34.68
+      },
+      {
+        "code": "25212",
+        "name": "高島市",
+        "p05VectorMeters": 0.41,
+        "p05FacilityMeters": 36.87,
+        "facilityVectorMeters": 37.26
+      },
+      {
+        "code": "45401",
+        "name": "高鍋町",
+        "p05VectorMeters": 5.95,
+        "p05FacilityMeters": 38.15,
+        "facilityVectorMeters": 39.72
+      },
+      {
+        "code": "13107",
+        "name": "墨田区",
+        "p05VectorMeters": 1.02,
+        "p05FacilityMeters": 49.92,
+        "facilityVectorMeters": 50.31
+      },
+      {
+        "code": "45206",
+        "name": "日向市",
+        "p05VectorMeters": 1.88,
+        "p05FacilityMeters": 59.52,
+        "facilityVectorMeters": 57.78
+      },
+      {
+        "code": "08201",
+        "name": "水戸市",
+        "p05VectorMeters": 5.14,
+        "p05FacilityMeters": 75.02,
+        "facilityVectorMeters": 70.3
+      },
+      {
+        "code": "14205",
+        "name": "藤沢市",
+        "p05VectorMeters": 13.28,
+        "p05FacilityMeters": 101.79,
+        "facilityVectorMeters": 114.63
+      }
+    ],
+    "addedCodes": [
+      "13102",
+      "30383",
+      "30424",
+      "31384",
+      "31401",
+      "36203"
+    ],
+    "results": [
+      {
+        "code": "13102",
+        "name": "中央区",
+        "decision": "verified-prototype",
+        "officialEvidence": {
+          "url": "https://www.city.chuo.lg.jp/shisetsu/index.html",
+          "address": "中央区築地1-1-1"
+        },
+        "sourcePoint": [
+          139.772235,
+          35.670725
+        ],
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29106/12904.geojson",
+        "sourceSHA256": "0252d949a187863edbc1b4a92b355461324c247df69f6b0dc2e45fba82aadb8b",
+        "vectorPoint": [
+          139.7720092535019,
+          35.670602212084596
+        ],
+        "vectorURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14553/6452.pbf",
+        "vectorSHA256": "ef870281c65ab3d81f89b654f49034e29d22e3c4b1114c3c24e0f2ffeccc965c",
+        "facilityVectorMeters": 24.54,
+        "sourceInsideBoundary": true,
+        "vectorInsideBoundary": true,
+        "p05InsideBoundary": true,
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超"
+      },
+      {
+        "code": "30383",
+        "name": "由良町",
+        "decision": "verified-prototype",
+        "officialEvidence": {
+          "url": "https://www.town.yura.lg.jp/tyousei/11/2026-1127-1359-13.html",
+          "address": "由良町里1220-1"
+        },
+        "sourcePoint": [
+          135.118333,
+          33.959444
+        ],
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28682/13094.geojson",
+        "sourceSHA256": "cd91e03e95c1d7b7ede69c13ff5f6279b4a2e8f23432dce2b48a09e2be031dbb",
+        "vectorPoint": [
+          135.1181834936142,
+          33.959299311524724
+        ],
+        "vectorURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14341/6547.pbf",
+        "vectorSHA256": "ab8913361ab3e7738d5c06856854eab01c8729e72135b5646ad362d2662e3557",
+        "facilityVectorMeters": 21.19,
+        "sourceInsideBoundary": true,
+        "vectorInsideBoundary": true,
+        "p05InsideBoundary": true,
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超"
+      },
+      {
+        "code": "30424",
+        "name": "古座川町",
+        "decision": "verified-prototype",
+        "officialEvidence": {
+          "url": "https://www.town.kozagawa.lg.jp/homepage/sub008.html",
+          "address": "古座川町高池673-2"
+        },
+        "sourcePoint": [
+          135.814722,
+          33.531944
+        ],
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28746/13141.geojson",
+        "sourceSHA256": "30b5ff547ad31467867a0a07836e62ffcc5665ae086ebd849abd2d48df334099",
+        "vectorPoint": [
+          135.81487655639648,
+          33.531861604917985
+        ],
+        "vectorURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14373/6570.pbf",
+        "vectorSHA256": "7ea7a7bf5a905d78dfe7bfbf0f7fe171c54558d709b70102d119c8cc6cd452f2",
+        "facilityVectorMeters": 17,
+        "sourceInsideBoundary": true,
+        "vectorInsideBoundary": true,
+        "p05InsideBoundary": true,
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超"
+      },
+      {
+        "code": "31384",
+        "name": "日吉津村",
+        "decision": "verified-prototype",
+        "officialEvidence": {
+          "url": "https://www.hiezu.jp/%E6%9C%9F%E6%97%A5%E5%89%8D%E6%8A%95%E7%A5%A8/",
+          "address": "日吉津村大字日吉津872-15"
+        },
+        "sourcePoint": [
+          133.380556,
+          35.440278
+        ],
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28524/12930.geojson",
+        "sourceSHA256": "51dd71ba614499cf6009fba1aadfb6c31b23e229d5393644afc5a7ef0d231f56",
+        "vectorPoint": [
+          133.38074505329132,
+          35.44017925751976
+        ],
+        "vectorURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14262/6465.pbf",
+        "vectorSHA256": "3b9aafc75e76617b89c35d12a9bb152d19f53b24c6ecd1de788a80100de0b26b",
+        "facilityVectorMeters": 20.34,
+        "sourceInsideBoundary": true,
+        "vectorInsideBoundary": true,
+        "p05InsideBoundary": true,
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超"
+      },
+      {
+        "code": "31401",
+        "name": "日南町",
+        "decision": "verified-prototype",
+        "officialEvidence": {
+          "url": "https://www.town.nichinan.lg.jp/",
+          "address": "日南町霞800"
+        },
+        "sourcePoint": [
+          133.306111,
+          35.163056
+        ],
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28517/12961.geojson",
+        "sourceSHA256": "1ff455a33500294d515b805f448345b44b0827e8c2732cb1f2707397350e4d78",
+        "vectorPoint": [
+          133.30619037151337,
+          35.16326190166726
+        ],
+        "vectorURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14258/6480.pbf",
+        "vectorSHA256": "33d9004ec9f251677d89a308f6779b77a93ad84bb1359930695ac6e026176ad1",
+        "facilityVectorMeters": 24.01,
+        "sourceInsideBoundary": true,
+        "vectorInsideBoundary": true,
+        "p05InsideBoundary": true,
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超"
+      },
+      {
+        "code": "36203",
+        "name": "小松島市",
+        "decision": "verified-prototype",
+        "officialEvidence": {
+          "url": "https://www.city.komatsushima.lg.jp/docs/6478370.html",
+          "address": "小松島市横須町1-1"
+        },
+        "sourcePoint": [
+          134.590666,
+          34.004469
+        ],
+        "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28634/13089.geojson",
+        "sourceSHA256": "2c9ce75089225dec426ea555ee178d45335eae930b41aca93cc5513e8302973f",
+        "vectorPoint": [
+          134.59071099758148,
+          34.00466253500362
+        ],
+        "vectorURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14317/6544.pbf",
+        "vectorSHA256": "0fd86ee203b1d86d2fdacd15ee8d715fdd2fb30986843b34c4617ac95184946f",
+        "facilityVectorMeters": 21.92,
+        "sourceInsideBoundary": true,
+        "vectorInsideBoundary": true,
+        "p05InsideBoundary": true,
+        "originalP05HoldReason": "GSI公共施設点との見かけ距離25m超"
+      }
+    ],
+    "remainingReview5Held": 122,
+    "previous311Preserved": true,
+    "other1886RowsPreserved": true,
+    "targetVerified": 34,
+    "targetSiteCoverage": 35,
+    "remainingTargetCodes": [
+      "41202"
+    ],
+    "qualification": "review5保存済み抽出とSHAを再利用。境界TopoJSON固定blobを再取得してpoint-in-polygon再計算。原典タイル再取得および公開審査は未実施。"
   }
 }
