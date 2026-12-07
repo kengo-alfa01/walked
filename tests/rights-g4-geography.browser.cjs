@@ -41,8 +41,16 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   const n=await page.evaluate(async()=>{const f=await loadTownForCode('13201');return f.length;});
   a.ok(n>0);a.ok(responses.some(x=>x.path==='/town-data/13201.topojson'&&x.status===200));
   await page.locator('[data-mode="nationwideDetail"]').click();
-  await page.evaluate(()=>{const f=state.nationCache.get('13201')[0];const b=bboxOfFeature(f);map.stop();map.invalidateSize({pan:false});map.setView([(b[1]+b[3])/2,(b[0]+b[2])/2],13,{animate:false});});
-  await page.waitForFunction(()=>state.mode==='nationwideDetail'&&state.detailGroup&&state.detailGroup.getLayers().some(l=>l.feature?.properties?.WALKED_MUNICIPAL_CODE==='13201'),{timeout:60000});
+  // On a mobile viewport, the mode click may scroll or resize the map while its
+  // first asynchronous detail refresh is pending. Check actual rendered layers,
+  // after settling the visible map and using the normal Leaflet move/zoom events.
+  await page.locator('#map').scrollIntoViewIfNeeded();
+  let rendered=false;
+  for(let attempt=0;attempt<3;attempt++){
+   await page.evaluate(i=>{document.querySelector('#map').scrollIntoView({block:'center',behavior:'instant'});map.stop();map.invalidateSize({pan:false});const f=state.nationCache.get('13201')[0];const b=bboxOfFeature(f);map.setView([(b[1]+b[3])/2,(b[0]+b[2])/2],i%2===0?13:14,{animate:false});},attempt);
+   try{await page.waitForFunction(()=>state.mode==='nationwideDetail'&&state.detailGroup&&state.detailGroup.getLayers().some(l=>l.feature?.properties?.WALKED_MUNICIPAL_CODE==='13201'),null,{timeout:12000});rendered=true;break;}catch(e){if(e.name!=='TimeoutError')throw e;}
+  }
+  if(!rendered){const d=await page.evaluate(()=>{const f=state.nationCache.get('13201')?.[0],bounds=map.getBounds();return {mode:state.mode,zoom:map.getZoom(),mapSize:[map.getSize().x,map.getSize().y],targetInView:!!f&&intersectsBox(bboxOfFeature(f),bounds),targetCache:state.nationCache.get('13201')?.length||0,detailLayers:state.detailGroup?.getLayers().length||0,detailTargetLayers:state.detailGroup?.getLayers().filter(l=>l.feature?.properties?.WALKED_MUNICIPAL_CODE==='13201').length||0,targetError:state.nationErrors.has('13201')};});throw Error('Hachioji render not reached: '+JSON.stringify(d));}
   result.nationwideDetail=await page.evaluate(()=>state.detailGroup.getLayers().filter(l=>l.feature?.properties?.WALKED_MUNICIPAL_CODE==='13201').length);
   a.ok(result.nationwideDetail>0);
   // Both collection modes remain functional after switching all four map modes.
