@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Acquire official P05 ZIP and inventory
+      - name: Acquire official P05 ZIP and unpack 47 prefectures
         shell: bash
         run: |
           set -euo pipefail
