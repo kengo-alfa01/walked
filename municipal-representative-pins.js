@@ -16,9 +16,38 @@
   for(const a of index.municipalityAwards?.values()||[])if(a.classification==='墓所特例'&&a.relatedSiteId===site.siteId)ids.add(a.personId);
   return [...ids].filter(id=>index.people.has(id));
  }
+
+ // Production data must be independently version/byte bound. Do not expose
+ // the prototype review table or treat an isolated test as an approval.
+ const authorizedPairs=new WeakMap();
+ const hashOK=s=>typeof s==='string'&&/^[a-f0-9]{64}$/.test(s);
+ const fixedPointsSHA='a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d';
+ function siteMatches(index,e){
+  const s=index.sites.get(e.siteId),a=s?.approval;
+  return !!(s&&a&&e.bDecision==='B合格'&&e.userDecision==='公開OK'&&e.approvalMatch==='一致'&&e.rights==='自治体確認済・権利OK'&&e.precision==='none'&&hashOK(e.reviewEvidenceSHA256)&&hashOK(e.approvalSHA256)&&e.approvalSHA256===a.sha256&&a.user==='公開OK'&&a.quality==='品質合格'&&a.sourceMatch==='一致'&&a.kind==='史跡'&&a.sourceId===s.siteId&&Number.isInteger(e.approvalRow)&&e.approvalRow>=2&&a.sheetRow===e.approvalRow&&a.version===e.version&&s.name===e.name&&s.publicPin===false&&s.point===null&&!s.pinApproval&&!s.pinReview&&s.bStatus==='合格'&&s.locationReviewed===true&&s.rightsReviewed===true&&SAME(e.codes,s.codes)&&e.codes.length>0&&e.codes.every(codeOK));
+ }
+ function prepareRelease(index,manifestText,pointsText,expected,actualCatalogSHA,sha){
+  if(!index?.sites||typeof sha!=='function'||!expected||!hashOK(expected.manifestSHA256)||!hashOK(expected.catalogSHA256)||expected.catalogSHA256!==actualCatalogSHA||expected.pointsSHA256!==fixedPointsSHA||typeof manifestText!=='string'||typeof pointsText!=='string'||sha(manifestText)!==expected.manifestSHA256||sha(pointsText)!==fixedPointsSHA)throw Error('municipal release bytes or catalogue mismatch');
+  const m=JSON.parse(manifestText),p=JSON.parse(pointsText);
+  if(m.schema!=='GEO-MUNICIPAL-RELEASE-v1'||m.prototypeOnly!==false||m.catalogVersion!==index.version||m.catalogSHA256!==actualCatalogSHA||m.pointsSHA256!==fixedPointsSHA||!Array.isArray(m.entries)||p.schema!=='GEO-MUNICIPAL-PROTOTYPE-v1'||p.displayPolicy!=='GEO-MUNICIPAL-PIN-20261207-v2'||!Array.isArray(p.entries)||p.entries.length!==1892||new Set(p.entries.map(x=>x.code)).size!==1892)throw Error('municipal release contract mismatch');
+  const validCodes=new Set(p.entries.filter(x=>codeOK(x.code)&&pointOK(x.point)&&x.crs==='EPSG:4326'&&x.attribution&&x.license&&x.sourceURL&&x.name&&(x.state==='verified-prototype'||(x.state==='approximate-prototype'&&['approximate-p05','approximate-boundary','approximate-address'].includes(x.sourceKind)))).map(x=>x.code));
+  if(validCodes.size!==1892)throw Error('fixed display points invalid');
+  const seen=new Set(),entries=[];
+  for(const e of m.entries){
+   if(seen.has(e?.siteId)||!siteMatches(index,e)||!e.codes.every(c=>validCodes.has(c)))throw Error('municipal release approval mismatch');
+   seen.add(e.siteId);
+   entries.push(Object.freeze({siteId:e.siteId,name:e.name,codes:Object.freeze(e.codes.slice()),version:e.version,approvalRow:e.approvalRow,approvalSHA256:e.approvalSHA256,reviewEvidenceSHA256:e.reviewEvidenceSHA256,bDecision:e.bDecision,userDecision:e.userDecision,precision:e.precision,disposition:'candidate',liveStatus:'現行一致',approvalStatus:'公開OK',approvalMatch:'一致',rights:e.rights}));
+  }
+  const review=Object.freeze({schema:'GEO-MUNICIPAL-RELEASE-REVIEW-v1',prototypeOnly:false,catalogVersion:index.version,entries:Object.freeze(entries)});
+  const points=Object.freeze({...p,prototypeOnly:false,catalogVersion:index.version,entries:Object.freeze(p.entries.map(x=>Object.freeze({...x,point:Object.freeze(x.point.slice())})))});
+  authorizedPairs.set(review,points);
+  return Object.freeze({review,points});
+ }
  function build(index,review,points,selected=null,owned=new Set()){
   const result=new Map();
-  if(!index?.sites||review?.schema!=='GEO-MUNICIPAL-SITE-REVIEW-v1'||points?.schema!=='GEO-MUNICIPAL-PROTOTYPE-v1'||review.prototypeOnly!==true||points.prototypeOnly!==true||review.catalogVersion!==index.version||points.catalogVersion!==index.version||!Array.isArray(review.entries)||!Array.isArray(points.entries))return result;
+  const release=!!(review&&authorizedPairs.get(review)===points);
+  const prototype=review?.schema==='GEO-MUNICIPAL-SITE-REVIEW-v1'&&review.prototypeOnly===true&&points?.prototypeOnly===true;
+  if(!index?.sites||(!prototype&&!release)||points?.schema!=='GEO-MUNICIPAL-PROTOTYPE-v1'||review.catalogVersion!==index.version||points.catalogVersion!==index.version||!Array.isArray(review.entries)||!Array.isArray(points.entries))return result;
   const offices=new Map(),badCodes=new Set();
   for(const o of points.entries){
    if(!codeOK(o.code)||!pointOK(o.point)||!(o.state==='verified-prototype'||(points.displayPolicy==='GEO-MUNICIPAL-PIN-20261207-v2'&&o.state==='approximate-prototype'&&['approximate-p05','approximate-boundary','approximate-address'].includes(o.sourceKind)))||o.crs!=='EPSG:4326'||!o.officialEvidence||!o.sourceURL||!o.attribution||!o.license||!o.name)continue;
@@ -30,6 +59,7 @@
   for(const a of review.entries){if(seen.has(a.siteId))duplicates.add(a.siteId);seen.add(a.siteId);}
   for(const r of review.entries){
    const s=index.sites.get(r.siteId),a=s?.approval;
+   if(release&&!siteMatches(index,r))continue;
    if(duplicates.has(r.siteId)||!s||r.disposition!=='candidate'||r.liveStatus!=='現行一致'||r.approvalStatus!=='公開OK'||r.approvalMatch!=='一致'||r.rights!=='自治体確認済・権利OK'||s.publicPin!==false||s.point!==null||s.pinApproval||s.pinReview||s.bStatus!=='合格'||s.locationReviewed!==true||s.rightsReviewed!==true||a?.user!=='公開OK'||a.sourceMatch!=='一致'||a.sheetRow!==r.approvalRow||a.version!==r.version||s.name!==r.name||!SAME(r.codes,s.codes)||!r.codes.length||!r.codes.every(codeOK))continue;
    const persons=relatedPeople(index,s);
    if(selected&&!persons.includes(selected))continue;
@@ -99,5 +129,5 @@
   }
   return {clear,refresh,openOrdinary,openGroup,get groups(){return groups;},get markers(){return layer.getLayers();}};
  }
- return {NOTE,build,relatedPeople,nearby,create};
+ return {NOTE,build,relatedPeople,nearby,create,prepareRelease};
 });
