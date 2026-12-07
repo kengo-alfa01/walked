@@ -264,6 +264,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "07564",
+      "name": "飯舘村",
+      "prefecture": "福島県",
+      "facility": "飯舘村役場",
+      "facilityClass": "1",
+      "point": [
+        140.735197,
+        37.679041
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.vill.iitate.fukushima.jp/soshiki/1.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29194/12676.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "cdb4bb29aa768a18ba2b832f49066bde03398e7b7d6d71b019f853dd55e8952f",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "08202",
       "name": "日立市",
       "prefecture": "茨城県",
@@ -301,6 +321,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08208",
+      "name": "龍ケ崎市",
+      "prefecture": "茨城県",
+      "facility": "龍ケ崎市役所",
+      "facilityClass": "1",
+      "point": [
+        140.182228,
+        35.911666
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.ryugasaki.ibaraki.jp/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29143/12877.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "9b2486701170fbdbc69de7ab6cb82802af2b1e831c9cd6efe31f87402d87e6fa",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -361,6 +401,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08216",
+      "name": "笠間市",
+      "prefecture": "茨城県",
+      "facility": "笠間市役所",
+      "facilityClass": "1",
+      "point": [
+        140.304263,
+        36.345195
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.kasama.lg.jp/page/page017015.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29154/12828.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "710b6a9450f5991961e77de0a5009cb796340bd0ed94644f92bfca1a18982555",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -844,6 +904,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "09204",
+      "name": "佐野市",
+      "prefecture": "栃木県",
+      "facility": "佐野市役所",
+      "facilityClass": "1",
+      "point": [
+        139.578411,
+        36.314485
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.sano.lg.jp/kurashi_gyosei/shiseijoho_nyusatsu/madoguchiannai/ichi/index.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29088/12832.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "74daaef8478a1198036636b005e8215de62baedf5bd25c0783d6d7ae6aba1e1d",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "09211",
       "name": "矢板市",
       "prefecture": "栃木県",
@@ -918,6 +998,26 @@
       "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29140/12793.geojson",
       "sourceVersion": "experimental_pfpt; retrieved 2026-12-07",
       "sourceSHA256": "043125bbba7848b28b7f43557a4724b00fa1024b6948d82d24c7d91f8eeb4dc1",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09216",
+      "name": "下野市",
+      "prefecture": "栃木県",
+      "facility": "下野市役所",
+      "facilityClass": "1",
+      "point": [
+        139.851998,
+        36.395295
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.shimotsuke.lg.jp/0665/info-0000001265-3.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29113/12822.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "76f38ab9d02466ab4da25f4f888f833a203edf6b4e16a51d451b51a5736a8d86",
       "checkedAt": "2026-12-07",
       "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
       "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
@@ -1061,6 +1161,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09407",
+      "name": "那須町",
+      "prefecture": "栃木県",
+      "facility": "那須町役場",
+      "facilityClass": "1",
+      "point": [
+        140.121018,
+        37.019759
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.nasu.lg.jp/0227/info-0000000811-1.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29138/12752.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "fbb0edb0b0dd40f367efa7834815d3a22fcd50d81a89c729fa2c9d1de3947d8f",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -1261,6 +1381,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13115",
+      "name": "杉並区",
+      "prefecture": "東京都",
+      "facility": "杉並区役所",
+      "facilityClass": "1",
+      "point": [
+        139.636474,
+        35.699533
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.suginami.tokyo.jp/kuyakushoannai/569.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29094/12901.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "79b2fe7fff700f1ed84ae193511aaee9211d0636ab8b13cf7591441191325ee1",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -1944,6 +2084,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "13363",
+      "name": "新島村",
+      "prefecture": "東京都",
+      "facility": "新島村役場",
+      "facilityClass": "1",
+      "point": [
+        139.256953,
+        34.377151
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.niijima.com/gyousei/chousha_yakuba/yakubaeigyouannai.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29059/13048.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "7d4b2d09417c397f01b094377a1dc4ffdc1ab9fbd437c1b8a06a59f41758e578",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "13364",
       "name": "神津島村",
       "prefecture": "東京都",
@@ -1961,6 +2121,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13402",
+      "name": "青ヶ島村",
+      "prefecture": "東京都",
+      "facility": "青ヶ島村役場",
+      "facilityClass": "1",
+      "point": [
+        139.763333,
+        32.466944
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.vill.aogashima.tokyo.jp/office/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29105/13256.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "7d102fbf44ff7de60bb751072fecc7d0e799a8172a7221555d3b61187432ab0c",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -2201,6 +2381,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14217",
+      "name": "南足柄市",
+      "prefecture": "神奈川県",
+      "facility": "南足柄市役所",
+      "facilityClass": "1",
+      "point": [
+        139.100001,
+        35.320556
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.minamiashigara.kanagawa.jp/shisetsu/service/siyakusyo.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29045/12943.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "7e0afb98ea04089b3f5aec2122f3c252501d38cf783c20aae383fc30d6be8bb1",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -3164,6 +3364,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "24207",
+      "name": "鈴鹿市",
+      "prefecture": "三重県",
+      "facility": "鈴鹿市役所",
+      "facilityClass": "1",
+      "point": [
+        136.584213,
+        34.881854
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.suzuka.lg.jp/kurashi/koseki/1001956/1001958.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28816/12992.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "34e0b3fe6a14a8476901b12ef28c74de20b9cb6489e7295556cbb5e1f02db679",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "24209",
       "name": "尾鷲市",
       "prefecture": "三重県",
@@ -3244,6 +3464,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "24303",
+      "name": "木曽岬町",
+      "prefecture": "三重県",
+      "facility": "木曽岬町役場",
+      "facilityClass": "1",
+      "point": [
+        136.731456,
+        35.075622
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.kisosaki.lg.jp/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28829/12970.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "3f43c45d158e59bbe3d9116af5d45ba5ca63edf24dd6b2033b6e9ad05a2fa1c4",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "24324",
       "name": "東員町",
       "prefecture": "三重県",
@@ -3301,6 +3541,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24344",
+      "name": "川越町",
+      "prefecture": "三重県",
+      "facility": "川越町役場",
+      "facilityClass": "1",
+      "point": [
+        136.674072,
+        35.022788
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.kawagoe.mie.jp/gyousei/shisetsu/1002483/1002049.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28824/12976.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "f29331e761778e0233a91c0e52d891e712469f3cddb228bd0cf8152b35f631b4",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -3441,6 +3701,46 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24562",
+      "name": "紀宝町",
+      "prefecture": "三重県",
+      "facility": "紀宝町役場",
+      "facilityClass": "1",
+      "point": [
+        136.009727,
+        33.73384
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.kiho.lg.jp/life/handbook/place/directory/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28763/13118.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "198a6d8ff954b01231f0aa7a0d6f45c4ec40679b7a95d934621219021b831ce3",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25202",
+      "name": "彦根市",
+      "prefecture": "滋賀県",
+      "facility": "彦根市役所",
+      "facilityClass": "1",
+      "point": [
+        136.259722,
+        35.274444
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.hikone.lg.jp/kurashi/shisetsu/9/about.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28786/12948.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "a46ca198fb3b61d1a3bdb2a5af712f296231fe651974a7e417de0ed39f9bdc2e",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -3601,6 +3901,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25425",
+      "name": "愛荘町",
+      "prefecture": "滋賀県",
+      "facility": "愛荘町役場",
+      "facilityClass": "1",
+      "point": [
+        136.212336,
+        35.168833
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.aisho.shiga.jp/soshiki/keiei/4/2/744.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28782/12960.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "84f45f7042916e0a46ae18b62815e264e4aff2d0275d367d1c6349b22810f773",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -3881,6 +4201,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26366",
+      "name": "精華町",
+      "prefecture": "京都府",
+      "facility": "精華町役場",
+      "facilityClass": "1",
+      "point": [
+        135.785833,
+        34.760833
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.seika.kyoto.jp/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28743/13005.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "faeeee082f6d3c442a551efb46829af442a279c4e5f0c3cf71d520bd232729fc",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -4564,6 +4904,66 @@
       "state": "verified-prototype"
     },
     {
+      "code": "30203",
+      "name": "橋本市",
+      "prefecture": "和歌山県",
+      "facility": "橋本市役所",
+      "facilityClass": "1",
+      "point": [
+        135.605278,
+        34.314722
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.hashimoto.lg.jp/shisei/hashimotoshinitsuite/siyakusyo_guide.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28727/13055.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "1f7d896daa284595c21f3a77a9a3b4d885a1d9bb65550314d85801ed90baca1c",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30208",
+      "name": "紀の川市",
+      "prefecture": "和歌山県",
+      "facility": "紀の川市役所",
+      "facilityClass": "1",
+      "point": [
+        135.362719,
+        34.269812
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.kinokawa.lg.jp/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28705/13060.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "bbecff26913489093076462bca380b509948c0cfb05e767389308b7da6863c50",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30304",
+      "name": "紀美野町",
+      "prefecture": "和歌山県",
+      "facility": "紀美野町役場",
+      "facilityClass": "1",
+      "point": [
+        135.308056,
+        34.166944
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.kimino.wakayama.jp/gyosei/chosha_kakukaannai/4251.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28700/13071.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "f4e141d8c08dad1dc0641d9bcfd8e5595fedec86b4cbe0578c349697e1ec2c9f",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "30343",
       "name": "九度山町",
       "prefecture": "和歌山県",
@@ -4601,6 +5001,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30361",
+      "name": "湯浅町",
+      "prefecture": "和歌山県",
+      "facility": "湯浅町役場",
+      "facilityClass": "1",
+      "point": [
+        135.190427,
+        34.029418
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.yuasa.wakayama.jp/soshiki/2.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28689/13086.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "38dd9a7fc2fd5179a0b5b7310698ec3cc68be317c30cdc688bca567d0201b38c",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -4981,6 +5401,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31364",
+      "name": "三朝町",
+      "prefecture": "鳥取県",
+      "facility": "三朝町役場",
+      "facilityClass": "1",
+      "point": [
+        133.8625,
+        35.408611
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.misasa.tottori.jp/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28568/12933.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "41421ca0c1d04a968e58ca9d1264ce3cee6b3a246c3e80598c811eac0209a691",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -5444,6 +5884,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "36207",
+      "name": "美馬市",
+      "prefecture": "徳島県",
+      "facility": "美馬市役所",
+      "facilityClass": "1",
+      "point": [
+        134.169783,
+        34.053828
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.mima.lg.jp/gyosei/docs/23796.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28596/13083.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "e8049012cbf9e6bee650c176df9dbf4e4195843620681b08c84ac42808661d3d",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "36301",
       "name": "勝浦町",
       "prefecture": "徳島県",
@@ -5644,6 +6104,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "36405",
+      "name": "上板町",
+      "prefecture": "徳島県",
+      "facility": "上板町役場",
+      "facilityClass": "1",
+      "point": [
+        134.405,
+        34.121389
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.townkamiita.jp/docs/2013013100023/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28617/13076.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "7e07edc506a656cc0f9fb665733ec30e806d301020542137df8e616796e3690a",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "36468",
       "name": "つるぎ町",
       "prefecture": "徳島県",
@@ -5661,6 +6141,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36489",
+      "name": "東みよし町",
+      "prefecture": "徳島県",
+      "facility": "東みよし町役場",
+      "facilityClass": "1",
+      "point": [
+        133.936896,
+        34.03674
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.higashimiyoshi.lg.jp/docs/521.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28575/13085.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "6e3e68edc27fc9793b2fdd94fb1e53dcc6f450034cecdf27e560aede4b08611b",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -5884,6 +6384,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "45201",
+      "name": "宮崎市",
+      "prefecture": "宮崎県",
+      "facility": "宮崎市役所",
+      "facilityClass": "1",
+      "point": [
+        131.420278,
+        31.907778
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.miyazaki.miyazaki.jp/contact.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28346/13316.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "a944d2c3f5892862f642a553c255459de078279c1383c539bb3b4234c5ceec29",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "45203",
       "name": "延岡市",
       "prefecture": "宮崎県",
@@ -5921,6 +6441,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45209",
+      "name": "えびの市",
+      "prefecture": "宮崎県",
+      "facility": "えびの市役所",
+      "facilityClass": "1",
+      "point": [
+        130.811111,
+        32.045556
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.ebino.lg.jp/gyosei_shisei/saiyo_shokuin_jinji/7816.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28290/13301.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "f0280aaa77ffd83cafeabd00fe5e098a35f8998c6795903dad552fe414e1ef8d",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -5981,6 +6521,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45383",
+      "name": "綾町",
+      "prefecture": "宮崎県",
+      "facility": "綾町役場",
+      "facilityClass": "1",
+      "point": [
+        131.253056,
+        31.999167
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.aya.miyazaki.jp/soshiki/soumuka/1004.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28330/13306.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "40dc43b465510f46e1c989eeea868cb6a8b474304a415c34b7433ad51fd1691f",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -6081,6 +6641,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45430",
+      "name": "椎葉村",
+      "prefecture": "宮崎県",
+      "facility": "椎葉村役場",
+      "facilityClass": "1",
+      "point": [
+        131.158228,
+        32.467408
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.vill.shiiba.miyazaki.jp/organization/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28322/13256.geojson",
+      "sourceVersion": "experimental_pfpt; review9 source re-fetch 2026-12-07",
+      "sourceSHA256": "0936be2abceb7c22335bc5bff82095a806efc22748b94ab385cb9d7f19ee6e67",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
