@@ -1,0 +1,196 @@
+name: G6 read-only live browser and ledger audit
+on:
+  push:
+    branches: [qa/rights-g6-live-audit-20261208-v1]
+    paths:
+      - .github/workflows/rights-g6-live-audit-20261208.yml
+      - scripts/rights-g6-live-ledger-20261208.py
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/rights-g6-live-audit-20261208-v1'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Audit actual production ledger and target records
+        run: python3 scripts/rights-g6-live-ledger-20261208.py
+      - name: Install pinned browser test dependency
+        run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1
+      - name: PC and iPhone isolated stage regression
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          let t=fs.readFileSync('tests/common-recovery-v2.browser.cjs','utf8');
+          t=t.replaceAll('approved-c-20261206-recovery-v2-94','approved-c-20261207-rights-recovery-95').replace('length===556','length===554').replace('[94,1682,594,556,556]','[95,1699,606,554,554]').replace('length===555','length===553').replace('pins:556,noPin','pins:554,noPin').replace('base.related,98','base.related,103');
+          t=t.replace("m.fire('click');const sheet=", "m.fire('click');if(sitePinSheet.activeSiteId==='municipal:overlap') [...sitePinSheet.element.querySelectorAll('.mpin-choice')].find(b=>b.textContent===s.name)?.click();const sheet=").replace("marker.fire('click');return {text:", "marker.fire('click');if(sitePinSheet.activeSiteId==='municipal:overlap') [...sitePinSheet.element.querySelectorAll('.mpin-choice')].find(b=>b.textContent===s.name)?.click();return {text:");
+          const anchor='assert.deepEqual(errors,[]);';
+          a.equal(t.split(anchor).length,2);
+          t=t.replace(anchor,`
+          await page.locator('#sengokuPinSheet .sps-close').click();
+          const input=require('../docs/c-release/20261206-normal-soma-preflight.json');
+          const result=await page.evaluate(s=>{
+            const pid=s.personId,death=s.grave.historyId;
+            const p=sengokuV2Catalog.people.get(pid);
+            const before=!!sengokuFound[death];
+            state.visited['07209']={first:'2020-01-01',last:'2020-01-01',source:'QA'};
+            reconcileSengokuVisits();
+            const saved=JSON.stringify(sengokuFound[death]);
+            reconcileSengokuVisits();
+            showSengokuPerson({id:pid,name:p.name});
+            const hs=[...sengokuV2Catalog.histories.values()].filter(h=>h.personId===pid);
+            const ss=[...sengokuV2Catalog.sites.values()].filter(x=>x.personIds.includes(pid));
+            const pins=sengokuPins.getLayers(),halos=sengokuPinHalos.getLayers();
+            const match=(l,x)=>Math.abs(l.getLatLng().lat-x.point[1])<1e-9&&Math.abs(l.getLatLng().lng-x.point[0])<1e-9;
+            const pinChecks=ss.filter(x=>x.publicPin).every(x=>pins.some(l=>match(l,x)&&l.options.fillColor===SengokuV2.pinPresentation(SengokuPinDisplay.statusFor(x,SengokuPinApprovedV2)).fill)&&halos.some(l=>match(l,x)));
+            const birthFirst=document.querySelector('#sengokuDetail .sengoku-era')?.textContent.includes('陸奥相馬氏の家に生まれる')||document.querySelector('#sengokuDetail .sengoku-era .sengoku-year')?.textContent.includes('1529');
+            const locked=document.querySelector('#sengokuDetail').textContent.includes('全経歴カードを集めると解放されます。');
+            const backup=currentBackup(),round=WalkedCore.parseBackup(JSON.parse(JSON.stringify(backup)));
+            const preserved=JSON.stringify(round.cards[death])===JSON.stringify(sengokuFound[death])&&!!round.visited['07209'];
+            const graveCodes=[...sengokuV2Catalog.codes.get(death)];
+            const noPins=ss.filter(x=>!x.publicPin).every(x=>x.point===null);
+            const codes=[...unpinnedMunicipalityCodes(pid)];
+            return {before,owned:!!sengokuFound[death],stable:saved===JSON.stringify(sengokuFound[death]),graveCodes,hs:hs.length,ss:ss.length,pins:pins.length,halos:halos.length,pinChecks,birthFirst,locked,preserved,noPins,highlight:codes.includes('07209')&&codes.includes('07212')&&codes.includes('08202'),overflow:document.documentElement.scrollWidth>window.innerWidth+4};
+          },input);
+          assert.deepEqual(result,{before:false,owned:true,stable:true,graveCodes:['07209'],hs:17,ss:12,pins:9,halos:9,pinChecks:true,birthFirst:true,locked:true,preserved:true,noPins:true,highlight:true,overflow:false});
+          await page.locator('#sengokuSearch').fill('相馬盛胤');
+          assert.match(await page.locator('#sengokuList').textContent(),/相馬盛胤/);
+          await page.locator('#sengokuSearch').fill('');
+          await page.locator('[data-collection-mode="regional"]').click();
+          assert.equal(await page.evaluate(()=>!document.querySelector('#regionalPanel').hidden&&document.querySelector('#sengokuPanel').hidden&&sengokuPins.getLayers().length===0),true);
+          await page.locator('[data-collection-mode="sengoku"]').click();
+          assert.equal(await page.evaluate(()=>!document.querySelector('#sengokuPanel').hidden&&sengokuPins.getLayers().length===565),true);
+          assert.deepEqual(errors,[]);
+          console.log('SOMA_BROWSER_PASS',label,JSON.stringify(result));
+          // The old shared finder must not exist in either mode. Use actual visible union, not catalogue order.
+          const expectedList=()=>page.evaluate(()=>{
+            const ids=SengokuV2.acquiredSiteIds(sengokuV2Catalog,state.visited,sengokuFound);
+            const readings=new Map(SengokuKanaOrder.entries.map(x=>[x.id,x.kana]));
+            const people=sengokuPeople.filter(p=>countOwned(p.id)>0||collectedRelatedSengokuSites(p.id,ids).length>0);
+            return people.sort((x,y)=>readings.get(x.id).localeCompare(readings.get(y.id),'ja',{sensitivity:'variant'})||(x.id<y.id?-1:x.id>y.id?1:0)).map(p=>p.name);
+          });
+          const actualList=()=>page.locator('#sengokuList .sengoku-person strong').allTextContents();
+          assert.equal(await page.locator('#mapSearchPref, #results.map-search-tiles').count(),0);
+          assert.deepEqual(await actualList(),await expectedList());
+          const initial=await actualList();
+          assert(initial.length>=2);
+          // Exercise actual restore through the file input, then acquire and order a wider set.
+          await page.waitForFunction(()=>titleRegistry?.areas?.length===1892&&state.featureById.has('13209'));
+          const visitKeys=await page.evaluate(()=>{
+            const codes=new Set(['13209']);
+            for(const [hid,cs] of sengokuV2Catalog.codes)if(codes.size<35&&cs.size)codes.add([...cs][0]);
+            return [...codes];
+          });
+          const visited=Object.fromEntries(visitKeys.map(code=>[code,{first:'2020-01-01',last:'2020-01-01',source:'QA'}]));
+          page.on('dialog',d=>d.accept());
+          await page.locator('#restoreFile').setInputFiles({name:'synthetic-qa-only.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({format:'walked-backup-v2',visited}))});
+          await page.waitForFunction(()=>state.visited['13209']&&JSON.parse(localStorage.getItem('walked_municipal_v2')||'{}')['13209']);
+          await page.waitForFunction(()=>document.querySelectorAll('#sengokuList .sengoku-person').length>=2);
+          const expanded=await expectedList();
+          assert(expanded.length>=initial.length);
+          assert.deepEqual(await actualList(),expanded);
+          await page.locator('#sengokuSearch').fill('相馬');
+          assert.deepEqual(await actualList(),expanded.filter(x=>x.includes('相馬')));
+          await page.locator('#sengokuSearch').fill('');
+          assert.deepEqual(await actualList(),expanded);
+          await page.locator('[data-collection-mode="regional"]').click();
+          assert.equal(await page.locator('#mapSearchPref, #results.map-search-tiles').count(),0);
+          await page.waitForFunction(()=>window.regionEncyclopedia?.previewArea('13209').status==='open');
+          const regional=await page.evaluate(()=>{
+            const preview=regionEncyclopedia.previewArea('13209');
+            const open=regionEncyclopedia.openArea('13209');
+            changeMode('municipal');
+            handleMapAreaClick(state.featureById.get('13209'),'municipal',map.getCenter());
+            const popup=document.querySelector('.regional-map-popup')?.textContent||'';
+            return {status:preview.status,items:preview.items.length,open,popup:popup.includes('町田市'),regionSelect:!!document.querySelector('#regionalPref'),recordTools:['save','restore','areaAddMode','homePrefecture','titlePrefecture'].every(id=>!!document.getElementById(id))};
+          });
+          assert.equal(regional.status,'open');assert(regional.items>0);assert.equal(regional.open,'open');assert(regional.popup&&regional.regionSelect&&regional.recordTools);
+          await page.locator('[data-collection-mode="sengoku"]').click();
+          assert.deepEqual(await actualList(),expanded);
+          assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+4),false);
+          assert.deepEqual(errors,[]);
+          console.log('NAV_KANA_BROWSER_PASS',label,JSON.stringify({initial:initial.length,expanded:expanded.length,regional}));
+          `);
+          t=t.replace('sengokuPins.getLayers().length===565','sengokuPins.getLayers().length===554');
+          t=t.split('\n').filter(l=>!l.includes('await page.route(')).join('\n').replaceAll('http://127.0.0.1:8765','https://kengo-alfa01.github.io/walked');
+          fs.writeFileSync('tests/rights-normal-isolated.browser.cjs',t);
+          let f=fs.readFileSync('tests/rights-recovery-formal.browser.cjs','utf8');
+          f=f.split('\n').filter(l=>!l.includes('await page.route(')).join('\n').replaceAll('http://127.0.0.1:8765','https://kengo-alfa01.github.io/walked');
+          f=f.split('\n').filter(l=>!l.includes("page.screenshot(")).join('\n');
+          fs.writeFileSync('tests/rights-recovery-formal.browser.cjs',f);
+          NODE
+          # Do not print raw browser/fixture logs or upload screenshots/data.
+          if ! node --test tests/rights-normal-isolated.browser.cjs >/tmp/g4-normal.log 2>&1; then
+            echo 'G6_NORMAL_BROWSER_FAILED'; grep -E '^(not ok|  location:|  failureType:|  error:|  code:|    TestContext)' /tmp/g4-normal.log | cut -c1-180 || true; exit 1
+          fi
+          if ! node --test tests/rights-recovery-formal.browser.cjs >/tmp/g4-grey.log 2>&1; then
+            echo 'G6_GREY_BROWSER_FAILED'; grep -E '^(not ok|  location:|  failureType:|  error:|  code:|    TestContext)' /tmp/g4-grey.log | cut -c1-180 || true; exit 1
+          fi
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          const f='.g6-proof/live-browser-proof.json',m=fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{};
+          const n=fs.readFileSync('/tmp/g4-normal.log','utf8'),g=fs.readFileSync('/tmp/g4-grey.log','utf8');
+          const count=(s,x)=>s.split('\n').filter(l=>l.includes(x)).length;
+          m.browser={ordinary:count(n,'# C_V13_BROWSER_PASS'),grey:count(g,'# RIGHTS_FORMAL_BROWSER_PASS'),navigationAndKana:count(n,'# NAV_KANA_BROWSER_PASS'),soma:count(n,'# SOMA_BROWSER_PASS'),scope:'Chromium and WebKit simulation against actual production URL, no network routes or fixture substitution'};
+          a.deepEqual([m.browser.ordinary,m.browser.grey,m.browser.navigationAndKana,m.browser.soma],[2,2,2,2]);
+          fs.writeFileSync(f,JSON.stringify(m,null,2)+'\n');
+          console.log('G4_BROWSER_PASS: existing 2/2, grey 2/2, navigation/kana 2/2, Soma 2/2');
+          NODE
+      - name: All four geography modes and storage regression
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          let t=fs.readFileSync('tests/rights-g4-geography.browser.cjs','utf8');
+          function rep(x,y){a.equal(t.split(x).length,2);t=t.replace(x,y)}
+          rep("origin='http://127.0.0.1:8765'","origin='https://kengo-alfa01.github.io/walked'");
+          rep("x.path==='/town-data/13201.topojson'","x.path==='/walked/town-data/13201.topojson'");
+          rep("x.path==='/'+f","x.path==='/walked/'+f");
+          rep("  localStorage.setItem('walked_municipal_v2'","  if(localStorage.getItem('walked_qa_seeded'))return;localStorage.setItem('walked_qa_seeded','1');\n  localStorage.setItem('walked_municipal_v2'");
+          rep("  result.storagePreserved=true;",`
+            await page.goto(origin+'/',{waitUntil:'domcontentloaded'});
+            await page.waitForFunction(()=>sengokuV2Catalog?.version==='v2-approved-c-20261207-rights-recovery-95'&&titleRegistry?.areas?.length===1892&&municipalRepData&&state.featureById.has('13209')&&window.regionEncyclopedia?.previewArea('13209').status==='open',null,{timeout:60000});
+            a.equal(await snapshot(),baseline);
+            a.equal(new URL(page.url()).pathname,'/walked/');
+            result.prefixReloadStoragePreserved=true;
+            result.storagePreserved=true;`);
+          t=t.split('\n').filter(l=>!l.includes('await page.route(')&&!l.includes("for(const f of ['municipalities.topojson'")&&!l.includes("for(const f of ['leaflet.js'")).join('\n');
+          rep("page.on('pageerror',e=>errors.push(e.message));", "let tiles=0, externalBoundaries=0;page.on('response',r=>{if(r.ok()&&r.url().startsWith('https://cyberjapandata.gsi.go.jp/xyz/'))tiles++;if(r.ok()&&/cdn.jsdelivr.net.*(?:municipalities|prefectures)\\.topojson/.test(r.url()))externalBoundaries++;});page.on('pageerror',e=>errors.push(e.message));");
+          rep("result.rasterTilesTested=false;", "a.ok(tiles>0,'no successful real GSI raster tile');a.ok(externalBoundaries>=2,'actual external prefectural/municipal boundaries not observed');result.rasterTilesTested=true;result.successfulExternalTiles=tiles;result.externalBoundaries=externalBoundaries;");
+          fs.writeFileSync('tests/rights-pages-prefix-isolated.browser.cjs',t);
+          NODE
+          if ! node --test tests/rights-pages-prefix-isolated.browser.cjs >/tmp/g4-geography.log 2>&1; then
+            echo 'G4_GEOGRAPHY_FAILED'
+            grep -E '^(not ok|  location:|  failureType:|  error:|  code:|  stack:|    TestContext)' /tmp/g4-geography.log | cut -c1-200 || true
+            exit 1
+          fi
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          const f='.g6-proof/live-browser-proof.json',m=JSON.parse(fs.readFileSync(f,'utf8'));
+          const results=fs.readFileSync('/tmp/g4-geography.log','utf8').split('\n').filter(l=>l.startsWith('# G4_GEOGRAPHY_PASS ')).map(l=>JSON.parse(l.slice('# G4_GEOGRAPHY_PASS '.length)));
+          a.equal(results.length,2);a.ok(results.every(r=>r.storagePreserved&&r.collectionModes===2&&r.prefecture===47&&r.municipal>=1892&&r.nearby>0&&r.nationwideDetail>0&&r.linksChecked===6&&r.retainedLinks===26&&r.prefixReloadStoragePreserved===true&&r.rasterTilesTested&&r.successfulExternalTiles>0&&r.externalBoundaries>=2));
+          m.geography={results,scope:'four modes on actual published URL; actual external raster and boundary responses; synthetic storage only'};
+          fs.writeFileSync(f,JSON.stringify(m,null,2)+'\n');
+          console.log('G4_GEOGRAPHY_PASS: 4 modes x 2 browser engines; both collection modes; storage preserved');
+          NODE
+      - name: Upload metadata and minimal approved ledger only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rights-g6-live-qa-metadata-only
+          path: .g6-proof/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
