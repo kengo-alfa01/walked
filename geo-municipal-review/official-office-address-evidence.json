@@ -1,0 +1,70 @@
+{
+  "schema": "GEO-MUNICIPAL-OFFICIAL-EVIDENCE-v1",
+  "date": "2026-12-07",
+  "entries": [
+    {
+      "code": "07212",
+      "address": "南相馬市原町区本町2-27",
+      "sourceURL": "https://www.city.minamisoma.lg.jp/portal/admin/kokyoshisetsu/5/4082.html",
+      "checkedAt": "2026-12-07",
+      "decision": "official-address-match",
+      "method": "自治体公式現行庁舎案内の所在地とP05本庁分類・住所一致、座標はP05のみ"
+    },
+    {
+      "code": "08202",
+      "address": "日立市助川町1-1-1",
+      "sourceURL": "https://www.city.hitachi.lg.jp/shisei/shinososhiki/1004522/1015990.html",
+      "checkedAt": "2026-12-07",
+      "decision": "official-address-match",
+      "method": "自治体公式現行庁舎案内の所在地とP05本庁分類・住所一致、座標はP05のみ"
+    },
+    {
+      "code": "09301",
+      "address": "上三川町しらさぎ1-1",
+      "sourceURL": "https://www.town.kaminokawa.lg.jp/0163/info-0000000667-0.html",
+      "checkedAt": "2026-12-07",
+      "decision": "official-address-match",
+      "method": "自治体公式現行庁舎案内の所在地とP05本庁分類・住所一致、座標はP05のみ"
+    },
+    {
+      "code": "19213",
+      "address": "甲州市塩山上於曽1085-1",
+      "sourceURL": "https://www.city.koshu.yamanashi.jp/docs/2019061900394/",
+      "checkedAt": "2026-12-07",
+      "decision": "official-address-match",
+      "method": "自治体公式現行庁舎案内の所在地とP05本庁分類・住所一致、座標はP05のみ"
+    },
+    {
+      "code": "21203",
+      "address": "高山市花岡町2-18",
+      "sourceURL": "https://www.city.takayama.lg.jp/shisetsu/1004139/1000027/1001405.html",
+      "checkedAt": "2026-12-07",
+      "decision": "official-address-match",
+      "method": "自治体公式現行庁舎案内の所在地とP05本庁分類・住所一致、座標はP05のみ"
+    },
+    {
+      "code": "42214",
+      "address": "南島原市西有家町里坊96-2",
+      "sourceURL": "https://www.city.minamishimabara.lg.jp/kiji0034396/index.html",
+      "checkedAt": "2026-12-07",
+      "decision": "official-address-match",
+      "method": "自治体公式現行庁舎案内の所在地とP05本庁分類・住所一致、座標はP05のみ"
+    },
+    {
+      "code": "18201",
+      "address": "福井市大手3-10-1",
+      "sourceURL": "https://www.city.fukui.lg.jp/sisei/fukuisi/index.html",
+      "checkedAt": "2026-12-07",
+      "decision": "official-address-match",
+      "method": "自治体公式現行庁舎案内の所在地とP05本庁分類・住所一致、座標はP05のみ"
+    },
+    {
+      "code": "07209",
+      "address": "相馬市中村字北町63-3",
+      "sourceURL": "https://www.city.soma.fukushima.jp/shinososhiki/somuka/shinogaiyo/1518.html",
+      "checkedAt": "2026-12-07",
+      "decision": "hold-current-address-mismatch",
+      "method": "P05は旧庁舎中村字大手先13。公式現行本庁は北町63-3。座標を代用せず保留"
+    }
+  ]
+}
