@@ -15,15 +15,17 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.waitForFunction(()=>typeof municipalRepData!=='undefined'&&municipalRepData&&sengokuV2Catalog?.sites.size===606&&state.featureById.has('13209'));
   await page.locator('[data-collection-mode="sengoku"]').click();
   await page.waitForFunction(()=>municipalRepUI.markers.length===7);
+  await page.evaluate(()=>{document.querySelector('#map').scrollIntoView({block:'center',behavior:'instant'});map.invalidateSize({pan:false});});
   const initial=await page.evaluate(()=>{
     const g=[...municipalRepUI.groups.values()].filter(g=>g.office&&g.sites.length>1)[0];
-    map.setView([g.office.point[1],g.office.point[0]],15);
-    return {code:g.code,site:g.sites[0].id,total:g.sites.length,all:municipalRepUI.groups.size,normal:sengokuPins.getLayers().length,markers:municipalRepUI.markers.length,before:JSON.stringify(currentBackup()),old:JSON.stringify([...sengokuV2Catalog.sites.values()].map(s=>[s.siteId,s.publicPin,s.point]))}
+    map.stop();map.setView([g.office.point[1],g.office.point[0]],15,{animate:false});
+    return {code:g.code,site:g.sites[0].id,total:g.sites.length,all:municipalRepUI.groups.size,normal:sengokuPins.getLayers().length,markers:municipalRepUI.markers.length,before:JSON.stringify({...currentBackup(),createdAt:null}),storage:JSON.stringify(Object.entries(localStorage).sort()),old:JSON.stringify([...sengokuV2Catalog.sites.values()].map(s=>[s.siteId,s.publicPin,s.point]))}
   });a.equal(initial.all,35);a.equal(initial.normal,565);a.equal(initial.markers,7);
   // Test real pointer activation at the office, including an overlap chooser if necessary.
   const officeTitle=await page.evaluate(code=>municipalRepUI.groups.get(code).office.name,initial.code);
   const marker=page.locator('.mpin-icon').filter({hasText:String(initial.total)}).and(page.locator('[title^="'+officeTitle+'の位置非表示史跡"]'));
-  await marker.scrollIntoViewIfNeeded();await marker.click();
+  await page.waitForFunction(title=>{const e=[...document.querySelectorAll('.mpin-icon')].find(x=>x.title.startsWith(title+'の'));if(!e)return false;const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight},officeTitle);
+  if(label==='iPhone')await marker.tap();else await marker.click();
   if((await page.locator('#sengokuPinSheetTitle').textContent())==='ピンを選択')await page.locator('#sengokuPinSheet .mpin-choice').filter({hasText:officeTitle+'の位置非表示史跡'}).click();
   a.match(await page.locator('#sengokuPinSheetTitle').textContent(),new RegExp(officeTitle));
   a.match(await page.locator('#sengokuPinSheet').textContent(),/このピンは自治体代表点です。史跡の所在地を示すものではありません。/);
@@ -37,7 +39,8 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   a.doesNotMatch(await page.locator('#sengokuPinSheet').textContent(),/緯度|経度|現在地から|100m接近/);
   await page.getByRole('button',{name:'一覧に戻る'}).click();a.equal(await page.locator('#sengokuPinSheet [data-site-id]').count(),initial.total);
   await page.locator('#sengokuPinSheet .sps-close').click();
-  a.equal(await page.evaluate(()=>JSON.stringify(currentBackup())),initial.before);
+  a.equal(await page.evaluate(()=>JSON.stringify({...currentBackup(),createdAt:null})),initial.before);
+  a.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),initial.storage);
   const stateAfter=await page.evaluate(({code,site})=>{
     state.visited[code]={first:'2020-01-01',last:'2020-01-01',source:'QA'};reconcileSengokuVisits();
     const g=municipalRepUI.groups.get(code),s=sengokuV2Catalog.sites.get(site),pid=MunicipalRepresentativePins.relatedPeople(sengokuV2Catalog,s)[0];
@@ -46,7 +49,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   },initial);
   a.equal(stateAfter.owned,initial.total);a.equal(stateAfter.total,initial.total);a.equal(stateAfter.style,String(initial.total));a.match(await page.locator('#sengokuPinSheet').textContent(),new RegExp('獲得済み '+initial.total+' / '+initial.total));
   await page.locator('#sengokuPinSheet .sps-close').click();
-  const filter=await page.evaluate(({pid})=>{showSengokuPerson({id:pid,name:sengokuV2Catalog.people.get(pid).name});return [...municipalRepUI.groups.values()].every(g=>g.sites.every(x=>MunicipalRepresentativePins.relatedPeople(sengokuV2Catalog,sengokuV2Catalog.sites.get(x.id)).includes(pid)))},stateAfter);
+  const filter=await page.evaluate(({pid})=>{showSengokuPerson({id:pid,name:sengokuV2Catalog.people.get(pid).name});return selectedSengokuPersonId===pid&&municipalRepUI.groups.size>0&&[...municipalRepUI.groups.values()].every(g=>g.sites.every(x=>MunicipalRepresentativePins.relatedPeople(sengokuV2Catalog,sengokuV2Catalog.sites.get(x.id)).includes(pid)))},stateAfter);
   a.ok(filter);
   // Synthetic coincident office points in memory only; test chooser and both choices.
   const overlap=await page.evaluate(()=>{
