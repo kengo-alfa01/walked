@@ -284,6 +284,426 @@
       "state": "verified-prototype"
     },
     {
+      "code": "08212",
+      "name": "常陸太田市",
+      "prefecture": "茨城県",
+      "facility": "常陸太田市役所",
+      "facilityClass": "1",
+      "point": [
+        140.5309426,
+        36.5382243
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08215",
+      "name": "北茨城市",
+      "prefecture": "茨城県",
+      "facility": "北茨城市役所",
+      "facilityClass": "1",
+      "point": [
+        140.7510508,
+        36.8018879
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08217",
+      "name": "取手市",
+      "prefecture": "茨城県",
+      "facility": "取手市役所",
+      "facilityClass": "1",
+      "point": [
+        140.0503484,
+        35.9114681
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08219",
+      "name": "牛久市",
+      "prefecture": "茨城県",
+      "facility": "牛久市役所",
+      "facilityClass": "1",
+      "point": [
+        140.1495388,
+        35.979396
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08221",
+      "name": "ひたちなか市",
+      "prefecture": "茨城県",
+      "facility": "ひたちなか市役所",
+      "facilityClass": "1",
+      "point": [
+        140.5346888,
+        36.3966127
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08223",
+      "name": "潮来市",
+      "prefecture": "茨城県",
+      "facility": "潮来市役所",
+      "facilityClass": "1",
+      "point": [
+        140.555373,
+        35.9471321
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08224",
+      "name": "守谷市",
+      "prefecture": "茨城県",
+      "facility": "守谷市役所",
+      "facilityClass": "1",
+      "point": [
+        139.9754262,
+        35.9514414
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08225",
+      "name": "常陸大宮市",
+      "prefecture": "茨城県",
+      "facility": "常陸大宮市役所",
+      "facilityClass": "1",
+      "point": [
+        140.4110243,
+        36.5425897
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08226",
+      "name": "那珂市",
+      "prefecture": "茨城県",
+      "facility": "那珂市役所",
+      "facilityClass": "1",
+      "point": [
+        140.4867386,
+        36.4574218
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08228",
+      "name": "坂東市",
+      "prefecture": "茨城県",
+      "facility": "坂東市役所",
+      "facilityClass": "1",
+      "point": [
+        139.8886864,
+        36.0483623
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08232",
+      "name": "神栖市",
+      "prefecture": "茨城県",
+      "facility": "神栖市役所",
+      "facilityClass": "1",
+      "point": [
+        140.6645361,
+        35.88997
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08234",
+      "name": "鉾田市",
+      "prefecture": "茨城県",
+      "facility": "鉾田市役所",
+      "facilityClass": "1",
+      "point": [
+        140.5164477,
+        36.158685
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08236",
+      "name": "小美玉市",
+      "prefecture": "茨城県",
+      "facility": "小美玉市役所",
+      "facilityClass": "1",
+      "point": [
+        140.3525991,
+        36.2392813
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08302",
+      "name": "茨城町",
+      "prefecture": "茨城県",
+      "facility": "茨城町役場",
+      "facilityClass": "1",
+      "point": [
+        140.424528,
+        36.2869191
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08309",
+      "name": "大洗町",
+      "prefecture": "茨城県",
+      "facility": "大洗町役場",
+      "facilityClass": "1",
+      "point": [
+        140.5749006,
+        36.3133536
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08310",
+      "name": "城里町",
+      "prefecture": "茨城県",
+      "facility": "城里町役場",
+      "facilityClass": "1",
+      "point": [
+        140.3762528,
+        36.4792949
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08341",
+      "name": "東海村",
+      "prefecture": "茨城県",
+      "facility": "東海村役場",
+      "facilityClass": "1",
+      "point": [
+        140.5661076,
+        36.4729293
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08442",
+      "name": "美浦村",
+      "prefecture": "茨城県",
+      "facility": "美浦村役場",
+      "facilityClass": "1",
+      "point": [
+        140.301914,
+        36.0045528
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08443",
+      "name": "阿見町",
+      "prefecture": "茨城県",
+      "facility": "阿見町役場",
+      "facilityClass": "1",
+      "point": [
+        140.2147766,
+        36.0308689
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08447",
+      "name": "河内町",
+      "prefecture": "茨城県",
+      "facility": "河内町役場",
+      "facilityClass": "1",
+      "point": [
+        140.2443576,
+        35.8845618
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08521",
+      "name": "八千代町",
+      "prefecture": "茨城県",
+      "facility": "八千代町役場",
+      "facilityClass": "1",
+      "point": [
+        139.8911521,
+        36.1816312
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
       "code": "08542",
       "name": "五霞町",
       "prefecture": "茨城県",
@@ -295,6 +715,126 @@
       ],
       "crs": "EPSG:4326",
       "officialEvidence": "https://www.town.goka.lg.jp/section.php",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08546",
+      "name": "境町",
+      "prefecture": "茨城県",
+      "facility": "境町役場",
+      "facilityClass": "1",
+      "point": [
+        139.7950603,
+        36.1085283
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.ibaraki.jp/towns/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09201",
+      "name": "宇都宮市",
+      "prefecture": "栃木県",
+      "facility": "宇都宮市役所",
+      "facilityClass": "1",
+      "point": [
+        139.882816,
+        36.5551139
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09202",
+      "name": "足利市",
+      "prefecture": "栃木県",
+      "facility": "足利市役所",
+      "facilityClass": "1",
+      "point": [
+        139.4497022,
+        36.3401452
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09211",
+      "name": "矢板市",
+      "prefecture": "栃木県",
+      "facility": "矢板市役所",
+      "facilityClass": "1",
+      "point": [
+        139.9242364,
+        36.8067309
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09213",
+      "name": "那須塩原市",
+      "prefecture": "栃木県",
+      "facility": "那須塩原市役所",
+      "facilityClass": "1",
+      "point": [
+        140.045902,
+        36.9615711
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09214",
+      "name": "さくら市",
+      "prefecture": "栃木県",
+      "facility": "さくら市役所",
+      "facilityClass": "1",
+      "point": [
+        139.9664847,
+        36.6854205
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
       "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
       "sourceVersion": "2022-04",
       "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
@@ -344,6 +884,126 @@
       "state": "verified-prototype"
     },
     {
+      "code": "09342",
+      "name": "益子町",
+      "prefecture": "栃木県",
+      "facility": "益子町役場",
+      "facilityClass": "1",
+      "point": [
+        140.0933908,
+        36.4673516
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09343",
+      "name": "茂木町",
+      "prefecture": "栃木県",
+      "facility": "茂木町役場",
+      "facilityClass": "1",
+      "point": [
+        140.1875458,
+        36.5321823
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09344",
+      "name": "市貝町",
+      "prefecture": "栃木県",
+      "facility": "市貝町役場",
+      "facilityClass": "1",
+      "point": [
+        140.1021232,
+        36.5432405
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09345",
+      "name": "芳賀町",
+      "prefecture": "栃木県",
+      "facility": "芳賀町役場",
+      "facilityClass": "1",
+      "point": [
+        140.0582089,
+        36.5482105
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09364",
+      "name": "野木町",
+      "prefecture": "栃木県",
+      "facility": "野木町役場",
+      "facilityClass": "1",
+      "point": [
+        139.7407082,
+        36.2333237
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09386",
+      "name": "高根沢町",
+      "prefecture": "栃木県",
+      "facility": "高根沢町役場",
+      "facilityClass": "1",
+      "point": [
+        139.9866767,
+        36.6311097
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tochigi.lg.jp/c05/intro/tochigi/link/lkshityouson.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
       "code": "11385",
       "name": "上里町",
       "prefecture": "埼玉県",
@@ -355,6 +1015,1166 @@
       ],
       "crs": "EPSG:4326",
       "officialEvidence": "https://www.town.kamisato.saitama.jp/4050.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13103",
+      "name": "港区",
+      "prefecture": "東京都",
+      "facility": "港区役所",
+      "facilityClass": "1",
+      "point": [
+        139.751428,
+        35.6580728
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13104",
+      "name": "新宿区",
+      "prefecture": "東京都",
+      "facility": "新宿区役所",
+      "facilityClass": "1",
+      "point": [
+        139.7034665,
+        35.69389
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13105",
+      "name": "文京区",
+      "prefecture": "東京都",
+      "facility": "文京区役所",
+      "facilityClass": "1",
+      "point": [
+        139.7524768,
+        35.7079759
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13106",
+      "name": "台東区",
+      "prefecture": "東京都",
+      "facility": "台東区役所",
+      "facilityClass": "1",
+      "point": [
+        139.7797186,
+        35.7126343
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13109",
+      "name": "品川区",
+      "prefecture": "東京都",
+      "facility": "品川区役所",
+      "facilityClass": "1",
+      "point": [
+        139.7302531,
+        35.6090661
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13110",
+      "name": "目黒区",
+      "prefecture": "東京都",
+      "facility": "目黒区役所",
+      "facilityClass": "1",
+      "point": [
+        139.6981212,
+        35.6414101
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13111",
+      "name": "大田区",
+      "prefecture": "東京都",
+      "facility": "大田区役所",
+      "facilityClass": "1",
+      "point": [
+        139.7160848,
+        35.5613262
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13116",
+      "name": "豊島区",
+      "prefecture": "東京都",
+      "facility": "豊島区役所",
+      "facilityClass": "1",
+      "point": [
+        139.7166639,
+        35.7260699
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13117",
+      "name": "北区",
+      "prefecture": "東京都",
+      "facility": "北区役所",
+      "facilityClass": "1",
+      "point": [
+        139.7336612,
+        35.7528049
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13118",
+      "name": "荒川区",
+      "prefecture": "東京都",
+      "facility": "荒川区役所",
+      "facilityClass": "1",
+      "point": [
+        139.7833761,
+        35.7360829
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13119",
+      "name": "板橋区",
+      "prefecture": "東京都",
+      "facility": "板橋区役所",
+      "facilityClass": "1",
+      "point": [
+        139.7092501,
+        35.7512449
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13121",
+      "name": "足立区",
+      "prefecture": "東京都",
+      "facility": "足立区役所",
+      "facilityClass": "1",
+      "point": [
+        139.8046084,
+        35.7749448
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13122",
+      "name": "葛飾区",
+      "prefecture": "東京都",
+      "facility": "葛飾区役所",
+      "facilityClass": "1",
+      "point": [
+        139.8472174,
+        35.7434298
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13201",
+      "name": "八王子市",
+      "prefecture": "東京都",
+      "facility": "八王子市役所",
+      "facilityClass": "1",
+      "point": [
+        139.3160777,
+        35.66657
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13202",
+      "name": "立川市",
+      "prefecture": "東京都",
+      "facility": "立川市役所",
+      "facilityClass": "1",
+      "point": [
+        139.4078489,
+        35.7139811
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13203",
+      "name": "武蔵野市",
+      "prefecture": "東京都",
+      "facility": "武蔵野市役所",
+      "facilityClass": "1",
+      "point": [
+        139.5659413,
+        35.717837
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13207",
+      "name": "昭島市",
+      "prefecture": "東京都",
+      "facility": "昭島市役所",
+      "facilityClass": "1",
+      "point": [
+        139.3537958,
+        35.705705
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13208",
+      "name": "調布市",
+      "prefecture": "東京都",
+      "facility": "調布市役所",
+      "facilityClass": "1",
+      "point": [
+        139.540686,
+        35.6506281
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13209",
+      "name": "町田市",
+      "prefecture": "東京都",
+      "facility": "町田市役所",
+      "facilityClass": "1",
+      "point": [
+        139.4386442,
+        35.5466372
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13210",
+      "name": "小金井市",
+      "prefecture": "東京都",
+      "facility": "小金井市役所",
+      "facilityClass": "1",
+      "point": [
+        139.5029921,
+        35.6994791
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13211",
+      "name": "小平市",
+      "prefecture": "東京都",
+      "facility": "小平市役所",
+      "facilityClass": "1",
+      "point": [
+        139.4774772,
+        35.728496
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13213",
+      "name": "東村山市",
+      "prefecture": "東京都",
+      "facility": "東村山市役所",
+      "facilityClass": "1",
+      "point": [
+        139.4684873,
+        35.754624
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13215",
+      "name": "国立市",
+      "prefecture": "東京都",
+      "facility": "国立市役所",
+      "facilityClass": "1",
+      "point": [
+        139.4413689,
+        35.6839121
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13218",
+      "name": "福生市",
+      "prefecture": "東京都",
+      "facility": "福生市役所",
+      "facilityClass": "1",
+      "point": [
+        139.326747,
+        35.738601
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13219",
+      "name": "狛江市",
+      "prefecture": "東京都",
+      "facility": "狛江市役所",
+      "facilityClass": "1",
+      "point": [
+        139.5786989,
+        35.6348242
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13222",
+      "name": "東久留米市",
+      "prefecture": "東京都",
+      "facility": "東久留米市役所",
+      "facilityClass": "1",
+      "point": [
+        139.5296965,
+        35.7580019
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13223",
+      "name": "武蔵村山市",
+      "prefecture": "東京都",
+      "facility": "武蔵村山市役所",
+      "facilityClass": "1",
+      "point": [
+        139.3874246,
+        35.7549059
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13224",
+      "name": "多摩市",
+      "prefecture": "東京都",
+      "facility": "多摩市役所",
+      "facilityClass": "1",
+      "point": [
+        139.4463125,
+        35.6370058
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13225",
+      "name": "稲城市",
+      "prefecture": "東京都",
+      "facility": "稲城市役所",
+      "facilityClass": "1",
+      "point": [
+        139.5046068,
+        35.6379372
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13227",
+      "name": "羽村市",
+      "prefecture": "東京都",
+      "facility": "羽村市役所",
+      "facilityClass": "1",
+      "point": [
+        139.3109461,
+        35.767261
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13305",
+      "name": "日の出町",
+      "prefecture": "東京都",
+      "facility": "日の出町役場",
+      "facilityClass": "1",
+      "point": [
+        139.257408,
+        35.742115
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13308",
+      "name": "奥多摩町",
+      "prefecture": "東京都",
+      "facility": "奥多摩町役場",
+      "facilityClass": "1",
+      "point": [
+        139.0962315,
+        35.8095136
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13361",
+      "name": "大島町",
+      "prefecture": "東京都",
+      "facility": "大島町役場",
+      "facilityClass": "1",
+      "point": [
+        139.355619,
+        34.750058
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13364",
+      "name": "神津島村",
+      "prefecture": "東京都",
+      "facility": "神津島村役場",
+      "facilityClass": "1",
+      "point": [
+        139.134426,
+        34.205371
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13421",
+      "name": "小笠原村",
+      "prefecture": "東京都",
+      "facility": "小笠原村役場",
+      "facilityClass": "1",
+      "point": [
+        142.191904,
+        27.09438
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/sodan/ichiran",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14201",
+      "name": "横須賀市",
+      "prefecture": "神奈川県",
+      "facility": "横須賀市役所",
+      "facilityClass": "1",
+      "point": [
+        139.6722847,
+        35.281277
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14203",
+      "name": "平塚市",
+      "prefecture": "神奈川県",
+      "facility": "平塚市役所",
+      "facilityClass": "1",
+      "point": [
+        139.3495323,
+        35.3351069
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14204",
+      "name": "鎌倉市",
+      "prefecture": "神奈川県",
+      "facility": "鎌倉市役所",
+      "facilityClass": "1",
+      "point": [
+        139.5466877,
+        35.3192259
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14206",
+      "name": "小田原市",
+      "prefecture": "神奈川県",
+      "facility": "小田原市役所",
+      "facilityClass": "1",
+      "point": [
+        139.1523083,
+        35.2645997
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14208",
+      "name": "逗子市",
+      "prefecture": "神奈川県",
+      "facility": "逗子市役所",
+      "facilityClass": "1",
+      "point": [
+        139.5804236,
+        35.2956098
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14210",
+      "name": "三浦市",
+      "prefecture": "神奈川県",
+      "facility": "三浦市役所",
+      "facilityClass": "1",
+      "point": [
+        139.6207651,
+        35.1441776
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14211",
+      "name": "秦野市",
+      "prefecture": "神奈川県",
+      "facility": "秦野市役所",
+      "facilityClass": "1",
+      "point": [
+        139.2199474,
+        35.3748004
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14212",
+      "name": "厚木市",
+      "prefecture": "神奈川県",
+      "facility": "厚木市役所",
+      "facilityClass": "1",
+      "point": [
+        139.3624435,
+        35.4430493
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14214",
+      "name": "伊勢原市",
+      "prefecture": "神奈川県",
+      "facility": "伊勢原市役所",
+      "facilityClass": "1",
+      "point": [
+        139.3149073,
+        35.4029853
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14215",
+      "name": "海老名市",
+      "prefecture": "神奈川県",
+      "facility": "海老名市役所",
+      "facilityClass": "1",
+      "point": [
+        139.3908046,
+        35.4464493
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14216",
+      "name": "座間市",
+      "prefecture": "神奈川県",
+      "facility": "座間市役所",
+      "facilityClass": "1",
+      "point": [
+        139.4076861,
+        35.4886356
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14218",
+      "name": "綾瀬市",
+      "prefecture": "神奈川県",
+      "facility": "綾瀬市役所",
+      "facilityClass": "1",
+      "point": [
+        139.4261615,
+        35.4371774
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14301",
+      "name": "葉山町",
+      "prefecture": "神奈川県",
+      "facility": "葉山町役場",
+      "facilityClass": "1",
+      "point": [
+        139.5862755,
+        35.2720262
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14341",
+      "name": "大磯町",
+      "prefecture": "神奈川県",
+      "facility": "大磯町役場",
+      "facilityClass": "1",
+      "point": [
+        139.31132,
+        35.3068895
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14342",
+      "name": "二宮町",
+      "prefecture": "神奈川県",
+      "facility": "二宮町役場",
+      "facilityClass": "1",
+      "point": [
+        139.2555459,
+        35.2994946
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14361",
+      "name": "中井町",
+      "prefecture": "神奈川県",
+      "facility": "中井町役場",
+      "facilityClass": "1",
+      "point": [
+        139.2188298,
+        35.3307904
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14362",
+      "name": "大井町",
+      "prefecture": "神奈川県",
+      "facility": "大井町役場",
+      "facilityClass": "1",
+      "point": [
+        139.1566458,
+        35.3267015
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14363",
+      "name": "松田町",
+      "prefecture": "神奈川県",
+      "facility": "松田町役場",
+      "facilityClass": "1",
+      "point": [
+        139.1393384,
+        35.3481993
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14364",
+      "name": "山北町",
+      "prefecture": "神奈川県",
+      "facility": "山北町役場",
+      "facilityClass": "1",
+      "point": [
+        139.0838074,
+        35.360631
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14382",
+      "name": "箱根町",
+      "prefecture": "神奈川県",
+      "facility": "箱根町役場",
+      "facilityClass": "1",
+      "point": [
+        139.1068872,
+        35.2323011
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14383",
+      "name": "真鶴町",
+      "prefecture": "神奈川県",
+      "facility": "真鶴町役場",
+      "facilityClass": "1",
+      "point": [
+        139.1372338,
+        35.1583991
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14384",
+      "name": "湯河原町",
+      "prefecture": "神奈川県",
+      "facility": "湯河原町役場",
+      "facilityClass": "1",
+      "point": [
+        139.1083367,
+        35.147931
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "14401",
+      "name": "愛川町",
+      "prefecture": "神奈川県",
+      "facility": "愛川町役場",
+      "facilityClass": "1",
+      "point": [
+        139.3217222,
+        35.5287461
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780102.html",
       "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
       "sourceVersion": "2022-04",
       "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
@@ -984,6 +2804,326 @@
       "state": "verified-prototype"
     },
     {
+      "code": "24201",
+      "name": "津市",
+      "prefecture": "三重県",
+      "facility": "津市役所",
+      "facilityClass": "1",
+      "point": [
+        136.505717,
+        34.718581
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24202",
+      "name": "四日市市",
+      "prefecture": "三重県",
+      "facility": "四日市市役所",
+      "facilityClass": "1",
+      "point": [
+        136.6244038,
+        34.9649905
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24203",
+      "name": "伊勢市",
+      "prefecture": "三重県",
+      "facility": "伊勢市役所",
+      "facilityClass": "1",
+      "point": [
+        136.709286,
+        34.487506
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24204",
+      "name": "松阪市",
+      "prefecture": "三重県",
+      "facility": "松阪市役所",
+      "facilityClass": "1",
+      "point": [
+        136.527707,
+        34.577902
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24209",
+      "name": "尾鷲市",
+      "prefecture": "三重県",
+      "facility": "尾鷲市役所",
+      "facilityClass": "1",
+      "point": [
+        136.190998,
+        34.070799
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24210",
+      "name": "亀山市",
+      "prefecture": "三重県",
+      "facility": "亀山市役所",
+      "facilityClass": "1",
+      "point": [
+        136.451645,
+        34.855755
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24211",
+      "name": "鳥羽市",
+      "prefecture": "三重県",
+      "facility": "鳥羽市役所",
+      "facilityClass": "1",
+      "point": [
+        136.843378,
+        34.481432
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24215",
+      "name": "志摩市",
+      "prefecture": "三重県",
+      "facility": "志摩市役所",
+      "facilityClass": "1",
+      "point": [
+        136.829655,
+        34.328218
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24324",
+      "name": "東員町",
+      "prefecture": "三重県",
+      "facility": "東員町役場",
+      "facilityClass": "1",
+      "point": [
+        136.58369,
+        35.07432
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24341",
+      "name": "菰野町",
+      "prefecture": "三重県",
+      "facility": "菰野町役場",
+      "facilityClass": "1",
+      "point": [
+        136.507346,
+        35.020001
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24343",
+      "name": "朝日町",
+      "prefecture": "三重県",
+      "facility": "朝日町役場",
+      "facilityClass": "1",
+      "point": [
+        136.664366,
+        35.034221
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24441",
+      "name": "多気町",
+      "prefecture": "三重県",
+      "facility": "多気町役場",
+      "facilityClass": "1",
+      "point": [
+        136.5461627,
+        34.4961888
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24443",
+      "name": "大台町",
+      "prefecture": "三重県",
+      "facility": "大台町役場",
+      "facilityClass": "1",
+      "point": [
+        136.407876,
+        34.39337
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24461",
+      "name": "玉城町",
+      "prefecture": "三重県",
+      "facility": "玉城町役場",
+      "facilityClass": "1",
+      "point": [
+        136.6309182,
+        34.4902777
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24470",
+      "name": "度会町",
+      "prefecture": "三重県",
+      "facility": "度会町役場",
+      "facilityClass": "1",
+      "point": [
+        136.62251,
+        34.4389
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24471",
+      "name": "大紀町",
+      "prefecture": "三重県",
+      "facility": "大紀町役場",
+      "facilityClass": "1",
+      "point": [
+        136.4159777,
+        34.3581137
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
       "code": "24472",
       "name": "南伊勢町",
       "prefecture": "三重県",
@@ -1001,6 +3141,26 @@
       "checkedAt": "2026-12-07",
       "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
       "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "24561",
+      "name": "御浜町",
+      "prefecture": "三重県",
+      "facility": "御浜町役場",
+      "facilityClass": "1",
+      "point": [
+        136.048677,
+        33.814505
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.mie.lg.jp/SHICHOS/HP/23057019610.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
       "state": "verified-prototype"
     },
     {
@@ -1024,6 +3184,186 @@
       "state": "verified-prototype"
     },
     {
+      "code": "25204",
+      "name": "近江八幡市",
+      "prefecture": "滋賀県",
+      "facility": "近江八幡市役所",
+      "facilityClass": "1",
+      "point": [
+        136.097866,
+        35.128214
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.shiga.lg.jp/ab00/7740.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25206",
+      "name": "草津市",
+      "prefecture": "滋賀県",
+      "facility": "草津市役所",
+      "facilityClass": "1",
+      "point": [
+        135.959994,
+        35.013123
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.shiga.lg.jp/ab00/7740.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25208",
+      "name": "栗東市",
+      "prefecture": "滋賀県",
+      "facility": "栗東市役所",
+      "facilityClass": "1",
+      "point": [
+        135.99798,
+        35.021553
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.shiga.lg.jp/ab00/7740.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25210",
+      "name": "野洲市",
+      "prefecture": "滋賀県",
+      "facility": "野洲市役所",
+      "facilityClass": "1",
+      "point": [
+        136.025873,
+        35.06747
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.shiga.lg.jp/ab00/7740.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25213",
+      "name": "東近江市",
+      "prefecture": "滋賀県",
+      "facility": "東近江市役所",
+      "facilityClass": "1",
+      "point": [
+        136.20762,
+        35.112603
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.shiga.lg.jp/ab00/7740.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25383",
+      "name": "日野町",
+      "prefecture": "滋賀県",
+      "facility": "日野町役場",
+      "facilityClass": "1",
+      "point": [
+        136.246023,
+        35.018018
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.shiga.lg.jp/ab00/7740.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25384",
+      "name": "竜王町",
+      "prefecture": "滋賀県",
+      "facility": "竜王町役場",
+      "facilityClass": "1",
+      "point": [
+        136.124614,
+        35.0609223
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.shiga.lg.jp/ab00/7740.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25442",
+      "name": "甲良町",
+      "prefecture": "滋賀県",
+      "facility": "甲良町役場",
+      "facilityClass": "1",
+      "point": [
+        136.26135,
+        35.204224
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.shiga.lg.jp/ab00/7740.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "25443",
+      "name": "多賀町",
+      "prefecture": "滋賀県",
+      "facility": "多賀町役場",
+      "facilityClass": "1",
+      "point": [
+        136.292199,
+        35.222035
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.shiga.lg.jp/ab00/7740.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
       "code": "26104",
       "name": "京都市中京区",
       "prefecture": "京都府",
@@ -1035,6 +3375,266 @@
       ],
       "crs": "EPSG:4326",
       "officialEvidence": "https://www.city.kyoto.lg.jp/nakagyo/page/0000218842.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26201",
+      "name": "福知山市",
+      "prefecture": "京都府",
+      "facility": "福知山市役所",
+      "facilityClass": "1",
+      "point": [
+        135.126532,
+        35.296725
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26202",
+      "name": "舞鶴市",
+      "prefecture": "京都府",
+      "facility": "舞鶴市役所",
+      "facilityClass": "1",
+      "point": [
+        135.3860518,
+        35.4747726
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26203",
+      "name": "綾部市",
+      "prefecture": "京都府",
+      "facility": "綾部市役所",
+      "facilityClass": "1",
+      "point": [
+        135.2588034,
+        35.2988877
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26204",
+      "name": "宇治市",
+      "prefecture": "京都府",
+      "facility": "宇治市役所",
+      "facilityClass": "1",
+      "point": [
+        135.7998117,
+        34.8842701
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26205",
+      "name": "宮津市",
+      "prefecture": "京都府",
+      "facility": "宮津市役所",
+      "facilityClass": "1",
+      "point": [
+        135.1956473,
+        35.5356152
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26211",
+      "name": "京田辺市",
+      "prefecture": "京都府",
+      "facility": "京田辺市役所",
+      "facilityClass": "1",
+      "point": [
+        135.7676988,
+        34.8144329
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26212",
+      "name": "京丹後市",
+      "prefecture": "京都府",
+      "facility": "京丹後市役所",
+      "facilityClass": "1",
+      "point": [
+        135.0609859,
+        35.6242447
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26214",
+      "name": "木津川市",
+      "prefecture": "京都府",
+      "facility": "木津川市役所",
+      "facilityClass": "1",
+      "point": [
+        135.8200719,
+        34.737165
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26303",
+      "name": "大山崎町",
+      "prefecture": "京都府",
+      "facility": "大山崎町役場",
+      "facilityClass": "1",
+      "point": [
+        135.6884757,
+        34.9027738
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26322",
+      "name": "久御山町",
+      "prefecture": "京都府",
+      "facility": "久御山町役場",
+      "facilityClass": "1",
+      "point": [
+        135.7327403,
+        34.8814375
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26365",
+      "name": "和束町",
+      "prefecture": "京都府",
+      "facility": "和束町役場",
+      "facilityClass": "1",
+      "point": [
+        135.904866,
+        34.795726
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26463",
+      "name": "伊根町",
+      "prefecture": "京都府",
+      "facility": "伊根町役場",
+      "facilityClass": "1",
+      "point": [
+        135.272853,
+        35.675172
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "26465",
+      "name": "与謝野町",
+      "prefecture": "京都府",
+      "facility": "与謝野町役場",
+      "facilityClass": "1",
+      "point": [
+        135.1529138,
+        35.5653629
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.kyoto.jp/kourei-engo/13900025.html",
       "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
       "sourceVersion": "2022-04",
       "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
@@ -1664,6 +4264,526 @@
       "state": "verified-prototype"
     },
     {
+      "code": "30201",
+      "name": "和歌山市",
+      "prefecture": "和歌山県",
+      "facility": "和歌山市役所",
+      "facilityClass": "1",
+      "point": [
+        135.170812,
+        34.230513
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30343",
+      "name": "九度山町",
+      "prefecture": "和歌山県",
+      "facility": "九度山町役場",
+      "facilityClass": "1",
+      "point": [
+        135.562091,
+        34.287314
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30344",
+      "name": "高野町",
+      "prefecture": "和歌山県",
+      "facility": "高野町役場",
+      "facilityClass": "1",
+      "point": [
+        135.586536,
+        34.216077
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30362",
+      "name": "広川町",
+      "prefecture": "和歌山県",
+      "facility": "広川町役場",
+      "facilityClass": "1",
+      "point": [
+        135.173072,
+        34.029957
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30366",
+      "name": "有田川町",
+      "prefecture": "和歌山県",
+      "facility": "有田川町役場",
+      "facilityClass": "1",
+      "point": [
+        135.216116,
+        34.057488
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30381",
+      "name": "美浜町",
+      "prefecture": "和歌山県",
+      "facility": "美浜町役場",
+      "facilityClass": "1",
+      "point": [
+        135.133262,
+        33.893806
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30391",
+      "name": "みなべ町",
+      "prefecture": "和歌山県",
+      "facility": "みなべ町役場",
+      "facilityClass": "1",
+      "point": [
+        135.321557,
+        33.772327
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30392",
+      "name": "日高川町",
+      "prefecture": "和歌山県",
+      "facility": "日高川町役場",
+      "facilityClass": "1",
+      "point": [
+        135.186,
+        33.911693
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30401",
+      "name": "白浜町",
+      "prefecture": "和歌山県",
+      "facility": "白浜町役場",
+      "facilityClass": "1",
+      "point": [
+        135.348108,
+        33.678188
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30404",
+      "name": "上富田町",
+      "prefecture": "和歌山県",
+      "facility": "上富田町役場",
+      "facilityClass": "1",
+      "point": [
+        135.428802,
+        33.696352
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30406",
+      "name": "すさみ町",
+      "prefecture": "和歌山県",
+      "facility": "すさみ町役場",
+      "facilityClass": "1",
+      "point": [
+        135.4966643,
+        33.5501407
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30421",
+      "name": "那智勝浦町",
+      "prefecture": "和歌山県",
+      "facility": "那智勝浦町役場",
+      "facilityClass": "1",
+      "point": [
+        135.941042,
+        33.625988
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30422",
+      "name": "太地町",
+      "prefecture": "和歌山県",
+      "facility": "太地町役場",
+      "facilityClass": "1",
+      "point": [
+        135.943964,
+        33.594037
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "30427",
+      "name": "北山村",
+      "prefecture": "和歌山県",
+      "facility": "北山村役場",
+      "facilityClass": "1",
+      "point": [
+        135.969303,
+        33.9321
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/yakubaichiran.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31202",
+      "name": "米子市",
+      "prefecture": "鳥取県",
+      "facility": "米子市役所",
+      "facilityClass": "1",
+      "point": [
+        133.330939,
+        35.428136
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31203",
+      "name": "倉吉市",
+      "prefecture": "鳥取県",
+      "facility": "倉吉市役所",
+      "facilityClass": "1",
+      "point": [
+        133.825561,
+        35.430182
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31204",
+      "name": "境港市",
+      "prefecture": "鳥取県",
+      "facility": "境港市役所",
+      "facilityClass": "1",
+      "point": [
+        133.2316499,
+        35.5396428
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31302",
+      "name": "岩美町",
+      "prefecture": "鳥取県",
+      "facility": "岩美町役場",
+      "facilityClass": "1",
+      "point": [
+        134.332087,
+        35.575896
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31325",
+      "name": "若桜町",
+      "prefecture": "鳥取県",
+      "facility": "若桜町役場",
+      "facilityClass": "1",
+      "point": [
+        134.400992,
+        35.340149
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31328",
+      "name": "智頭町",
+      "prefecture": "鳥取県",
+      "facility": "智頭町役場",
+      "facilityClass": "1",
+      "point": [
+        134.226587,
+        35.265081
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31370",
+      "name": "湯梨浜町",
+      "prefecture": "鳥取県",
+      "facility": "湯梨浜町役場",
+      "facilityClass": "1",
+      "point": [
+        133.864681,
+        35.489915
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31372",
+      "name": "北栄町",
+      "prefecture": "鳥取県",
+      "facility": "北栄町役場",
+      "facilityClass": "1",
+      "point": [
+        133.758294,
+        35.490011
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31386",
+      "name": "大山町",
+      "prefecture": "鳥取県",
+      "facility": "大山町役場",
+      "facilityClass": "1",
+      "point": [
+        133.496123,
+        35.510779
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31389",
+      "name": "南部町",
+      "prefecture": "鳥取県",
+      "facility": "南部町役場",
+      "facilityClass": "1",
+      "point": [
+        133.326829,
+        35.34033
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31390",
+      "name": "伯耆町",
+      "prefecture": "鳥取県",
+      "facility": "伯耆町役場",
+      "facilityClass": "1",
+      "point": [
+        133.407384,
+        35.38523
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "31402",
+      "name": "日野町",
+      "prefecture": "鳥取県",
+      "facility": "日野町役場",
+      "facilityClass": "1",
+      "point": [
+        133.442739,
+        35.240741
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tottori.lg.jp/12510.htm",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
       "code": "32505",
       "name": "吉賀町",
       "prefecture": "島根県",
@@ -1681,6 +4801,426 @@
       "checkedAt": "2026-12-07",
       "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
       "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35204",
+      "name": "萩市",
+      "prefecture": "山口県",
+      "facility": "萩市役所",
+      "facilityClass": "1",
+      "point": [
+        131.399104,
+        34.408107
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35207",
+      "name": "下松市",
+      "prefecture": "山口県",
+      "facility": "下松市役所",
+      "facilityClass": "1",
+      "point": [
+        131.870317,
+        34.015038
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35208",
+      "name": "岩国市",
+      "prefecture": "山口県",
+      "facility": "岩国市役所",
+      "facilityClass": "1",
+      "point": [
+        132.2189011,
+        34.1665714
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35210",
+      "name": "光市",
+      "prefecture": "山口県",
+      "facility": "光市役所",
+      "facilityClass": "1",
+      "point": [
+        131.942284,
+        33.961921
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35212",
+      "name": "柳井市",
+      "prefecture": "山口県",
+      "facility": "柳井市役所",
+      "facilityClass": "1",
+      "point": [
+        132.101597,
+        33.963839
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35216",
+      "name": "山陽小野田市",
+      "prefecture": "山口県",
+      "facility": "山陽小野田市役所",
+      "facilityClass": "1",
+      "point": [
+        131.1818559,
+        34.0030507
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35305",
+      "name": "周防大島町",
+      "prefecture": "山口県",
+      "facility": "周防大島町役場",
+      "facilityClass": "1",
+      "point": [
+        132.1953201,
+        33.9276277
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35321",
+      "name": "和木町",
+      "prefecture": "山口県",
+      "facility": "和木町役場",
+      "facilityClass": "1",
+      "point": [
+        132.220396,
+        34.202368
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35343",
+      "name": "田布施町",
+      "prefecture": "山口県",
+      "facility": "田布施町役場",
+      "facilityClass": "1",
+      "point": [
+        132.041366,
+        33.954677
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "35502",
+      "name": "阿武町",
+      "prefecture": "山口県",
+      "facility": "阿武町役場",
+      "facilityClass": "1",
+      "point": [
+        131.47136,
+        34.503352
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.yamaguchi.lg.jp/soshiki/31/14948.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36201",
+      "name": "徳島市",
+      "prefecture": "徳島県",
+      "facility": "徳島市役所",
+      "facilityClass": "1",
+      "point": [
+        134.554713,
+        34.070234
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36204",
+      "name": "阿南市",
+      "prefecture": "徳島県",
+      "facility": "阿南市役所",
+      "facilityClass": "1",
+      "point": [
+        134.659508,
+        33.921935
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36205",
+      "name": "吉野川市",
+      "prefecture": "徳島県",
+      "facility": "吉野川市役所",
+      "facilityClass": "1",
+      "point": [
+        134.358662,
+        34.066347
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36301",
+      "name": "勝浦町",
+      "prefecture": "徳島県",
+      "facility": "勝浦町役場",
+      "facilityClass": "1",
+      "point": [
+        134.511251,
+        33.931453
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36302",
+      "name": "上勝町",
+      "prefecture": "徳島県",
+      "facility": "上勝町役場",
+      "facilityClass": "1",
+      "point": [
+        134.401833,
+        33.888956
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36341",
+      "name": "石井町",
+      "prefecture": "徳島県",
+      "facility": "石井町役場",
+      "facilityClass": "1",
+      "point": [
+        134.440629,
+        34.074263
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36342",
+      "name": "神山町",
+      "prefecture": "徳島県",
+      "facility": "神山町役場",
+      "facilityClass": "1",
+      "point": [
+        134.35042,
+        33.96727
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36368",
+      "name": "那賀町",
+      "prefecture": "徳島県",
+      "facility": "那賀町役場",
+      "facilityClass": "1",
+      "point": [
+        134.496736,
+        33.857497
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36383",
+      "name": "牟岐町",
+      "prefecture": "徳島県",
+      "facility": "牟岐町役場",
+      "facilityClass": "1",
+      "point": [
+        134.4207,
+        33.668096
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36387",
+      "name": "美波町",
+      "prefecture": "徳島県",
+      "facility": "美波町役場",
+      "facilityClass": "1",
+      "point": [
+        134.535405,
+        33.734548
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36402",
+      "name": "北島町",
+      "prefecture": "徳島県",
+      "facility": "北島町役場",
+      "facilityClass": "1",
+      "point": [
+        134.547012,
+        34.125668
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
       "state": "verified-prototype"
     },
     {
@@ -1715,6 +5255,26 @@
       ],
       "crs": "EPSG:4326",
       "officialEvidence": "https://www.town.itano.tokushima.jp/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "36468",
+      "name": "つるぎ町",
+      "prefecture": "徳島県",
+      "facility": "つるぎ町役場",
+      "facilityClass": "1",
+      "point": [
+        134.064099,
+        34.037329
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.tokushima.lg.jp/kenseijoho/kanrennochiiki/shichouson/",
       "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
       "sourceVersion": "2022-04",
       "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
@@ -1935,6 +5495,226 @@
       ],
       "crs": "EPSG:4326",
       "officialEvidence": "https://www.town.taragi.lg.jp/gyousei/juuyou/4256.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45203",
+      "name": "延岡市",
+      "prefecture": "宮崎県",
+      "facility": "延岡市役所",
+      "facilityClass": "1",
+      "point": [
+        131.6650284,
+        32.5821474
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45207",
+      "name": "串間市",
+      "prefecture": "宮崎県",
+      "facility": "串間市役所",
+      "facilityClass": "1",
+      "point": [
+        131.22845,
+        31.46481
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45341",
+      "name": "三股町",
+      "prefecture": "宮崎県",
+      "facility": "三股町役場",
+      "facilityClass": "1",
+      "point": [
+        131.12492,
+        31.730686
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45361",
+      "name": "高原町",
+      "prefecture": "宮崎県",
+      "facility": "高原町役場",
+      "facilityClass": "1",
+      "point": [
+        131.00787,
+        31.928413
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45382",
+      "name": "国富町",
+      "prefecture": "宮崎県",
+      "facility": "国富町役場",
+      "facilityClass": "1",
+      "point": [
+        131.323535,
+        31.990646
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45402",
+      "name": "新富町",
+      "prefecture": "宮崎県",
+      "facility": "新富町役場",
+      "facilityClass": "1",
+      "point": [
+        131.487984,
+        32.068937
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45403",
+      "name": "西米良村",
+      "prefecture": "宮崎県",
+      "facility": "西米良村役場",
+      "facilityClass": "1",
+      "point": [
+        131.154452,
+        32.226354
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45404",
+      "name": "木城町",
+      "prefecture": "宮崎県",
+      "facility": "木城町役場",
+      "facilityClass": "1",
+      "point": [
+        131.473354,
+        32.163784
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45405",
+      "name": "川南町",
+      "prefecture": "宮崎県",
+      "facility": "川南町役場",
+      "facilityClass": "1",
+      "point": [
+        131.525933,
+        32.192043
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45429",
+      "name": "諸塚村",
+      "prefecture": "宮崎県",
+      "facility": "諸塚村役場",
+      "facilityClass": "1",
+      "point": [
+        131.330319,
+        32.512184
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "45441",
+      "name": "高千穂町",
+      "prefecture": "宮崎県",
+      "facility": "高千穂町役場",
+      "facilityClass": "1",
+      "point": [
+        131.307871,
+        32.711651
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/shichoson/shichosonmap.html",
       "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
       "sourceVersion": "2022-04",
       "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
