@@ -1,6 +1,6 @@
 {
   "schema": "GEO-MUNICIPAL-OFFICE-MASTER-v1",
-  "version": "20261207-review2",
+  "version": "20261207-review3",
   "prototypeOnly": true,
   "catalogRegistry": "municipalities-2025-stage1",
   "registrySHA256": "fbbdc633b2538d7cb9b40ad5bc08595a03653b5c26cd6b676cabe2a4692bc0ad",
@@ -13,9 +13,9 @@
   "license": "CC BY 4.0 (2022版のみ)",
   "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
   "counts": {
-    "hold": 1842,
+    "hold": 1840,
     "missing": 19,
-    "verified-prototype": 31
+    "verified-prototype": 33
   },
   "structuralCounts": {
     "unique-structural": 1868,
@@ -24523,7 +24523,96 @@
       "reason": "P05本庁欠損",
       "representativePoint": null,
       "officeChecks": [],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "official-standard-ODS-ward-office",
+        "sourcePage": "https://opendata.pref.shizuoka.jp/dataset/10980.html",
+        "sourceURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+        "sourceSHA256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+        "sourceDate": "2024-02-28",
+        "sourceRowId": "AA00000183",
+        "facility": "中央区役所",
+        "address": "静岡県浜松市中央区元城町103-2",
+        "publisherCode": "221309",
+        "matchedWardCode": "22138",
+        "currentOfficeEvidence": "https://www.city.hamamatsu.shizuoka.jp/siminkj/sinsei/jyumin/madoguchi_search3.html",
+        "licenseEvidence": "https://www.city.hamamatsu.shizuoka.jp/koho2/opendata/kiyaku.html",
+        "sourceCRS": null,
+        "formatEvidence": {
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
+          "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
+          "ruleBlock": [
+            {
+              "row": 41,
+              "values": [
+                "「ー」を記載する場合は全角ハイフンではなく全角長音を使用する。"
+              ]
+            },
+            {
+              "row": 42,
+              "values": [
+                "緯度・経度"
+              ]
+            },
+            {
+              "row": 43,
+              "values": [
+                "GIF「コアデータパーツ　地理座標」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+              ]
+            },
+            {
+              "row": 44,
+              "values": [
+                "「地理座標」の記載ルールに則り記載。"
+              ]
+            },
+            {
+              "row": 45,
+              "values": [
+                "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+              ]
+            },
+            {
+              "row": 46,
+              "values": [
+                "電話番号項目（該当データ項目：電話番号,連絡先電話番号,FAX番号,営業所電話番号）"
+              ]
+            },
+            {
+              "row": 47,
+              "values": [
+                "GIF「コアデータパーツ　電話番号」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+              ]
+            },
+            {
+              "row": 48,
+              "values": [
+                "「電話番号」の記載ルールに則り記載。但し、複数の番号がある場合は「 / 」で区切って併記。"
+              ]
+            },
+            {
+              "row": 49,
+              "values": [
+                "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+              ]
+            },
+            {
+              "row": 50,
+              "values": [
+                "内線番号項目（該当データ項目：内線番号,連絡先内線番号）"
+              ]
+            }
+          ],
+          "datum": null
+        },
+        "sourcePoint": [
+          137.726132,
+          34.711085
+        ],
+        "insideBoundary": true,
+        "decision": "hold",
+        "reason": "明示的な測地系または行政界の確認が不足。座標未採用。"
+      }
     },
     {
       "code": "22139",
@@ -24534,7 +24623,96 @@
       "reason": "P05本庁欠損",
       "representativePoint": null,
       "officeChecks": [],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "official-standard-ODS-ward-office",
+        "sourcePage": "https://opendata.pref.shizuoka.jp/dataset/10980.html",
+        "sourceURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+        "sourceSHA256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+        "sourceDate": "2024-02-28",
+        "sourceRowId": "AA00000160",
+        "facility": "浜名区役所",
+        "address": "静岡県浜松市浜名区貴布祢3000",
+        "publisherCode": "221309",
+        "matchedWardCode": "22139",
+        "currentOfficeEvidence": "https://www.city.hamamatsu.shizuoka.jp/siminkj/sinsei/jyumin/madoguchi_search3.html",
+        "licenseEvidence": "https://www.city.hamamatsu.shizuoka.jp/koho2/opendata/kiyaku.html",
+        "sourceCRS": null,
+        "formatEvidence": {
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
+          "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
+          "ruleBlock": [
+            {
+              "row": 41,
+              "values": [
+                "「ー」を記載する場合は全角ハイフンではなく全角長音を使用する。"
+              ]
+            },
+            {
+              "row": 42,
+              "values": [
+                "緯度・経度"
+              ]
+            },
+            {
+              "row": 43,
+              "values": [
+                "GIF「コアデータパーツ　地理座標」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+              ]
+            },
+            {
+              "row": 44,
+              "values": [
+                "「地理座標」の記載ルールに則り記載。"
+              ]
+            },
+            {
+              "row": 45,
+              "values": [
+                "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+              ]
+            },
+            {
+              "row": 46,
+              "values": [
+                "電話番号項目（該当データ項目：電話番号,連絡先電話番号,FAX番号,営業所電話番号）"
+              ]
+            },
+            {
+              "row": 47,
+              "values": [
+                "GIF「コアデータパーツ　電話番号」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+              ]
+            },
+            {
+              "row": 48,
+              "values": [
+                "「電話番号」の記載ルールに則り記載。但し、複数の番号がある場合は「 / 」で区切って併記。"
+              ]
+            },
+            {
+              "row": 49,
+              "values": [
+                "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+              ]
+            },
+            {
+              "row": 50,
+              "values": [
+                "内線番号項目（該当データ項目：内線番号,連絡先内線番号）"
+              ]
+            }
+          ],
+          "datum": null
+        },
+        "sourcePoint": [
+          137.783231,
+          34.791664
+        ],
+        "insideBoundary": true,
+        "decision": "hold",
+        "reason": "明示的な測地系または行政界の確認が不足。座標未採用。"
+      }
     },
     {
       "code": "22140",
@@ -24545,7 +24723,96 @@
       "reason": "P05本庁欠損",
       "representativePoint": null,
       "officeChecks": [],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "official-standard-ODS-ward-office",
+        "sourcePage": "https://opendata.pref.shizuoka.jp/dataset/10980.html",
+        "sourceURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+        "sourceSHA256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+        "sourceDate": "2024-02-28",
+        "sourceRowId": "AA00000126",
+        "facility": "天竜区役所",
+        "address": "静岡県浜松市天竜区二俣町二俣481",
+        "publisherCode": "221309",
+        "matchedWardCode": "22140",
+        "currentOfficeEvidence": "https://www.city.hamamatsu.shizuoka.jp/siminkj/sinsei/jyumin/madoguchi_search3.html",
+        "licenseEvidence": "https://www.city.hamamatsu.shizuoka.jp/koho2/opendata/kiyaku.html",
+        "sourceCRS": null,
+        "formatEvidence": {
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
+          "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
+          "ruleBlock": [
+            {
+              "row": 41,
+              "values": [
+                "「ー」を記載する場合は全角ハイフンではなく全角長音を使用する。"
+              ]
+            },
+            {
+              "row": 42,
+              "values": [
+                "緯度・経度"
+              ]
+            },
+            {
+              "row": 43,
+              "values": [
+                "GIF「コアデータパーツ　地理座標」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+              ]
+            },
+            {
+              "row": 44,
+              "values": [
+                "「地理座標」の記載ルールに則り記載。"
+              ]
+            },
+            {
+              "row": 45,
+              "values": [
+                "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+              ]
+            },
+            {
+              "row": 46,
+              "values": [
+                "電話番号項目（該当データ項目：電話番号,連絡先電話番号,FAX番号,営業所電話番号）"
+              ]
+            },
+            {
+              "row": 47,
+              "values": [
+                "GIF「コアデータパーツ　電話番号」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+              ]
+            },
+            {
+              "row": 48,
+              "values": [
+                "「電話番号」の記載ルールに則り記載。但し、複数の番号がある場合は「 / 」で区切って併記。"
+              ]
+            },
+            {
+              "row": 49,
+              "values": [
+                "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+              ]
+            },
+            {
+              "row": 50,
+              "values": [
+                "内線番号項目（該当データ項目：内線番号,連絡先内線番号）"
+              ]
+            }
+          ],
+          "datum": null
+        },
+        "sourcePoint": [
+          137.81625,
+          34.872645
+        ],
+        "insideBoundary": true,
+        "decision": "hold",
+        "reason": "明示的な測地系または行政界の確認が不足。座標未採用。"
+      }
     },
     {
       "code": "22203",
@@ -37046,10 +37313,13 @@
       "code": "37201",
       "name": "高松市",
       "prefecture": "香川県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "公式現行住所とP05不一致・代替座標未確認",
-      "representativePoint": null,
+      "reason": "公式GeoJSON本庁舎・現行住所・行政界一致",
+      "representativePoint": [
+        134.046553,
+        34.343092
+      ],
       "officeChecks": [
         {
           "facility": "高松市役所",
@@ -37072,6 +37342,25 @@
         "checkedAt": "2026-12-07",
         "decision": "hold-current-address-mismatch",
         "method": "番地差。公式現行本庁の新規座標根拠確認まで保留。"
+      },
+      "supplementReview": {
+        "method": "official-geojson-current-office",
+        "facility": "高松市役所本庁舎",
+        "address": "高松市番町一丁目8番15号",
+        "sourcePage": "https://github.com/takamatsu-city/opendata",
+        "licenseEvidence": "https://opendata.smartcity-takamatsu.jp/odp/tos/",
+        "sourceCRS": "GeoJSON longitude/latitude, RFC 7946",
+        "sourceCRSEvidence": "https://www.rfc-editor.org/rfc/rfc7946#section-4",
+        "currentOfficeEvidence": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/profile/info/access.html",
+        "insideBoundary": true
+      },
+      "selectedSource": {
+        "sourceURL": "https://opendata.takamatsu-fact.com/citizen_service_center/data.geojson",
+        "sourceVersion": "retrieved-2026-12-07",
+        "sourceSHA256": "d46b33b6a460056582c92b88c4ca9f4a88a25b1e0494ffcc2aba724b3bc8b81c",
+        "license": "CC BY 4.0",
+        "attribution": "高松市「市役所・市民サービスセンター」から本庁舎座標を抽出（CC BY 4.0）",
+        "crs": "EPSG:4326"
       }
     },
     {
@@ -39164,10 +39453,13 @@
       "code": "40203",
       "name": "久留米市",
       "prefecture": "福岡県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "公式現行住所とP05不一致・代替座標未確認",
-      "representativePoint": null,
+      "reason": "公式現行本庁舎住所と自治体CSV一致・P05点との近接確認（CSVは座標転用しない）",
+      "representativePoint": [
+        130.50835,
+        33.319294
+      ],
       "officeChecks": [
         {
           "facility": "久留米市役所",
@@ -39190,6 +39482,30 @@
         "checkedAt": "2026-12-07",
         "decision": "hold-current-address-mismatch",
         "method": "枝番省略か位置差か未確定。座標根拠確認まで保留。"
+      },
+      "supplementReview": {
+        "method": "P05-official-CSV-colocation",
+        "facility": "久留米市役所本庁舎",
+        "address": "福岡県久留米市城南町15-3",
+        "currentOfficeEvidence": "https://www.city.kurume.fukuoka.jp/1100keikaku/2020shisetsu/3010tatemono/4010honchou/index.html",
+        "corroborationPage": "https://data.bodik.jp/dataset/402036_0009900_00003",
+        "corroborationURL": "https://data.bodik.jp/dataset/7c841048-6e79-4a0b-bfb6-0e10d29c3b43/resource/84f8f4b3-3ca0-406d-9f6c-b5423a8e2fd8/download/40203699000000300003.csv",
+        "corroborationSHA256": "d44f423f4cfdef347dfcac6caf62e201eac8aefd4a724c0f08d934dceeb69b6a",
+        "corroborationDate": "2022-04-21",
+        "corroborationLicense": "CC BY (version unspecified)",
+        "corroborationCRS": "CSV explicit latitude/longitude; exact datum not documented, not adopted as coordinate source",
+        "apparentDistanceMeters": 13.78,
+        "maximumPrototypeDistanceMeters": 25,
+        "insideBoundary": true,
+        "note": "同一本庁舎の近接照合。枝番の法的同一性や現地測量を証明するものではない。既存P05点のみ採用。"
+      },
+      "selectedSource": {
+        "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+        "sourceVersion": "2022-04",
+        "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+        "license": "CC BY 4.0 (2022版のみ)",
+        "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+        "crs": "EPSG:4326"
       }
     },
     {
@@ -45874,5 +46190,83 @@
       ],
       "officialEvidence": null
     }
-  ]
+  ],
+  "supplementSummary": {
+    "addedCodes": [
+      "37201",
+      "40203"
+    ],
+    "heldCodes": [
+      "22138",
+      "22139",
+      "22140"
+    ],
+    "formatEvidence": {
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
+      "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
+      "ruleBlock": [
+        {
+          "row": 41,
+          "values": [
+            "「ー」を記載する場合は全角ハイフンではなく全角長音を使用する。"
+          ]
+        },
+        {
+          "row": 42,
+          "values": [
+            "緯度・経度"
+          ]
+        },
+        {
+          "row": 43,
+          "values": [
+            "GIF「コアデータパーツ　地理座標」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+          ]
+        },
+        {
+          "row": 44,
+          "values": [
+            "「地理座標」の記載ルールに則り記載。"
+          ]
+        },
+        {
+          "row": 45,
+          "values": [
+            "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+          ]
+        },
+        {
+          "row": 46,
+          "values": [
+            "電話番号項目（該当データ項目：電話番号,連絡先電話番号,FAX番号,営業所電話番号）"
+          ]
+        },
+        {
+          "row": 47,
+          "values": [
+            "GIF「コアデータパーツ　電話番号」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+          ]
+        },
+        {
+          "row": 48,
+          "values": [
+            "「電話番号」の記載ルールに則り記載。但し、複数の番号がある場合は「 / 」で区切って併記。"
+          ]
+        },
+        {
+          "row": 49,
+          "values": [
+            "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+          ]
+        },
+        {
+          "row": 50,
+          "values": [
+            "内線番号項目（該当データ項目：内線番号,連絡先内線番号）"
+          ]
+        }
+      ],
+      "datum": null
+    }
+  }
 }

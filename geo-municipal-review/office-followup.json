@@ -60,8 +60,10 @@
     "27114",
     "36403",
     "36404",
+    "37201",
     "37341",
     "40135",
+    "40203",
     "40212",
     "40217",
     "40221",
@@ -72,8 +74,6 @@
   ],
   "remainingTargetCodes": [
     "07209",
-    "37201",
-    "40203",
     "41202"
   ],
   "missing": [
@@ -179,14 +179,6 @@
       "reason": "公式現行住所とP05不一致・代替座標未確認"
     },
     {
-      "code": "37201",
-      "reason": "公式現行住所とP05不一致・代替座標未確認"
-    },
-    {
-      "code": "40203",
-      "reason": "公式現行住所とP05不一致・代替座標未確認"
-    },
-    {
       "code": "41202",
       "reason": "P05基準後に同住所で新庁舎へ移転・新庁舎座標未確認"
     }
@@ -217,5 +209,83 @@
       "name": "上峰町",
       "reason": "庁舎名称・区分・境界・候補重複確認待ち"
     }
-  ]
+  ],
+  "supplementReview3": {
+    "addedCodes": [
+      "37201",
+      "40203"
+    ],
+    "heldCodes": [
+      "22138",
+      "22139",
+      "22140"
+    ],
+    "formatEvidence": {
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
+      "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
+      "ruleBlock": [
+        {
+          "row": 41,
+          "values": [
+            "「ー」を記載する場合は全角ハイフンではなく全角長音を使用する。"
+          ]
+        },
+        {
+          "row": 42,
+          "values": [
+            "緯度・経度"
+          ]
+        },
+        {
+          "row": 43,
+          "values": [
+            "GIF「コアデータパーツ　地理座標」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+          ]
+        },
+        {
+          "row": 44,
+          "values": [
+            "「地理座標」の記載ルールに則り記載。"
+          ]
+        },
+        {
+          "row": 45,
+          "values": [
+            "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+          ]
+        },
+        {
+          "row": 46,
+          "values": [
+            "電話番号項目（該当データ項目：電話番号,連絡先電話番号,FAX番号,営業所電話番号）"
+          ]
+        },
+        {
+          "row": 47,
+          "values": [
+            "GIF「コアデータパーツ　電話番号」（※下記参考URLのデジタル庁　政府相互運用性フレームワーク（GIF）440.コアデータパーツを参照）の"
+          ]
+        },
+        {
+          "row": 48,
+          "values": [
+            "「電話番号」の記載ルールに則り記載。但し、複数の番号がある場合は「 / 」で区切って併記。"
+          ]
+        },
+        {
+          "row": 49,
+          "values": [
+            "※参考URL:https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/"
+          ]
+        },
+        {
+          "row": 50,
+          "values": [
+            "内線番号項目（該当データ項目：内線番号,連絡先内線番号）"
+          ]
+        }
+      ],
+      "datum": null
+    }
+  }
 }

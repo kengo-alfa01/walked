@@ -444,6 +444,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "37201",
+      "name": "高松市",
+      "prefecture": "香川県",
+      "facility": "高松市役所本庁舎",
+      "facilityClass": "1",
+      "point": [
+        134.046553,
+        34.343092
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/profile/info/access.html",
+      "sourceURL": "https://opendata.takamatsu-fact.com/citizen_service_center/data.geojson",
+      "sourceVersion": "retrieved-2026-12-07",
+      "sourceSHA256": "d46b33b6a460056582c92b88c4ca9f4a88a25b1e0494ffcc2aba724b3bc8b81c",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0",
+      "attribution": "高松市「市役所・市民サービスセンター」から本庁舎座標を抽出（CC BY 4.0）",
+      "state": "verified-prototype"
+    },
+    {
       "code": "37341",
       "name": "三木町",
       "prefecture": "香川県",
@@ -475,6 +495,26 @@
       ],
       "crs": "EPSG:4326",
       "officialEvidence": "https://www.city.fukuoka.lg.jp/nishi/ni-kuyakusyo-kanrenshisetsu/kuyakusho-hokenfukushicenter_2.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "40203",
+      "name": "久留米市",
+      "prefecture": "福岡県",
+      "facility": "久留米市役所",
+      "facilityClass": "1",
+      "point": [
+        130.50835,
+        33.319294
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.kurume.fukuoka.jp/1100keikaku/2020shisetsu/3010tatemono/4010honchou/index.html",
       "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
       "sourceVersion": "2022-04",
       "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
@@ -624,7 +664,7 @@
       "state": "verified-prototype"
     }
   ],
-  "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+  "attribution": "各代表点の個別出典・ライセンス欄を参照（P05／自治体公開データ）",
   "sourcePage": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P05-2022.html",
   "terms": "https://nlftp.mlit.go.jp/ksj/other/agreement_01.html"
 }
