@@ -1,0 +1,262 @@
+{
+  "schema": "RIGHTS-RECOVERY-20261207-v1-C-QA-SCOPE-v1",
+  "notApproval": true,
+  "notReleaseManifest": true,
+  "baseline": "16846973d8c40b4ac219fec1837a2c68472c967d",
+  "fixedPointSHA256": "a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d",
+  "source": "戦国正本 管理_旧人物位置承認 A6:AD16 / 管理_位置権利緊急点検 42:71",
+  "checkedAt": "2026-12-07 JST",
+  "allNone": true,
+  "officialApprovalRows": null,
+  "targets": [
+    {
+      "managementRow": 50,
+      "legacyTableRow": 6,
+      "siteId": "sg2site-ieyasu-kunozan",
+      "personId": "sg-a7bb09927601",
+      "plannedVersion": "v3",
+      "oldApprovalRow": 507,
+      "oldVersion": "v2",
+      "siteRow": 59,
+      "code": "22102",
+      "personIds": [
+        "sg-a7bb09927601"
+      ],
+      "relationRows": [],
+      "bodySHA256": "72da127c805d80d6ded5e6aae6e791fdfb5a60a420643609ec5d53b23abce633",
+      "sourceIds": [
+        "sg2src-ieyasu-kunozan-shrine-history",
+        "sg2src-ieyasu-kunozan-shrine-grave"
+      ]
+    },
+    {
+      "managementRow": 51,
+      "legacyTableRow": 7,
+      "siteId": "sg2site-ieyasu-oyama-council-tradition",
+      "personId": "sg-a7bb09927601",
+      "plannedVersion": "v3",
+      "oldApprovalRow": 509,
+      "oldVersion": "v2",
+      "siteRow": 61,
+      "code": "09208",
+      "personIds": [
+        "sg-a7bb09927601"
+      ],
+      "relationRows": [
+        80
+      ],
+      "bodySHA256": "5a0786d8629b6f911b6240585d07128acfc72a78528cbf5ee193d7b665caea6f",
+      "sourceIds": [
+        "sg2src-ieyasu-oyama-council-monument",
+        "sg2src-ieyasu-oyama-campaign-1600"
+      ]
+    },
+    {
+      "managementRow": 52,
+      "legacyTableRow": 8,
+      "siteId": "sg2site-masamune-kurokawa",
+      "personId": "sg-31e0e85d7a10",
+      "plannedVersion": "v5",
+      "oldApprovalRow": 2718,
+      "oldVersion": "v3",
+      "siteRow": 118,
+      "code": "07202",
+      "personIds": [
+        "sg-31e0e85d7a10",
+        "sg-master-0680",
+        "sg-added-new14-ashina-moriuji-20261120"
+      ],
+      "relationRows": [
+        161,
+        927,
+        943,
+        946,
+        1044,
+        1139
+      ],
+      "bodySHA256": "64120346313521713a72574bbdaee5f3165b5d01417936195d45c37d5592b573",
+      "sourceIds": [
+        "sg2src-masamune-aizu",
+        "sg2src-masamune-museum-chron"
+      ]
+    },
+    {
+      "managementRow": 53,
+      "legacyTableRow": 9,
+      "siteId": "sg2site-masamune-zuihoden",
+      "personId": "sg-31e0e85d7a10",
+      "plannedVersion": "v3",
+      "oldApprovalRow": 525,
+      "oldVersion": "v2",
+      "siteRow": 128,
+      "code": "04101",
+      "personIds": [
+        "sg-31e0e85d7a10"
+      ],
+      "relationRows": [],
+      "bodySHA256": "af13bc85a3f911d2f5784edb0e942295039ccecb880144472b24f35a0ca793dd",
+      "sourceIds": [
+        "sg2src-masamune-zuihoden",
+        "sg2src-masamune-sendai-museum-death"
+      ]
+    },
+    {
+      "managementRow": 54,
+      "legacyTableRow": 10,
+      "siteId": "sg2site-motonari-tsutsumigaura",
+      "personId": "sg-98139e31efb2",
+      "plannedVersion": "v5",
+      "oldApprovalRow": 3149,
+      "oldVersion": "v4",
+      "siteRow": 137,
+      "code": "34213",
+      "personIds": [
+        "sg-98139e31efb2"
+      ],
+      "relationRows": [
+        187
+      ],
+      "bodySHA256": "ee4ed00d315eb3e772bcd130e092948535d01f06ba95a6170426af31132591cb",
+      "sourceIds": [
+        "sg2src-motonari-miyajima-battle",
+        "sg2src-motonari-miyajima-history"
+      ]
+    },
+    {
+      "managementRow": 55,
+      "legacyTableRow": 11,
+      "siteId": "sg2site-ujiyasu-toumyoji",
+      "personId": "sg-22f595e1c616",
+      "plannedVersion": "v4",
+      "oldApprovalRow": 2725,
+      "oldVersion": "v3",
+      "siteRow": 162,
+      "code": "11201",
+      "personIds": [
+        "sg-22f595e1c616"
+      ],
+      "relationRows": [
+        235
+      ],
+      "bodySHA256": "a3d7b80449c6ab8a53b79f62d901d9801a18885d4482b79b073b8ca21b2e0d48",
+      "sourceIds": [
+        "sg2src-ujiyasu-kawagoe-toumyoji",
+        "sg2src-ujiyasu-kawagoe-night"
+      ]
+    },
+    {
+      "managementRow": 56,
+      "legacyTableRow": 12,
+      "siteId": "sg2site-yoshiaki-ichijoin",
+      "personId": "sg-master-0077",
+      "plannedVersion": "v3",
+      "oldApprovalRow": 2017,
+      "oldVersion": "v2",
+      "siteRow": 240,
+      "code": "29201",
+      "personIds": [
+        "sg-master-0077"
+      ],
+      "relationRows": [
+        384,
+        385
+      ],
+      "bodySHA256": "3824b90a6fb8d8a2f925e259e03daa4094ab565f007b2de69abec5f108f763da",
+      "sourceIds": [
+        "sg2src-yoshiaki-kotobank-life",
+        "sg2src-yoshiaki-nara-ichijoin-history"
+      ]
+    },
+    {
+      "managementRow": 57,
+      "legacyTableRow": 13,
+      "siteId": "sg2site-rikyu-nanshuji",
+      "personId": "sg-31e7289f7720",
+      "plannedVersion": "v4",
+      "oldApprovalRow": 4138,
+      "oldVersion": "v3",
+      "siteRow": 304,
+      "code": "27141",
+      "personIds": [
+        "sg-31e7289f7720"
+      ],
+      "relationRows": [
+        545
+      ],
+      "bodySHA256": "91440e0fc2f9bfff1b42a1cfae461536be10f49ef119c4c03fe9927018994b5a",
+      "sourceIds": [
+        "sg2src-rikyu-sakai-nanshuji-20261109",
+        "sg2src-rikyu-omotesenke-1571-1580-20261109",
+        "sg2src-a13-rikyu-jissoan-sakailibrary-20261121"
+      ]
+    },
+    {
+      "managementRow": 58,
+      "legacyTableRow": 14,
+      "siteId": "sg2site-rikyu-jukoin",
+      "personId": "sg-31e7289f7720",
+      "plannedVersion": "v4",
+      "oldApprovalRow": 4142,
+      "oldVersion": "v3",
+      "siteRow": 308,
+      "code": "26101",
+      "personIds": [
+        "sg-31e7289f7720"
+      ],
+      "relationRows": [
+        552
+      ],
+      "bodySHA256": "b75ddf458d39d368496363fd0b16fa751206b1fba3600981c40c24094a7ad55d",
+      "sourceIds": [
+        "sg2src-rikyu-kyoto-jukoin-20261109",
+        "sg2src-rikyu-omotesenke-1581-1590-20261109",
+        "sg2src-rikyu-omotesenke-after-20261109"
+      ]
+    },
+    {
+      "managementRow": 59,
+      "legacyTableRow": 15,
+      "siteId": "sg2site-a-iehisa-okuchi-castle",
+      "personId": "sg-41b3835895a3",
+      "plannedVersion": "v3",
+      "oldApprovalRow": 2070,
+      "oldVersion": "v2",
+      "siteRow": 313,
+      "code": "46224",
+      "personIds": [
+        "sg-41b3835895a3",
+        "sg-added-sagara-yoshihi-20261119"
+      ],
+      "relationRows": [
+        561,
+        1107
+      ],
+      "bodySHA256": "71c06b673bb4e1aee655a0605ceb85aea0843e7844438b9a93e3f9161128f0ff",
+      "sourceIds": [
+        "sg2src-a-iehisa-isa-okuchi-site-20261109",
+        "sg2src-a-iehisa-miyazaki-niina-2017-20261109"
+      ]
+    },
+    {
+      "managementRow": 60,
+      "legacyTableRow": 16,
+      "siteId": "sg2site-a-kazumasu-hinaga-koshoji-20261111",
+      "personId": "sg-6b9e823e7bf5",
+      "plannedVersion": "v4",
+      "oldApprovalRow": 3330,
+      "oldVersion": "v3",
+      "siteRow": 328,
+      "code": "24202",
+      "personIds": [
+        "sg-6b9e823e7bf5"
+      ],
+      "relationRows": [
+        584
+      ],
+      "bodySHA256": "bc92d27758517effd8cebcbb70ce6ce0e5a796e3b140f71fe5726b134d7d06ab",
+      "sourceIds": [
+        "sg2src-a-kazumasu-yokkaichi-20261111"
+      ]
+    }
+  ]
+}
