@@ -1,0 +1,72 @@
+name: UI pin priority isolated QA (no deployment)
+on:
+  push:
+    branches: [qa/ui-pin-priority-20261208-v1]
+    paths:
+      - index.html
+      - municipal-representative-pins.js
+      - municipal-representative-pins.css
+      - tests/ui-pin-priority-20261208.browser.cjs
+      - scripts/build-ui-pin-priority-20261208.py
+      - .github/workflows/ui-pin-priority-20261208.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/ui-pin-priority-20261208-v1'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Stage exact approved production files plus three UI changes
+        run: python3 scripts/build-ui-pin-priority-20261208.py
+      - name: Local isolated HTTP server and pinned external dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory .ui-pin-priority-stage >/tmp/pin-ui-http.log 2>&1 &
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          for f in municipalities prefectures; do
+            curl --fail --location --max-time 35 --silent --show-error "https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/${f}.topojson" --output ".qa-assets/${f}.topojson"
+          done
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: PC and iPhone priority and full geography regression
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! node --test tests/ui-pin-priority-20261208.browser.cjs >/tmp/pin-ui.log 2>&1; then
+            grep -E '^(not ok|  location:|  failureType:|  error:|  code:|    TestContext)' /tmp/pin-ui.log | cut -c1-220 || true
+            exit 1
+          fi
+          if ! node --test tests/rights-g4-geography.browser.cjs >/tmp/pin-geography.log 2>&1; then
+            grep -E '^(not ok|  location:|  failureType:|  error:|  code:|    TestContext)' /tmp/pin-geography.log | cut -c1-220 || true
+            exit 1
+          fi
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          const read=(f,key)=>fs.readFileSync(f,'utf8').split('\n').filter(l=>l.startsWith('# '+key+' ')).map(l=>JSON.parse(l.slice(('# '+key+' ').length)));
+          const priority=read('/tmp/pin-ui.log','PIN_PRIORITY_PASS'),geography=read('/tmp/pin-geography.log','G4_GEOGRAPHY_PASS');
+          a.equal(priority.length,2);a.equal(geography.length,2);
+          a.ok(priority.every(x=>x.orderCorrect&&x.overlapFourColors&&x.overlapChoiceAndDetails&&x.storagePreserved&&x.greyHeight===23));
+          a.ok(geography.every(x=>x.storagePreserved&&x.linksChecked===6&&x.retainedLinks===26));
+          fs.writeFileSync('.ui-pin-priority-proof/qa.json',JSON.stringify({priority,geography,permissionToPublish:false},null,2)+'\n');
+          console.log('PIN_PRIORITY_BROWSER_PASS: PC/iPhone 2/2; 4 colors; 23px visual/44px touch; 4 geography modes; storage; six links');
+          NODE
+      - name: Upload metadata-only evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-pin-priority-20261208-proof-only
+          path: .ui-pin-priority-proof/*.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7

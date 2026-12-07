@@ -76,7 +76,7 @@
   return targets.filter(t=>{const q=project(t.latlng);return Math.hypot(p.x-q.x,p.y-q.y)<=radius;});
  }
  function create({L,map,document,sheet}){
-  const layer=L.layerGroup().addTo(map),pane=map.createPane('municipal-representatives');pane.style.zIndex='625';pane.style.pointerEvents='none';
+  const layer=L.layerGroup().addTo(map),pane=map.createPane('municipal-representatives');pane.style.zIndex='610';pane.style.pointerEvents='none'; // Below ordinary historic-site pane (625), above map fills.
   let groups=new Map(),targets=[],ordinary=[];
   const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
   const btn=(txt,fn)=>{const b=el('button',txt,'mpin-choice');b.type='button';b.addEventListener('click',fn);return b};
@@ -101,7 +101,8 @@
    return sheet.open(t.site);
   }
   function choose(t){
-   const candidates=nearby([...targets,...ordinary],t.latlng,ll=>map.latLngToContainerPoint(ll),34);
+   const priority=c=>c.kind==='municipal'?3:({green:0,yellow:1,red:2})[c.accessStatus]??3;
+   const candidates=nearby([...targets,...ordinary],t.latlng,ll=>map.latLngToContainerPoint(ll),34).sort((a,b)=>priority(a)-priority(b));
    if(candidates.length<=1)return openTarget(t);
    const box=el('div',undefined,'mpin-list');box.append(notice(),el('p','近接・重複するピンから選択してください。'));
    for(const c of candidates)box.append(btn(c.label,()=>openTarget(c)));
