@@ -1,0 +1,1104 @@
+{
+  "schema": "GEO-MUNICIPAL-REVIEW9-SELECTED-INPUT-v1",
+  "baseline": "7f7c83a9bd4799a9684db195b4fab36fb535b0a8",
+  "priorCandidateRun": 47742849420,
+  "priorValidationRun": 47743483255,
+  "remainingCount": 33,
+  "selected": [
+    {
+      "code": "08208",
+      "name": "龍ケ崎市",
+      "address": "龍ケ崎市3710番地",
+      "facility": "龍ケ崎市役所",
+      "distance": 0.25,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29143/12877.geojson",
+        "sha256": "9b2486701170fbdbc69de7ab6cb82802af2b1e831c9cd6efe31f87402d87e6fa",
+        "lastModified": "Fri, 14 Feb 2025 12:49:20 GMT"
+      },
+      "point": [
+        140.182228,
+        35.911666
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14571/6438.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "16a7c99c3a87c89bf3ca9c5580403507d3d75153d48348f6b3b6844fa616b7d7",
+        "lastModified": "Thu, 19 Nov 2026 00:16:17 GMT",
+        "matchedFeature": {
+          "name": "龍ケ崎市役所",
+          "point": [
+            140.18222630023956,
+            35.91166779380221
+          ],
+          "category": 881
+        },
+        "distanceMeters": 193.81
+      },
+      "official": [
+        "https://www.city.ryugasaki.ibaraki.jp/",
+        "龍ケ崎市3710番地",
+        "市公式トップの市役所所在地・代表番号。"
+      ]
+    },
+    {
+      "code": "08216",
+      "name": "笠間市",
+      "address": "笠間市中央三丁目2番1号",
+      "facility": "笠間市役所",
+      "distance": 0.14,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29154/12828.geojson",
+        "sha256": "710b6a9450f5991961e77de0a5009cb796340bd0ed94644f92bfca1a18982555",
+        "lastModified": "Fri, 14 Feb 2025 12:49:35 GMT"
+      },
+      "point": [
+        140.304263,
+        36.345195
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14577/6414.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "d1f189df6a12dcb94de747b6a1712e60f1cf8ba2a9d8117a96452d81b078d4ae",
+        "lastModified": "Thu, 19 Nov 2026 00:15:20 GMT",
+        "matchedFeature": {
+          "name": "笠間市役所",
+          "point": [
+            140.30426144599915,
+            36.34519528404196
+          ],
+          "category": 881
+        },
+        "distanceMeters": 208.87
+      },
+      "official": [
+        "https://www.city.kasama.lg.jp/page/page017015.html",
+        "笠間市中央3丁目2番1号",
+        "review8の個別住所・施設点照合合格済み、地図注記取得タイムアウトの再試行。"
+      ]
+    },
+    {
+      "code": "09204",
+      "name": "佐野市",
+      "address": "佐野市高砂町1",
+      "facility": "佐野市役所",
+      "distance": 0.33,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29088/12832.geojson",
+        "sha256": "74daaef8478a1198036636b005e8215de62baedf5bd25c0783d6d7ae6aba1e1d",
+        "lastModified": "Fri, 14 Feb 2025 12:47:05 GMT"
+      },
+      "point": [
+        139.578411,
+        36.314485
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14544/6416.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "acd4c290baad1df35ecb3b1386189a761a5e9298e796e8e7492f6b4b09e8a8ed",
+        "lastModified": "Mon, 14 Sep 2026 05:03:34 GMT",
+        "matchedFeature": {
+          "name": "佐野市役所",
+          "point": [
+            139.57840740680695,
+            36.31448541519649
+          ],
+          "category": 881
+        },
+        "distanceMeters": 29.36
+      },
+      "official": [
+        "https://www.city.sano.lg.jp/kurashi_gyosei/shiseijoho_nyusatsu/madoguchiannai/ichi/index.html",
+        "佐野市高砂町1番地",
+        "庁舎・行政センター・支所等位置案内。"
+      ]
+    },
+    {
+      "code": "09216",
+      "name": "下野市",
+      "address": "下野市笹原26番地",
+      "facility": "下野市役所",
+      "distance": 0.16,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29113/12822.geojson",
+        "sha256": "76f38ab9d02466ab4da25f4f888f833a203edf6b4e16a51d451b51a5736a8d86",
+        "lastModified": "Fri, 14 Feb 2025 12:48:03 GMT"
+      },
+      "point": [
+        139.851998,
+        36.395295
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14556/6411.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "6162f2843a17ff2ceeaeefaf7ad2530aa7fbac9315061c6e8868bdb1d61c1bd3",
+        "lastModified": "Thu, 19 Nov 2026 00:14:51 GMT",
+        "matchedFeature": {
+          "name": "下野市役所",
+          "point": [
+            139.85199809074402,
+            36.39529645776197
+          ],
+          "category": 881
+        },
+        "distanceMeters": 1275.26
+      },
+      "official": [
+        "https://www.city.shimotsuke.lg.jp/0665/info-0000001265-3.html",
+        "下野市笹原26番地",
+        "市役所所在地案内。"
+      ]
+    },
+    {
+      "code": "09407",
+      "name": "那須町",
+      "address": "那須町大字寺子丙3-13",
+      "facility": "那須町役場",
+      "distance": 0.46,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29138/12752.geojson",
+        "sha256": "fbb0edb0b0dd40f367efa7834815d3a22fcd50d81a89c729fa2c9d1de3947d8f",
+        "lastModified": "Fri, 14 Feb 2025 12:49:07 GMT"
+      },
+      "point": [
+        140.121018,
+        37.019759
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14569/6375.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "9d3157aa74390c51aad6618cabd3f337abe3d95390b7fee920f98c7e3e3e7fbe",
+        "lastModified": "Thu, 19 Nov 2026 00:04:55 GMT",
+        "matchedFeature": {
+          "name": "那須町役場",
+          "point": [
+            140.12101292610168,
+            37.01975983713567
+          ],
+          "category": 881
+        },
+        "distanceMeters": 144.18
+      },
+      "official": [
+        "https://www.town.nasu.lg.jp/0227/info-0000000811-1.html",
+        "那須町大字寺子丙3-13",
+        "町役場案内、2025-07-09更新。"
+      ]
+    },
+    {
+      "code": "13115",
+      "name": "杉並区",
+      "address": "杉並区阿佐谷南 1-15-1",
+      "facility": "杉並区役所",
+      "distance": 0.21,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29094/12901.geojson",
+        "sha256": "79b2fe7fff700f1ed84ae193511aaee9211d0636ab8b13cf7591441191325ee1",
+        "lastModified": "Fri, 14 Feb 2025 12:47:21 GMT"
+      },
+      "point": [
+        139.636474,
+        35.699533
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14546/6450.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "6add96cb032a7391b9e9dcc5ee0221089b5f73efda2285a1cc0598e77120963c",
+        "lastModified": "Thu, 19 Nov 2026 00:16:05 GMT",
+        "matchedFeature": {
+          "name": "杉並区役所",
+          "point": [
+            139.63647186756134,
+            35.69953382806341
+          ],
+          "category": 881
+        },
+        "distanceMeters": 35.67
+      },
+      "official": [
+        "https://www.city.suginami.tokyo.jp/kuyakushoannai/569.html",
+        "杉並区阿佐谷南1丁目15番1号",
+        "区役所案内、2026-04-01更新。"
+      ]
+    },
+    {
+      "code": "13363",
+      "name": "新島村",
+      "address": "新島村本村 1-1-1",
+      "facility": "新島村役場",
+      "distance": 0.39,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29059/13048.geojson",
+        "sha256": "7d4b2d09417c397f01b094377a1dc4ffdc1ab9fbd437c1b8a06a59f41758e578",
+        "lastModified": "Fri, 14 Feb 2025 12:45:46 GMT"
+      },
+      "point": [
+        139.256953,
+        34.377151
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14529/6524.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "30dc0408aaf21b9c406316b0e93f254bcb4dce1eabd9677b42f0739156094f21",
+        "lastModified": "Thu, 19 Nov 2026 00:18:05 GMT",
+        "matchedFeature": {
+          "name": "新島村役場",
+          "point": [
+            139.2569500207901,
+            34.377153546604326
+          ],
+          "category": 881
+        },
+        "distanceMeters": 36.2
+      },
+      "official": [
+        "https://www.niijima.com/gyousei/chousha_yakuba/yakubaeigyouannai.html",
+        "新島村本村1-1-1",
+        "本庁舎と若郷・式根島支所を区別。"
+      ]
+    },
+    {
+      "code": "13402",
+      "name": "青ヶ島村",
+      "address": "青ヶ島村無番地",
+      "facility": "青ヶ島村役場",
+      "distance": 0.48,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29105/13256.geojson",
+        "sha256": "7d102fbf44ff7de60bb751072fecc7d0e799a8172a7221555d3b61187432ab0c",
+        "lastModified": "Fri, 14 Feb 2025 12:47:51 GMT"
+      },
+      "point": [
+        139.763333,
+        32.466944
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14552/6628.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "3854c95355c327bf99c2dd986a5046289db2f9dcd678c325adee6027c8a4a6a0",
+        "lastModified": "Thu, 19 Nov 2026 00:18:52 GMT",
+        "matchedFeature": {
+          "name": "青ヶ島村役場",
+          "point": [
+            139.7633296251297,
+            32.46694722835773
+          ],
+          "category": 881
+        },
+        "distanceMeters": 45.62
+      },
+      "official": [
+        "https://www.vill.aogashima.tokyo.jp/office/",
+        "青ヶ島村無番地",
+        "村役場公式案内。無番地のため名称・コード一致を必須。"
+      ]
+    },
+    {
+      "code": "14217",
+      "name": "南足柄市",
+      "address": "南足柄市関本440",
+      "facility": "南足柄市役所",
+      "distance": 0.31,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29045/12943.geojson",
+        "sha256": "7e0afb98ea04089b3f5aec2122f3c252501d38cf783c20aae383fc30d6be8bb1",
+        "lastModified": "Fri, 14 Feb 2025 12:45:24 GMT"
+      },
+      "point": [
+        139.100001,
+        35.320556
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14522/6471.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "e27868abd384a2a1e9c14b2ad7299445576f72d51cfe7fdf0772763151453796",
+        "lastModified": "Thu, 19 Nov 2026 00:17:15 GMT",
+        "matchedFeature": {
+          "name": "南足柄市役所",
+          "point": [
+            139.09999787807465,
+            35.320557218425186
+          ],
+          "category": 881
+        },
+        "distanceMeters": 117.4
+      },
+      "official": [
+        "https://www.city.minamiashigara.kanagawa.jp/shisetsu/service/siyakusyo.html",
+        "南足柄市関本440番地",
+        "市役所施設案内。"
+      ]
+    },
+    {
+      "code": "24207",
+      "name": "鈴鹿市",
+      "address": "鈴鹿市神戸一丁目18番18号",
+      "facility": "鈴鹿市役所",
+      "distance": 4.65,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28816/12992.geojson",
+        "sha256": "34e0b3fe6a14a8476901b12ef28c74de20b9cb6489e7295556cbb5e1f02db679",
+        "lastModified": "Fri, 14 Feb 2025 12:41:46 GMT"
+      },
+      "point": [
+        136.584213,
+        34.881854
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14408/6496.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "96a9310b3681018309324350179b062359a90812b0ca989cbb77d087e25524b2",
+        "lastModified": "Mon, 14 Sep 2026 05:01:16 GMT",
+        "matchedFeature": {
+          "name": "鈴鹿市役所",
+          "point": [
+            136.5842092037201,
+            34.88189568310669
+          ],
+          "category": 881
+        },
+        "distanceMeters": 62.43
+      },
+      "official": [
+        "https://www.city.suzuka.lg.jp/kurashi/koseki/1001956/1001958.html",
+        "鈴鹿市神戸一丁目18番18号",
+        "2026-11-01本館窓口案内。"
+      ]
+    },
+    {
+      "code": "24303",
+      "name": "木曽岬町",
+      "address": "桑名郡木曽岬町大字西対海地251番地",
+      "facility": "木曽岬町役場",
+      "distance": 0.42,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28829/12970.geojson",
+        "sha256": "3f43c45d158e59bbe3d9116af5d45ba5ca63edf24dd6b2033b6e9ad05a2fa1c4",
+        "lastModified": "Fri, 14 Feb 2025 12:42:13 GMT"
+      },
+      "point": [
+        136.731456,
+        35.075622
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14414/6485.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "5603013680d3f27ade32bfe7b4c291cbc50fdbb68868c6bfe406ccb0aa779ee0",
+        "lastModified": "Mon, 14 Sep 2026 05:00:41 GMT",
+        "matchedFeature": {
+          "name": "木曽岬町役場",
+          "point": [
+            136.73145174980164,
+            35.075623388002015
+          ],
+          "category": 881
+        },
+        "distanceMeters": 49.13
+      },
+      "official": [
+        "https://www.town.kisosaki.lg.jp/",
+        "木曽岬町大字西対海地251番地",
+        "町公式トップ、2026-09人口時点の掲載。"
+      ]
+    },
+    {
+      "code": "24344",
+      "name": "川越町",
+      "address": "三重郡川越町大字豊田一色280番地",
+      "facility": "川越町役場",
+      "distance": 0.55,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28824/12976.geojson",
+        "sha256": "f29331e761778e0233a91c0e52d891e712469f3cddb228bd0cf8152b35f631b4",
+        "lastModified": "Fri, 14 Feb 2025 12:41:50 GMT"
+      },
+      "point": [
+        136.674072,
+        35.022788
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14412/6488.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "6d6668f3d77b8679ac2231503bbc99063c27b19a9697c1bc0ef9305682c13890",
+        "lastModified": "Mon, 14 Sep 2026 05:00:43 GMT",
+        "matchedFeature": {
+          "name": "川越町役場",
+          "point": [
+            136.67406857013702,
+            35.02279208502476
+          ],
+          "category": 881
+        },
+        "distanceMeters": 33.26
+      },
+      "official": [
+        "https://www.town.kawagoe.mie.jp/gyousei/shisetsu/1002483/1002049.html",
+        "川越町大字豊田一色280番地",
+        "役場施設案内、2025-09-04更新。"
+      ]
+    },
+    {
+      "code": "24562",
+      "name": "紀宝町",
+      "address": "南牟婁郡紀宝町鵜殿324番地",
+      "facility": "紀宝町役場",
+      "distance": 0.47,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28763/13118.geojson",
+        "sha256": "198a6d8ff954b01231f0aa7a0d6f45c4ec40679b7a95d934621219021b831ce3",
+        "lastModified": "Fri, 14 Feb 2025 12:39:03 GMT"
+      },
+      "point": [
+        136.009727,
+        33.73384
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14381/6559.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "bb17248e49e0d5f4e77d1f493e30bd3dd6784813f8148e181249bb7c69e5e7e5",
+        "lastModified": "Thu, 19 Nov 2026 00:18:39 GMT",
+        "matchedFeature": {
+          "name": "紀宝町役場",
+          "point": [
+            136.00972294807434,
+            33.73384252442233
+          ],
+          "category": 881
+        },
+        "distanceMeters": 98.32
+      },
+      "official": [
+        "https://www.town.kiho.lg.jp/life/handbook/place/directory/",
+        "紀宝町鵜殿324番地",
+        "本庁舎と出先機関を区別する公共施設一覧。"
+      ]
+    },
+    {
+      "code": "25202",
+      "name": "彦根市",
+      "address": "彦根市元町4-2",
+      "facility": "彦根市役所",
+      "distance": 0.2,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28786/12948.geojson",
+        "sha256": "a46ca198fb3b61d1a3bdb2a5af712f296231fe651974a7e417de0ed39f9bdc2e",
+        "lastModified": "Fri, 14 Feb 2025 12:39:28 GMT"
+      },
+      "point": [
+        136.259722,
+        35.274444
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14393/6474.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "f2246da92183b7aad42071dbc109e8ecbb3bcf8c2531883d5ddee85ace98b94a",
+        "lastModified": "Thu, 19 Nov 2026 00:10:45 GMT",
+        "matchedFeature": {
+          "name": "彦根市役所",
+          "point": [
+            136.25972092151642,
+            35.27444561430363
+          ],
+          "category": 881
+        },
+        "distanceMeters": 48.71
+      },
+      "official": [
+        "https://www.city.hikone.lg.jp/kurashi/shisetsu/9/about.html",
+        "彦根市元町4番2号",
+        "2026-04-01本庁舎案内。"
+      ]
+    },
+    {
+      "code": "25425",
+      "name": "愛荘町",
+      "address": "愛知郡愛荘町愛知川72",
+      "facility": "愛荘町役場",
+      "distance": 0.79,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28782/12960.geojson",
+        "sha256": "84f45f7042916e0a46ae18b62815e264e4aff2d0275d367d1c6349b22810f773",
+        "lastModified": "Fri, 14 Feb 2025 12:39:13 GMT"
+      },
+      "point": [
+        136.212336,
+        35.168833
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14391/6480.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "3fa5c760d8d9732c0fc2ec3016fcae496d25290cc95e7f9702def6ca93989791",
+        "lastModified": "Thu, 19 Nov 2026 00:10:49 GMT",
+        "matchedFeature": {
+          "name": "愛荘町役場",
+          "point": [
+            136.2123316526413,
+            35.16882689637434
+          ],
+          "category": 881
+        },
+        "distanceMeters": 49.25
+      },
+      "official": [
+        "https://www.town.aisho.shiga.jp/soshiki/keiei/4/2/744.html",
+        "愛荘町愛知川72番地",
+        "2026-11-05本庁舎アクセス。"
+      ]
+    },
+    {
+      "code": "26366",
+      "name": "精華町",
+      "address": "〒619-0285 相楽郡精華町大字南稲八妻小字北尻70",
+      "facility": "精華町役場",
+      "distance": 0.45,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28743/13005.geojson",
+        "sha256": "faeeee082f6d3c442a551efb46829af442a279c4e5f0c3cf71d520bd232729fc",
+        "lastModified": "Fri, 14 Feb 2025 12:38:30 GMT"
+      },
+      "point": [
+        135.785833,
+        34.760833
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14371/6502.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "f1f778b5a07d5e67f5acf7043715a8908401c17759b113881704a2f7daf79ce1",
+        "lastModified": "Thu, 19 Nov 2026 00:11:06 GMT",
+        "matchedFeature": {
+          "name": "精華町役場",
+          "point": [
+            135.7858282327652,
+            34.76083400896156
+          ],
+          "category": 881
+        },
+        "distanceMeters": 26.46
+      },
+      "official": [
+        "https://www.town.seika.kyoto.jp/",
+        "精華町大字南稲八妻小字北尻70番地",
+        "町公式トップの役場所在地。"
+      ]
+    },
+    {
+      "code": "30203",
+      "name": "橋本市",
+      "address": "橋本市東家一丁目1番地1",
+      "facility": "橋本市役所",
+      "distance": 0.61,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28727/13055.geojson",
+        "sha256": "1f7d896daa284595c21f3a77a9a3b4d885a1d9bb65550314d85801ed90baca1c",
+        "lastModified": "Fri, 14 Feb 2025 12:38:07 GMT"
+      },
+      "point": [
+        135.605278,
+        34.314722
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14363/6527.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "11085255bf0b2e1a3cee08769f41d2601610252ef03c5736c48442dc9e2e9294",
+        "lastModified": "Thu, 19 Nov 2026 00:11:05 GMT",
+        "matchedFeature": {
+          "name": "橋本市役所",
+          "point": [
+            135.6052726507187,
+            34.31472522812902
+          ],
+          "category": 881
+        },
+        "distanceMeters": 31.4
+      },
+      "official": [
+        "https://www.city.hashimoto.lg.jp/shisei/hashimotoshinitsuite/siyakusyo_guide.html",
+        "橋本市東家一丁目1番1号",
+        "市役所庁舎案内。"
+      ]
+    },
+    {
+      "code": "30208",
+      "name": "紀の川市",
+      "address": "紀の川市西大井338番地",
+      "facility": "紀の川市役所",
+      "distance": 0.6,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28705/13060.geojson",
+        "sha256": "bbecff26913489093076462bca380b509948c0cfb05e767389308b7da6863c50",
+        "lastModified": "Fri, 14 Feb 2025 12:37:34 GMT"
+      },
+      "point": [
+        135.362719,
+        34.269812
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14352/6530.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "146517cd3b90eb66becbd34cda78faa7d6e3cf353c272842a5d5541282415c9d",
+        "lastModified": "Thu, 19 Nov 2026 00:18:11 GMT",
+        "matchedFeature": {
+          "name": "紀の川市役所",
+          "point": [
+            135.36271512508392,
+            34.26981633827818
+          ],
+          "category": 881
+        },
+        "distanceMeters": 33.49
+      },
+      "official": [
+        "https://www.city.kinokawa.lg.jp/",
+        "紀の川市西大井338番地",
+        "市公式トップ、本庁舎と支所一覧。"
+      ]
+    },
+    {
+      "code": "30304",
+      "name": "紀美野町",
+      "address": "紀美野町動木287番地",
+      "facility": "紀美野町役場",
+      "distance": 19.46,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28700/13071.geojson",
+        "sha256": "f4e141d8c08dad1dc0641d9bcfd8e5595fedec86b4cbe0578c349697e1ec2c9f",
+        "lastModified": "Fri, 14 Feb 2025 12:37:32 GMT"
+      },
+      "point": [
+        135.308056,
+        34.166944
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14349/6535.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "c07894fa07581bc26846ce1bf1e7b37eccbe0ba6fc0754525984c70c37dfd54a",
+        "lastModified": "Thu, 19 Nov 2026 00:18:08 GMT",
+        "matchedFeature": {
+          "name": "紀美野町役場",
+          "point": [
+            135.3079605102539,
+            34.16710018502909
+          ],
+          "category": 881
+        },
+        "distanceMeters": 285.16
+      },
+      "official": [
+        "https://www.town.kimino.wakayama.jp/gyosei/chosha_kakukaannai/4251.html",
+        "紀美野町動木287番地",
+        "2025-02-18本庁・支所の平面図案内。"
+      ]
+    },
+    {
+      "code": "30361",
+      "name": "湯浅町",
+      "address": "湯浅町青木668番地1",
+      "facility": "湯浅町役場",
+      "distance": 0.25,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28689/13086.geojson",
+        "sha256": "38dd9a7fc2fd5179a0b5b7310698ec3cc68be317c30cdc688bca567d0201b38c",
+        "lastModified": "Fri, 14 Feb 2025 12:37:06 GMT"
+      },
+      "point": [
+        135.190427,
+        34.029418
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14344/6543.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "d3379ae0ab5510d02572e439dc50c56c7ddc44b1822a069bbbd0df7a7f6ecd4b",
+        "lastModified": "Thu, 19 Nov 2026 00:18:10 GMT",
+        "matchedFeature": {
+          "name": "湯浅町役場",
+          "point": [
+            135.1904261112213,
+            34.02942015497079
+          ],
+          "category": 881
+        },
+        "distanceMeters": 1161.25
+      },
+      "official": [
+        "https://www.town.yuasa.wakayama.jp/soshiki/2.html",
+        "湯浅町青木668-1",
+        "役場組織案内、本庁住所。"
+      ]
+    },
+    {
+      "code": "31364",
+      "name": "三朝町",
+      "address": "東伯郡三朝町大字大瀬999番地2",
+      "facility": "三朝町役場",
+      "distance": 22.21,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28568/12933.geojson",
+        "sha256": "41421ca0c1d04a968e58ca9d1264ce3cee6b3a246c3e80598c811eac0209a691",
+        "lastModified": "Fri, 14 Feb 2025 12:35:32 GMT"
+      },
+      "point": [
+        133.8625,
+        35.408611
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14284/6466.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "a805c8fa38b20449541f0d39805393dcff3338ce19c3bfff365e3f5410ceca85",
+        "lastModified": "Wed, 18 Nov 2026 23:54:41 GMT",
+        "matchedFeature": {
+          "name": "三朝町役場",
+          "point": [
+            133.86229276657104,
+            35.40850434288765
+          ],
+          "category": 881
+        },
+        "distanceMeters": 50.15
+      },
+      "official": [
+        "https://www.town.misasa.tottori.jp/",
+        "三朝町大字大瀬999-2",
+        "町公式トップの役場所在地。"
+      ]
+    },
+    {
+      "code": "36207",
+      "name": "美馬市",
+      "address": "美馬市穴吹町穴吹字九反地5",
+      "facility": "美馬市役所",
+      "distance": 5.6,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28596/13083.geojson",
+        "sha256": "e8049012cbf9e6bee650c176df9dbf4e4195843620681b08c84ac42808661d3d",
+        "lastModified": "Fri, 14 Feb 2025 12:36:03 GMT"
+      },
+      "point": [
+        134.169783,
+        34.053828
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14298/6541.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "aa89f6d8931475e42220483638322d1db7e7df455f3b524c0555d17b44266343",
+        "lastModified": "Wed, 18 Nov 2026 23:58:27 GMT",
+        "matchedFeature": {
+          "name": "美馬市役所",
+          "point": [
+            134.16972219944,
+            34.05382832870953
+          ],
+          "category": 881
+        },
+        "distanceMeters": 49.07
+      },
+      "official": [
+        "https://www.city.mima.lg.jp/gyosei/docs/23796.html",
+        "美馬市穴吹町穴吹字九反地5番地",
+        "美馬市役所穴吹庁舎案内。"
+      ]
+    },
+    {
+      "code": "36405",
+      "name": "上板町",
+      "address": "板野郡上板町七條字経塚42",
+      "facility": "上板町役場",
+      "distance": 0.66,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28617/13076.geojson",
+        "sha256": "7e07edc506a656cc0f9fb665733ec30e806d301020542137df8e616796e3690a",
+        "lastModified": "Fri, 14 Feb 2025 12:36:12 GMT"
+      },
+      "point": [
+        134.405,
+        34.121389
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14308/6538.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "48b9028c1eba7d260cbfc3a22bb3460ec5626844c74a9552690d7ae2c49e47eb",
+        "lastModified": "Wed, 18 Nov 2026 23:58:37 GMT",
+        "matchedFeature": {
+          "name": "上板町役場",
+          "point": [
+            134.40499484539032,
+            34.12139308544162
+          ],
+          "category": 881
+        },
+        "distanceMeters": 78.75
+      },
+      "official": [
+        "https://www.townkamiita.jp/docs/2013013100023/",
+        "上板町七條字経塚42番地",
+        "役場庁舎案内。"
+      ]
+    },
+    {
+      "code": "36489",
+      "name": "東みよし町",
+      "address": "三好郡東みよし町加茂3360",
+      "facility": "東みよし町役場",
+      "distance": 0.23,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28575/13085.geojson",
+        "sha256": "6e3e68edc27fc9793b2fdd94fb1e53dcc6f450034cecdf27e560aede4b08611b",
+        "lastModified": "Fri, 14 Feb 2025 12:35:56 GMT"
+      },
+      "point": [
+        133.936896,
+        34.03674
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14287/6542.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "5a12eff95778b0b29caa4033726547824647b6c342dfd95809dc146229f6b62c",
+        "lastModified": "Wed, 18 Nov 2026 23:58:22 GMT",
+        "matchedFeature": {
+          "name": "東みよし町役場",
+          "point": [
+            133.93689572811127,
+            34.036742011034775
+          ],
+          "category": 881
+        },
+        "distanceMeters": 28.85
+      },
+      "official": [
+        "https://www.town.higashimiyoshi.lg.jp/docs/521.html",
+        "東みよし町加茂3360番地",
+        "2026-07-21本館・新館と支所を区別。"
+      ]
+    },
+    {
+      "code": "45201",
+      "name": "宮崎市",
+      "address": "880-8505 橘通西1丁目1番1号",
+      "facility": "宮崎市役所",
+      "distance": 10.73,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28346/13316.geojson",
+        "sha256": "a944d2c3f5892862f642a553c255459de078279c1383c539bb3b4234c5ceec29",
+        "lastModified": "Fri, 14 Feb 2025 12:33:08 GMT"
+      },
+      "point": [
+        131.420278,
+        31.907778
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14173/6658.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "4cf750c78afe55234fd0854693e0d17d320049273a34fc721934f8d2a3a45ac8",
+        "lastModified": "Wed, 18 Nov 2026 23:59:33 GMT",
+        "matchedFeature": {
+          "name": "宮崎市役所",
+          "point": [
+            131.42028629779816,
+            31.907681794484215
+          ],
+          "category": 881
+        },
+        "distanceMeters": 36.58
+      },
+      "official": [
+        "https://www.city.miyazaki.miyazaki.jp/contact.html",
+        "宮崎市橘通西1丁目1番1号",
+        "2026-04-01本庁舎組織所在地。"
+      ]
+    },
+    {
+      "code": "45209",
+      "name": "えびの市",
+      "address": "889-4292 大字栗下1292番地",
+      "facility": "えびの市役所",
+      "distance": 0.25,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28290/13301.geojson",
+        "sha256": "f0280aaa77ffd83cafeabd00fe5e098a35f8998c6795903dad552fe414e1ef8d",
+        "lastModified": "Fri, 14 Feb 2025 12:32:21 GMT"
+      },
+      "point": [
+        130.811111,
+        32.045556
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14145/6650.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "0e1bc27362027b92d005622aec6da5f70d9113c75e6ba6589ec90def46bb1ce1",
+        "lastModified": "Wed, 18 Nov 2026 23:57:37 GMT",
+        "matchedFeature": {
+          "name": "えびの市役所",
+          "point": [
+            130.81110835075378,
+            32.04555564324851
+          ],
+          "category": 881
+        },
+        "distanceMeters": 34.25
+      },
+      "official": [
+        "https://www.city.ebino.lg.jp/gyosei_shisei/saiyo_shokuin_jinji/7816.html",
+        "えびの市大字栗下1292番地",
+        "2026年採用試験本庁会場案内。"
+      ]
+    },
+    {
+      "code": "45383",
+      "name": "綾町",
+      "address": "880-1392 大字南俣515番地",
+      "facility": "綾町役場",
+      "distance": 17.05,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28330/13306.geojson",
+        "sha256": "40dc43b465510f46e1c989eeea868cb6a8b474304a415c34b7433ad51fd1691f",
+        "lastModified": "Fri, 14 Feb 2025 12:32:53 GMT"
+      },
+      "point": [
+        131.253056,
+        31.999167
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14165/6653.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "c0c2839ba4786d9bdb3ba042f34cfbfcfa464de9cdcbead9f35d44675c92393f",
+        "lastModified": "Wed, 18 Nov 2026 23:57:43 GMT",
+        "matchedFeature": {
+          "name": "綾町役場",
+          "point": [
+            131.2529218196869,
+            31.999064177626018
+          ],
+          "category": 881
+        },
+        "distanceMeters": 25.77
+      },
+      "official": [
+        "https://www.town.aya.miyazaki.jp/soshiki/soumuka/1004.html",
+        "綾町大字南俣515番地",
+        "役場アクセス案内。"
+      ]
+    },
+    {
+      "code": "45406",
+      "name": "都農町",
+      "address": "889-1201 大字川北4874番地2",
+      "facility": "都農町役場",
+      "distance": 0.53,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28358/13279.geojson",
+        "sha256": "f369286c0d5749be641083f8b8f17aec2b92acc6097893362d38b4819aa0b596",
+        "lastModified": "Fri, 14 Feb 2025 12:33:12 GMT"
+      },
+      "point": [
+        131.559722,
+        32.256667
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14179/6639.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "325ceb956ae3080726b76d6155a27d37f2485cea040e90c33e8d739cf1467446",
+        "lastModified": "Wed, 18 Nov 2026 23:57:47 GMT",
+        "matchedFeature": {
+          "name": "都農町役場",
+          "point": [
+            131.55971825122833,
+            32.256670583097254
+          ],
+          "category": 881
+        },
+        "distanceMeters": 26.44
+      },
+      "official": [
+        "https://www.town.tsuno.lg.jp/bousai/index.html",
+        "都農町大字川北4874番地2",
+        "町公式防災マップの役場総務課所在地。"
+      ]
+    },
+    {
+      "code": "45430",
+      "name": "椎葉村",
+      "address": "883-1601 大字下福良1762番地1",
+      "facility": "椎葉村役場",
+      "distance": 11.26,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28322/13256.geojson",
+        "sha256": "0936be2abceb7c22335bc5bff82095a806efc22748b94ab385cb9d7f19ee6e67",
+        "lastModified": "Fri, 14 Feb 2025 12:32:50 GMT"
+      },
+      "point": [
+        131.158228,
+        32.467408
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14161/6628.pbf",
+        "dataset": "experimental_bvmap",
+        "sha256": "97cdfdb39a09a8236fa1a59f7de106101af1a689e373aab9fcb7bf2b020b2ef7",
+        "lastModified": "Wed, 18 Nov 2026 23:57:32 GMT",
+        "matchedFeature": {
+          "name": "椎葉村役場",
+          "point": [
+            131.15827202796936,
+            32.46731383087899
+          ],
+          "category": 881
+        },
+        "distanceMeters": 95.78
+      },
+      "official": [
+        "https://www.vill.shiiba.miyazaki.jp/organization/",
+        "椎葉村大字下福良1762-1",
+        "役場組織機構図と役場所在地。"
+      ]
+    },
+    {
+      "code": "07564",
+      "name": "飯舘村",
+      "address": "飯舘村伊丹沢字伊丹沢580番地1",
+      "facility": "飯舘村役場",
+      "distance": 0.36,
+      "source": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29194/12676.geojson",
+        "sha256": "cdb4bb29aa768a18ba2b832f49066bde03398e7b7d6d71b019f853dd55e8952f",
+        "lastModified": "Fri, 14 Feb 2025 12:50:26 GMT"
+      },
+      "point": [
+        140.735197,
+        37.679041
+      ],
+      "vector": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14597/6338.pbf",
+        "sha256": "c86447d045e638329bab73771556feec597db8bba747020567b25d61863d87fc",
+        "lastModified": "Thu, 19 Nov 2026 00:07:55 GMT",
+        "matchedFeature": {
+          "name": "飯舘村役場",
+          "point": [
+            140.73519587516785,
+            37.6790441204471
+          ],
+          "category": 881
+        }
+      },
+      "official": [
+        "https://www.vill.iitate.fukushima.jp/soshiki/1.html",
+        "飯舘村伊丹沢字伊丹沢580番地1",
+        "役場組織案内。旧県CSV仮庁舎不採用。"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "code": "14207",
+      "name": "茅ヶ崎市",
+      "reason": "本庁舎2016供用・現行施設と旧点の建物同一性確認を追加"
+    },
+    {
+      "code": "24205",
+      "name": "桑名市",
+      "reason": "本庁舎所在の公式HTML原典の確定を継続"
+    },
+    {
+      "code": "45204",
+      "name": "日南市",
+      "reason": "2023年新庁舎・同住所建替え。新建物との位置同一性確認前は採用しない"
+    }
+  ]
+}
