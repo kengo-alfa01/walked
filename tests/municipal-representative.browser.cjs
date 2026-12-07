@@ -14,7 +14,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.goto('http://127.0.0.1:8765/index.html',{waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>typeof municipalRepData!=='undefined'&&municipalRepData&&sengokuV2Catalog?.sites.size===606&&state.featureById.has('13209'));
   await page.locator('[data-collection-mode="sengoku"]').click();
-  await page.waitForFunction(()=>municipalRepUI.markers.length===7);
+  await page.waitForFunction(()=>municipalRepUI.markers.length===31);
   // Use the nationwide municipality view before focusing the office. Late asynchronous nearby-boundary loads must not refit the map.
   await page.locator('[data-mode="municipal"]').click();
   await page.locator('#map').scrollIntoViewIfNeeded();
@@ -23,7 +23,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
     const g=[...municipalRepUI.groups.values()].filter(g=>g.office&&g.sites.length>1)[0];
     map.stop();map.setView([g.office.point[1],g.office.point[0]],15,{animate:false});
     return {code:g.code,site:g.sites[0].id,total:g.sites.length,all:municipalRepUI.groups.size,normal:sengokuPins.getLayers().length,markers:municipalRepUI.markers.length,before:JSON.stringify({...currentBackup(),createdAt:null}),storage:JSON.stringify(Object.entries(localStorage).sort()),old:JSON.stringify([...sengokuV2Catalog.sites.values()].map(s=>[s.siteId,s.publicPin,s.point]))}
-  });a.equal(initial.all,35);a.equal(initial.normal,565);a.equal(initial.markers,7);
+  });a.equal(initial.all,35);a.equal(initial.normal,565);a.equal(initial.markers,31);
   // Test real pointer activation at the office, including an overlap chooser if necessary.
   const officeTitle=await page.evaluate(code=>municipalRepUI.groups.get(code).office.name,initial.code);
   const marker=page.locator('.mpin-icon').filter({hasText:String(initial.total)}).and(page.locator('[title^="'+officeTitle+'の位置非表示史跡"]'));
@@ -54,6 +54,9 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.locator('#sengokuPinSheet .sps-close').click();
   const filter=await page.evaluate(({pid})=>{showSengokuPerson({id:pid,name:sengokuV2Catalog.people.get(pid).name});return selectedSengokuPersonId===pid&&municipalRepUI.groups.size>0&&[...municipalRepUI.groups.values()].every(g=>g.sites.every(x=>MunicipalRepresentativePins.relatedPeople(sengokuV2Catalog,sengokuV2Catalog.sites.get(x.id)).includes(pid)))},stateAfter);
   a.ok(filter);
+  // Partial acquisition is a display-only in-memory fixture; do not mutate visits or storage.
+  const partial=await page.evaluate(()=>{selectedSengokuPersonId=null;refreshSengokuPins();const g=[...municipalRepUI.groups.values()].find(g=>g.office&&g.sites.length>1),before=JSON.stringify(Object.entries(localStorage).sort());municipalRepUI.refresh(sengokuV2Catalog,municipalRepData.review,municipalRepData.points,null,new Set([g.sites[0].id]),[]);municipalRepUI.openGroup(g.code);const marker=municipalRepUI.markers.find(m=>m.options.title.startsWith(g.office.name+'の'));const el=marker.getElement().querySelector('.mpin-number'),s=getComputedStyle(el);return {total:g.sites.length,number:el.textContent,background:s.backgroundColor,border:s.borderTopColor,storage:before===JSON.stringify(Object.entries(localStorage).sort())}});
+  a.deepEqual([partial.number,partial.background,partial.border,partial.storage],[String(partial.total),'rgb(96, 96, 96)','rgb(255, 255, 255)',true]);a.match(await page.locator('#sengokuPinSheet').textContent(),new RegExp('獲得済み 1 / '+partial.total));await page.locator('#sengokuPinSheet .sps-close').click();
   // Synthetic coincident office points in memory only; test chooser and both choices.
   const overlap=await page.evaluate(()=>{
    selectedSengokuPersonId=null;refreshSengokuPins();
@@ -65,7 +68,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.locator('#sengokuPinSheet .mpin-choice').nth(1).click();a.notEqual(await page.locator('#sengokuPinSheetTitle').textContent(),'ピンを選択');
   await page.locator('#sengokuPinSheet .sps-close').click();await page.evaluate(()=>refreshSengokuPins());
   await page.locator('[data-collection-mode="regional"]').click();a.equal(await page.evaluate(()=>municipalRepUI.markers.length),0);
-  await page.locator('[data-collection-mode="sengoku"]').click();a.equal(await page.evaluate(()=>municipalRepUI.markers.length),7);
+  await page.locator('[data-collection-mode="sengoku"]').click();a.equal(await page.evaluate(()=>municipalRepUI.markers.length),31);
   a.equal(await page.evaluate(()=>JSON.stringify([...sengokuV2Catalog.sites.values()].map(s=>[s.siteId,s.publicPin,s.point]))),initial.old);
   a.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+4),false);
   a.deepEqual(errors,[]);console.log('MUNICIPAL_REP_BROWSER_PASS',label,JSON.stringify({markers:initial.markers,groups:initial.all,ordinary:initial.normal,siteTotal:initial.total,overlap:overlap.choices,ownership:stateAfter.owned}));
