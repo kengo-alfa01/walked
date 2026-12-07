@@ -59,6 +59,12 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.evaluate(()=>{selectedSengokuPersonId=null;refreshSengokuPins()});
   await page.locator('[data-collection-mode="regional"]').click();
   a.equal(await page.evaluate(()=>municipalRepUI.markers.length),0);
+  // Regional content must stay locked before a visit. The synthetic Kurokawa
+  // visit above is not Machida and only a persisted record unlocks this mode.
+  await page.waitForFunction(()=>window.regionEncyclopedia?.previewArea('13209').status==='locked');
+  a.equal(await page.evaluate(()=>regionEncyclopedia.openArea('13209')),'locked');
+  const visitSaved=await page.evaluate(()=>{const added=mark('13209','QA-only','2020-01-01');persist();return added&&!!JSON.parse(localStorage.getItem('walked_municipal_v2')||'{}')['13209']});
+  a.equal(visitSaved,true);
   await page.waitForFunction(()=>window.regionEncyclopedia?.previewArea('13209').status==='open');
   const regional=await page.evaluate(()=>({items:regionEncyclopedia.previewArea('13209').items.length,open:regionEncyclopedia.openArea('13209')}));
   a.ok(regional.items>0);a.equal(regional.open,'open');
