@@ -67,7 +67,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   // Synthetic coincident office points in memory only; test chooser and both choices.
   const overlap=await page.evaluate(()=>{
    selectedSengokuPersonId=null;refreshSengokuPins();
-   const entries=municipalRepData.points.entries.slice(0,2).map((o,i)=>({...o,point:municipalRepData.points.entries[0].point.slice()}));
+   const eligible=municipalRepData.points.entries.filter(o=>municipalRepUI.groups.has(o.code)).slice(0,2);if(eligible.length!==2)throw Error('overlap fixture needs two displayed groups');const entries=eligible.map(o=>({...o,point:eligible[0].point.slice()}));
    municipalRepUI.refresh(sengokuV2Catalog,municipalRepData.review,{...municipalRepData.points,entries},null,new Set(),[]);
    municipalRepUI.markers[0].fire('click');return {title:sitePinSheet.element.querySelector('.sps-title').textContent,choices:sitePinSheet.element.querySelectorAll('.mpin-choice').length};
   });
