@@ -8,14 +8,14 @@ const groups=(r=R,p=P,selected=null,owned=new Set(),idx=index)=>M.build(idx,r,p,
 test('fixed production input bytes and nationwide inventory',()=>{
  a.equal(sha(fs.readFileSync('sengoku/v2/approved-c-20261206-normal-soma-95.json')),'bb2dcd87b0788ee46fac88ef2ed7659d083f53064655d88f53e05c4f092fe0f0');
  a.deepEqual([index.people.size,index.histories.size,index.sites.size,[...index.sites.values()].filter(x=>x.publicPin).length],[95,1699,606,565]);
- a.deepEqual([N.rows.length,new Set(N.rows.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,31);
- a.equal(N.version,'20261207-review2');a.deepEqual(N.counts,{hold:1842,missing:19,'verified-prototype':31});
+ a.deepEqual([N.rows.length,new Set(N.rows.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,36);
+ a.equal(N.version,'20261207-review3');a.deepEqual(N.counts,{hold:1840,missing:16,'verified-prototype':36});
 });
 test('actual reviewed sites, grouping and missing office fallback',()=>{
- const g=groups(),display=[...g.values()].filter(x=>x.office);a.equal(g.size,35);a.equal(display.length,31);
- a.equal(new Set(display.flatMap(x=>x.sites.map(s=>s.id))).size,32);
+ const g=groups(),display=[...g.values()].filter(x=>x.office);a.equal(g.size,35);a.equal(display.length,33);
+ a.equal(new Set(display.flatMap(x=>x.sites.map(s=>s.id))).size,34);
  a.equal(new Set([...g.values()].flatMap(x=>x.sites.map(s=>s.id))).size,36);
- for(const c of ['07209','37201','40203','41202'])a.equal(g.get(c).office,null);
+ for(const c of ['07209','41202'])a.equal(g.get(c).office,null);
  for(const x of g.values())a.equal(new Set(x.sites.map(s=>s.id)).size,x.sites.length);
  for(const r of R.entries.filter(x=>x.disposition==='hold'))a.ok(![...g.values()].some(x=>x.sites.some(s=>s.id===r.siteId)));
 });
@@ -47,8 +47,8 @@ test('every office corresponds to an exact verified master row; hold codes fail 
  const verified=N.rows.filter(x=>x.status==='verified-prototype');
  a.deepEqual(P.entries.map(x=>x.code).sort(),verified.map(x=>x.code).sort());
  const rows=new Map(N.rows.map(x=>[x.code,x]));
- for(const p of P.entries){const r=rows.get(p.code);a.deepEqual(p.point,r.representativePoint);a.equal(p.officialEvidence,r.officialEvidence.sourceURL);a.equal(r.officeChecks.filter(c=>c.insideBoundary&&c.nameClassMatch&&c.address===r.officialEvidence.address).length,1);a.equal(p.sourceSHA256,N.sourceSHA256);}
- for(const c of ['07209','37201','40203','41202']){a.equal(rows.get(c).representativePoint,null);a.equal(rows.get(c).status,'hold');}
+ for(const p of P.entries){const r=rows.get(p.code);a.deepEqual(p.point,r.representativePoint);if(r.supplementReview){a.equal(p.officialEvidence,r.supplementReview.currentOfficeEvidence);a.equal(r.supplementReview.insideBoundary,true);a.equal(p.sourceSHA256,r.selectedSource.sourceSHA256);a.equal(p.sourceURL,r.selectedSource.sourceURL);a.equal(p.license,r.selectedSource.license);}else{a.equal(p.officialEvidence,r.officialEvidence.sourceURL);a.equal(r.officeChecks.filter(c=>c.insideBoundary&&c.nameClassMatch&&c.address===r.officialEvidence.address).length,1);a.equal(p.sourceSHA256,N.sourceSHA256);}}
+ for(const c of ['07209','41202']){a.equal(rows.get(c).representativePoint,null);a.equal(rows.get(c).status,'hold');}
 });
 test('single, multiple and 123-site count; partial acquisition never changes totals',()=>{
  const base=R.entries.find(r=>r.disposition==='candidate'&&P.entries.some(p=>r.codes.includes(p.code))),s=index.sites.get(base.siteId),code=base.codes.find(c=>P.entries.some(p=>p.code===c));
@@ -57,4 +57,14 @@ test('single, multiple and 123-site count; partial acquisition never changes tot
  for(let i=0;i<123;i++){const id='qa-only-'+i;sites.set(id,{...s,siteId:id});entries.push({...base,siteId:id});}
  for(const count of [0,1,2,123]){const review={...R,entries:entries.slice(0,count)},owned=new Set(entries.slice(0,Math.floor(count/2)).map(x=>x.siteId));const g=groups(review,P,null,owned,{...index,sites});if(!count){a.equal(g.size,0);continue;}a.equal(g.get(code).sites.length,count);a.equal(g.get(code).sites.filter(s=>s.acquired).length,Math.floor(count/2));}
  a.equal(index.sites.size,606);
+});
+
+test('review3 supplemental provenance, bounded coverage, and no unreviewed site pins',()=>{
+ const rows=new Map(N.rows.map(x=>[x.code,x])),offices=new Map(P.entries.map(x=>[x.code,x]));
+ a.deepEqual(N.supplementSummary.addedCodes,['37201','40203','22138','22139','22140']);
+ a.deepEqual(N.supplementSummary.heldCodes,[]);
+ a.deepEqual(offices.get('37201').point,[134.046553,34.343092]);a.equal(offices.get('37201').license,'CC BY 4.0');
+ a.deepEqual(offices.get('40203').point,[130.50835,33.319294]);a.equal(offices.get('40203').sourceSHA256,N.sourceSHA256);a.equal(rows.get('40203').supplementReview.apparentDistanceMeters,13.78);
+ for(const c of ['22138','22139','22140']){const e=rows.get(c).supplementReview;a.equal(e.matchedWardCode,c);a.equal(e.publisherCode,'221309');a.equal(e.sourceCRS,'EPSG:6668');a.equal(e.formatEvidence.datumBasis,'standard-ODS-GIF-default-not-file-declared');a.equal(offices.get(c).license,'CC BY 2.1 JP');a.equal(groups().has(c),false);}
+ for(const c of ['07209','41202','46303','46304','47381'])a.equal(offices.has(c),false);
 });
