@@ -1,0 +1,150 @@
+{
+  "schema": "GEO-MUNICIPAL-PROTOTYPE-v1",
+  "prototypeOnly": true,
+  "catalogVersion": "v2-approved-c-20261206-normal-soma-95",
+  "entries": [
+    {
+      "code": "07212",
+      "name": "南相馬市",
+      "prefecture": "福島県",
+      "facility": "南相馬市役所",
+      "facilityClass": "1",
+      "point": [
+        140.9572698,
+        37.6421917
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.minamisoma.lg.jp/portal/admin/kokyoshisetsu/5/4082.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "08202",
+      "name": "日立市",
+      "prefecture": "茨城県",
+      "facility": "日立市役所",
+      "facilityClass": "1",
+      "point": [
+        140.648212,
+        36.5991567
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.hitachi.lg.jp/shisei/shinososhiki/1004522/1015990.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "09301",
+      "name": "上三川町",
+      "prefecture": "栃木県",
+      "facility": "上三川町役場",
+      "facilityClass": "1",
+      "point": [
+        139.9102224,
+        36.439267
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.town.kaminokawa.lg.jp/0163/info-0000000667-0.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "18201",
+      "name": "福井市",
+      "prefecture": "福井県",
+      "facility": "福井市役所",
+      "facilityClass": "1",
+      "point": [
+        136.2195859,
+        36.0640926
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.fukui.lg.jp/sisei/fukuisi/index.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "19213",
+      "name": "甲州市",
+      "prefecture": "山梨県",
+      "facility": "甲州市役所",
+      "facilityClass": "1",
+      "point": [
+        138.7292669,
+        35.7051598
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.koshu.yamanashi.jp/docs/2019061900394/",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "21203",
+      "name": "高山市",
+      "prefecture": "岐阜県",
+      "facility": "高山市役所",
+      "facilityClass": "1",
+      "point": [
+        137.2521291,
+        36.1461151
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.takayama.lg.jp/shisetsu/1004139/1000027/1001405.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "42214",
+      "name": "南島原市",
+      "prefecture": "長崎県",
+      "facility": "南島原市役所",
+      "facilityClass": "1",
+      "point": [
+        130.2978845,
+        32.6596827
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.minamishimabara.lg.jp/kiji0034396/index.html",
+      "sourceURL": "https://nlftp.mlit.go.jp/ksj/gml/data/P05/P05-22/P05-22_GML.zip",
+      "sourceVersion": "2022-04",
+      "sourceSHA256": "3056d3e0d02248143f1f2c9a5e62fd37717eb761a7257106b5d252415aef4cdc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 4.0 (2022版のみ)",
+      "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    }
+  ],
+  "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+  "sourcePage": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P05-2022.html",
+  "terms": "https://nlftp.mlit.go.jp/ksj/other/agreement_01.html"
+}
