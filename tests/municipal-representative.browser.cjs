@@ -14,7 +14,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.goto('http://127.0.0.1:8765/index.html',{waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>typeof municipalRepData!=='undefined'&&municipalRepData&&sengokuV2Catalog?.sites.size===606&&state.featureById.has('13209'));
   await page.locator('[data-collection-mode="sengoku"]').click();
-  await page.waitForFunction(()=>municipalRepUI.markers.length===31);
+  await page.waitForFunction(()=>municipalRepUI.markers.length===33);
   // Use the nationwide municipality view before focusing the office. Late asynchronous nearby-boundary loads must not refit the map.
   await page.locator('[data-mode="municipal"]').click();
   await page.locator('#map').scrollIntoViewIfNeeded();
@@ -23,7 +23,14 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
     const g=[...municipalRepUI.groups.values()].filter(g=>g.office&&g.sites.length>1)[0];
     map.stop();map.setView([g.office.point[1],g.office.point[0]],15,{animate:false});
     return {code:g.code,site:g.sites[0].id,total:g.sites.length,all:municipalRepUI.groups.size,normal:sengokuPins.getLayers().length,markers:municipalRepUI.markers.length,before:JSON.stringify({...currentBackup(),createdAt:null}),storage:JSON.stringify(Object.entries(localStorage).sort()),old:JSON.stringify([...sengokuV2Catalog.sites.values()].map(s=>[s.siteId,s.publicPin,s.point]))}
-  });a.equal(initial.all,35);a.equal(initial.normal,565);a.equal(initial.markers,31);
+  });a.equal(initial.all,35);a.equal(initial.normal,565);a.equal(initial.markers,33);
+  // New official source and corroborated P05 point must be display-only.
+  for(const code of ['37201','40203']){
+   a.equal(await page.evaluate(c=>municipalRepUI.openGroup(c),code),true);
+   a.match(await page.locator('#sengokuPinSheet').textContent(),code==='37201'?/高松市「市役所・市民サービスセンター」/:/国土交通省「国土数値情報/);
+   await page.locator('#sengokuPinSheet .sps-close').click();
+  }
+  a.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),initial.storage);
   // Test real pointer activation at the office, including an overlap chooser if necessary.
   const officeTitle=await page.evaluate(code=>municipalRepUI.groups.get(code).office.name,initial.code);
   const marker=page.locator('.mpin-icon').filter({hasText:String(initial.total)}).and(page.locator('[title^="'+officeTitle+'の位置非表示史跡"]'));
@@ -68,7 +75,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.locator('#sengokuPinSheet .mpin-choice').nth(1).click();a.notEqual(await page.locator('#sengokuPinSheetTitle').textContent(),'ピンを選択');
   await page.locator('#sengokuPinSheet .sps-close').click();await page.evaluate(()=>refreshSengokuPins());
   await page.locator('[data-collection-mode="regional"]').click();a.equal(await page.evaluate(()=>municipalRepUI.markers.length),0);
-  await page.locator('[data-collection-mode="sengoku"]').click();a.equal(await page.evaluate(()=>municipalRepUI.markers.length),31);
+  await page.locator('[data-collection-mode="sengoku"]').click();a.equal(await page.evaluate(()=>municipalRepUI.markers.length),33);
   a.equal(await page.evaluate(()=>JSON.stringify([...sengokuV2Catalog.sites.values()].map(s=>[s.siteId,s.publicPin,s.point]))),initial.old);
   a.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+4),false);
   a.deepEqual(errors,[]);console.log('MUNICIPAL_REP_BROWSER_PASS',label,JSON.stringify({markers:initial.markers,groups:initial.all,ordinary:initial.normal,siteTotal:initial.total,overlap:overlap.choices,ownership:stateAfter.owned}));
