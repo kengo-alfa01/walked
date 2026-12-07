@@ -14,7 +14,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.goto('http://127.0.0.1:8765/index.html',{waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>typeof municipalRepData!=='undefined'&&municipalRepData&&sengokuV2Catalog?.sites.size===606&&state.featureById.has('13209'));
   await page.locator('[data-collection-mode="sengoku"]').click();
-  await page.waitForFunction(()=>municipalRepUI.markers.length===34);
+  await page.waitForFunction(()=>municipalRepUI.markers.length===35);
   // Use the nationwide municipality view before focusing the office. Late asynchronous nearby-boundary loads must not refit the map.
   await page.locator('[data-mode="municipal"]').click();
   await page.locator('#map').scrollIntoViewIfNeeded();
@@ -23,7 +23,11 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
     const g=[...municipalRepUI.groups.values()].filter(g=>g.office&&g.sites.length>1)[0];
     map.stop();map.setView([g.office.point[1],g.office.point[0]],15,{animate:false});
     return {code:g.code,site:g.sites[0].id,total:g.sites.length,all:municipalRepUI.groups.size,normal:sengokuPins.getLayers().length,markers:municipalRepUI.markers.length,before:JSON.stringify({...currentBackup(),createdAt:null}),storage:JSON.stringify(Object.entries(localStorage).sort()),old:JSON.stringify([...sengokuV2Catalog.sites.values()].map(s=>[s.siteId,s.publicPin,s.point]))}
-  });a.equal(initial.all,35);a.equal(initial.normal,565);a.equal(initial.markers,34);
+  });a.equal(initial.all,35);a.equal(initial.normal,565);a.equal(initial.markers,35);
+  a.equal(await page.evaluate(()=>municipalRepUI.openGroup('41202')),true);
+  a.match(await page.locator('#sengokuPinSheet').textContent(),/概略的な代表点です。史跡や役場の正確な所在地を示すものではありません。/);
+  a.match(await page.locator('#sengokuPinSheet').textContent(),/区域内の代表点/);
+  await page.locator('#sengokuPinSheet .sps-close').click();
   // New official source and corroborated P05 point must be display-only.
   for(const code of ['37201','40203','07209']){
    a.equal(await page.evaluate(c=>municipalRepUI.openGroup(c),code),true);
@@ -42,7 +46,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   if(label==='iPhone')await marker.tap();else await marker.click();
   if((await page.locator('#sengokuPinSheetTitle').textContent())==='ピンを選択')await page.locator('#sengokuPinSheet .mpin-choice').filter({hasText:officeTitle+'の位置非表示史跡'}).click();
   a.match(await page.locator('#sengokuPinSheetTitle').textContent(),new RegExp(officeTitle));
-  a.match(await page.locator('#sengokuPinSheet').textContent(),/このピンは自治体代表点です。史跡の所在地を示すものではありません。/);
+  a.match(await page.locator('#sengokuPinSheet').textContent(),/このピンは自治体を示す概略的な代表点です。史跡や役場の正確な所在地を示すものではありません。/);
   a.equal(await page.locator('#sengokuPinSheet [data-site-id]').count(),initial.total);
   a.match(await page.locator('#sengokuPinSheet').textContent(),new RegExp('獲得済み 0 / '+initial.total));
   const visual=await marker.locator('.mpin-number').evaluate(el=>{const s=getComputedStyle(el);return [el.textContent,s.backgroundColor,s.borderTopColor,s.borderTopWidth,s.color]});
@@ -79,7 +83,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.locator('#sengokuPinSheet .mpin-choice').nth(1).click();a.notEqual(await page.locator('#sengokuPinSheetTitle').textContent(),'ピンを選択');
   await page.locator('#sengokuPinSheet .sps-close').click();await page.evaluate(()=>refreshSengokuPins());
   await page.locator('[data-collection-mode="regional"]').click();a.equal(await page.evaluate(()=>municipalRepUI.markers.length),0);
-  await page.locator('[data-collection-mode="sengoku"]').click();a.equal(await page.evaluate(()=>municipalRepUI.markers.length),34);
+  await page.locator('[data-collection-mode="sengoku"]').click();a.equal(await page.evaluate(()=>municipalRepUI.markers.length),35);
   a.equal(await page.evaluate(()=>JSON.stringify([...sengokuV2Catalog.sites.values()].map(s=>[s.siteId,s.publicPin,s.point]))),initial.old);
   a.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+4),false);
   a.deepEqual(errors,[]);console.log('MUNICIPAL_REP_BROWSER_PASS',label,JSON.stringify({markers:initial.markers,groups:initial.all,ordinary:initial.normal,siteTotal:initial.total,overlap:overlap.choices,ownership:stateAfter.owned}));

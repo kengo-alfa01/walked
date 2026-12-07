@@ -6,7 +6,7 @@
  else root.MunicipalRepresentativePins=api;
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
  'use strict';
- const NOTE='このピンは自治体代表点です。史跡の所在地を示すものではありません。';
+ const NOTE='このピンは自治体を示す概略的な代表点です。史跡や役場の正確な所在地を示すものではありません。';
  const SAME=(a,b)=>Array.isArray(a)&&Array.isArray(b)&&new Set(a).size===a.length&&new Set(b).size===b.length&&a.length===b.length&&a.every(v=>b.includes(v));
  const codeOK=c=>typeof c==='string'&&/^\d{5}$/.test(c);
  const pointOK=p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)&&p[0]>=122&&p[0]<=154&&p[1]>=20&&p[1]<=46;
@@ -21,7 +21,7 @@
   if(!index?.sites||review?.schema!=='GEO-MUNICIPAL-SITE-REVIEW-v1'||points?.schema!=='GEO-MUNICIPAL-PROTOTYPE-v1'||review.prototypeOnly!==true||points.prototypeOnly!==true||review.catalogVersion!==index.version||points.catalogVersion!==index.version||!Array.isArray(review.entries)||!Array.isArray(points.entries))return result;
   const offices=new Map(),badCodes=new Set();
   for(const o of points.entries){
-   if(!codeOK(o.code)||!pointOK(o.point)||o.state!=='verified-prototype'||o.crs!=='EPSG:4326'||!o.officialEvidence||!o.sourceURL||!o.attribution||!o.license||!o.name)continue;
+   if(!codeOK(o.code)||!pointOK(o.point)||!(o.state==='verified-prototype'||(points.displayPolicy==='GEO-MUNICIPAL-PIN-20261207-v2'&&o.state==='approximate-prototype'&&['approximate-p05','approximate-boundary','approximate-address'].includes(o.sourceKind)))||o.crs!=='EPSG:4326'||!o.officialEvidence||!o.sourceURL||!o.attribution||!o.license||!o.name)continue;
    if(offices.has(o.code))badCodes.add(o.code);
    offices.set(o.code,o);
   }

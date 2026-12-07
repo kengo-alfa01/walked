@@ -165,3 +165,15 @@ test('review9 remaining-candidate exact delta and all 329 prior entries preserve
  for(const [c,r] of rows){if(!add.has(c)){a.deepEqual(r,old.get(c));continue;}const x=v.results.find(y=>y.code===c),p=entries.get(c),q=input.selected.find(y=>y.code===c);a.ok(['hold','missing'].includes(old.get(c).status));a.equal(r.status,'verified-prototype');a.equal(x.officialAddressMatched,true);a.equal(x.insideBoundary,true);a.equal(x.vectorInsideBoundary,true);a.equal(x.sourceCode,c);a.deepEqual(p.point,q.point);a.deepEqual(r.representativePoint,p.point);a.equal(p.sourceSHA256,q.source.sha256);a.equal(x.vectorSource.sha256,q.vector.sha256);a.equal(x.officialURL,q.official[0]);a.ok(x.distanceMeters<=25);a.match(p.license,/PDL1.0/);}
  a.equal(N.counts['verified-prototype'],329+add.size);a.equal(v.targetVerified,34);a.deepEqual(v.remainingTargetCodes,['41202']);for(const c of ['41202','32206','46303','46304','47381',...input.deferred.map(x=>x.code)])a.equal(entries.has(c),false);
 });
+
+test('v2 nationwide display-only points and strict evidence preservation',()=>{
+  const d=require('../geo-municipal-review/municipal-display-points.json'),old=new Map(P.entries.map(e=>[e.code,e]));
+  a.equal(d.displayPolicy,'GEO-MUNICIPAL-PIN-20261207-v2');a.equal(d.entries.length,1892);a.deepEqual(d.entries.map(e=>e.code).sort(),reg.areas.map(e=>e.code).sort());
+  a.equal(d.entries.filter(e=>e.state==='verified-prototype').length,358);
+  for(const e of d.entries){if(old.has(e.code))a.deepEqual(e,old.get(e.code));else{a.equal(e.state,'approximate-prototype');a.ok(['approximate-p05','approximate-boundary'].includes(e.sourceKind));a.ok(e.attribution&&e.license&&e.sourceSHA256);}}
+  for(const c of ['41202','32206','46303','46304','47381'])a.equal(d.entries.find(e=>e.code===c).sourceKind,'approximate-boundary');
+  const g=groups(R,d);a.equal(g.size,35);a.equal([...g.values()].filter(x=>x.office).length,35);a.equal(new Set([...g.values()].flatMap(x=>x.sites.map(s=>s.id))).size,36);
+  a.equal(groups(R,{...d,displayPolicy:'wrong'}).get('41202').office,null);
+  for(const r of R.entries.filter(r=>r.disposition==='hold'))a.ok(![...g.values()].some(x=>x.sites.some(s=>s.id===r.siteId)));
+  a.equal(index.sites.size,606);a.equal([...index.sites.values()].filter(s=>s.publicPin).length,565);
+});
