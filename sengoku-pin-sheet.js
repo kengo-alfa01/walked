@@ -74,12 +74,17 @@
    // The existing source renderer constructs links and paragraphs from text nodes.
    const popup=renderContent(site);
    const sourceTitle=popup.querySelector('h3');
-   title.textContent=sourceTitle?.textContent||site.name;
+   const heading=sourceTitle?.textContent||site.name;
    sourceTitle?.remove();
-   scroll.replaceChildren(popup);
+   return openContent({id:site.siteId,title:heading,content:popup,risk:statusFor(site)==='red'});
+  }
+  function openContent({id,title:heading,content,risk=false}){
+   if(typeof id!=='string'||!id||!content)return false;
+   title.textContent=heading;
+   scroll.replaceChildren(content);
    scroll.scrollTop=0;
-   danger.hidden=statusFor(site)!=='red';
-   activeId=site.siteId;
+   danger.hidden=!risk;
+   activeId=id;
    viewport();
    map.closePopup();
    preventPageScroll();
@@ -102,7 +107,7 @@
   window.addEventListener('resize',()=>{if(isOpen())viewport();});
   window.visualViewport?.addEventListener('resize',()=>{if(isOpen())viewport();});
   window.visualViewport?.addEventListener('scroll',()=>{if(isOpen())viewport();});
-  return {isMobile,isOpen,open,close,get activeSiteId(){return activeId},element:root,scrollElement:scroll,
+  return {isMobile,isOpen,open,openContent,close,get activeSiteId(){return activeId},element:root,scrollElement:scroll,
    updateViewport:viewport};
  }
  return {create,MOBILE_QUERY};
