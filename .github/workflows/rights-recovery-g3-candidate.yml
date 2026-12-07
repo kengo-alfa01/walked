@@ -44,7 +44,7 @@ jobs:
           node <<'NODE'
           const fs=require('fs'),a=require('assert/strict');
           let t=fs.readFileSync('tests/common-recovery-v2.browser.cjs','utf8');
-          t=t.replaceAll('approved-c-20261206-recovery-v2-94','approved-c-20261206-normal-soma-95').replaceAll('556','565').replaceAll('555','564').replace('[94,1682,594,565,565]','[95,1699,606,565,565]').replace('base.related,98','base.related,103');
+          t=t.replaceAll('approved-c-20261206-recovery-v2-94','approved-c-20261207-rights-recovery-95').replace('length===556','length===554').replace('[94,1682,594,556,556]','[95,1699,606,554,554]').replace('length===555','length===553').replace('pins:556,noPin','pins:554,noPin').replace('base.related,98','base.related,103');
           t=t.replace("m.fire('click');const sheet=", "m.fire('click');if(sitePinSheet.activeSiteId==='municipal:overlap') [...sitePinSheet.element.querySelectorAll('.mpin-choice')].find(b=>b.textContent===s.name)?.click();const sheet=").replace("marker.fire('click');return {text:", "marker.fire('click');if(sitePinSheet.activeSiteId==='municipal:overlap') [...sitePinSheet.element.querySelectorAll('.mpin-choice')].find(b=>b.textContent===s.name)?.click();return {text:");
           const anchor='assert.deepEqual(errors,[]);';
           a.equal(t.split(anchor).length,2);
@@ -133,7 +133,7 @@ jobs:
           assert.deepEqual(errors,[]);
           console.log('NAV_KANA_BROWSER_PASS',label,JSON.stringify({initial:initial.length,expanded:expanded.length,regional}));
           `);
-          t=t.replaceAll('approved-c-20261206-normal-soma-95','approved-c-20261207-rights-recovery-95').replaceAll('565','554').replaceAll('564','553');
+          t=t.replace('sengokuPins.getLayers().length===565','sengokuPins.getLayers().length===554');
           fs.writeFileSync('tests/rights-normal-isolated.browser.cjs',t);
           NODE
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/soma-http.log 2>&1 &
