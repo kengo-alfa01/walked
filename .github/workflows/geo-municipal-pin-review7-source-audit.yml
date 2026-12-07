@@ -1,0 +1,64 @@
+name: GEO municipal review7 original source audit
+on:
+  push:
+    branches: [common/geo-municipal-pin-20261207]
+    paths: ['.github/workflows/geo-municipal-pin-review7-source-audit.yml']
+permissions:
+  contents: read
+jobs:
+  source-audit:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/geo-municipal-pin-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Re-fetch exact twelve public GSI tiles; fail closed on any byte mismatch
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures, datetime, hashlib, json, pathlib, re, urllib.parse, urllib.request
+          report=json.loads(pathlib.Path('geo-municipal-review/review7-validation-results.json').read_text())
+          assert report['schema']=='GEO-MUNICIPAL-REVIEW7-RESULT-v1'
+          expected={'13102','30383','30424','31384','31401','36203'}
+          assert len(report['results'])==6 and {x['code'] for x in report['results']}==expected
+          def check(row):
+              items=[]
+              for role,urlkey,hashkey,pat in [('facility','sourceURL','sourceSHA256',r'/xyz/experimental_pfpt/15/\d+/\d+\.geojson'),('vector','vectorURL','vectorSHA256',r'/xyz/experimental_bvmap/14/\d+/\d+\.pbf')]:
+                  url=row[urlkey]; parsed=urllib.parse.urlparse(url)
+                  assert parsed.scheme=='https' and parsed.netloc=='cyberjapandata.gsi.go.jp' and not parsed.query and re.fullmatch(pat,parsed.path)
+                  target=row[hashkey]; assert re.fullmatch(r'[a-f0-9]{64}',target)
+                  entry={'role':role,'url':url,'expectedSHA256':target,'match':False}
+                  try:
+                      req=urllib.request.Request(url,headers={'User-Agent':'NihonKenfuroku municipal office verification/1.0','Accept':'*/*'})
+                      with urllib.request.urlopen(req,timeout=20) as res:
+                          assert res.geturl()==url
+                          raw=res.read(16*1024*1024+1)
+                          assert len(raw)<=16*1024*1024
+                          entry.update(bytes=len(raw),actualSHA256=hashlib.sha256(raw).hexdigest(),lastModified=res.headers.get('Last-Modified'))
+                      entry['match']=entry['actualSHA256']==target
+                      if role=='facility':
+                          obj=json.loads(raw)
+                          entry['pointPresent']=any(f.get('geometry',{}).get('type')=='Point' and f['geometry']['coordinates']==row['sourcePoint'] for f in obj.get('features',[]))
+                          entry['match']=entry['match'] and entry['pointPresent']
+                  except Exception as e:
+                      entry.update(match=False,error=str(e))
+                  items.append(entry)
+              return {'code':row['code'],'name':row['name'],'tiles':items,'pass':all(x['match'] for x in items)}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+              results=list(pool.map(check,report['results']))
+          proof={'schema':'GEO-MUNICIPAL-REVIEW7-ORIGINAL-SOURCE-AUDIT-v1','checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':'Exact archived source SHA256 comparison only; not a new approval, independent address review, or surveying accuracy claim. Any mismatch requires re-extraction and review before release. No master edits.','results':results,'matchedTiles':sum(x['match'] for r in results for x in r['tiles']),'totalTiles':12}
+          out=pathlib.Path('.qa-artifacts');out.mkdir(exist_ok=True)
+          (out/'review7-original-source-audit.json').write_text(json.dumps(proof,ensure_ascii=False,indent=2)+'\n')
+          print(json.dumps(proof,ensure_ascii=False))
+          assert all(x['pass'] for x in results), 'Original tiles differ or are unavailable; hold for review'
+          PY
+      - name: Preserve original source audit proof
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: review7-original-source-audit
+          path: .qa-artifacts/review7-original-source-audit.json
+          include-hidden-files: true
+          if-no-files-found: error
