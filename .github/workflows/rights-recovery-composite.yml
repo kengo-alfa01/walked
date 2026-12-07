@@ -1,0 +1,91 @@
+name: Rights recovery composite simulation and residual asset disposition
+on:
+  push:
+    branches: [common/rights-recovery-20261207-v1]
+    paths: ['.github/workflows/rights-recovery-composite.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/rights-recovery-20261207-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify fixed master, scope and unchanged approved data
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --exit-code 16846973d8c40b4ac219fec1837a2c68472c967d -- sengoku/v2 data/c-release regional walked-core.js sengoku-v2-core.js regional-ui.js data/title-registry.json
+          git diff --exit-code 5d1ce6d95e3ec183426a8a46b5e00e1ab531e3cc -- geo-municipal-review/municipal-display-points.json geo-municipal-review/national-office-master.json geo-municipal-review/prototype-office-points.json geo-municipal-review/site-approval-review.json
+          grep -F 'const municipalRepRelease=null;' index.html
+          node scripts/export-c-release-ledger.cjs --check
+      - name: In-memory composite and regression checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .qa-artifacts
+          node --test tests/common-geo-precision.test.cjs tests/title-backup.test.cjs tests/municipal-representative.test.cjs tests/municipal-representative-release.test.cjs tests/rights-recovery-composite.test.cjs | tee .qa-artifacts/composite-qa-only.log
+      - name: Current Pages path reachability and exclusion proposal
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .qa-artifacts
+          python3 - <<'PY'
+          import subprocess,json,re,pathlib,hashlib,urllib.request,urllib.error,urllib.parse,concurrent.futures,collections
+          base='16846973d8c40b4ac219fec1837a2c68472c967d'
+          site='https://kengo-alfa01.github.io/walked/'
+          q=json.loads(pathlib.Path('tests/fixtures/rights-recovery-scope-qa-only.json').read_text())
+          assert q['notApproval'] is True and q['baseline']==base
+          ids=[x['siteId'] for x in q['targets']]
+          def git(*args):return subprocess.check_output(['git',*args])
+          paths=git('ls-tree','-r','--name-only','-z',base).decode().split('\0')
+          html=git('show',base+':index.html')
+          active='sengoku/v2/approved-c-20261206-normal-soma-95.json'
+          text_ext={'.json','.js','.cjs','.mjs','.html','.htm','.csv','.tsv','.txt','.md','.yml','.yaml','.xml','.geojson','.topojson','.webmanifest','.svg','.ts','.map','.css','.jsonl'}
+          rows=[]
+          for p in sorted(filter(None,paths)):
+              if pathlib.PurePosixPath(p).suffix.lower() not in text_ext:continue
+              b=git('show',base+':'+p)
+              found=[i for i in ids if i.encode() in b]
+              brand=bool(re.search(rb'mapfan',b,re.I))
+              if not (found or brand):continue
+              if p==active:action='replace-active-and-exclude-old-url'
+              elif p.startswith('data/c-release/'):action='replace-ledger-verify-identifier-only'
+              elif p=='index.html' or (pathlib.PurePosixPath(p).suffix in ('.js','.mjs','.css') and (p.encode() in html or (not '/' in p and (p.startswith('sengoku') or p.startswith('geo-'))))):
+                  action='runtime-dependency-check-and-redact-before-allow'
+              else:action='proposed-exclude-from-pages-stage-preserve-git'
+              rows.append({'path':p,'ids':found,'mapfanMention':brand,'baselineSHA256':hashlib.sha256(b).hexdigest(),'proposal':action})
+          assert len(rows)==24
+          def probe(row):
+              url=site+urllib.parse.quote(row['path'],safe='/')+'?rights-recovery-head='+base[:12]
+              req=urllib.request.Request(url,method='HEAD',headers={'Cache-Control':'no-cache','User-Agent':'NihonKenfuroku limited rights recovery preflight'})
+              try:
+                  with urllib.request.urlopen(req,timeout=12) as r:
+                      row.update({'httpStatus':r.status,'contentType':r.headers.get('Content-Type'),'lastModified':r.headers.get('Last-Modified')})
+              except urllib.error.HTTPError as e:row['httpStatus']=e.code
+              except Exception as e:row.update({'httpStatus':None,'error':str(e)[:120]})
+              return row
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:rows=list(pool.map(probe,rows))
+          counts=dict(collections.Counter(str(r['httpStatus']) for r in rows));proposals=dict(collections.Counter(r['proposal'] for r in rows))
+          # Only HEAD reachability, not a proof of actual bytes/rights. The next
+          # approved deploy must independently verify the exact new asset set.
+          result={'schema':'RIGHTS-RECOVERY-RESIDUAL-PROPOSAL-v1','baseline':base,'scope':'tracked baseline text paths; HEAD status only; not legal findings or a final exclusion grant','matchedPaths':len(rows),'httpStatusCounts':counts,'proposalCounts':proposals,'rows':rows,'publishPermission':False,'noCoordinateValues':True}
+          pathlib.Path('.qa-artifacts/residual-proposal.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+          print('RIGHTS_RESIDUAL_SUMMARY',json.dumps({k:v for k,v in result.items() if k!='rows'},ensure_ascii=False))
+          for r in rows:print('RIGHTS_RESIDUAL_PATH',json.dumps({k:r[k] for k in ('path','httpStatus','proposal','mapfanMention')},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rights-composite-and-residual-proposal
+          path: .qa-artifacts/
+          include-hidden-files: true
+          if-no-files-found: error
