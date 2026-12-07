@@ -1,0 +1,790 @@
+{
+  "schema": "RIGHTS-RECOVERY-20261207-v1-C-APPROVAL-INPUT-v1",
+  "baseline": "16846973d8c40b4ac219fec1837a2c68472c967d",
+  "approvedRows": "⑥4894:4904",
+  "checkedAt": "2026-12-07 JST",
+  "contentApprovalOnly": true,
+  "permissionToPublish": false,
+  "sourceSpreadsheetId": "1KirrKgmmK6j9boIzsOGlGqFAGVK7t8K5yoDvWsxfSsw",
+  "fixedPointSHA256": "a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d",
+  "fixedReviewBlob": "33f144eaea7a43c445372d228d6838720a20c5e5",
+  "targets": [
+    {
+      "managementRow": 50,
+      "legacyRow": 6,
+      "siteId": "sg2site-ieyasu-kunozan",
+      "name": "久能山東照宮・家康神廟（没後の埋葬地）",
+      "oldApprovalRow": 507,
+      "oldVersion": "v2",
+      "siteSheetRow": 59,
+      "code": "22102",
+      "personIds": [
+        "sg-a7bb09927601"
+      ],
+      "relationRows": [],
+      "approval": {
+        "sheetRow": 4894,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "72da127c805d80d6ded5e6aae6e791fdfb5a60a420643609ec5d53b23abce633",
+        "kind": "史跡",
+        "personId": "sg-a7bb09927601",
+        "sourceId": "sg2site-ieyasu-kunozan"
+      },
+      "precision": "none",
+      "approvalESHA256": "746fcb96ef91a6ff6e4ca853d7b869e8560e0afe08bcf6578f3b1e52c5b704ef",
+      "approvalNSHA256": "2d3a8a9aa9942e4080edce99fe963e4501773169657fff21b26fadd0dcd8c7f7",
+      "reviewEvidenceSHA256": "c3fa37b97c96c13d61b753691cdd76e077728d0538c96b7e894f5e12d5812567",
+      "sources": [
+        {
+          "row": 130,
+          "id": "sg2src-ieyasu-kunozan-shrine-history",
+          "url": "https://www.toshogu.or.jp/about/history.php",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 131,
+          "id": "sg2src-ieyasu-kunozan-shrine-grave",
+          "url": "https://www.toshogu.or.jp/worship/precincts.php",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 51,
+      "legacyRow": 7,
+      "siteId": "sg2site-ieyasu-oyama-council-tradition",
+      "name": "小山評定跡（後世の伝承史跡）",
+      "oldApprovalRow": 509,
+      "oldVersion": "v2",
+      "siteSheetRow": 61,
+      "code": "09208",
+      "personIds": [
+        "sg-a7bb09927601"
+      ],
+      "relationRows": [
+        80
+      ],
+      "approval": {
+        "sheetRow": 4895,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "5a0786d8629b6f911b6240585d07128acfc72a78528cbf5ee193d7b665caea6f",
+        "kind": "史跡",
+        "personId": "sg-a7bb09927601",
+        "sourceId": "sg2site-ieyasu-oyama-council-tradition"
+      },
+      "precision": "none",
+      "approvalESHA256": "15659e10379a29e23bbcaf1384b4de32838d121e899c4cd82a8649841195c7bb",
+      "approvalNSHA256": "4c532b9f3da46c7a2cde39cdf2de7269845236ca2aea67f0ec8f162f463ba390",
+      "reviewEvidenceSHA256": "fb649005c3dda4f7ba1ef87d9fbc2f7fd213bb9e4f43dc75cb25623a1313390a",
+      "sources": [
+        {
+          "row": 139,
+          "id": "sg2src-ieyasu-oyama-council-monument",
+          "url": "https://www.city.oyama.tochigi.jp/kankou-bunka/rekishi_bunka/bunkazai/page000031.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 135,
+          "id": "sg2src-ieyasu-oyama-campaign-1600",
+          "url": "https://www.city.oyama.tochigi.jp/kankou-bunka/rekishi_bunka/bunkazai/page000011.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 52,
+      "legacyRow": 8,
+      "siteId": "sg2site-masamune-kurokawa",
+      "name": "黒川城跡（のちの若松城・鶴ヶ城）",
+      "oldApprovalRow": 2718,
+      "oldVersion": "v3",
+      "siteSheetRow": 118,
+      "code": "07202",
+      "personIds": [
+        "sg-31e0e85d7a10",
+        "sg-master-0680",
+        "sg-added-new14-ashina-moriuji-20261120"
+      ],
+      "relationRows": [
+        161,
+        927,
+        943,
+        946,
+        1044,
+        1139
+      ],
+      "approval": {
+        "sheetRow": 4896,
+        "version": "v5",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "64120346313521713a72574bbdaee5f3165b5d01417936195d45c37d5592b573",
+        "kind": "史跡",
+        "personId": "sg-31e0e85d7a10",
+        "sourceId": "sg2site-masamune-kurokawa"
+      },
+      "precision": "none",
+      "approvalESHA256": "0499d55f589a19ce81cb93dcc3dec788fe18b939b202b97d26ff79078b178210",
+      "approvalNSHA256": "dd7ec2d5b109442461624c7128aca3c8b3e3aabdd45eaf3236625459acdb2de0",
+      "reviewEvidenceSHA256": "cb62bdd798129a9b0f01c0b75e509a5a52da85aa9a84c9981b100d3102dd749f",
+      "sources": [
+        {
+          "row": 263,
+          "id": "sg2src-masamune-aizu",
+          "url": "https://www.kw.city.aizuwakamatsu.fukushima.jp/docs/2012110600030/",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 254,
+          "id": "sg2src-masamune-museum-chron",
+          "url": "https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-21.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 53,
+      "legacyRow": 9,
+      "siteId": "sg2site-masamune-zuihoden",
+      "name": "瑞鳳殿（伊達政宗の没後埋葬・霊屋）",
+      "oldApprovalRow": 525,
+      "oldVersion": "v2",
+      "siteSheetRow": 128,
+      "code": "04101",
+      "personIds": [
+        "sg-31e0e85d7a10"
+      ],
+      "relationRows": [],
+      "approval": {
+        "sheetRow": 4897,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "af13bc85a3f911d2f5784edb0e942295039ccecb880144472b24f35a0ca793dd",
+        "kind": "史跡",
+        "personId": "sg-31e0e85d7a10",
+        "sourceId": "sg2site-masamune-zuihoden"
+      },
+      "precision": "none",
+      "approvalESHA256": "72cb098b6133276d4152c3adbce5a7ec44c23ecb148aebf862a7502912c40a23",
+      "approvalNSHA256": "2ea484ae4e3a8fb5272df7ff15a862391a0a6a5d958d886fbc6c00c7d18b6ab1",
+      "reviewEvidenceSHA256": "5129f2cbc64487073fbb0bf65cf5a281f26d5f9df48cc698cfeb1960ca742a22",
+      "sources": [
+        {
+          "row": 276,
+          "id": "sg2src-masamune-zuihoden",
+          "url": "https://www.zuihoden.com/document/qa/zuihoden/",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 258,
+          "id": "sg2src-masamune-sendai-museum-death",
+          "url": "https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-20.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 54,
+      "legacyRow": 10,
+      "siteId": "sg2site-motonari-tsutsumigaura",
+      "name": "包ヶ浦（厳島合戦・毛利軍上陸伝承地）",
+      "oldApprovalRow": 3149,
+      "oldVersion": "v4",
+      "siteSheetRow": 137,
+      "code": "34213",
+      "personIds": [
+        "sg-98139e31efb2"
+      ],
+      "relationRows": [
+        187
+      ],
+      "approval": {
+        "sheetRow": 4898,
+        "version": "v5",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "ee4ed00d315eb3e772bcd130e092948535d01f06ba95a6170426af31132591cb",
+        "kind": "史跡",
+        "personId": "sg-98139e31efb2",
+        "sourceId": "sg2site-motonari-tsutsumigaura"
+      },
+      "precision": "none",
+      "approvalESHA256": "17c9de7a4e14d64cf46077fec94e6bc92aec319e79e0b4079fcd1fd861324c3e",
+      "approvalNSHA256": "ffcbeb3eb4882409a50c1f186662e45794f891eab965929f20c412b29c7ff8e8",
+      "reviewEvidenceSHA256": "d6e2b63171ed3325f858fd01f2f3439b11726364a6b2c73e0ce7dbaf32d01560",
+      "sources": [
+        {
+          "row": 289,
+          "id": "sg2src-motonari-miyajima-battle",
+          "url": "https://www.miyajima.or.jp/history/gassen.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 291,
+          "id": "sg2src-motonari-miyajima-history",
+          "url": "https://www.miyajima.or.jp/history/miyajimahistory.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 55,
+      "legacyRow": 11,
+      "siteId": "sg2site-ujiyasu-toumyoji",
+      "name": "東明寺・川越夜戦跡（1546年合戦の市指定伝承地）",
+      "oldApprovalRow": 2725,
+      "oldVersion": "v3",
+      "siteSheetRow": 162,
+      "code": "11201",
+      "personIds": [
+        "sg-22f595e1c616"
+      ],
+      "relationRows": [
+        235
+      ],
+      "approval": {
+        "sheetRow": 4899,
+        "version": "v4",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "a3d7b80449c6ab8a53b79f62d901d9801a18885d4482b79b073b8ca21b2e0d48",
+        "kind": "史跡",
+        "personId": "sg-22f595e1c616",
+        "sourceId": "sg2site-ujiyasu-toumyoji"
+      },
+      "precision": "none",
+      "approvalESHA256": "95902e062a9caf2df16b8e74b769b5d43bfb071704dc6071b74bf506ee84e6ed",
+      "approvalNSHA256": "bfde64e8a09d00bd06a564ab26a26c60490b8fd262c12637d63a03e7c3405ac8",
+      "reviewEvidenceSHA256": "b4a8e3899134699a155980e85c9ea2ac80fab01522b8e7fbeb72ce05995a8316",
+      "sources": [
+        {
+          "row": 355,
+          "id": "sg2src-ujiyasu-kawagoe-toumyoji",
+          "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 356,
+          "id": "sg2src-ujiyasu-kawagoe-night",
+          "url": "https://www.city.kawagoe.saitama.jp/shisei/mayor/1018956.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 56,
+      "legacyRow": 12,
+      "siteId": "sg2site-yoshiaki-ichijoin",
+      "name": "興福寺一乗院跡（覚慶が入った旧門跡寺院）",
+      "oldApprovalRow": 2017,
+      "oldVersion": "v2",
+      "siteSheetRow": 240,
+      "code": "29201",
+      "personIds": [
+        "sg-master-0077"
+      ],
+      "relationRows": [
+        384,
+        385
+      ],
+      "approval": {
+        "sheetRow": 4900,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "3824b90a6fb8d8a2f925e259e03daa4094ab565f007b2de69abec5f108f763da",
+        "kind": "史跡",
+        "personId": "sg-master-0077",
+        "sourceId": "sg2site-yoshiaki-ichijoin"
+      },
+      "precision": "none",
+      "approvalESHA256": "096fdc3ae0efe22702225574ec1b6d8fc38ae24f33a949fc640d316d7ec1a765",
+      "approvalNSHA256": "738c900346c4bffe49a25cc36acf09b814b129eaf6a79752db988897ac89e79c",
+      "reviewEvidenceSHA256": "e9a20ff1517c7e525c44051920eaed459d2914403ca17e5b6ff64733aaaaf39a",
+      "sources": [
+        {
+          "row": 703,
+          "id": "sg2src-yoshiaki-kotobank-life",
+          "url": "https://kotobank.jp/word/%E8%B6%B3%E5%88%A9%E7%BE%A9%E6%98%AD-14542",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 714,
+          "id": "sg2src-yoshiaki-nara-ichijoin-history",
+          "url": "https://www.city.nara.lg.jp/site/bunkazai/221035.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 57,
+      "legacyRow": 13,
+      "siteId": "sg2site-rikyu-nanshuji",
+      "name": "南宗寺（千利休ゆかりの禅寺）",
+      "oldApprovalRow": 4138,
+      "oldVersion": "v3",
+      "siteSheetRow": 304,
+      "code": "27141",
+      "personIds": [
+        "sg-31e7289f7720"
+      ],
+      "relationRows": [
+        545
+      ],
+      "approval": {
+        "sheetRow": 4901,
+        "version": "v4",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "91440e0fc2f9bfff1b42a1cfae461536be10f49ef119c4c03fe9927018994b5a",
+        "kind": "史跡",
+        "personId": "sg-31e7289f7720",
+        "sourceId": "sg2site-rikyu-nanshuji"
+      },
+      "precision": "none",
+      "approvalESHA256": "002d391a3c8c5fe7703b8b65f5dbb9e68863b5b773feece03ee33829ad2b14d3",
+      "approvalNSHA256": "eb69dab0fa98530bab05e7d5e28e82a8e53c9d312e74e89ac03b27838247e283",
+      "reviewEvidenceSHA256": "17d268d06e793779537ce4ecdc158b152f4d5edb6a94e43d574094c217da3c61",
+      "sources": [
+        {
+          "row": 1149,
+          "id": "sg2src-rikyu-sakai-nanshuji-20261109",
+          "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/jinja.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 1143,
+          "id": "sg2src-rikyu-omotesenke-1571-1580-20261109",
+          "url": "https://www.omotesenke.jp/chanoyu/nenpyo/r_nenpyo_4_1.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 1968,
+          "id": "sg2src-a13-rikyu-jissoan-sakailibrary-20261121",
+          "url": "https://www.lib-sakai.jp/kyoudo/sakai_taikan/sakaiTaikan_11.htm",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 58,
+      "legacyRow": 14,
+      "siteId": "sg2site-rikyu-jukoin",
+      "name": "大徳寺聚光院（千利休の墓所）",
+      "oldApprovalRow": 4142,
+      "oldVersion": "v3",
+      "siteSheetRow": 308,
+      "code": "26101",
+      "personIds": [
+        "sg-31e7289f7720"
+      ],
+      "relationRows": [
+        552
+      ],
+      "approval": {
+        "sheetRow": 4902,
+        "version": "v4",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "b75ddf458d39d368496363fd0b16fa751206b1fba3600981c40c24094a7ad55d",
+        "kind": "史跡",
+        "personId": "sg-31e7289f7720",
+        "sourceId": "sg2site-rikyu-jukoin"
+      },
+      "precision": "none",
+      "approvalESHA256": "e4acbc921ea68a667275839f84a0f367c77e6435f86cc07320639857004ccc01",
+      "approvalNSHA256": "e73fc6f65e87e983d05e4a89df37287c15a099442897b846b1e1dff20c2bbcf7",
+      "reviewEvidenceSHA256": "62a1826007cbeebd8f8b414b17da0dc8cc0a019cbad71d3a9b0b5421a0c2e7d5",
+      "sources": [
+        {
+          "row": 1157,
+          "id": "sg2src-rikyu-kyoto-jukoin-20261109",
+          "url": "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=21",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 1144,
+          "id": "sg2src-rikyu-omotesenke-1581-1590-20261109",
+          "url": "https://www.omotesenke.jp/chanoyu/nenpyo/r_nenpyo_5_2.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 1158,
+          "id": "sg2src-rikyu-omotesenke-after-20261109",
+          "url": "https://www.omotesenke.jp/chanoyu/7_2_31b.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 59,
+      "legacyRow": 15,
+      "siteId": "sg2site-a-iehisa-okuchi-castle",
+      "name": "大口城跡（1569年島津氏の大口攻略）",
+      "oldApprovalRow": 2070,
+      "oldVersion": "v2",
+      "siteSheetRow": 313,
+      "code": "46224",
+      "personIds": [
+        "sg-41b3835895a3",
+        "sg-added-sagara-yoshihi-20261119"
+      ],
+      "relationRows": [
+        561,
+        1107
+      ],
+      "approval": {
+        "sheetRow": 4903,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "71c06b673bb4e1aee655a0605ceb85aea0843e7844438b9a93e3f9161128f0ff",
+        "kind": "史跡",
+        "personId": "sg-41b3835895a3",
+        "sourceId": "sg2site-a-iehisa-okuchi-castle"
+      },
+      "precision": "none",
+      "approvalESHA256": "b3256618ef8ecc4e776e3636f079ad216384903ef6ca25a3fd8064256bf2344d",
+      "approvalNSHA256": "256a1582daca3189dc6c74f27a61ff605082160e0d39e626adcc46ceadffb36b",
+      "reviewEvidenceSHA256": "fcc9fe094fdf53a93de4d5e0875cd4a4925178dcd9966a0fe315fdb1676b3d95",
+      "sources": [
+        {
+          "row": 1184,
+          "id": "sg2src-a-iehisa-isa-okuchi-site-20261109",
+          "url": "https://www.city.isa.kagoshima.jp/blog/info-prompt/info-niro500/71943/",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        },
+        {
+          "row": 1177,
+          "id": "sg2src-a-iehisa-miyazaki-niina-2017-20261109",
+          "url": "https://www2.lib.pref.miyazaki.lg.jp/07_history/040/010/040/44_1.pdf",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    },
+    {
+      "managementRow": 60,
+      "legacyRow": 16,
+      "siteId": "sg2site-a-kazumasu-hinaga-koshoji-20261111",
+      "name": "日永興正寺（滝川一益寄進状の伝来寺）",
+      "oldApprovalRow": 3330,
+      "oldVersion": "v3",
+      "siteSheetRow": 328,
+      "code": "24202",
+      "personIds": [
+        "sg-6b9e823e7bf5"
+      ],
+      "relationRows": [
+        584
+      ],
+      "approval": {
+        "sheetRow": 4904,
+        "version": "v4",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "bc92d27758517effd8cebcbb70ce6ce0e5a796e3b140f71fe5726b134d7d06ab",
+        "kind": "史跡",
+        "personId": "sg-6b9e823e7bf5",
+        "sourceId": "sg2site-a-kazumasu-hinaga-koshoji-20261111"
+      },
+      "precision": "none",
+      "approvalESHA256": "bea6f6b18e04a0a52a200cde14ec4dc64185ee99046b70cf1275becc4a93d7e5",
+      "approvalNSHA256": "2412cbce4bcbce6e3925692709f844637e0d9695b1b0f0b433a158dba7d5a82f",
+      "reviewEvidenceSHA256": "b1e01dc96ebe44d1722f4c5de2771bb281838faba1842b879236555dcc70a7fd",
+      "sources": [
+        {
+          "row": 1294,
+          "id": "sg2src-a-kazumasu-yokkaichi-20261111",
+          "url": "https://www.city.yokkaichi.lg.jp/www/contents/1616648028915/index.html",
+          "verified": "本文確認済",
+          "rights": "条件付き"
+        }
+      ]
+    }
+  ],
+  "existingGrey": [
+    {
+      "siteId": "sg2site-a-anegakoji-ema_grave-20261125",
+      "approvalRow": 4569,
+      "version": "v1",
+      "reviewEvidenceSHA256": "31c3fae0e78c463271f32fcf7e0706bda6cbcd47f1d5f0848967458239e805f7"
+    },
+    {
+      "siteId": "sg2site-a-anegakoji-yoka-20261125",
+      "approvalRow": 4568,
+      "version": "v1",
+      "reviewEvidenceSHA256": "f1d091aa1a57027e43a6dddb09081413e87cc8eb915665bb9b9542962d7d6594"
+    },
+    {
+      "siteId": "sg2site-a-arima-exile-20261127",
+      "approvalRow": 4643,
+      "version": "v3",
+      "reviewEvidenceSHA256": "1519295fd150fbc71e458dfc110409f66644c71c101a35a7d4761baa39d70f8b"
+    },
+    {
+      "siteId": "sg2site-a-arima-kazusa-20261127",
+      "approvalRow": 4636,
+      "version": "v2",
+      "reviewEvidenceSHA256": "0f775aa001111b5ab2de299b7e75dfc3d049d07590185aec24696501713c3218"
+    },
+    {
+      "siteId": "sg2site-a-arima-seminario-20261127",
+      "approvalRow": 4635,
+      "version": "v2",
+      "reviewEvidenceSHA256": "f356059ee13dd1e2e14c049a1f086fef42c7edb8014393f4a90972faebc210af"
+    },
+    {
+      "siteId": "sg2site-a-dosetsu-kitano-camp-20261111",
+      "approvalRow": 3337,
+      "version": "v3",
+      "reviewEvidenceSHA256": "7e8309417ddb1cb0a0cfb9092530523cdd06ec87981cb2f019f12815aefdcb1c"
+    },
+    {
+      "siteId": "sg2site-a-hirotsuna-takouhara-20261125",
+      "approvalRow": 4529,
+      "version": "v1",
+      "reviewEvidenceSHA256": "d1c104406940de95c149f4473969b9a471a31603418d73b1b7fde007085e54fb"
+    },
+    {
+      "siteId": "sg2site-a-joun-head-mound-20261111",
+      "approvalRow": 3326,
+      "version": "v3",
+      "reviewEvidenceSHA256": "716dfc5d67652e6c9eb6bfe1ab6f793a1b826d4be4329fb7e0ab389bece3a5b3"
+    },
+    {
+      "siteId": "sg2site-a-joun-homan-20261111",
+      "approvalRow": 3325,
+      "version": "v3",
+      "reviewEvidenceSHA256": "f83699194d1455adb00e7080705a88d245d8e53682dcfb1ce50535efe2ff92bf"
+    },
+    {
+      "siteId": "sg2site-a-kazumasu-kannagawa-20261111",
+      "approvalRow": 3328,
+      "version": "v3",
+      "reviewEvidenceSHA256": "b40d91fb9bbcac8d94e140b4d05e4f751cc2d183d504c9ab5288bd7e435ab697"
+    },
+    {
+      "siteId": "sg2site-a-kazumasu-otakiji-20261111",
+      "approvalRow": 3331,
+      "version": "v3",
+      "reviewEvidenceSHA256": "eba20f48fcdaba5c7f0670b927e97341d2d9c7dce6262c24ac01c3d556edab66"
+    },
+    {
+      "siteId": "sg2site-a-muneshige-egami-yain-20261111",
+      "approvalRow": 3340,
+      "version": "v2",
+      "reviewEvidenceSHA256": "33e43df17727ebb339470d7047e24c06a83d3c99f5bdc61cabf365bd10984034"
+    },
+    {
+      "siteId": "sg2site-a-nabe-birth-honjo-20261114",
+      "approvalRow": 3359,
+      "version": "v1",
+      "reviewEvidenceSHA256": "09bf016c289a8c297f361be2cb704b817a31ad60dd63276954b874a5f2995baa"
+    },
+    {
+      "siteId": "sg2site-a-rikyu-old-myokakuji-20261109",
+      "approvalRow": 3323,
+      "version": "v3",
+      "reviewEvidenceSHA256": "5fdfd51d57b5061d48f85d26c95cad24130cba7ef44cc9a1c5e780d07fd904ce"
+    },
+    {
+      "siteId": "sg2site-a-soma-ennouji-2026-11-28",
+      "approvalRow": 4678,
+      "version": "v2",
+      "reviewEvidenceSHA256": "a5ba81a6d33cd9adf8b25e439881ea1209fed47b24bee6375622fd6d30338b6e"
+    },
+    {
+      "siteId": "sg2site-a-soma-kinsyoji-2026-11-28",
+      "approvalRow": 4677,
+      "version": "v2",
+      "reviewEvidenceSHA256": "030f1cc5387cf4087c700744cea8e8a8cc3b5492dad3cdda9228ddb9c0ad1e2a"
+    },
+    {
+      "siteId": "sg2site-a-soma-somahi-2026-11-28",
+      "approvalRow": 4679,
+      "version": "v1",
+      "reviewEvidenceSHA256": "eb0138164d1f496b7f99e806afcb35f5dadfdffed39196dc5ffc96a0c8ee4c38"
+    },
+    {
+      "siteId": "sg2site-a18-nobutora-kawarabe-1531-20261121",
+      "approvalRow": 4449,
+      "version": "v1",
+      "reviewEvidenceSHA256": "afb1c4762673588afdff38eec98c8df0e53aa16b8c2e8a38a51f44c30b8a6bed"
+    },
+    {
+      "siteId": "sg2site-a20-dosetsu-ikinomatsubara-20261121",
+      "approvalRow": 3985,
+      "version": "v1",
+      "reviewEvidenceSHA256": "6e837f3ab6642e03b59c83b0572a0628a1c8ad7c1b325986ac4624b217616e8f"
+    },
+    {
+      "siteId": "sg2site-a26-nabe-korean-potter-memorial-20261121",
+      "approvalRow": 3952,
+      "version": "v1",
+      "reviewEvidenceSHA256": "2b904af9c62a89c29ffc8f6ee1e1efe37a8f0bc0c6b597889aa6023ee2d67192"
+    },
+    {
+      "siteId": "sg2site-a43-ishida-nagoya-camp-20261121",
+      "approvalRow": 3927,
+      "version": "v1",
+      "reviewEvidenceSHA256": "31f8a942a171157c484bc78f7f1182b1aa8c4b69d975031a4b6848d6930b2457"
+    },
+    {
+      "siteId": "sg2site-a44-miyoshi-eguchi-battle-castle-20261121",
+      "approvalRow": 4451,
+      "version": "v2",
+      "reviewEvidenceSHA256": "b6454008019fb853af528056466b23239c11830b77deb09a7c82bb578b0a63ff"
+    },
+    {
+      "siteId": "sg2site-a45-asakura-gosho-anyo-20261121",
+      "approvalRow": 3981,
+      "version": "v1",
+      "reviewEvidenceSHA256": "2e1c51509ec04369cff2df1633bbdfd2588a2ca42c7e2fe7c1971a208e1673a3"
+    },
+    {
+      "siteId": "sg2site-a45-asakura-tonezaka-wide-20261121",
+      "approvalRow": 3928,
+      "version": "v1",
+      "reviewEvidenceSHA256": "e22765a02544696b4136a96ecdc040121af4a2d54abfbece8e0d5b90061b27d1"
+    },
+    {
+      "siteId": "sg2site-a47-ujiteru-kurihashi-20261121",
+      "approvalRow": 3931,
+      "version": "v1",
+      "reviewEvidenceSHA256": "3ecc6edd879ec2259e999d7e6c604ea3c1ac77c58158b276e55b318a72feac5f"
+    },
+    {
+      "siteId": "sg2site-a48-satake-tenno-yakata-20261121",
+      "approvalRow": 3960,
+      "version": "v1",
+      "reviewEvidenceSHA256": "d739db2d2d050bc0155fc3bf42d59b9635db983b96b631217f834b44778fdd9f"
+    },
+    {
+      "siteId": "sg2site-a50-sagara-usonohara-battle-20261121",
+      "approvalRow": 3975,
+      "version": "v1",
+      "reviewEvidenceSHA256": "98cf0765a314e22945142070933ffd93e4fb45aac579552a61c891cd6186744f"
+    },
+    {
+      "siteId": "sg2site-a53-oda-fujisawa-castle-20261121",
+      "approvalRow": 3990,
+      "version": "v1",
+      "reviewEvidenceSHA256": "13ff8033c2e3e2607e72d95e0b00357539cc88e8a53363c001623bbab8ae8c04"
+    },
+    {
+      "siteId": "sg2site-a54-ando-pushiko-tegata-20261121",
+      "approvalRow": 3936,
+      "version": "v1",
+      "reviewEvidenceSHA256": "ede269b3ec2d3290ce528247f90700e0c3ca0de14f7c3592e0034846019b38ba"
+    },
+    {
+      "siteId": "sg2site-a55-tozawa-akeno-battle-20261121",
+      "approvalRow": 3992,
+      "version": "v1",
+      "reviewEvidenceSHA256": "4b35cc2e5d087f400651d9b7ecdddc732d391a4c1a4b0b33964ab75f2a244352"
+    },
+    {
+      "siteId": "sg2site-a55-tozawa-karamatsuno-battle-20261121",
+      "approvalRow": 3993,
+      "version": "v1",
+      "reviewEvidenceSHA256": "a1e5589d3053d179d220bc5f63532b876299626313a8f0a210ce5fcceb336b75"
+    },
+    {
+      "siteId": "sg2site-a56-sogo-nakatomigawa-battle-20261121",
+      "approvalRow": 3937,
+      "version": "v1",
+      "reviewEvidenceSHA256": "9e963f97c924b9548fe1f467ea68f5058a9667c3a31c2e887563e9b677af4b32"
+    },
+    {
+      "siteId": "sg2site-a56-sogo-shikakuji-hara-20261121",
+      "approvalRow": 3938,
+      "version": "v1",
+      "reviewEvidenceSHA256": "700f946bb66ab9d33e80b803004d807061b9e037d8b3bbefd52638948482307e"
+    },
+    {
+      "siteId": "sg2site-a57-soteki-kuzuryu-nakanogo-20261121",
+      "approvalRow": 3939,
+      "version": "v1",
+      "reviewEvidenceSHA256": "4c85ae7ced4b864e9edc1557653267b409377be2a0b96cb4602290aa366c2ebe"
+    },
+    {
+      "siteId": "sg2site-a59-ashina-nakaji-battle-20261121",
+      "approvalRow": 3995,
+      "version": "v1",
+      "reviewEvidenceSHA256": "cd48f9c570022c793f0a17231d06cfd7c6e1a0a221b2758ba1b955cc81bf0a07"
+    },
+    {
+      "siteId": "sg2site-a61-sogo-graves-takamatsu-20261121",
+      "approvalRow": 3997,
+      "version": "v1",
+      "reviewEvidenceSHA256": "ab922337df099f47780cf2e113d95da3d5c36d10331c9fbef3eeb42f3e84cdc7"
+    }
+  ],
+  "excludedGrey": [
+    "sg2site-a-kiyomasa-honmyoji-20261115",
+    "sg2site-a-kiyomasa-uto-castle-20261115",
+    "sg2site-a-tamenobu-asaseishi-20261112",
+    "sg2site-a-tamenobu-daikoji-20261112",
+    "sg2site-iehisa-ten-shoji"
+  ]
+}
