@@ -2,7 +2,9 @@ name: GEO municipal representative isolated regression
 on:
   push:
     branches: [common/geo-municipal-pin-20261207]
-    paths: ['.github/workflows/geo-municipal-pin-qa.yml','municipal-representative-pins.js','municipal-representative-pins.css','sengoku-pin-sheet.js','index.html','tests/municipal-representative*.cjs']
+    paths: ['.github/workflows/geo-municipal-pin-qa.yml','municipal-representative-pins.js','municipal-representative-pins.css','sengoku-pin-sheet.js','index.html','tests/municipal-representative*.cjs','geo-municipal-review/national-office-master.json','geo-municipal-review/prototype-office-points.json','geo-municipal-review/site-approval-review.json']
+# Data pushes made by the GitHub Actions token do not trigger further workflows.
+# For each such generated delta, explicitly launch QA using a new isolated workflow commit.
 permissions:
   contents: read
 jobs:
