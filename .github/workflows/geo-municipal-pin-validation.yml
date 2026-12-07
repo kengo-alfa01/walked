@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Boundary verification with game-pinned data and official address evidence
+      - name: Boundary verification with game-pinned data and complete priority address evidence
         run: |
           set -euo pipefail
           python -m pip install --disable-pip-version-check shapely==2.0.7
