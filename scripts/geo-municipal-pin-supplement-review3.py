@@ -85,6 +85,18 @@ try:
     elif re.search(r"JGD\s*2011|日本測地系2011",s,re.I):datum="EPSG:6668"
     elif "世界測地系" in s:datum="world-geodetic-system-unspecified-realization"
     else:datum=None
+    # Public-facility list is explicitly categorized as standard ODS by its
+    # official catalogue. The linked GIF geographic coordinate rule uses JGD2011
+    # for general administrative data (unchanged principle from 2019/2022).
+    # This is documented format-level evidence, not a claim that the individual
+    # CSV has an explicit measured datum. Preserve this distinction.
+    if datum is None and "GIF" in s and "地理座標" in s:
+        gif="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/fe5f0631-c978-42db-8416-6759cfa7e53a/54b95da8/20241001_policies_development_management_outline_02.pdf"
+        graw=urllib.request.urlopen(urllib.request.Request(gif,headers={"User-Agent":"NihonKenfuroku source audit/1.0"}),timeout=45).read()
+        assert graw.startswith(b"%PDF")
+        fmt["gifEvidence"]={"url":gif,"sha256":hashlib.sha256(graw).hexdigest(),"page":2,"rule":"一般行政事務の座標参照系はJGD2011を原則とする","revision":"2024-09-30; 2022 principle retained","priorRuleURL":"https://cio.go.jp/sites/default/files/uploads/documents/1015-4_gyousei_data_model_geo.pdf","priorRulePage":1,"datasetStandardClassification":"https://opendata.pref.shizuoka.jp/dataset/10980.html","qualification":"公式カタログの自治体標準ODS分類およびGIF標準に基づく表示用変換。個別CSVの実測測地系・測定時期は未記載。公開承認は別。"}
+        datum="EPSG:6668"
+        fmt["datumBasis"]="standard-ODS-GIF-default-not-file-declared"
     fmt["datum"]=datum
 except Exception as e:datum=None;fmt["error"]=str(e)
 # Only explicit WGS84 or JGD2011 in the standard permits direct prototype use.
@@ -98,7 +110,7 @@ for c,name,rid,address in wards:
     if datum in ("EPSG:4326","EPSG:6668"):
         if datum=="EPSG:6668":p=list(Transformer.from_crs(6668,4326,always_xy=True).transform(*p))
         if inside(c,p):
-            promote(c,base(c,name,p,url,h["url"],"2024-02-28",h["sha256"],"CC BY 2.1 JP","浜松市「公共施設一覧」を区役所の抽出・行政区コード照合に利用（CC BY 2.1 日本 https://creativecommons.org/licenses/by/2.1/jp/）"),ev,"公式公共施設CSV・現行区役所住所・行政界・標準測地系確認")
+            promote(c,base(c,name,p,url,h["url"],"2024-02-28",h["sha256"],"CC BY 2.1 JP","浜松市「公共施設一覧」を区役所の抽出・行政区コード照合に利用（CC BY 2.1 日本 https://creativecommons.org/licenses/by/2.1/jp/）"),ev,"公式公共施設CSV・現行区役所住所・行政界・標準ODS/GIF座標規則照合（個別測地系未記載、隔離表示用）")
             continue
     ev["decision"]="hold";ev["reason"]="明示的な測地系または行政界の確認が不足。座標未採用。"
     rows[c]["supplementReview"]=ev;held.append(c)
