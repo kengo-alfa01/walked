@@ -8,7 +8,7 @@ const groups=(r=R,p=P,selected=null,owned=new Set(),idx=index)=>M.build(idx,r,p,
 test('fixed production input bytes and nationwide inventory',()=>{
  a.equal(sha(fs.readFileSync('sengoku/v2/approved-c-20261206-normal-soma-95.json')),'bb2dcd87b0788ee46fac88ef2ed7659d083f53064655d88f53e05c4f092fe0f0');
  a.deepEqual([index.people.size,index.histories.size,index.sites.size,[...index.sites.values()].filter(x=>x.publicPin).length],[95,1699,606,565]);
- a.deepEqual([N.entries.length,new Set(N.entries.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,7);
+ a.deepEqual([N.rows.length,new Set(N.rows.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,7);
 });
 test('actual reviewed sites, grouping and missing office fallback',()=>{
  const g=groups(),display=[...g.values()].filter(x=>x.office);a.equal(g.size,35);a.equal(display.length,7);
