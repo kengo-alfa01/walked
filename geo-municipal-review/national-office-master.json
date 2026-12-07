@@ -1,6 +1,6 @@
 {
   "schema": "GEO-MUNICIPAL-OFFICE-MASTER-v1",
-  "version": "20261207-review1",
+  "version": "20261207-review2",
   "prototypeOnly": true,
   "catalogRegistry": "municipalities-2025-stage1",
   "registrySHA256": "fbbdc633b2538d7cb9b40ad5bc08595a03653b5c26cd6b676cabe2a4692bc0ad",
@@ -13,9 +13,9 @@
   "license": "CC BY 4.0 (2022版のみ)",
   "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
   "counts": {
-    "hold": 1866,
+    "hold": 1842,
     "missing": 19,
-    "verified-prototype": 7
+    "verified-prototype": 31
   },
   "structuralCounts": {
     "unique-structural": 1868,
@@ -7224,10 +7224,13 @@
       "code": "05201",
       "name": "秋田市",
       "prefecture": "秋田県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        140.1025239,
+        39.719923
+      ],
       "officeChecks": [
         {
           "facility": "秋田市役所",
@@ -7242,7 +7245,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "05201",
+        "address": "秋田市山王1-1-1",
+        "officialAddress": "秋田市山王一丁目1-1",
+        "sourceURL": "https://www.city.akita.lg.jp/shisetsu/shikanren/1011170/1006447.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "05202",
@@ -7272,10 +7283,13 @@
       "code": "05203",
       "name": "横手市",
       "prefecture": "秋田県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        140.5666625,
+        39.3137653
+      ],
       "officeChecks": [
         {
           "facility": "横手市役所",
@@ -7290,7 +7304,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "05203",
+        "address": "横手市中央町8-2",
+        "officialAddress": "横手市中央町8番2号",
+        "sourceURL": "https://www.city.yokote.lg.jp/shisetsu/1001525/1003685.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "05204",
@@ -7427,10 +7449,13 @@
       "code": "05212",
       "name": "大仙市",
       "prefecture": "秋田県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        140.4754536,
+        39.4530733
+      ],
       "officeChecks": [
         {
           "facility": "大仙市役所",
@@ -7445,7 +7470,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "05212",
+        "address": "大仙市大曲花園町1-1",
+        "officialAddress": "大仙市大曲花園町1番1号",
+        "sourceURL": "https://www.city.daisen.lg.jp/archive/contents-14100",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "05213",
@@ -8698,10 +8731,13 @@
       "code": "07203",
       "name": "郡山市",
       "prefecture": "福島県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        140.3593082,
+        37.4003768
+      ],
       "officeChecks": [
         {
           "facility": "郡山市役所",
@@ -8716,7 +8752,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "07203",
+        "address": "郡山市朝日1-23-7",
+        "officialAddress": "郡山市朝日一丁目23番7号",
+        "sourceURL": "https://www.city.koriyama.lg.jp/soshiki/1/6188.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "07204",
@@ -8746,10 +8790,13 @@
       "code": "07205",
       "name": "白河市",
       "prefecture": "福島県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        140.2109385,
+        37.1263767
+      ],
       "officeChecks": [
         {
           "facility": "白河市役所",
@@ -8764,7 +8811,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "07205",
+        "address": "白河市字八幡小路7-1",
+        "officialAddress": "白河市八幡小路7番地1",
+        "sourceURL": "https://www.city.shirakawa.fukushima.jp/page/page006375.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "07207",
@@ -10127,10 +10182,13 @@
       "code": "08203",
       "name": "土浦市",
       "prefecture": "茨城県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        140.2034493,
+        36.0784486
+      ],
       "officeChecks": [
         {
           "facility": "茨城町役場",
@@ -10157,7 +10215,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "08203",
+        "address": "土浦市大和町9-1",
+        "officialAddress": "土浦市大和町9番1号",
+        "sourceURL": "https://www.city.tsuchiura.lg.jp/shisei/choshaannai/honchoshaannai/page023536.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "08204",
@@ -11075,10 +11141,13 @@
       "code": "08542",
       "name": "五霞町",
       "prefecture": "茨城県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        139.7458381,
+        36.1141154
+      ],
       "officeChecks": [
         {
           "facility": "五霞町役場",
@@ -11093,7 +11162,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "08542",
+        "address": "五霞町大字小福田1162-1",
+        "officialAddress": "五霞町大字小福田1162番地1",
+        "sourceURL": "https://www.town.goka.lg.jp/section.php",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "08546",
@@ -14204,10 +14281,13 @@
       "code": "11385",
       "name": "上里町",
       "prefecture": "埼玉県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        139.1449049,
+        36.2515995
+      ],
       "officeChecks": [
         {
           "facility": "上里町役場",
@@ -14222,7 +14302,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "11385",
+        "address": "上里町大字七本木5518",
+        "officialAddress": "上里町七本木5518番地",
+        "sourceURL": "https://www.town.kamisato.saitama.jp/4050.htm",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "11408",
@@ -20430,10 +20518,13 @@
       "code": "18202",
       "name": "敦賀市",
       "prefecture": "福井県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        136.0582178,
+        35.642463
+      ],
       "officeChecks": [
         {
           "facility": "敦賀市役所",
@@ -20448,7 +20539,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "18202",
+        "address": "敦賀市中央町2-1-1",
+        "officialAddress": "敦賀市中央町2丁目1番1号",
+        "sourceURL": "https://www.city.tsuruga.lg.jp/page/4159.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "18204",
@@ -20574,10 +20673,13 @@
       "code": "18209",
       "name": "越前市",
       "prefecture": "福井県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        136.1686733,
+        35.9034708
+      ],
       "officeChecks": [
         {
           "facility": "越前市役所",
@@ -20592,7 +20694,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "18209",
+        "address": "越前市府中1-13-7",
+        "officialAddress": "越前市府中一丁目13－7",
+        "sourceURL": "https://www.city.echizen.lg.jp/office/010/060/index.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "18210",
@@ -20934,10 +21044,13 @@
       "code": "19207",
       "name": "韮崎市",
       "prefecture": "山梨県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        138.4461696,
+        35.7088988
+      ],
       "officeChecks": [
         {
           "facility": "韮崎市役所",
@@ -20952,7 +21065,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "19207",
+        "address": "韮崎市水神1-3-1",
+        "officialAddress": "韮崎市水神1丁目3番1号",
+        "sourceURL": "https://www.city.nirasaki.lg.jp/soshikiichiran/zaimuseisakuka/seisakutyouseitanto/1/1496.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "19208",
@@ -27608,10 +27729,13 @@
       "code": "25203",
       "name": "長浜市",
       "prefecture": "滋賀県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        136.2781913,
+        35.380602
+      ],
       "officeChecks": [
         {
           "facility": "長浜市役所",
@@ -27626,7 +27750,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "25203",
+        "address": "長浜市八幡東町632",
+        "officialAddress": "長浜市八幡東町632番地",
+        "sourceURL": "https://www.city.nagahama.lg.jp/0000002524.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "25204",
@@ -28088,10 +28220,13 @@
       "code": "26104",
       "name": "京都市中京区",
       "prefecture": "京都府",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        135.751348,
+        35.0099778
+      ],
       "officeChecks": [
         {
           "facility": "京都市役所",
@@ -28118,7 +28253,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "26104",
+        "address": "京都市中京区西堀川通御池下る西三坊堀川町521",
+        "officialAddress": "京都市中京区西堀川通御池下る西三坊堀川町521番地",
+        "sourceURL": "https://www.city.kyoto.lg.jp/nakagyo/page/0000218842.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "26105",
@@ -29108,10 +29251,13 @@
       "code": "27114",
       "name": "大阪市東淀川区",
       "prefecture": "大阪府",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        135.52934,
+        34.741313
+      ],
       "officeChecks": [
         {
           "facility": "大阪市東淀川区役所",
@@ -29126,7 +29272,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "27114",
+        "address": "大阪市東淀川区豊新2-1-4",
+        "officialAddress": "大阪市東淀川区豊新2丁目1番4号",
+        "sourceURL": "https://www.city.osaka.lg.jp/higashiyodogawa/page/0000000457.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "27115",
@@ -36750,10 +36904,13 @@
       "code": "36403",
       "name": "藍住町",
       "prefecture": "徳島県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        134.495112,
+        34.126796
+      ],
       "officeChecks": [
         {
           "facility": "藍住町役場",
@@ -36768,16 +36925,27 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "36403",
+        "address": "藍住町奥野字矢上前52-1",
+        "officialAddress": "徳島県板野郡藍住町奥野字矢上前52番地1",
+        "sourceURL": "https://www.town.aizumi.lg.jp/unit/",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "36404",
       "name": "板野町",
       "prefecture": "徳島県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        134.462618,
+        34.144365
+      ],
       "officeChecks": [
         {
           "facility": "板野町役場",
@@ -36792,7 +36960,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "36404",
+        "address": "板野町吹田字町南22-2",
+        "officialAddress": "徳島県板野郡板野町吹田字町南22-2",
+        "sourceURL": "https://www.town.itano.tokushima.jp/",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "36405",
@@ -36872,7 +37048,7 @@
       "prefecture": "香川県",
       "status": "hold",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
+      "reason": "公式現行住所とP05不一致・代替座標未確認",
       "representativePoint": null,
       "officeChecks": [
         {
@@ -36888,7 +37064,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "37201",
+        "address": "高松市番町1-8-15",
+        "p05Address": "高松市番町1-8-5",
+        "sourceURL": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/profile/info/access.html",
+        "checkedAt": "2026-12-07",
+        "decision": "hold-current-address-mismatch",
+        "method": "番地差。公式現行本庁の新規座標根拠確認まで保留。"
+      }
     },
     {
       "code": "37202",
@@ -37110,10 +37294,13 @@
       "code": "37341",
       "name": "三木町",
       "prefecture": "香川県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        134.134452,
+        34.268191
+      ],
       "officeChecks": [
         {
           "facility": "三木町役場",
@@ -37128,7 +37315,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "37341",
+        "address": "三木町大字氷上310",
+        "officialAddress": "香川県木田郡三木町大字氷上310番地",
+        "sourceURL": "https://www.town.miki.lg.jp/soshiki/",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "37364",
@@ -38862,10 +39057,13 @@
       "code": "40135",
       "name": "福岡市西区",
       "prefecture": "福岡県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        130.323161,
+        33.582824
+      ],
       "officeChecks": [
         {
           "facility": "福岡市西区役所",
@@ -38880,7 +39078,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "40135",
+        "address": "福岡市西区内浜1-4-1",
+        "officialAddress": "福岡市西区内浜一丁目４番１号",
+        "sourceURL": "https://www.city.fukuoka.lg.jp/nishi/ni-kuyakusyo-kanrenshisetsu/kuyakusho-hokenfukushicenter_2.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "40136",
@@ -38960,7 +39166,7 @@
       "prefecture": "福岡県",
       "status": "hold",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
+      "reason": "公式現行住所とP05不一致・代替座標未確認",
       "representativePoint": null,
       "officeChecks": [
         {
@@ -38976,7 +39182,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "40203",
+        "address": "久留米市城南町15-3",
+        "p05Address": "久留米市城南町15",
+        "sourceURL": "https://www.city.kurume.fukuoka.jp/1100keikaku/2020shisetsu/3010tatemono/4010honchou/index.html",
+        "checkedAt": "2026-12-07",
+        "decision": "hold-current-address-mismatch",
+        "method": "枝番省略か位置差か未確定。座標根拠確認まで保留。"
+      }
     },
     {
       "code": "40204",
@@ -39126,10 +39340,13 @@
       "code": "40212",
       "name": "大川市",
       "prefecture": "福岡県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        130.384035,
+        33.206914
+      ],
       "officeChecks": [
         {
           "facility": "大川市役所",
@@ -39144,7 +39361,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "40212",
+        "address": "大川市大字酒見256-1",
+        "officialAddress": "福岡県大川市大字酒見256番地1",
+        "sourceURL": "https://www.city.okawa.lg.jp/s001/010/annai/010/20150107204046.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "40213",
@@ -39246,10 +39471,13 @@
       "code": "40217",
       "name": "筑紫野市",
       "prefecture": "福岡県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        130.525473,
+        33.488319
+      ],
       "officeChecks": [
         {
           "facility": "筑紫野市役所",
@@ -39264,7 +39492,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "40217",
+        "address": "筑紫野市石崎1-1-1",
+        "officialAddress": "筑紫野市石崎1－1－1",
+        "sourceURL": "https://www.city.chikushino.fukuoka.jp/map/7315.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "40218",
@@ -39342,10 +39578,13 @@
       "code": "40221",
       "name": "太宰府市",
       "prefecture": "福岡県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        130.523876,
+        33.512835
+      ],
       "officeChecks": [
         {
           "facility": "太宰府市役所",
@@ -39360,7 +39599,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "40221",
+        "address": "太宰府市観世音寺1-1-1",
+        "officialAddress": "太宰府市観世音寺一丁目1番1号",
+        "sourceURL": "https://www.city.dazaifu.lg.jp/soshiki/2/2375.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "40223",
@@ -40002,10 +40249,13 @@
       "code": "40522",
       "name": "大木町",
       "prefecture": "福岡県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        130.4397297,
+        33.2105061
+      ],
       "officeChecks": [
         {
           "facility": "大木町役場",
@@ -40020,7 +40270,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "40522",
+        "address": "大木町大字八町牟田255-1",
+        "officialAddress": "大木町大字八町牟田255−1",
+        "sourceURL": "https://www.town.ooki.lg.jp/gyosei/16/1423807413216.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "40544",
@@ -40338,10 +40596,13 @@
       "code": "41201",
       "name": "佐賀市",
       "prefecture": "佐賀県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        130.3027435,
+        33.2604295
+      ],
       "officeChecks": [
         {
           "facility": "佐賀市役所",
@@ -40356,7 +40617,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "41201",
+        "address": "佐賀市栄町1-1",
+        "officialAddress": "佐賀市栄町1番1号",
+        "sourceURL": "https://www.city.saga.lg.jp/shisei/sagashioshiru/7/1/1447.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "41202",
@@ -40364,7 +40633,7 @@
       "prefecture": "佐賀県",
       "status": "hold",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
+      "reason": "P05基準後に同住所で新庁舎へ移転・新庁舎座標未確認",
       "representativePoint": null,
       "officeChecks": [
         {
@@ -40380,7 +40649,16 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "41202",
+        "address": "唐津市西城内1-1",
+        "p05Address": "唐津市西城内1-1",
+        "sourceURL": "https://www.city.karatsu.lg.jp/page/2722.html",
+        "rebuildEvidenceURL": "https://www.city.karatsu.lg.jp/uploaded/attachment/5794.pdf#page=2",
+        "checkedAt": "2026-12-07",
+        "decision": "hold-same-address-rebuild",
+        "method": "市報からつ令和4年7月号2頁で新庁舎2022年7月19日業務開始。P05基準2022年4月より後。同住所でも旧庁舎点の流用は保留。"
+      }
     },
     {
       "code": "41203",
@@ -42304,10 +42582,13 @@
       "code": "43505",
       "name": "多良木町",
       "prefecture": "熊本県",
-      "status": "hold",
+      "status": "verified-prototype",
       "structuralStatus": "unique-structural",
-      "reason": "現行庁舎公式住所照合待ち",
-      "representativePoint": null,
+      "reason": "P05本庁・名称・境界・自治体公式現行住所一致（公開承認は別）",
+      "representativePoint": [
+        130.935795,
+        32.264039
+      ],
       "officeChecks": [
         {
           "facility": "多良木町役場",
@@ -42322,7 +42603,15 @@
           "nameClassMatch": true
         }
       ],
-      "officialEvidence": null
+      "officialEvidence": {
+        "code": "43505",
+        "address": "多良木町大字多良木1648",
+        "officialAddress": "熊本県球磨郡多良木町大字多良木1648番地",
+        "sourceURL": "https://www.town.taragi.lg.jp/gyousei/juuyou/4256.html",
+        "checkedAt": "2026-12-07",
+        "decision": "official-address-match",
+        "method": "自治体公式現行庁舎案内との住所照合（丁目・番・号、郡・大字・字等の表記差を確認）。座標はP05のみ。現地再測量ではない。"
+      }
     },
     {
       "code": "43506",
