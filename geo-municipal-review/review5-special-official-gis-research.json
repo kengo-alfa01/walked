@@ -1,0 +1,171 @@
+{
+  "schema": "GEO-MUNICIPAL-REVIEW5-SPECIAL-RESEARCH-v1",
+  "checkedAt": "2026-12-07",
+  "sources": [
+    {
+      "code": "41202",
+      "datasetPage": "https://www.open-data-portal.jp/opendata/id/dataset/administrative",
+      "officePage": "https://www.city.karatsu.lg.jp/page/2190.html",
+      "address": "唐津市西城内1番1号",
+      "attempts": [],
+      "catalog": {
+        "id": "18177a60-676c-44fe-877b-1632cd2c4ed1",
+        "name": "administrative",
+        "title": "行政施設（本庁、市民センター等）",
+        "license_id": "cc-by",
+        "license_title": "Creative Commons Attribution",
+        "license_url": "http://www.opendefinition.org/licenses/cc-by",
+        "metadata_modified": "2024-03-26T10:04:26.721905",
+        "notes": "唐津市内の行政施設の名称・所在地・電話番号などを付与した位置情報です。 詳しい内容などについては，各施設へお問い合わせください。\r\n",
+        "url": "https://www.open-data-portal.jp/opendata/api/3/action/package_show?id=administrative",
+        "sha256": "1e1f1fe3ab0265c0bea3e5ad187f81714b550354c9a3da1a5cce858cea19f5bd",
+        "resources": [
+          {
+            "id": "36fb6978-6870-47d1-8fd4-7f41024e9416",
+            "name": "行政施設（本庁、市民センター等）",
+            "url": "https://www.open-data-portal.jp/opendata/dataset/18177a60-676c-44fe-877b-1632cd2c4ed1/resource/36fb6978-6870-47d1-8fd4-7f41024e9416/download/.zip",
+            "format": "SHP",
+            "last_modified": "2024-03-25T02:20:09.982390",
+            "created": "2024-03-25T02:20:09.994845"
+          }
+        ]
+      },
+      "downloads": [
+        {
+          "url": "https://www.open-data-portal.jp/opendata/dataset/18177a60-676c-44fe-877b-1632cd2c4ed1/resource/36fb6978-6870-47d1-8fd4-7f41024e9416/download/.zip",
+          "resource": {
+            "id": "36fb6978-6870-47d1-8fd4-7f41024e9416",
+            "name": "行政施設（本庁、市民センター等）",
+            "url": "https://www.open-data-portal.jp/opendata/dataset/18177a60-676c-44fe-877b-1632cd2c4ed1/resource/36fb6978-6870-47d1-8fd4-7f41024e9416/download/.zip",
+            "format": "SHP",
+            "last_modified": "2024-03-25T02:20:09.982390",
+            "created": "2024-03-25T02:20:09.994845"
+          },
+          "sha256": "b4b0bb5845599ccaf6124513a9d9d7979c8b35358047e61d0bccf1f78a615fa2",
+          "lastModified": "Mon, 25 Mar 2024 02:20:10 GMT",
+          "archiveNames": [
+            "ìsÉ¡Ä{É▌üiû{ÆíüAÄsû»âZâôâ^ü[ôÖüj.dbf",
+            "ìsÉ¡Ä{É▌üiû{ÆíüAÄsû»âZâôâ^ü[ôÖüj.shx",
+            "ìsÉ¡Ä{É▌üiû{ÆíüAÄsû»âZâôâ^ü[ôÖüj.xml",
+            "ìsÉ¡Ä{É▌üiû{ÆíüAÄsû»âZâôâ^ü[ôÖüj.prj",
+            "ìsÉ¡Ä{É▌üiû{ÆíüAÄsû»âZâôâ^ü[ôÖüj.shp"
+          ],
+          "layers": [
+            {
+              "path": "ìsÉ¡Ä{É▌üiû{ÆíüAÄsû»âZâôâ^ü[ôÖüj.shp",
+              "crs": "EPSG:2444",
+              "fields": [
+                "SAUID",
+                "SAUPDATE",
+                "SASTYLEID",
+                "SAANGLE",
+                "SASIZE",
+                "SASYMBOLNO",
+                "SAFIELD000",
+                "SAFIELD001",
+                "SAFIELD002",
+                "SAFIELD003"
+              ],
+              "count": 10
+            }
+          ],
+          "matched": [
+            {
+              "path": "ìsÉ¡Ä{É▌üiû{ÆíüAÄsû»âZâôâ^ü[ôÖüj.shp",
+              "properties": {
+                "SAUID": "1",
+                "SAUPDATE": "2024-03-19 11:33:46",
+                "SASTYLEID": "None",
+                "SAANGLE": "0",
+                "SASIZE": "8.0",
+                "SASYMBOLNO": "201",
+                "SAFIELD000": "唐津市役所",
+                "SAFIELD001": "佐賀県唐津市西城内1番1号",
+                "SAFIELD002": "0955-72-9111",
+                "SAFIELD003": "0955-72-9180"
+              },
+              "point": [
+                129.96812199863368,
+                33.450114997061235
+              ],
+              "shapeType": 1,
+              "crs": "EPSG:2444"
+            },
+            {
+              "path": "ìsÉ¡Ä{É▌üiû{ÆíüAÄsû»âZâôâ^ü[ôÖüj.shp",
+              "properties": {
+                "SAUID": "10",
+                "SAUPDATE": "2024-03-19 11:33:46",
+                "SASTYLEID": "None",
+                "SAANGLE": "0",
+                "SASIZE": "8.0",
+                "SASYMBOLNO": "201",
+                "SAFIELD000": "唐津市役所大手口別館",
+                "SAFIELD001": "佐賀県唐津市南城内1番1号大手口センタービル5階・6階",
+                "SAFIELD002": "",
+                "SAFIELD003": ""
+              },
+              "point": [
+                129.9692863708733,
+                33.44943258916261
+              ],
+              "shapeType": 1,
+              "crs": "EPSG:2444"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "01204",
+      "sourcePage": "https://www.city.asahikawa.hokkaido.jp/700/735/755/756/d083431.html",
+      "url": "https://www.city.asahikawa.hokkaido.jp/700/735/755/756/d083431_d/fil/012041_GIS_010101.zip",
+      "licensePage": "https://www.city.asahikawa.hokkaido.jp/700/jouhouseisaku/jouhouseisaku004/d054760.html",
+      "sha256": "c260623f92ae300a0081e8c335747bf0fd038014e74fd8e8a277e2ba6eeb3cfc",
+      "lastModified": "Sun, 06 Dec 2026 18:21:55 GMT",
+      "archiveNames": [
+        "012041_GIS_kokyosisetu_20260302.dbf",
+        "012041_GIS_kokyosisetu_20260302.shp",
+        "012041_GIS_kokyosisetu_20260302.shx",
+        "âfü[â^é╠Éαû╛.txt"
+      ],
+      "layers": [
+        {
+          "path": "012041_GIS_kokyosisetu_20260302.shp",
+          "crs": null,
+          "fields": [
+            "名称",
+            "住所",
+            "電話番号",
+            "種別"
+          ],
+          "count": 115
+        }
+      ],
+      "matched": [
+        {
+          "path": "012041_GIS_kokyosisetu_20260302.shp",
+          "properties": {
+            "名称": "総合庁舎",
+            "住所": "旭川市7条通9丁目",
+            "種別": "市役所・支所"
+          },
+          "point": null,
+          "shapeType": 1,
+          "crs": null
+        },
+        {
+          "path": "012041_GIS_kokyosisetu_20260302.shp",
+          "properties": {
+            "名称": "旭川市民文化会館",
+            "住所": "旭川市7条通9丁目",
+            "種別": "社会教育・文化施設"
+          },
+          "point": null,
+          "shapeType": 1,
+          "crs": null
+        }
+      ]
+    }
+  ]
+}
