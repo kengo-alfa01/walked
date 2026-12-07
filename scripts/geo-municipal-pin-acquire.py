@@ -65,6 +65,18 @@ for url in dict.fromkeys(urls):
 features=collections.defaultdict(list); unmatched=[]; file_rows=[]; parse_error=None
 if z:
     print("P05_SOURCE",src_url,zipsha,len(z.namelist()))
+    # Nationwide archive wraps 47 prefectural ZIPs; expand in memory without writing raw files.
+    nested=[n for n in z.namelist() if n.lower().endswith(".zip")]
+    if nested:
+        merged=io.BytesIO()
+        with zipfile.ZipFile(merged,"w",compression=zipfile.ZIP_STORED) as zz:
+            for n in nested:
+                with zipfile.ZipFile(io.BytesIO(z.read(n))) as sub:
+                    for m in sub.namelist():
+                        if not m.endswith("/"):zz.writestr(Path(n).stem+"/"+m,sub.read(m))
+        z=zipfile.ZipFile(merged)
+        print("P05_EXPANDED",len(nested),len(z.namelist()))
+    print("P05_FILE_SAMPLE",z.namelist()[:12])
     try:
         for name in z.namelist():
             if not name.lower().endswith(".shp"):continue
