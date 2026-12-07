@@ -163,3 +163,5 @@ jobs:
           git commit -m 'Prepare tested 11-site rights recovery G3 candidate; no deployment'
           git push origin HEAD:refs/heads/common/rights-recovery-20261207-v1
           echo "RIGHTS_G3_COMMIT=$(git rev-parse HEAD)"
+
+# Re-run with corrected viewport readiness and acquisition fixture.
