@@ -1,0 +1,833 @@
+{
+  "schema": "GEO-MUNICIPAL-INVENTORY-v1",
+  "baseCommit": "16846973d8c40b4ac219fec1837a2c68472c967d",
+  "catalogVersion": "v2-approved-c-20261206-normal-soma-95",
+  "publicSites": 606,
+  "ordinaryPins": 565,
+  "noPinSites": 41,
+  "candidateSiteCount": 9,
+  "candidateCodes": [
+    "07209",
+    "07212",
+    "08202",
+    "09301",
+    "19213",
+    "21203",
+    "42214"
+  ],
+  "sites": [
+    {
+      "siteId": "sg2site-a-anegakoji-ema_grave-20261125",
+      "name": "江馬輝盛の墓（八日町合戦の追善地）",
+      "approvalRow": 4569,
+      "version": "v1",
+      "codes": [
+        "21203"
+      ],
+      "relatedOnly": true,
+      "personIds": [
+        "sg-added-anegakoji-yoritsuna-20261125"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": "ピンなし獲得可",
+      "classification": "候補・正本照合待ち",
+      "holdReasons": []
+    },
+    {
+      "siteId": "sg2site-a-anegakoji-yoka-20261125",
+      "name": "八日町合戦伝承地（1582年江馬輝盛敗死）",
+      "approvalRow": 4568,
+      "version": "v1",
+      "codes": [
+        "21203"
+      ],
+      "relatedOnly": true,
+      "personIds": [
+        "sg-added-anegakoji-yoritsuna-20261125"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": "ピンなし獲得可",
+      "classification": "候補・正本照合待ち",
+      "holdReasons": []
+    },
+    {
+      "siteId": "sg2site-a-arima-exile-20261127",
+      "name": "有馬晴信謫居の跡（初鹿野・丸林）",
+      "approvalRow": 4643,
+      "version": "v3",
+      "codes": [
+        "19213"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-arima-harunobu-20261127"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": "ピンなし獲得可",
+      "classification": "候補・正本照合待ち",
+      "holdReasons": []
+    },
+    {
+      "siteId": "sg2site-a-arima-kazusa-20261127",
+      "name": "加津佐コレジヨ・セミナリヨ跡（推定地）",
+      "approvalRow": 4636,
+      "version": "v2",
+      "codes": [
+        "42214"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-arima-harunobu-20261127"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": "ピンなし獲得可",
+      "classification": "候補・正本照合待ち",
+      "holdReasons": []
+    },
+    {
+      "siteId": "sg2site-a-arima-seminario-20261127",
+      "name": "有馬セミナリヨ跡（推定地・案内点）",
+      "approvalRow": 4635,
+      "version": "v2",
+      "codes": [
+        "42214"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-arima-harunobu-20261127"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": "ピンなし獲得可",
+      "classification": "候補・正本照合待ち",
+      "holdReasons": []
+    },
+    {
+      "siteId": "sg2site-a-dosetsu-kitano-camp-20261111",
+      "name": "立花道雪陣没の地（筑後北野付近）",
+      "approvalRow": 3337,
+      "version": "v3",
+      "codes": [
+        "40203"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-fa767bbaaf2c"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-hirotsuna-takouhara-20261125",
+      "name": "多功原合戦の伝承地域（1572年）",
+      "approvalRow": 4529,
+      "version": "v1",
+      "codes": [
+        "09301"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-master-0365"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": "ピンなし獲得可",
+      "classification": "候補・正本照合待ち",
+      "holdReasons": []
+    },
+    {
+      "siteId": "sg2site-a-joun-head-mound-20261111",
+      "name": "高橋紹運首塚伝承地（二日市北）",
+      "approvalRow": 3326,
+      "version": "v3",
+      "codes": [
+        "40217"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-05d4ad2ca192"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-joun-homan-20261111",
+      "name": "宝満城跡（紹運の高橋家城督拠点）",
+      "approvalRow": 3325,
+      "version": "v3",
+      "codes": [
+        "40221",
+        "40217"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-05d4ad2ca192"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-kazumasu-kannagawa-20261111",
+      "name": "神流川古戦場（上里町・1582年6月）",
+      "approvalRow": 3328,
+      "version": "v3",
+      "codes": [
+        "11385"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-6b9e823e7bf5"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-kazumasu-otakiji-20261111",
+      "name": "大滝寺旧地（1575年一益の越前一向一揆攻撃）",
+      "approvalRow": 3331,
+      "version": "v3",
+      "codes": [
+        "18209"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-6b9e823e7bf5"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-kiyomasa-honmyoji-20261115",
+      "name": "本妙寺・浄池廟（加藤清正の霊廟）",
+      "approvalRow": 3367,
+      "version": "v1",
+      "codes": [
+        "43103"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-0b974357bac7"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-kiyomasa-uto-castle-20261115",
+      "name": "近世宇土城跡（城山・1600年清正攻城）",
+      "approvalRow": 3366,
+      "version": "v1",
+      "codes": [
+        "43211"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-0b974357bac7"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-muneshige-egami-yain-20261111",
+      "name": "江上・八院合戦伝承地域（1600年）",
+      "approvalRow": 3340,
+      "version": "v2",
+      "codes": [
+        "40203",
+        "40212",
+        "40522"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-master-1262"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-nabe-birth-honjo-20261114",
+      "name": "本庄館跡（鍋島直茂誕生伝承地）",
+      "approvalRow": 3359,
+      "version": "v1",
+      "codes": [
+        "41201"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-master-1516"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-rikyu-old-myokakuji-20261109",
+      "name": "旧妙覚寺二条衣棚旧地（1573年信長茶会）",
+      "approvalRow": 3323,
+      "version": "v3",
+      "codes": [
+        "26104"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-31e7289f7720"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-soma-ennouji-2026-11-28",
+      "name": "円応寺（相馬盛胤墓所）",
+      "approvalRow": 4678,
+      "version": "v2",
+      "codes": [
+        "07209"
+      ],
+      "relatedOnly": true,
+      "personIds": [
+        "sg-added-soma-moritane-20261128"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": "ピンなし獲得可",
+      "classification": "候補・正本照合待ち",
+      "holdReasons": []
+    },
+    {
+      "siteId": "sg2site-a-soma-kinsyoji-2026-11-28",
+      "name": "金性寺（現寺院）",
+      "approvalRow": 4677,
+      "version": "v2",
+      "codes": [
+        "07212"
+      ],
+      "relatedOnly": true,
+      "personIds": [
+        "sg-added-soma-moritane-20261128"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": "ピンなし獲得可",
+      "classification": "候補・正本照合待ち",
+      "holdReasons": []
+    },
+    {
+      "siteId": "sg2site-a-soma-somahi-2026-11-28",
+      "name": "相馬碑（孫沢原の戦い）",
+      "approvalRow": 4679,
+      "version": "v1",
+      "codes": [
+        "08202"
+      ],
+      "relatedOnly": true,
+      "personIds": [
+        "sg-added-soma-moritane-20261128"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": "ピンなし獲得可",
+      "classification": "候補・正本照合待ち",
+      "holdReasons": []
+    },
+    {
+      "siteId": "sg2site-a-tamenobu-asaseishi-20261112",
+      "name": "浅瀬石城跡（千徳氏の居城）",
+      "approvalRow": 3561,
+      "version": "v2",
+      "codes": [
+        "02204"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-master-1321"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-tamenobu-daikoji-20261112",
+      "name": "大光寺城跡（南部方の津軽南部拠点）",
+      "approvalRow": 3525,
+      "version": "v2",
+      "codes": [
+        "02210"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-master-1321"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a18-nobutora-kawarabe-1531-20261121",
+      "name": "河原辺合戦古戦場跡（1531年武田信虎）",
+      "approvalRow": 4449,
+      "version": "v1",
+      "codes": [
+        "19207"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-98514cee0056"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a20-dosetsu-ikinomatsubara-20261121",
+      "name": "生の松原合戦伝承地（1579年戸次・原田勢）",
+      "approvalRow": 3985,
+      "version": "v1",
+      "codes": [
+        "40135"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-fa767bbaaf2c"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a26-nabe-korean-potter-memorial-20261121",
+      "name": "高麗人の墓碑・逆修碑（佐賀の朝鮮陶工ゆかりの史跡）",
+      "approvalRow": 3952,
+      "version": "v1",
+      "codes": [
+        "41201"
+      ],
+      "relatedOnly": true,
+      "personIds": [
+        "sg-master-1516"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a43-ishida-nagoya-camp-20261121",
+      "name": "石田三成陣跡（肥前名護屋・私有地）",
+      "approvalRow": 3927,
+      "version": "v1",
+      "codes": [
+        "41202"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-37fdfb0d52c1"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a44-miyoshi-eguchi-battle-castle-20261121",
+      "name": "江口合戦の広域伝承地（江口城の位置未確定）",
+      "approvalRow": 4451,
+      "version": "v2",
+      "codes": [
+        "27114"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-24684888730a",
+        "sg-added-new14-sogo-kazumasa-20261120"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a45-asakura-gosho-anyo-20261121",
+      "name": "御所・安養寺跡（足利義秋の1567年滞在地）",
+      "approvalRow": 3981,
+      "version": "v1",
+      "codes": [
+        "18201"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-master-0062"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a45-asakura-tonezaka-wide-20261121",
+      "name": "刀根坂古戦場関連地（柳ヶ瀬～刀根の旧北国街道）",
+      "approvalRow": 3928,
+      "version": "v1",
+      "codes": [
+        "18202",
+        "25203"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-master-0062"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a47-ujiteru-kurihashi-20261121",
+      "name": "栗橋城跡（北条氏照の北関東支配拠点）",
+      "approvalRow": 3931,
+      "version": "v1",
+      "codes": [
+        "08542"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-fc948f16832f"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a48-satake-tenno-yakata-20261121",
+      "name": "天王館跡（1579年佐竹勢が攻略した城館）",
+      "approvalRow": 3960,
+      "version": "v1",
+      "codes": [
+        "07205"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-master-0970"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a50-sagara-usonohara-battle-20261121",
+      "name": "獺野原古戦場（1559年相良家中の争い）",
+      "approvalRow": 3975,
+      "version": "v1",
+      "codes": [
+        "43505"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-sagara-yoshihi-20261119"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a53-oda-fujisawa-castle-20261121",
+      "name": "藤沢城跡（小田氏治晩年の拠点）",
+      "approvalRow": 3990,
+      "version": "v1",
+      "codes": [
+        "08203"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-oda-ujiharu-20261119"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a54-ando-pushiko-tegata-20261121",
+      "name": "推子山古戦場（現・手形山／1570年）",
+      "approvalRow": 3936,
+      "version": "v1",
+      "codes": [
+        "05201"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-ando-chikasue-20261119"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a55-tozawa-akeno-battle-20261121",
+      "name": "阿気野古戦場（戸沢・小野寺氏の戦い）",
+      "approvalRow": 3992,
+      "version": "v1",
+      "codes": [
+        "05203"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-tozawa-moriyasu-20261119"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a55-tozawa-karamatsuno-battle-20261121",
+      "name": "唐松野古戦場（戸沢・安東氏の戦い）",
+      "approvalRow": 3993,
+      "version": "v1",
+      "codes": [
+        "05212"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-tozawa-moriyasu-20261119"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a56-sogo-nakatomigawa-battle-20261121",
+      "name": "中富川古戦場（1582年三好・長宗我部の決戦）",
+      "approvalRow": 3937,
+      "version": "v1",
+      "codes": [
+        "36403",
+        "36404"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-sogo-masayasu-20261119"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a56-sogo-shikakuji-hara-20261121",
+      "name": "四覚寺原寺内再興地（1583年・現三木町）",
+      "approvalRow": 3938,
+      "version": "v1",
+      "codes": [
+        "37341"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-sogo-masayasu-20261119"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a57-soteki-kuzuryu-nakanogo-20261121",
+      "name": "九頭竜川・中ノ郷合戦推定地（1506年）",
+      "approvalRow": 3939,
+      "version": "v1",
+      "codes": [
+        "18201"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-new14-asakura-soteki-20261120"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a59-ashina-nakaji-battle-20261121",
+      "name": "中地合戦推定地（1550年・蘆名と田村の戦い）",
+      "approvalRow": 3995,
+      "version": "v1",
+      "codes": [
+        "07203"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-new14-ashina-moriuji-20261120"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-a61-sogo-graves-takamatsu-20261121",
+      "name": "十河一存・存保・千松丸墓所（十川東町）",
+      "approvalRow": 3997,
+      "version": "v1",
+      "codes": [
+        "37201"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-added-new14-sogo-kazumasa-20261120"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    },
+    {
+      "siteId": "sg2site-iehisa-ten-shoji",
+      "name": "天昌寺跡・島津家久・豊久墓所",
+      "approvalRow": 3318,
+      "version": "v3",
+      "codes": [
+        "45201"
+      ],
+      "relatedOnly": false,
+      "personIds": [
+        "sg-41b3835895a3"
+      ],
+      "approvalStatus": "公開OK",
+      "positionStatus": "publicPin=false",
+      "reviewDecision": null,
+      "classification": "保留",
+      "holdReasons": [
+        "ピンなし収集の独立判定確認"
+      ]
+    }
+  ],
+  "existingRepositoryFiles": [
+    ".github/workflows/geo-municipal-pin-acquisition.yml",
+    "scripts/geo-municipal-pin-acquire.py",
+    "tests/municipal-border.test.cjs"
+  ]
+}
