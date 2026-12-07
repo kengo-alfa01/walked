@@ -1,0 +1,185 @@
+name: GEO municipal review8 alternative source candidates
+on:
+  push:
+    branches: [common/geo-municipal-pin-20261207]
+    paths: ['.github/workflows/geo-municipal-pin-review8-candidates.yml']
+permissions:
+  contents: read
+jobs:
+  candidates:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/geo-municipal-pin-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Candidate extraction only
+        shell: bash
+        run: |
+          python -m pip install --disable-pip-version-check mapbox-vector-tile==2.2.0 shapely==2.0.7 beautifulsoup4==4.13.4
+          npm install --no-save --no-package-lock --ignore-scripts topojson-client@3.1.0
+          curl --fail --location --max-time 60 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/municipalities.topojson' -o /tmp/boundaries.topojson
+          echo 'ba8e92bcb091e4afe1160bdc26868d2fb6616cc3cee138b3d973854eb7662333  /tmp/boundaries.topojson' | sha256sum -c
+          node -e "const fs=require('fs'),t=JSON.parse(fs.readFileSync('/tmp/boundaries.topojson'));fs.writeFileSync('/tmp/municipal-boundaries.geojson',JSON.stringify(require('topojson-client').feature(t,t.objects.municipalities||Object.values(t.objects)[0])))"
+          python - <<'PY'
+          import datetime,csv,io,json,re,unicodedata,hashlib,urllib.request,urllib.parse,math
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          from collections import defaultdict,Counter
+          from email.utils import parsedate_to_datetime
+          from shapely.geometry import shape,Point
+          from shapely.ops import unary_union
+          from shapely.validation import make_valid
+          import mapbox_vector_tile
+          from bs4 import BeautifulSoup
+          R=Path('geo-municipal-review')
+          def read(n):return json.loads((R/n).read_text())
+          master=read('national-office-master.json')
+          assert master['version']=='20261207-review7' and master['counts']=={'hold':1569,'missing':6,'verified-prototype':317}
+          rows={r['code']:r for r in master['rows']}
+          shapes=defaultdict(list)
+          for f in json.loads(Path('/tmp/municipal-boundaries.geojson').read_text())['features']:
+              c=str(f.get('id') or f.get('properties',{}).get('code') or f.get('properties',{}).get('id') or '').zfill(5)
+              if c in rows:shapes[c].append(make_valid(shape(f['geometry'])))
+          poly={c:unary_union(v) for c,v in shapes.items()}
+          assert set(poly)==set(rows) and len(rows)==1892
+          def inside(c,p):return len(p)==2 and all(isinstance(x,(int,float)) and math.isfinite(x) for x in p) and poly[c].covers(Point(*p))
+          def dist(p,q):
+              a,b=map(math.radians,[p[1],q[1]])
+              return 2*6371008.8*math.asin(math.sqrt(math.sin((b-a)/2)**2+math.cos(a)*math.cos(b)*math.sin(math.radians(q[0]-p[0])/2)**2))
+          kanji={'一':1,'二':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9,'〇':0,'零':0}
+          def num(m):
+              s=m.group(1)
+              if '十' in s:
+                  a,b=s.split('十');n=(kanji.get(a,1) if a else 1)*10+(kanji.get(b,0) if b else 0)
+              else:n=int(''.join(str(kanji[x]) for x in s))
+              return str(n)+m.group(2)
+          def norm(s):
+              s=unicodedata.normalize('NFKC',str(s));s=re.sub(r'[\s　]','',s)
+              s=re.sub(r'([一二三四五六七八九十〇零]+)(丁目|番地|番|号)',num,s)
+              s=re.sub('[‐‑‒–—―−－ー]','-',s);s=re.sub(r'丁目|番地の|番地|番|号','-',s)
+              s=re.sub(r'大字|字(?=[^\d])','',s);return re.sub('-+','-',s).strip('-')
+          def addr(s,name):
+              a=norm(s);nn=norm(name);i=a.find(nn);return a[i:] if i>=0 else a
+          def tile(p,z):
+              n=2**z;return int((p[0]+180)/360*n),int((1-math.asinh(math.tan(math.radians(p[1])))/math.pi)/2*n)
+          def fromtile(x,y,z,px,py,ext):
+              n=2**z;return [(x+px/ext)/n*360-180,math.degrees(math.atan(math.sinh(math.pi*(1-2*(y+py/ext)/n))))]
+          def get(u,maxlen=16*1024*1024):
+              req=urllib.request.Request(u,headers={'User-Agent':'NihonKenfuroku official office verification/1.0','Accept':'*/*'})
+              with urllib.request.urlopen(req,timeout=15) as res:
+                  b=res.read(maxlen+1);assert len(b)<=maxlen
+                  return b,{'url':res.geturl(),'sha256':hashlib.sha256(b).hexdigest(),'lastModified':res.headers.get('Last-Modified')}
+          def getpf(key):
+              x,y=key;u=f'https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/{x}/{y}.geojson'
+              try:
+                  b,m=get(u);assert m['url']==u
+                  hits=[]
+                  for f in json.loads(b).get('features',[]):
+                      a=f.get('properties',{});g=f.get('geometry',{})
+                      if g.get('type')=='Point' and a.get('class')=='PFPt' and a.get('type')=='地方の機関':
+                          hits.append({'name':a.get('pfName'),'code':a.get('admCode'),'address':a.get('Address'),'point':g['coordinates'],'featureDate':a.get('lfSpanFr')})
+                  return key,{'source':m,'hits':hits}
+              except Exception as e:return key,{'source':{'url':u,'error':str(e)},'hits':[]}
+          def keys(p):
+              # Exact tile plus only tiles intersecting 25m search rectangle.
+              dx=30/(111320*math.cos(math.radians(p[1])));dy=30/110540
+              return {tile([p[0]+a*dx,p[1]+b*dy],15) for a in (-1,0,1) for b in (-1,0,1)}
+          old=read('review5-validation-results.json')
+          items=[]
+          for v in old['bulkChecks']:
+              if v.get('reason')!='現行地図注記との見かけ距離25m超':continue
+              c=v['code'];assert rows[c]['status']=='hold'
+              q=v['vector']['matchedFeature']['point'];e=v['prefectureEvidence']
+              assert inside(c,q) and v['vector']['matchedFeature']['name']==e['facility']
+              items.append({'code':c,'name':v['name'],'facility':e['facility'],'officialAddress':e['address'],'p05Address':e['p05Address'],'prefectureURL':v['prefectureURL'],'prefectureSHA256':v['prefectureSHA256'],'prefectureDateEvidence':v['officialPageDateEvidence'],'vector':v['vector']})
+          assert len(items)==88
+          # Include the three prior special cases where a new search around the actual
+          # official label (rather than the approximate address centroid) may help.
+          old4=read('review4-gsi-office-candidates.json')
+          for c in ('20452','32206','41202'):
+              v=next(x for x in old4['results'] if x['code']==c)
+              seen={tuple(x['point']):x for x in v['sourceRecords'] if x['dataset']=='experimental_bvmap' and x['exactName'] and x.get('properties',{}).get('annoCtg')==881}
+              assert len(seen)==1
+              q=next(iter(seen.values()))
+              items.append({'code':c,'name':v['name'],'facility':q['properties']['knj'],'officialAddress':v['address'],'p05Address':v['address'],'officialURL':v['officialURL'],'vector':{'url':q['url'],'sha256':q['sha256'],'lastModified':q['lastModified'],'matchedFeature':{'name':q['properties']['knj'],'point':q['point'],'category':881}},'special':True})
+          # Original CSV route was not accessible through the chat's web tool.
+          # Here retrieve in a separate network environment, record exact original
+          # fields, and compare against GSI; no CSV value is automatically adopted.
+          iid={'code':'07564','name':'飯舘村','facility':'飯舘村役場','officialAddress':'飯舘村伊丹沢字伊丹沢580番地1','officialURL':'https://www.vill.iitate.fukushima.jp/soshiki/1.html','sourceURL':'https://www.pref.fukushima.lg.jp/uploaded/attachment/200136.csv','sourcePage':'https://www.pref.fukushima.lg.jp/sec/11045a/open-data-kikan.html','status':'candidate-only'}
+          try:
+              b,m=get(iid['sourceURL']);iid['csvSource']=m
+              for enc in ('utf-8-sig','cp932'):
+                  try:t=b.decode(enc);iid['encoding']=enc;break
+                  except UnicodeDecodeError:continue
+              else:raise ValueError('CSV encoding unknown')
+              rr=list(csv.reader(io.StringIO(t)));iid['header']=rr[0]
+              iid['matchingRows']=[{str(k):v for k,v in zip(rr[0],r) if not re.search(r'電話|FAX|メール|個人|担当',str(k),re.I)} for r in rr[1:] if any('飯舘村役場' in s for s in r)]
+          except Exception as ex:iid['csvError']=str(ex)
+          # Get the official prefectural spot page's public markup for evidence only.
+          try:
+              b,m=get('https://www.pref.fukushima.lg.jp/kikan/iidate-mura/spot/2015102019001/')
+              s=BeautifulSoup(b,'html.parser');iid['spotSource']=m
+              iid['coordinateMarkup']=[str(x)[:600] for x in s.find_all(['input','meta']) if re.search(r'latitude|longitude|(^|[-_])lat($|[-_])|(^|[-_])lng($|[-_])|経度|緯度',str(x.get('id',''))+' '+str(x.get('name',''))+' '+str(x.get('property','')),re.I)][:12]
+          except Exception as ex:iid['spotError']=str(ex)
+          # Search GSI address response only as a seed. Never use the address point
+          # as a representative point, and require exact name and code/address later.
+          try:
+              u='https://msearch.gsi.go.jp/address-search/AddressSearch?q='+urllib.parse.quote('福島県飯舘村伊丹沢字伊丹沢580番地1')
+              b,m=get(u);j=json.loads(b)
+              seeds=[x['geometry']['coordinates'] for x in j[:5] if '飯舘村' in x.get('properties',{}).get('title','')]
+              iid['addressSearchSource']=m;iid['seeds']=seeds
+              if seeds:
+                  x,y=tile(seeds[0],14)
+                  vv=[]
+                  for xx,yy in ((x,y),(x-1,y),(x+1,y),(x,y-1),(x,y+1)):
+                      u=f'https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/{xx}/{yy}.pbf'
+                      try:
+                          b,m=get(u);d=mapbox_vector_tile.decode(b,default_options={'y_coord_down':True}).get('label',{})
+                          for f in d.get('features',[]):
+                              if f.get('properties',{}).get('knj')=='飯舘村役場' and f['properties'].get('annoCtg')==881 and f['geometry']['type']=='Point':
+                                  p=fromtile(xx,yy,14,*f['geometry']['coordinates'],d.get('extent',4096))
+                                  if inside('07564',p):vv.append({**m,'matchedFeature':{'name':'飯舘村役場','point':p,'category':881}})
+                      except Exception as ex:iid.setdefault('vectorErrors',[]).append({'url':u,'error':str(ex)})
+                  iid['vectorCandidates']=vv
+                  unique={tuple(v['matchedFeature']['point']):v for v in vv}
+                  if len(unique)==1:
+                      items.append({'code':'07564','name':'飯舘村','facility':'飯舘村役場','officialAddress':iid['officialAddress'],'p05Address':iid['officialAddress'],'officialURL':iid['officialURL'],'vector':next(iter(unique.values())),'special':True})
+          except Exception as ex:iid['addressSearchError']=str(ex)
+          # One request per necessary tile, limited concurrency. No unrelated facility
+          # records are saved. Reuse previous vector evidence only as candidate seed.
+          needed={k for v in items for k in keys(v['vector']['matchedFeature']['point'])}
+          assert len(needed)<=200
+          with ThreadPoolExecutor(max_workers=4) as ex:tiles=dict(ex.map(getpf,sorted(needed)))
+          results=[]
+          for v in items:
+              c=v['code'];q=v['vector']['matchedFeature']['point']
+              rec={**v,'tileFetches':[tiles[k]['source'] for k in sorted(keys(q))]}
+              found=[]
+              for k in keys(q):
+                  t=tiles[k]
+                  for h in t['hits']:
+                      if str(h['code']).zfill(5)==c and h['name']==v['facility'] and addr(h['address'],v['name'])==addr(v['p05Address'],v['name']) and inside(c,h['point']):
+                          found.append({**h,'source':t['source'],'distanceMeters':round(dist(q,h['point']),2)})
+              unique={tuple(x['point']):x for x in found}
+              rec['matches']=list(unique.values())
+              rec['decision']='candidate-pair' if len(unique)==1 and dist(q,next(iter(unique.values()))['point'])<=25 and inside(c,q) else 'hold'
+              results.append(rec)
+          out={'schema':'GEO-MUNICIPAL-REVIEW8-CANDIDATES-v1','baseline':'14d9f028a3ca15b39abfc2fe02151c2f9d50cf67','checkedAt':'2026-12-07','scope':'Candidates only. No new approval or master changes. Individual recent official office identity/rights and source recheck required before promotion.','count':len(results),'tileCount':len(needed),'tileSuccess':sum('error' not in t['source'] for t in tiles.values()),'candidatePairs':sum(r['decision']=='candidate-pair' for r in results),'results':results,'iidate':iid}
+          dest=Path('.qa-artifacts');dest.mkdir(exist_ok=True);(dest/'review8-candidates.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
+          print('REVIEW8_SUMMARY',json.dumps({k:out[k] for k in ('count','tileCount','tileSuccess','candidatePairs')},ensure_ascii=False))
+          print('REVIEW8_PAIRS',json.dumps([{'code':r['code'],'name':r['name'],'address':r['officialAddress'],'facility':r['facility'],'distance':r['matches'][0]['distanceMeters'],'source':r['matches'][0]['source'],'point':r['matches'][0]['point'],'vector':r['vector']} for r in results if r['decision']=='candidate-pair'],ensure_ascii=False))
+          print('REVIEW8_SPECIAL',json.dumps({'iidate':iid,'cases':[r for r in results if r.get('special')]},ensure_ascii=False))
+          PY
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review8-candidates
+          path: .qa-artifacts/review8-candidates.json
+          include-hidden-files: true
+          if-no-files-found: error
