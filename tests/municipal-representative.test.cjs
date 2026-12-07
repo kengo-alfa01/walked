@@ -8,14 +8,14 @@ const groups=(r=R,p=P,selected=null,owned=new Set(),idx=index)=>M.build(idx,r,p,
 test('fixed production input bytes and nationwide inventory',()=>{
  a.equal(sha(fs.readFileSync('sengoku/v2/approved-c-20261206-normal-soma-95.json')),'bb2dcd87b0788ee46fac88ef2ed7659d083f53064655d88f53e05c4f092fe0f0');
  a.deepEqual([index.people.size,index.histories.size,index.sites.size,[...index.sites.values()].filter(x=>x.publicPin).length],[95,1699,606,565]);
- a.deepEqual([N.rows.length,new Set(N.rows.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,36);
- a.equal(N.version,'20261207-review3');a.deepEqual(N.counts,{hold:1840,missing:16,'verified-prototype':36});
+ a.deepEqual([N.rows.length,new Set(N.rows.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,121);
+ a.equal(N.version,'20261207-review4');a.deepEqual(N.counts,{hold:1764,missing:7,'verified-prototype':121});
 });
 test('actual reviewed sites, grouping and missing office fallback',()=>{
- const g=groups(),display=[...g.values()].filter(x=>x.office);a.equal(g.size,35);a.equal(display.length,33);
- a.equal(new Set(display.flatMap(x=>x.sites.map(s=>s.id))).size,34);
+ const g=groups(),display=[...g.values()].filter(x=>x.office);a.equal(g.size,35);a.equal(display.length,34);
+ a.equal(new Set(display.flatMap(x=>x.sites.map(s=>s.id))).size,35);
  a.equal(new Set([...g.values()].flatMap(x=>x.sites.map(s=>s.id))).size,36);
- for(const c of ['07209','41202'])a.equal(g.get(c).office,null);
+ for(const c of ['41202'])a.equal(g.get(c).office,null);
  for(const x of g.values())a.equal(new Set(x.sites.map(s=>s.id)).size,x.sites.length);
  for(const r of R.entries.filter(x=>x.disposition==='hold'))a.ok(![...g.values()].some(x=>x.sites.some(s=>s.id===r.siteId)));
 });
@@ -48,7 +48,7 @@ test('every office corresponds to an exact verified master row; hold codes fail 
  a.deepEqual(P.entries.map(x=>x.code).sort(),verified.map(x=>x.code).sort());
  const rows=new Map(N.rows.map(x=>[x.code,x]));
  for(const p of P.entries){const r=rows.get(p.code);a.deepEqual(p.point,r.representativePoint);if(r.supplementReview){a.equal(p.officialEvidence,r.supplementReview.currentOfficeEvidence);a.equal(r.supplementReview.insideBoundary,true);a.equal(p.sourceSHA256,r.selectedSource.sourceSHA256);a.equal(p.sourceURL,r.selectedSource.sourceURL);a.equal(p.license,r.selectedSource.license);}else{a.equal(p.officialEvidence,r.officialEvidence.sourceURL);a.equal(r.officeChecks.filter(c=>c.insideBoundary&&c.nameClassMatch&&c.address===r.officialEvidence.address).length,1);a.equal(p.sourceSHA256,N.sourceSHA256);}}
- for(const c of ['07209','41202']){a.equal(rows.get(c).representativePoint,null);a.equal(rows.get(c).status,'hold');}
+ for(const c of ['41202']){a.equal(rows.get(c).representativePoint,null);a.equal(rows.get(c).status,'hold');}
 });
 test('single, multiple and 123-site count; partial acquisition never changes totals',()=>{
  const base=R.entries.find(r=>r.disposition==='candidate'&&P.entries.some(p=>r.codes.includes(p.code))),s=index.sites.get(base.siteId),code=base.codes.find(c=>P.entries.some(p=>p.code===c));
@@ -66,5 +66,26 @@ test('review3 supplemental provenance, bounded coverage, and no unreviewed site 
  a.deepEqual(offices.get('37201').point,[134.046553,34.343092]);a.equal(offices.get('37201').license,'CC BY 4.0');
  a.deepEqual(offices.get('40203').point,[130.50835,33.319294]);a.equal(offices.get('40203').sourceSHA256,N.sourceSHA256);a.equal(rows.get('40203').supplementReview.apparentDistanceMeters,13.78);
  for(const c of ['22138','22139','22140']){const e=rows.get(c).supplementReview;a.equal(e.matchedWardCode,c);a.equal(e.publisherCode,'221309');a.equal(e.sourceCRS,'EPSG:6668');a.equal(e.formatEvidence.datumBasis,'standard-ODS-GIF-default-not-file-declared');a.equal(offices.get(c).license,'CC BY 2.1 JP');a.equal(groups().has(c),false);}
- for(const c of ['07209','41202','46303','46304','47381'])a.equal(offices.has(c),false);
+ for(const c of ['41202','46303','46304','47381'])a.equal(offices.has(c),false);
+});
+
+test('review4 exact corroboration, frozen earlier points, and outside-office exclusions',()=>{
+ const rows=new Map(N.rows.map(x=>[x.code,x])),offices=new Map(P.entries.map(x=>[x.code,x]));
+ const prior=JSON.parse(require('node:child_process').execFileSync('git',['show','594b688fda59b65a48bfbc9edd024b4925dffe5b:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8'}));
+ a.equal(prior.entries.length,36);
+ for(const p of prior.entries)a.deepEqual(offices.get(p.code),p);
+ const summary=N.review4Summary;
+ a.equal(summary.gsiAdded.length,10);a.equal(summary.bulkAdded.length,75);a.equal(summary.bulkAddressMatches,106);
+ const added=[...summary.gsiAdded,...summary.bulkAdded];
+ a.equal(new Set(added.map(x=>x.code)).size,85);
+ for(const x of added){
+  const r=rows.get(x.code),p=offices.get(x.code),e=r.supplementReview;
+  a.equal(r.status,'verified-prototype');a.equal(e.insideBoundary,true);a.ok(e.apparentDistanceMeters<=25);a.equal(e.maximumPrototypeDistanceMeters,25);a.match(e.corroborationSHA256,/^[a-f0-9]{64}$/);a.match(e.corroborationURL,/experimental_bvmap/);
+  if(x.method==='GSI'){a.equal(e.sourceCode,x.code);a.match(p.sourceURL,/experimental_pfpt/);a.match(p.license,/PDL1.0/);a.match(p.attribution,/国土地理院/);}
+  else{a.equal(p.sourceSHA256,N.sourceSHA256);a.ok(e.prefectureDateEvidence[0]>='2025-01-01');a.match(e.prefectureSHA256,/^[a-f0-9]{64}$/);a.equal(r.officeChecks.filter(v=>v.insideBoundary&&v.nameClassMatch&&v.address===e.p05Address).length,1);}
+ }
+ a.deepEqual(offices.get('07209').point,[140.918936,37.79726]);a.equal(rows.get('07209').supplementReview.sourceAddress,'相馬市中村字北町63-3');a.notDeepEqual(rows.get('07209').officeChecks[0].point,offices.get('07209').point);
+ a.deepEqual(summary.outsideOfficeCodes,['46303','46304','47381']);
+ for(const c of summary.outsideOfficeCodes){a.equal(rows.get(c).status,'missing');a.equal(rows.get(c).representativePoint,null);a.match(rows.get(c).reason,/区域外/);}
+ a.equal(rows.get('41202').status,'hold');a.equal(groups().get('41202').office,null);
 });
