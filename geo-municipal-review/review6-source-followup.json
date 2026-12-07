@@ -1,0 +1,76 @@
+{
+  "schema": "GEO-MUNICIPAL-REVIEW6-SOURCE-FOLLOWUP-v1",
+  "checkedAt": "2026-12-07 JST",
+  "baseline": "9068e4a0402cc177bf0c5b33ac9d03d67eecc422",
+  "productionBaseline": "16846973d8c40b4ac219fec1837a2c68472c967d",
+  "scope": "Official source route reconnaissance only. No coordinate adopted, no data promotion, no production change. Preserve review5 counts and evidence.",
+  "counts": {
+    "total": 1892,
+    "verifiedPrototype": 311,
+    "hold": 1575,
+    "missing": 6
+  },
+  "cases": [
+    {
+      "name": "飯舘村",
+      "status": "missing",
+      "officialOffice": "https://www.vill.iitate.fukushima.jp/soshiki/1.html",
+      "address": "福島県相馬郡飯舘村伊丹沢字伊丹沢580番地1",
+      "sourceLanding": "https://www.vill.iitate.fukushima.jp/soshiki/14/7673.html",
+      "dataset": "https://www.pref.fukushima.lg.jp/sec/11045a/open-data-kikan.html",
+      "resource": "https://www.pref.fukushima.lg.jp/uploaded/attachment/200136.csv",
+      "resourceDescription": "役所情報; 2017-02-06最終更新; WGS84と公式ページに明記。",
+      "retrieval": "Webおよび直接ダウンロード失敗。行・元データ・SHA・利用規約未取得。",
+      "next": "取得可能な実行環境でCSVの行、現行住所・帰還後本庁舎との一致、利用規約、行政界、現行同名点を確認。2017年版の避難先仮庁舎は採用しない。"
+    },
+    {
+      "name": "筑北村",
+      "status": "missing",
+      "officialOffice": "https://www.vill.chikuhoku.lg.jp/shisetsu/list/001/",
+      "address": "長野県東筑摩郡筑北村西条4195",
+      "sourceLanding": "https://www.vill.chikuhoku.lg.jp/docs/380.html",
+      "dataset": "https://wwwgis.pref.nagano.lg.jp/pref-nagano/OpenData?mids=250309&pno=1",
+      "retrieval": "県GISカタログの一覧枠は閲覧可能、当該個別データ行・ダウンロードURL・利用規約は未取得。",
+      "next": "県GISの生活・公共施設レイヤの実データを探索。本庁と坂井5687番地2の支所・教育委員会を区別。"
+    },
+    {
+      "name": "安来市",
+      "status": "missing",
+      "officialOffice": "https://www.city.yasugi.shimane.jp/shisei/tokei/opendata/",
+      "address": "島根県安来市安来町878-2（安来庁舎）",
+      "dataset": "https://shimane-opendata.jp/datasets?group=08&page=4",
+      "resourceDescription": "県公式カタログの検索収録に安来市公共施設一覧（分野別）CSV。市公式ページはカタログのCC-BY表示を説明。",
+      "retrieval": "カタログ直接表示不可。CSVの個別URL・原本・測地系・データ個別利用条件未取得。",
+      "next": "公式カタログから原本取得、安来庁舎の名称・住所・庁舎区分・座標・行政界を確認。他の庁舎や民間カタログ座標を代用しない。"
+    },
+    {
+      "name": "唐津市",
+      "code": "41202",
+      "status": "hold",
+      "officialOffice": "https://www.city.karatsu.lg.jp/life/sub/5/46/222/",
+      "address": "佐賀県唐津市西城内1番1号",
+      "existingConflict": "review5の市GIS点とGSI同名注記差53.9m・別建物を解消できていない。",
+      "additionalSource": "https://www.city.karatsu.lg.jp/uploaded/attachment/3356.pdf",
+      "resourceDescription": "2024年新行政庁舎建築電気設備工事の配置図候補を検索収録で発見。PDFスクリーンショット取得失敗、図面の独立照合は未実施。",
+      "next": "現行庁舎配置図の画像を取得し、建物の同一性を公式GISと独立照合。検索収録だけでは新座標採用しない。"
+    }
+  ],
+  "exceptions": {
+    "names": [
+      "三島村",
+      "十島村",
+      "竹富町"
+    ],
+    "status": "統括裁定待ち",
+    "proposedDefault": "自治体区域外の本庁舎を無断採用せず、既存一覧を維持し代表ピン非表示。区域内の任意点を作らない。例外仕様が必要なら別承認。"
+  },
+  "unchanged": [
+    "national-office-master.json",
+    "prototype-office-points.json",
+    "public site coordinates",
+    "approval records",
+    "main",
+    "Pages"
+  ],
+  "qa": "資料経路調査のみ。新しい実装・マスター生成・QAは未実施。"
+}
