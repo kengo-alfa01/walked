@@ -18,6 +18,11 @@ a.equal(disposition.paths.length,24);
 const exclude=disposition.paths.filter(x=>x.proposal==='proposed-exclude-from-pages-stage-preserve-git'||x.proposal==='replace-active-and-exclude-old-url');
 a.equal(exclude.length,21);
 const banned=new Set(exclude.map(x=>x.path));
+// User authorized deletion of exactly the 21 obsolete paths; preserve history and active assets.
+const currentTracked=new Set(cp.execFileSync('git',['ls-tree','-r','--name-only','HEAD'],{encoding:'utf8'}).trim().split('\n'));
+for(const f of banned){a.ok(!currentTracked.has(f)&&!fs.existsSync(f),'obsolete path must be removed from candidate tree: '+f);}
+const deletedPaths=[...banned].sort();
+console.log('G4_CANDIDATE_DELETIONS_PASS: '+deletedPaths.length+'/21');
 const ids=new Set(manifest.targetIds);a.equal(ids.size,11);
 const catalog=manifest.catalogPath;
 const fixed={
@@ -117,6 +122,6 @@ a.ok(!/mapfan/i.test(ledger));
 for(const e of grey.entries.filter(e=>ids.has(e.siteId)))a.ok(ledger.includes(e.siteId));
 const paths=disposition.paths.map(e=>({path:e.path,classification:e.proposal,inStage:!!find(e.path),sha256:find(e.path)?.sha256||null,expectedHttp:banned.has(e.path)?404:200,structuralCheck:banned.has(e.path)?'excluded':'verified',dependency:fixed[e.path]||'none (excluded)'}));
 for(const e of paths)a.equal(e.inStage,!banned.has(e.path));
-const report={schema:'RIGHTS-RECOVERY-G4-LOCAL-STAGE-PROOF-v1',baselineG3:base,finalRelease:false,permissionToPublish:false,proofOnly:true,sourceUnchanged:true,stageContainsSixPendingLinks:true,stageMustNotBeUploaded:true,pendingLinks,files,paths,counts:{files:files.length,excluded:21,retained:3,targets:11,grey:47,greyMunicipalities:46,ordinaryPins:554,people:95,histories:1699,sites:606,ledger:2495,representativeCodes:1892}};
+const report={schema:'RIGHTS-RECOVERY-G4-LOCAL-STAGE-PROOF-v1',deletedPaths,candidateTreeDeletionVerified:true,baselineG3:base,finalRelease:false,permissionToPublish:false,proofOnly:true,sourceUnchanged:true,stageContainsSixPendingLinks:true,stageMustNotBeUploaded:true,pendingLinks,files,paths,counts:{files:files.length,excluded:21,retained:3,targets:11,grey:47,greyMunicipalities:46,ordinaryPins:554,people:95,histories:1699,sites:606,ledger:2495,representativeCodes:1892}};
 fs.writeFileSync(p.join(proof,'stage-manifest.json'),JSON.stringify(report,null,2)+'\n');
 console.log('G4_STAGE_LOCAL_PREVIEW_READY',JSON.stringify(report.counts));
