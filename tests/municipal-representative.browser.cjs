@@ -31,9 +31,13 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
    await page.locator('#sengokuPinSheet .sps-close').click();
   }
   a.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),initial.storage);
+  // Source-credit sheet opens and closes can move the viewport. Recenter the real map immediately before the pointer test; do not alter runtime state or bypass a pointer.
+  await page.locator('#map').scrollIntoViewIfNeeded();
+  await page.evaluate(code=>{const g=municipalRepUI.groups.get(code);document.querySelector('#map').scrollIntoView({block:'center',behavior:'instant'});map.stop();map.invalidateSize({pan:false});map.setView([g.office.point[1],g.office.point[0]],15,{animate:false});},initial.code);
   // Test real pointer activation at the office, including an overlap chooser if necessary.
   const officeTitle=await page.evaluate(code=>municipalRepUI.groups.get(code).office.name,initial.code);
   const marker=page.locator('.mpin-icon').filter({hasText:String(initial.total)}).and(page.locator('[title^="'+officeTitle+'の位置非表示史跡"]'));
+  await marker.scrollIntoViewIfNeeded();
   await page.waitForFunction(title=>{const e=[...document.querySelectorAll('.mpin-icon')].find(x=>x.title.startsWith(title+'の'));if(!e)return false;const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight},officeTitle);
   if(label==='iPhone')await marker.tap();else await marker.click();
   if((await page.locator('#sengokuPinSheetTitle').textContent())==='ピンを選択')await page.locator('#sengokuPinSheet .mpin-choice').filter({hasText:officeTitle+'の位置非表示史跡'}).click();
