@@ -43,6 +43,7 @@
     "05212",
     "07203",
     "07205",
+    "07209",
     "07212",
     "08202",
     "08203",
@@ -73,7 +74,6 @@
     "43505"
   ],
   "remainingTargetCodes": [
-    "07209",
     "41202"
   ],
   "missing": [
@@ -83,38 +83,8 @@
       "reason": "P05本庁欠損"
     },
     {
-      "code": "01559",
-      "name": "湧別町",
-      "reason": "P05本庁欠損"
-    },
-    {
-      "code": "01610",
-      "name": "新ひだか町",
-      "reason": "P05本庁欠損"
-    },
-    {
-      "code": "05211",
-      "name": "潟上市",
-      "reason": "P05本庁欠損"
-    },
-    {
-      "code": "05215",
-      "name": "仙北市",
-      "reason": "P05本庁欠損"
-    },
-    {
-      "code": "07547",
-      "name": "浪江町",
-      "reason": "P05本庁欠損"
-    },
-    {
       "code": "07564",
       "name": "飯舘村",
-      "reason": "P05本庁欠損"
-    },
-    {
-      "code": "09215",
-      "name": "那須烏山市",
       "reason": "P05本庁欠損"
     },
     {
@@ -123,46 +93,27 @@
       "reason": "P05本庁欠損"
     },
     {
-      "code": "23234",
-      "name": "北名古屋市",
-      "reason": "P05本庁欠損"
-    },
-    {
-      "code": "24472",
-      "name": "南伊勢町",
-      "reason": "P05本庁欠損"
-    },
-    {
       "code": "32206",
       "name": "安来市",
       "reason": "P05本庁欠損"
     },
     {
-      "code": "32505",
-      "name": "吉賀町",
-      "reason": "P05本庁欠損"
-    },
-    {
       "code": "46303",
       "name": "三島村",
-      "reason": "P05本庁欠損"
+      "reason": "本庁舎が自治体区域外。区域内代表点は代用せず統括裁定待ち。"
     },
     {
       "code": "46304",
       "name": "十島村",
-      "reason": "P05本庁欠損"
+      "reason": "本庁舎が自治体区域外。区域内代表点は代用せず統括裁定待ち。"
     },
     {
       "code": "47381",
       "name": "竹富町",
-      "reason": "P05本庁欠損"
+      "reason": "本庁舎が自治体区域外。区域内代表点は代用せず統括裁定待ち。"
     }
   ],
   "officialAddressMismatch": [
-    {
-      "code": "07209",
-      "reason": "公式現行住所とP05不一致・代替座標未確認"
-    },
     {
       "code": "41202",
       "reason": "P05基準後に同住所で新庁舎へ移転・新庁舎座標未確認"
@@ -283,5 +234,656 @@
       "datumBasis": "standard-ODS-GIF-default-not-file-declared",
       "datum": "EPSG:6668"
     }
+  },
+  "review4": {
+    "gsiAdded": [
+      {
+        "code": "07209",
+        "name": "相馬市",
+        "method": "GSI"
+      },
+      {
+        "code": "01559",
+        "name": "湧別町",
+        "method": "GSI"
+      },
+      {
+        "code": "01610",
+        "name": "新ひだか町",
+        "method": "GSI"
+      },
+      {
+        "code": "05211",
+        "name": "潟上市",
+        "method": "GSI"
+      },
+      {
+        "code": "05215",
+        "name": "仙北市",
+        "method": "GSI"
+      },
+      {
+        "code": "07547",
+        "name": "浪江町",
+        "method": "GSI"
+      },
+      {
+        "code": "09215",
+        "name": "那須烏山市",
+        "method": "GSI"
+      },
+      {
+        "code": "23234",
+        "name": "北名古屋市",
+        "method": "GSI"
+      },
+      {
+        "code": "24472",
+        "name": "南伊勢町",
+        "method": "GSI"
+      },
+      {
+        "code": "32505",
+        "name": "吉賀町",
+        "method": "GSI"
+      }
+    ],
+    "bulkAdded": [
+      {
+        "code": "22203",
+        "name": "沼津市",
+        "method": "P05"
+      },
+      {
+        "code": "22206",
+        "name": "三島市",
+        "method": "P05"
+      },
+      {
+        "code": "22207",
+        "name": "富士宮市",
+        "method": "P05"
+      },
+      {
+        "code": "22208",
+        "name": "伊東市",
+        "method": "P05"
+      },
+      {
+        "code": "22211",
+        "name": "磐田市",
+        "method": "P05"
+      },
+      {
+        "code": "22212",
+        "name": "焼津市",
+        "method": "P05"
+      },
+      {
+        "code": "22220",
+        "name": "裾野市",
+        "method": "P05"
+      },
+      {
+        "code": "22222",
+        "name": "伊豆市",
+        "method": "P05"
+      },
+      {
+        "code": "22223",
+        "name": "御前崎市",
+        "method": "P05"
+      },
+      {
+        "code": "22224",
+        "name": "菊川市",
+        "method": "P05"
+      },
+      {
+        "code": "22225",
+        "name": "伊豆の国市",
+        "method": "P05"
+      },
+      {
+        "code": "22226",
+        "name": "牧之原市",
+        "method": "P05"
+      },
+      {
+        "code": "22301",
+        "name": "東伊豆町",
+        "method": "P05"
+      },
+      {
+        "code": "22305",
+        "name": "松崎町",
+        "method": "P05"
+      },
+      {
+        "code": "22306",
+        "name": "西伊豆町",
+        "method": "P05"
+      },
+      {
+        "code": "22341",
+        "name": "清水町",
+        "method": "P05"
+      },
+      {
+        "code": "22342",
+        "name": "長泉町",
+        "method": "P05"
+      },
+      {
+        "code": "22344",
+        "name": "小山町",
+        "method": "P05"
+      },
+      {
+        "code": "22424",
+        "name": "吉田町",
+        "method": "P05"
+      },
+      {
+        "code": "22429",
+        "name": "川根本町",
+        "method": "P05"
+      },
+      {
+        "code": "22461",
+        "name": "森町",
+        "method": "P05"
+      },
+      {
+        "code": "29201",
+        "name": "奈良市",
+        "method": "P05"
+      },
+      {
+        "code": "29202",
+        "name": "大和高田市",
+        "method": "P05"
+      },
+      {
+        "code": "29204",
+        "name": "天理市",
+        "method": "P05"
+      },
+      {
+        "code": "29205",
+        "name": "橿原市",
+        "method": "P05"
+      },
+      {
+        "code": "29207",
+        "name": "五條市",
+        "method": "P05"
+      },
+      {
+        "code": "29208",
+        "name": "御所市",
+        "method": "P05"
+      },
+      {
+        "code": "29209",
+        "name": "生駒市",
+        "method": "P05"
+      },
+      {
+        "code": "29211",
+        "name": "葛城市",
+        "method": "P05"
+      },
+      {
+        "code": "29212",
+        "name": "宇陀市",
+        "method": "P05"
+      },
+      {
+        "code": "29342",
+        "name": "平群町",
+        "method": "P05"
+      },
+      {
+        "code": "29344",
+        "name": "斑鳩町",
+        "method": "P05"
+      },
+      {
+        "code": "29345",
+        "name": "安堵町",
+        "method": "P05"
+      },
+      {
+        "code": "29362",
+        "name": "三宅町",
+        "method": "P05"
+      },
+      {
+        "code": "29363",
+        "name": "田原本町",
+        "method": "P05"
+      },
+      {
+        "code": "29385",
+        "name": "曽爾村",
+        "method": "P05"
+      },
+      {
+        "code": "29386",
+        "name": "御杖村",
+        "method": "P05"
+      },
+      {
+        "code": "29401",
+        "name": "高取町",
+        "method": "P05"
+      },
+      {
+        "code": "29424",
+        "name": "上牧町",
+        "method": "P05"
+      },
+      {
+        "code": "29425",
+        "name": "王寺町",
+        "method": "P05"
+      },
+      {
+        "code": "29426",
+        "name": "広陵町",
+        "method": "P05"
+      },
+      {
+        "code": "29427",
+        "name": "河合町",
+        "method": "P05"
+      },
+      {
+        "code": "29441",
+        "name": "吉野町",
+        "method": "P05"
+      },
+      {
+        "code": "29442",
+        "name": "大淀町",
+        "method": "P05"
+      },
+      {
+        "code": "29443",
+        "name": "下市町",
+        "method": "P05"
+      },
+      {
+        "code": "29444",
+        "name": "黒滝村",
+        "method": "P05"
+      },
+      {
+        "code": "29446",
+        "name": "天川村",
+        "method": "P05"
+      },
+      {
+        "code": "29447",
+        "name": "野迫川村",
+        "method": "P05"
+      },
+      {
+        "code": "29449",
+        "name": "十津川村",
+        "method": "P05"
+      },
+      {
+        "code": "29451",
+        "name": "上北山村",
+        "method": "P05"
+      },
+      {
+        "code": "29453",
+        "name": "東吉野村",
+        "method": "P05"
+      },
+      {
+        "code": "46201",
+        "name": "鹿児島市",
+        "method": "P05"
+      },
+      {
+        "code": "46204",
+        "name": "枕崎市",
+        "method": "P05"
+      },
+      {
+        "code": "46206",
+        "name": "阿久根市",
+        "method": "P05"
+      },
+      {
+        "code": "46210",
+        "name": "指宿市",
+        "method": "P05"
+      },
+      {
+        "code": "46213",
+        "name": "西之表市",
+        "method": "P05"
+      },
+      {
+        "code": "46214",
+        "name": "垂水市",
+        "method": "P05"
+      },
+      {
+        "code": "46216",
+        "name": "日置市",
+        "method": "P05"
+      },
+      {
+        "code": "46217",
+        "name": "曽於市",
+        "method": "P05"
+      },
+      {
+        "code": "46218",
+        "name": "霧島市",
+        "method": "P05"
+      },
+      {
+        "code": "46219",
+        "name": "いちき串木野市",
+        "method": "P05"
+      },
+      {
+        "code": "46220",
+        "name": "南さつま市",
+        "method": "P05"
+      },
+      {
+        "code": "46224",
+        "name": "伊佐市",
+        "method": "P05"
+      },
+      {
+        "code": "46225",
+        "name": "姶良市",
+        "method": "P05"
+      },
+      {
+        "code": "46404",
+        "name": "長島町",
+        "method": "P05"
+      },
+      {
+        "code": "46452",
+        "name": "湧水町",
+        "method": "P05"
+      },
+      {
+        "code": "46468",
+        "name": "大崎町",
+        "method": "P05"
+      },
+      {
+        "code": "46490",
+        "name": "錦江町",
+        "method": "P05"
+      },
+      {
+        "code": "46501",
+        "name": "中種子町",
+        "method": "P05"
+      },
+      {
+        "code": "46502",
+        "name": "南種子町",
+        "method": "P05"
+      },
+      {
+        "code": "46523",
+        "name": "大和村",
+        "method": "P05"
+      },
+      {
+        "code": "46524",
+        "name": "宇検村",
+        "method": "P05"
+      },
+      {
+        "code": "46525",
+        "name": "瀬戸内町",
+        "method": "P05"
+      },
+      {
+        "code": "46531",
+        "name": "天城町",
+        "method": "P05"
+      },
+      {
+        "code": "46535",
+        "name": "与論町",
+        "method": "P05"
+      }
+    ],
+    "held": [
+      {
+        "code": "41202",
+        "name": "唐津市",
+        "method": "GSI",
+        "reason": "新旧施設点の差または新庁舎再建要確認",
+        "apparentDistanceMeters": 89.37
+      },
+      {
+        "code": "01204",
+        "name": "旭川市",
+        "method": "GSI",
+        "reason": "施設名・公式住所・自治体コード・行政界の一意一致なし"
+      },
+      {
+        "code": "20452",
+        "name": "筑北村",
+        "method": "GSI",
+        "reason": "施設名・公式住所・自治体コード・行政界の一意一致なし"
+      },
+      {
+        "code": "32206",
+        "name": "安来市",
+        "method": "GSI",
+        "reason": "新旧施設点の差または新庁舎再建要確認",
+        "apparentDistanceMeters": 61.22
+      },
+      {
+        "code": "22205",
+        "name": "熱海市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "22210",
+        "name": "富士市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "22213",
+        "name": "掛川市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "22214",
+        "name": "藤枝市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "22215",
+        "name": "御殿場市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "22216",
+        "name": "袋井市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "22221",
+        "name": "湖西市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "22302",
+        "name": "河津町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "22304",
+        "name": "南伊豆町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "22325",
+        "name": "函南町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "P05点のタイルに同名役場注記なし"
+      },
+      {
+        "code": "29203",
+        "name": "大和郡山市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "29206",
+        "name": "桜井市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "29210",
+        "name": "香芝市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "P05点のタイルに同名役場注記なし"
+      },
+      {
+        "code": "29322",
+        "name": "山添村",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "29343",
+        "name": "三郷町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "29361",
+        "name": "川西町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "29452",
+        "name": "川上村",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46203",
+        "name": "鹿屋市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46208",
+        "name": "出水市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46215",
+        "name": "薩摩川内市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46222",
+        "name": "奄美市",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46392",
+        "name": "さつま町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46482",
+        "name": "東串良町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46491",
+        "name": "南大隅町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46492",
+        "name": "肝付町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46505",
+        "name": "屋久島町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "P05点のタイルに同名役場注記なし"
+      },
+      {
+        "code": "46527",
+        "name": "龍郷町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46529",
+        "name": "喜界町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46530",
+        "name": "徳之島町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46532",
+        "name": "伊仙町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      },
+      {
+        "code": "46533",
+        "name": "和泊町",
+        "method": "prefecture-P05-2026-vector",
+        "reason": "現行注記との見かけ距離25m超"
+      }
+    ],
+    "outsideOfficeCodes": [
+      "46303",
+      "46304",
+      "47381"
+    ],
+    "bulkAddressMatches": 106
   }
 }
