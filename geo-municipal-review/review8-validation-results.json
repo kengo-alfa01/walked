@@ -1,0 +1,559 @@
+{
+  "schema": "GEO-MUNICIPAL-REVIEW8-RESULT-v1",
+  "baseline": "14d9f028a3ca15b39abfc2fe02151c2f9d50cf67",
+  "candidateRun": 47742849420,
+  "candidateArtifact": 16025439848,
+  "candidatePairs": 45,
+  "selectedCount": 14,
+  "results": [
+    {
+      "code": "08211",
+      "name": "常総市",
+      "facility": "常総市役所",
+      "officialURL": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/shisetsu_koukyou/facility/public_facilities/guidance.html",
+      "officialAddress": "常総市水海道諏訪町3222番地3",
+      "officialNote": "2024-05-22更新、本庁舎と石下庁舎を区別。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/shisetsu_koukyou/facility/public_facilities/guidance.html",
+        "sha256": "9c5db61a645a128a390f9d4f72124607a52fb70cd4ca7866e5a3f9d033caf5d4",
+        "lastModified": null
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29126/12864.geojson",
+        "sha256": "5d42237c8cbbc6bd6d71ba9e2472c02908895fbae66ac084d6af8d3f18158713",
+        "lastModified": "Fri, 14 Feb 2025 12:48:35 GMT"
+      },
+      "sourceName": "常総市役所",
+      "sourceCode": "08211",
+      "sourceAddress": "常総市水海道諏訪町3222-3",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.993682,
+        36.023487
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14563/6432.pbf",
+        "sha256": "080a82c07118457b4d68b373d46c54d1f469e6fb145bd05f943e396ed609514b",
+        "lastModified": "Thu, 19 Nov 2026 00:16:13 GMT"
+      },
+      "vectorPoint": [
+        139.99367773532867,
+        36.02348795561166
+      ],
+      "distanceMeters": 0.4,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "08216",
+      "name": "笠間市",
+      "facility": "笠間市役所",
+      "officialURL": "https://www.city.kasama.lg.jp/page/page017015.html",
+      "officialAddress": "笠間市中央3丁目2番1号",
+      "officialNote": "2026-04-01本所への移転案内、岩間支所と区別。",
+      "decision": "hold",
+      "officialSource": {
+        "url": "https://www.city.kasama.lg.jp/page/page017015.html",
+        "sha256": "114a02d59eb6763b0b52fdc7b497716b1209a6942f8ba817370d6c013d7325e0",
+        "lastModified": null
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29154/12828.geojson",
+        "sha256": "710b6a9450f5991961e77de0a5009cb796340bd0ed94644f92bfca1a18982555",
+        "lastModified": "Fri, 14 Feb 2025 12:49:35 GMT"
+      },
+      "sourceName": "笠間市役所",
+      "sourceCode": "08216",
+      "sourceAddress": "笠間市中央3-2-1",
+      "featureDate": "2013-03-22",
+      "point": [
+        140.304263,
+        36.345195
+      ],
+      "reason": "The read operation timed out"
+    },
+    {
+      "code": "09203",
+      "name": "栃木市",
+      "facility": "栃木市役所",
+      "officialURL": "https://www.city.tochigi.lg.jp/soshiki/19/60118.html",
+      "officialAddress": "栃木市万町9番25号",
+      "officialNote": "市民生活課の現行本庁所在地、総合支所と区別。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.tochigi.lg.jp/soshiki/19/60118.html",
+        "sha256": "f446bc1c48caae6f6e3b68298fbaebe331a5c4be8238e042c37a5d897bbb216a",
+        "lastModified": "Mon, 07 Dec 2026 03:02:33 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29102/12824.geojson",
+        "sha256": "1acdd1f17aa84de3ebd6fa3f896285d5d5843ff698f4b5dbfef1c75f290c1aaf",
+        "lastModified": "Fri, 14 Feb 2025 12:47:42 GMT"
+      },
+      "sourceName": "栃木市役所",
+      "sourceCode": "09203",
+      "sourceAddress": "栃木市万町9-25",
+      "featureDate": "2014-04-21",
+      "point": [
+        139.734098,
+        36.382436
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14551/6412.pbf",
+        "sha256": "85a8a3e13ccd9cea2767544d75f88bddf3a54c4112f17a97186ee8784380e614",
+        "lastModified": "Thu, 19 Nov 2026 00:14:49 GMT"
+      },
+      "vectorPoint": [
+        139.73409354686737,
+        36.382436246831105
+      ],
+      "distanceMeters": 0.4,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "13108",
+      "name": "江東区",
+      "facility": "江東区役所",
+      "officialURL": "https://www.city.koto.lg.jp/011501/kuse/koho/kuho/r08/text/111101.html",
+      "officialAddress": "東陽4丁目11番28号",
+      "officialNote": "2026-11-11区報で現庁舎所在地明記、新庁舎は計画段階。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.koto.lg.jp/011501/kuse/koho/kuho/r08/text/111101.html",
+        "sha256": "109e7c61f2ae86a5e63fb083a9f2e989ce0275c23fcc90fa6e51e756e0b87811",
+        "lastModified": "Fri, 20 Nov 2026 15:30:14 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29110/12904.geojson",
+        "sha256": "c7b9fec4f8506a036a3df2e87a34f302895bd3e664715d335d30fc5bbf8797d8",
+        "lastModified": "Fri, 14 Feb 2025 12:48:00 GMT"
+      },
+      "sourceName": "江東区役所",
+      "sourceCode": "13108",
+      "sourceAddress": "江東区東陽4-11-28",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.817054,
+        35.673179
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14555/6452.pbf",
+        "sha256": "6700e76af4b8c492e9f41025e0372be17e39558efca36ac078d66d8d8711ed61",
+        "lastModified": "Thu, 19 Nov 2026 00:16:09 GMT"
+      },
+      "vectorPoint": [
+        139.81704890727997,
+        35.673182083357005
+      ],
+      "distanceMeters": 0.57,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "13120",
+      "name": "練馬区",
+      "facility": "練馬区役所",
+      "officialURL": "https://www.city.nerima.tokyo.jp/shisetsu/ku/ku/about.html",
+      "officialAddress": "練馬区豊玉北六丁目12番1号",
+      "officialNote": "区公式施設案内。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.nerima.tokyo.jp/shisetsu/ku/ku/about.html",
+        "sha256": "6b448d264eccbcd620453c3c2e1a8763d8da7433007d3d7344a26a237ad8d5b1",
+        "lastModified": "Mon, 07 Dec 2026 03:01:58 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29095/12897.geojson",
+        "sha256": "bffaf89f2d15320bf45707cb7f41c1477c43a3f972e3c4075d9eb623bd15f56a",
+        "lastModified": "Fri, 14 Feb 2025 12:47:24 GMT"
+      },
+      "sourceName": "練馬区役所",
+      "sourceCode": "13120",
+      "sourceAddress": "練馬区豊玉北6-12-1",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.651836,
+        35.73564
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14547/6448.pbf",
+        "sha256": "36517e7d617e1b40f8ae332b62b9ae1272dd9812c4342f9ceb0a0671f9279753",
+        "lastModified": "Thu, 19 Nov 2026 00:16:05 GMT"
+      },
+      "vectorPoint": [
+        139.65183556079865,
+        35.735644401200986
+      ],
+      "distanceMeters": 0.49,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "13123",
+      "name": "江戸川区",
+      "facility": "江戸川区役所",
+      "officialURL": "https://www.city.edogawa.tokyo.jp/e031/kuseijoho/gaiyo/shisetsuguide/bunya/kuyakusho/kuminka.html",
+      "officialAddress": "江戸川区中央1丁目4番1号",
+      "officialNote": "区公式本庁舎南棟の窓口。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.edogawa.tokyo.jp/e031/kuseijoho/gaiyo/shisetsuguide/bunya/kuyakusho/kuminka.html",
+        "sha256": "e7ab3e716e5bc2e41ca84af028223755b7ef33a07bde974d0e9227de424b6686",
+        "lastModified": "Fri, 20 Nov 2026 01:30:02 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29115/12900.geojson",
+        "sha256": "d5098f6eabb2f4531ead318d19d4e6512410764021038ee111dda5b1b49b6ffe",
+        "lastModified": "Fri, 14 Feb 2025 12:48:09 GMT"
+      },
+      "sourceName": "江戸川区役所",
+      "sourceCode": "13123",
+      "sourceAddress": "江戸川区中央1-4-1",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.868055,
+        35.706739
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14557/6450.pbf",
+        "sha256": "2e3a82613a4934521ace7bd2605fa29087be275107ff7a0150f2b8de1732e2c9",
+        "lastModified": "Thu, 19 Nov 2026 00:16:09 GMT"
+      },
+      "vectorPoint": [
+        139.86805379390717,
+        35.70674331262472
+      ],
+      "distanceMeters": 0.49,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "13205",
+      "name": "青梅市",
+      "facility": "青梅市役所",
+      "officialURL": "https://www.city.ome.tokyo.jp/map/14255.html",
+      "officialAddress": "青梅市東青梅1-11-1",
+      "officialNote": "市公式の市役所施設案内。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.ome.tokyo.jp/map/14255.html",
+        "sha256": "21b2e5aab810c6498419451b651ec6c565daeaed03a16ced13f7340f26748ebf",
+        "lastModified": "Sun, 06 Dec 2026 17:00:15 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29061/12891.geojson",
+        "sha256": "2730f0d2c46ae9d21fadfc957669b42a9955fe572271f250a1d7f2894bc33e33",
+        "lastModified": "Fri, 14 Feb 2025 12:45:52 GMT"
+      },
+      "sourceName": "青梅市役所",
+      "sourceCode": "13205",
+      "sourceAddress": "青梅市東青梅1-11-1",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.275848,
+        35.787955
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14530/6445.pbf",
+        "sha256": "5605cffa73f28fec5dae3ee56cd1b62d498ea4c6555704985906294e7b6a6e6a",
+        "lastModified": "Thu, 19 Nov 2026 00:15:42 GMT"
+      },
+      "vectorPoint": [
+        139.275843501091,
+        35.78795846852262
+      ],
+      "distanceMeters": 0.56,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "13212",
+      "name": "日野市",
+      "facility": "日野市役所",
+      "officialURL": "https://www.city.hino.lg.jp/shisetsu/shiyakusho/shiyakusho/honcho/index.html",
+      "officialAddress": "日野市神明1丁目12番地の1",
+      "officialNote": "2026-07-18更新の本庁舎施設案内。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.hino.lg.jp/shisetsu/shiyakusho/shiyakusho/honcho/index.html",
+        "sha256": "ce3ca5acc4e99453ae328735670c24aa7fe97320cb48cdc449f2caddaee753a7",
+        "lastModified": "Mon, 07 Dec 2026 03:01:04 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29072/12904.geojson",
+        "sha256": "991a51a3d3dac5dd96ce788c64fb45e9a0bfc12f45e2d4abfd5620000a48a8cb",
+        "lastModified": "Fri, 14 Feb 2025 12:46:13 GMT"
+      },
+      "sourceName": "日野市役所",
+      "sourceCode": "13212",
+      "sourceAddress": "日野市神明1-12-1",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.395003,
+        35.671389
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14536/6452.pbf",
+        "sha256": "c134a52147cf6e1506eca3223f0cc59b2d42e276f479de0009453fe9944d8dbe",
+        "lastModified": "Thu, 19 Nov 2026 00:15:59 GMT"
+      },
+      "vectorPoint": [
+        139.3949979543686,
+        35.67139099914453
+      ],
+      "distanceMeters": 0.51,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "13220",
+      "name": "東大和市",
+      "facility": "東大和市役所",
+      "officialURL": "https://www.city.higashiyamato.lg.jp/shisei/soshiki/1004191.html",
+      "officialAddress": "東大和市中央3丁目930番地",
+      "officialNote": "2026-10-22更新、本庁舎連絡先。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.higashiyamato.lg.jp/shisei/soshiki/1004191.html",
+        "sha256": "797a99dfdf3cada0bf3b7598d7e1548b1d83ae7caa54a0078532d0159a199584",
+        "lastModified": "Mon, 07 Dec 2026 03:04:23 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29074/12896.geojson",
+        "sha256": "06fff4b5dc5b41a54e403f18ab20dab8eb823920a279973e876b92bb836c61d0",
+        "lastModified": "Fri, 14 Feb 2025 12:46:20 GMT"
+      },
+      "sourceName": "東大和市役所",
+      "sourceCode": "13220",
+      "sourceAddress": "東大和市中央3-930",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.426857,
+        35.745394
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14537/6448.pbf",
+        "sha256": "1355a68b6ac11f345aa8bc64445ff1841af681773fd3430e266b11cb8036c4b8",
+        "lastModified": "Thu, 19 Nov 2026 00:15:57 GMT"
+      },
+      "vectorPoint": [
+        139.42685723304749,
+        35.74539767601853
+      ],
+      "distanceMeters": 0.41,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "13228",
+      "name": "あきる野市",
+      "facility": "あきる野市役所",
+      "officialURL": "https://www.city.akiruno.tokyo.jp/0000001004.html",
+      "officialAddress": "あきる野市二宮350番地",
+      "officialNote": "2026-04-22更新の市役所庁舎案内。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.akiruno.tokyo.jp/0000001004.html",
+        "sha256": "b770e9a002d18671ac53b6e6e91ca2e993c140db0dc6177fa1fb7af9f98f50d9",
+        "lastModified": "Sun, 06 Dec 2026 15:02:41 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29062/12897.geojson",
+        "sha256": "4b8ee034fa3317a6c1f7be6299b14578d9d6a53f278bb05431c88fe749b80e60",
+        "lastModified": "Fri, 14 Feb 2025 12:45:53 GMT"
+      },
+      "sourceName": "あきる野市役所",
+      "sourceCode": "13228",
+      "sourceAddress": "あきる野市二宮350",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.29417,
+        35.728889
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14531/6448.pbf",
+        "sha256": "1935508b5b28ac58c7a0e086ba68d5de2b5e8f40f2748ad86df87d34e1022b47",
+        "lastModified": "Thu, 19 Nov 2026 00:15:55 GMT"
+      },
+      "vectorPoint": [
+        139.29416835308075,
+        35.72889042918743
+      ],
+      "distanceMeters": 0.22,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "13229",
+      "name": "西東京市",
+      "facility": "西東京市役所",
+      "officialURL": "https://www.city.nishitokyo.lg.jp/sisetu/city/tanasi.html",
+      "officialAddress": "西東京市南町五丁目6番13号",
+      "officialNote": "2026-09-30更新、田無庁舎・田無第二庁舎の案内。市役所案内 https://www.city.nishitokyo.lg.jp/siseizyoho/syokai/siyakusyo.html。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.city.nishitokyo.lg.jp/sisetu/city/tanasi.html",
+        "sha256": "dc649a9e906d05bb9bbddb3f702c763cb14dce4b9789b07f52570b7784d705c7",
+        "lastModified": "Mon, 07 Dec 2026 03:00:20 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29085/12898.geojson",
+        "sha256": "26a9d9b74680eae412d8df915dcb8b614a1bf43fa3fe217056298a7722190030",
+        "lastModified": "Fri, 14 Feb 2025 12:47:00 GMT"
+      },
+      "sourceName": "西東京市役所",
+      "sourceCode": "13229",
+      "sourceAddress": "西東京市南町5-6-13",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.538489,
+        35.725703
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14542/6449.pbf",
+        "sha256": "4f70b95d4f6b86bb734989326ec5fa77c7a7c3421bedec674c47b6c7c72eb06c",
+        "lastModified": "Thu, 19 Nov 2026 00:15:58 GMT"
+      },
+      "vectorPoint": [
+        139.53848540782928,
+        35.725707023932436
+      ],
+      "distanceMeters": 0.55,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "13307",
+      "name": "檜原村",
+      "facility": "檜原村役場",
+      "officialURL": "https://www.vill.hinohara.tokyo.jp/0000000255.html",
+      "officialAddress": "檜原村467番地1",
+      "officialNote": "村公式役場施設概要。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.vill.hinohara.tokyo.jp/0000000255.html",
+        "sha256": "b0f0d2d4535336ae96846314b801e974fbf29d0456328b91bc0b28114379a6c1",
+        "lastModified": "Sun, 06 Dec 2026 15:00:30 GMT"
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29049/12898.geojson",
+        "sha256": "37fd7ba97749742e924567f9a44ee8ff53ba9aaf63b5ee8dedd87fa84f2227b8",
+        "lastModified": "Fri, 14 Feb 2025 12:45:30 GMT"
+      },
+      "sourceName": "檜原村役場",
+      "sourceCode": "13307",
+      "sourceAddress": "檜原村467-1",
+      "featureDate": "2013-03-22",
+      "point": [
+        139.148878,
+        35.726823
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14524/6449.pbf",
+        "sha256": "af51c2277c6e88b3c8e28afe11c088f4eed2c1d64b006ca51f605dcb9b9734a8",
+        "lastModified": "Thu, 19 Nov 2026 00:14:32 GMT"
+      },
+      "vectorPoint": [
+        139.14887309074402,
+        35.726865432361116
+      ],
+      "distanceMeters": 4.74,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "20452",
+      "name": "筑北村",
+      "facility": "筑北村役場",
+      "officialURL": "https://www.vill.chikuhoku.lg.jp/shisetsu/list/001/",
+      "officialAddress": "筑北村西条4195",
+      "officialNote": "現行公式施設案内。役場・支所の区別 https://www.vill.chikuhoku.lg.jp/docs/377.html（坂井5687-2は支所）。",
+      "decision": "verified-prototype",
+      "officialSource": {
+        "url": "https://www.vill.chikuhoku.lg.jp/shisetsu/list/001/",
+        "sha256": "2234bcb9d47707b48375c8c68d783a8d8ae10d09a4072ca3f31f75849157a913",
+        "lastModified": null
+      },
+      "officialAddressMatched": true,
+      "facilitySource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28946/12822.geojson",
+        "sha256": "77e3d04a823ecdadec319bd801e61fd786f003ac21bb0628039994156e4dc27f",
+        "lastModified": "Fri, 14 Feb 2025 12:44:15 GMT"
+      },
+      "sourceName": "筑北村役場",
+      "sourceCode": "20452",
+      "sourceAddress": "筑北村西条4195",
+      "featureDate": "2013-02-22",
+      "point": [
+        138.011688,
+        36.402695
+      ],
+      "vectorSource": {
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14473/6411.pbf",
+        "sha256": "eb83a3954af8b9aae074989d57a8edab17ebc6dea7ebf50c1ac726d07ee16bd7",
+        "lastModified": "Thu, 19 Nov 2026 00:12:48 GMT"
+      },
+      "vectorPoint": [
+        138.01168620586395,
+        36.402697239852635
+      ],
+      "distanceMeters": 0.3,
+      "insideBoundary": true,
+      "vectorInsideBoundary": true
+    },
+    {
+      "code": "07564",
+      "name": "飯舘村",
+      "facility": "飯舘村役場",
+      "officialURL": "https://www.vill.iitate.fukushima.jp/soshiki/1/15447.html",
+      "officialAddress": "飯舘村伊丹沢字伊丹沢580番地1",
+      "officialNote": "2026-11-05採用試験の試験場所。2016-07-01本庁帰還（https://www.vill.iitate.fukushima.jp/site/photonews/308.html）。旧県CSVは福島市飯野支所で不採用。",
+      "decision": "hold",
+      "reason": "HTTP Error 404: Not Found"
+    }
+  ],
+  "addedCodes": [
+    "08211",
+    "09203",
+    "13108",
+    "13120",
+    "13123",
+    "13205",
+    "13212",
+    "13220",
+    "13228",
+    "13229",
+    "13307",
+    "20452"
+  ],
+  "counts": {
+    "hold": 1558,
+    "verified-prototype": 329,
+    "missing": 5
+  },
+  "prior317Preserved": true,
+  "unchangedOtherRows": 1880,
+  "targetVerified": 34,
+  "remainingTargetCodes": [
+    "41202"
+  ],
+  "sourceNotes": {
+    "iidate": "県2017年CSVの飯舘村役場行は福島市飯野町字後川10-2（福島市役所飯野支所内）につき不採用。SHA256 cf464fa481c6a3c7efaefd8b7dc92caede22d2f2146d41a78efee8bf8035fcd5。",
+    "yasugi": "GSI公共施設点と地図注記差61.22m、2017年新庁舎の事実あり。保留。",
+    "karatsu": "現行注記周辺2タイルに名称コード住所一致の公共施設点なし。市GISと注記別建物の既存保留を維持。"
+  }
+}

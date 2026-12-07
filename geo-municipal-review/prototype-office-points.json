@@ -304,6 +304,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "08211",
+      "name": "常総市",
+      "prefecture": "茨城県",
+      "facility": "常総市役所",
+      "facilityClass": "1",
+      "point": [
+        139.993682,
+        36.023487
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/shisetsu_koukyou/facility/public_facilities/guidance.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29126/12864.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "5d42237c8cbbc6bd6d71ba9e2472c02908895fbae66ac084d6af8d3f18158713",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "08212",
       "name": "常陸太田市",
       "prefecture": "茨城県",
@@ -804,6 +824,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "09203",
+      "name": "栃木市",
+      "prefecture": "栃木県",
+      "facility": "栃木市役所",
+      "facilityClass": "1",
+      "point": [
+        139.734098,
+        36.382436
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.tochigi.lg.jp/soshiki/19/60118.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29102/12824.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "1acdd1f17aa84de3ebd6fa3f896285d5d5843ff698f4b5dbfef1c75f290c1aaf",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "09211",
       "name": "矢板市",
       "prefecture": "栃木県",
@@ -1144,6 +1184,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "13108",
+      "name": "江東区",
+      "prefecture": "東京都",
+      "facility": "江東区役所",
+      "facilityClass": "1",
+      "point": [
+        139.817054,
+        35.673179
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.koto.lg.jp/011501/kuse/koho/kuho/r08/text/111101.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29110/12904.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "c7b9fec4f8506a036a3df2e87a34f302895bd3e664715d335d30fc5bbf8797d8",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "13109",
       "name": "品川区",
       "prefecture": "東京都",
@@ -1284,6 +1344,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "13120",
+      "name": "練馬区",
+      "prefecture": "東京都",
+      "facility": "練馬区役所",
+      "facilityClass": "1",
+      "point": [
+        139.651836,
+        35.73564
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.nerima.tokyo.jp/shisetsu/ku/ku/about.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29095/12897.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "bffaf89f2d15320bf45707cb7f41c1477c43a3f972e3c4075d9eb623bd15f56a",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "13121",
       "name": "足立区",
       "prefecture": "東京都",
@@ -1321,6 +1401,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13123",
+      "name": "江戸川区",
+      "prefecture": "東京都",
+      "facility": "江戸川区役所",
+      "facilityClass": "1",
+      "point": [
+        139.868055,
+        35.706739
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.edogawa.tokyo.jp/e031/kuseijoho/gaiyo/shisetsuguide/bunya/kuyakusho/kuminka.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29115/12900.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "d5098f6eabb2f4531ead318d19d4e6512410764021038ee111dda5b1b49b6ffe",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -1381,6 +1481,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13205",
+      "name": "青梅市",
+      "prefecture": "東京都",
+      "facility": "青梅市役所",
+      "facilityClass": "1",
+      "point": [
+        139.275848,
+        35.787955
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.ome.tokyo.jp/map/14255.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29061/12891.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "2730f0d2c46ae9d21fadfc957669b42a9955fe572271f250a1d7f2894bc33e33",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -1484,6 +1604,26 @@
       "state": "verified-prototype"
     },
     {
+      "code": "13212",
+      "name": "日野市",
+      "prefecture": "東京都",
+      "facility": "日野市役所",
+      "facilityClass": "1",
+      "point": [
+        139.395003,
+        35.671389
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.hino.lg.jp/shisetsu/shiyakusho/shiyakusho/honcho/index.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29072/12904.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "991a51a3d3dac5dd96ce788c64fb45e9a0bfc12f45e2d4abfd5620000a48a8cb",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "13213",
       "name": "東村山市",
       "prefecture": "東京都",
@@ -1561,6 +1701,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13220",
+      "name": "東大和市",
+      "prefecture": "東京都",
+      "facility": "東大和市役所",
+      "facilityClass": "1",
+      "point": [
+        139.426857,
+        35.745394
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.higashiyamato.lg.jp/shisei/soshiki/1004191.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29074/12896.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "06fff4b5dc5b41a54e403f18ab20dab8eb823920a279973e876b92bb836c61d0",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -1664,6 +1824,46 @@
       "state": "verified-prototype"
     },
     {
+      "code": "13228",
+      "name": "あきる野市",
+      "prefecture": "東京都",
+      "facility": "あきる野市役所",
+      "facilityClass": "1",
+      "point": [
+        139.29417,
+        35.728889
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.akiruno.tokyo.jp/0000001004.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29062/12897.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "4b8ee034fa3317a6c1f7be6299b14578d9d6a53f278bb05431c88fe749b80e60",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13229",
+      "name": "西東京市",
+      "prefecture": "東京都",
+      "facility": "西東京市役所",
+      "facilityClass": "1",
+      "point": [
+        139.538489,
+        35.725703
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.nishitokyo.lg.jp/sisetu/city/tanasi.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29085/12898.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "26a9d9b74680eae412d8df915dcb8b614a1bf43fa3fe217056298a7722190030",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
+      "state": "verified-prototype"
+    },
+    {
       "code": "13305",
       "name": "日の出町",
       "prefecture": "東京都",
@@ -1681,6 +1881,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "13307",
+      "name": "檜原村",
+      "prefecture": "東京都",
+      "facility": "檜原村役場",
+      "facilityClass": "1",
+      "point": [
+        139.148878,
+        35.726823
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.vill.hinohara.tokyo.jp/0000000255.html",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/29049/12898.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "37fd7ba97749742e924567f9a44ee8ff53ba9aaf63b5ee8dedd87fa84f2227b8",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {
@@ -2321,6 +2541,26 @@
       "checkedAt": "2026-12-07",
       "license": "CC BY 4.0 (2022版のみ)",
       "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "20452",
+      "name": "筑北村",
+      "prefecture": "長野県",
+      "facility": "筑北村役場",
+      "facilityClass": "1",
+      "point": [
+        138.011688,
+        36.402695
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.vill.chikuhoku.lg.jp/shisetsu/list/001/",
+      "sourceURL": "https://cyberjapandata.gsi.go.jp/xyz/experimental_pfpt/15/28946/12822.geojson",
+      "sourceVersion": "experimental_pfpt; review8 source re-fetch 2026-12-07",
+      "sourceSHA256": "77e3d04a823ecdadec319bd801e61fd786f003ac21bb0628039994156e4dc27f",
+      "checkedAt": "2026-12-07",
+      "license": "国土地理院コンテンツ利用規約 PDL1.0（提供実験、基本測量成果ではない）",
+      "attribution": "国土地理院「地名情報（公共施設）」ベクトルタイル提供実験を加工。出典：https://maps.gsi.go.jp/development/vt_expt.html",
       "state": "verified-prototype"
     },
     {

@@ -8,8 +8,8 @@ const groups=(r=R,p=P,selected=null,owned=new Set(),idx=index)=>M.build(idx,r,p,
 test('fixed production input bytes and nationwide inventory',()=>{
  a.equal(sha(fs.readFileSync('sengoku/v2/approved-c-20261206-normal-soma-95.json')),'bb2dcd87b0788ee46fac88ef2ed7659d083f53064655d88f53e05c4f092fe0f0');
  a.deepEqual([index.people.size,index.histories.size,index.sites.size,[...index.sites.values()].filter(x=>x.publicPin).length],[95,1699,606,565]);
- a.deepEqual([N.rows.length,new Set(N.rows.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,317);
- a.equal(N.version,'20261207-review7');a.deepEqual(N.counts,{hold:1569,missing:6,'verified-prototype':317});
+ a.deepEqual([N.rows.length,new Set(N.rows.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,329);
+ a.equal(N.version,'20261207-review8');a.deepEqual(N.counts,{"hold":1558,"verified-prototype":329,"missing":5});
 });
 test('actual reviewed sites, grouping and missing office fallback',()=>{
  const g=groups(),display=[...g.values()].filter(x=>x.office);a.equal(g.size,35);a.equal(display.length,34);
@@ -90,12 +90,15 @@ test('review4 exact corroboration, frozen earlier points, and outside-office exc
  a.equal(rows.get('41202').status,'hold');a.equal(groups().get('41202').office,null);
 });
 
+const read7=name=>JSON.parse(require('node:child_process').execFileSync('git',['show','14d9f028a3ca15b39abfc2fe02151c2f9d50cf67:geo-municipal-review/'+name],{encoding:'utf8',maxBuffer:32*1024*1024}));
+const N7=read7('national-office-master.json'),P7=read7('prototype-office-points.json');
+
 test('review5 strict three-source verification and all 121 prior points preserved',()=>{
- const rows=new Map(N.rows.map(x=>[x.code,x])),offices=new Map(P.entries.map(x=>[x.code,x]));
+ const rows=new Map(N7.rows.map(x=>[x.code,x])),offices=new Map(P7.entries.map(x=>[x.code,x]));
  const prior=JSON.parse(require('node:child_process').execFileSync('git',['show','80820effdef901b3b6c04002ee467e6fef26c81c:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  a.equal(prior.entries.length,121);
  for(const p of prior.entries)a.deepEqual(offices.get(p.code),p);
- const v=require('../geo-municipal-review/review5-validation-results.json'),s=N.review5Summary;
+ const v=require('../geo-municipal-review/review5-validation-results.json'),s=N7.review5Summary;
  a.equal(s.officialAddressMatches,348);a.equal(s.previouslyCheckedSkipped,31);a.equal(s.newChecked,317);a.equal(s.vectorSurvivors,219);a.equal(s.bulkAdded.length,189);a.equal(s.specialAdded.length,0);a.equal(s.held.length,128);
  a.equal(v.previous121Preserved,true);a.equal(v.targetVerified,34);a.equal(v.targetSiteCoverage,35);a.deepEqual(v.remainingTargetCodes,['41202']);
  const checked=new Map(v.bulkChecks.map(x=>[x.code,x]));a.equal(checked.size,317);
@@ -106,20 +109,20 @@ test('review5 strict three-source verification and all 121 prior points preserve
    a.ok(e.apparentDistanceMeters<=25);a.ok(h.distanceMeters<=25);a.equal(h.matchedFeature.code,x.code);a.equal(h.matchedFeature.name,p.facility);a.equal(b.vector.matchedFeature.name,p.facility);
    a.ok(Date.parse(e.corroborationLastModified)>=Date.parse('2026-07-01T00:00:00Z'));a.ok(Date.parse(e.corroborationLastModified)<Date.parse('2026-12-08T00:00:00Z'));
    for(const hash of [e.prefectureSHA256,e.corroborationSHA256,h.sha256])a.match(hash,/^[a-f0-9]{64}$/);
-   a.equal(p.sourceSHA256,N.sourceSHA256);a.equal(r.officeChecks.filter(z=>z.insideBoundary&&z.nameClassMatch&&z.address===e.p05Address&&JSON.stringify(z.point)===JSON.stringify(p.point)).length,1);
+   a.equal(p.sourceSHA256,N7.sourceSHA256);a.equal(r.officeChecks.filter(z=>z.insideBoundary&&z.nameClassMatch&&z.address===e.p05Address&&JSON.stringify(z.point)===JSON.stringify(p.point)).length,1);
  }
  const historicN=JSON.parse(require('node:child_process').execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/national-office-master.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  const historicP=JSON.parse(require('node:child_process').execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
- const oldRows=new Map(historicN.rows.map(x=>[x.code,x])),oldOffices=new Set(historicP.entries.map(x=>x.code)),recovered=new Set(N.review7Summary.addedCodes);
+ const oldRows=new Map(historicN.rows.map(x=>[x.code,x])),oldOffices=new Set(historicP.entries.map(x=>x.code)),recovered=new Set(N7.review7Summary.addedCodes);
  for(const x of s.held){a.ok(!added.has(x.code));a.equal(oldRows.get(x.code).status,'hold');a.equal(oldRows.get(x.code).representativePoint,null);a.equal(oldOffices.has(x.code),false);if(!recovered.has(x.code)){a.deepEqual(rows.get(x.code),oldRows.get(x.code));a.equal(offices.has(x.code),false);}}
  a.equal(v.specialChecks[0].matched.length,0); // original flat GIS extraction was incomplete; review5b independently resolved it
 });
 
 test('review5b city GIS coordinate and Karatsu conflicting buildings remain fail-closed',()=>{
- const rows=new Map(N.rows.map(x=>[x.code,x])),offices=new Map(P.entries.map(x=>[x.code,x]));
+ const rows=new Map(N7.rows.map(x=>[x.code,x])),offices=new Map(P7.entries.map(x=>[x.code,x]));
  const old=JSON.parse(require('node:child_process').execFileSync('git',['show','0137f56b6ffcca871244041bace4128018957b4d:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  a.equal(old.entries.length,310);for(const x of old.entries)a.deepEqual(offices.get(x.code),x);
- const s=N.review5bSummary; a.deepEqual(s.addedCodes,['01204']);a.equal(s.previous310Preserved,true);
+ const s=N7.review5bSummary; a.deepEqual(s.addedCodes,['01204']);a.equal(s.previous310Preserved,true);
  const v=require('../geo-municipal-review/review5b-validation-results.json');
  a.equal(v.targetVerified,34);a.equal(v.targetSiteCoverage,35);a.deepEqual(v.remainingTargetCodes,['41202']);
  const x=rows.get('01204'),p=offices.get('01204');a.equal(x.status,'verified-prototype');a.equal(p.facility,'旭川市役所総合庁舎');a.equal(p.license,'CC BY 2.1 JP');a.match(x.supplementReview.sourceCRS,/EPSG:6680/);a.equal(x.supplementReview.apparentDistanceMeters,30.43);a.equal(x.supplementReview.insideBoundary,true);a.deepEqual(p.point,v.results.find(x=>x.code==='01204').matched[0].point);
@@ -130,10 +133,21 @@ test('review5b city GIS coordinate and Karatsu conflicting buildings remain fail
 
 test('review7 alternate GSI evidence and exact six-row delta; all 311 prior entries preserved',()=>{
  const cp=require('node:child_process'),oldN=JSON.parse(cp.execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/national-office-master.json'],{encoding:'utf8',maxBuffer:32*1024*1024})),oldP=JSON.parse(cp.execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
- const v=require('../geo-municipal-review/review7-validation-results.json'),prior=require('../geo-municipal-review/review5-validation-results.json'),oldRows=new Map(oldN.rows.map(x=>[x.code,x])),rows=new Map(N.rows.map(x=>[x.code,x])),points=new Map(P.entries.map(x=>[x.code,x]));
+ const v=require('../geo-municipal-review/review7-validation-results.json'),prior=require('../geo-municipal-review/review5-validation-results.json'),oldRows=new Map(oldN.rows.map(x=>[x.code,x])),rows=new Map(N7.rows.map(x=>[x.code,x])),points=new Map(P7.entries.map(x=>[x.code,x]));
  const expected=["13102","30383","30424","31384","31401","36203"],added=new Set(v.addedCodes);a.deepEqual(v.addedCodes,expected);a.equal(oldP.entries.length,311);for(const p of oldP.entries)a.deepEqual(points.get(p.code),p);
  a.equal(v.pairedAudit.length,18);a.equal(v.remainingReview5Held,122);a.equal(v.targetVerified,34);a.equal(v.targetSiteCoverage,35);
  const d=(p,q)=>{const r=Math.PI/180;return 2*6371008.8*Math.asin(Math.sqrt(Math.sin((q[1]-p[1])*r/2)**2+Math.cos(p[1]*r)*Math.cos(q[1]*r)*Math.sin((q[0]-p[0])*r/2)**2));};
  for(const [c,row] of rows){if(!added.has(c)){a.deepEqual(row,oldRows.get(c));continue;}const e=row.supplementReview,b=prior.bulkChecks.find(x=>x.code===c),p=points.get(c),r=v.results.find(x=>x.code===c);a.equal(oldRows.get(c).status,'hold');a.equal(row.status,'verified-prototype');a.equal(e.sourceCode,c);a.equal(e.sourceAddress,e.officialAddress);a.equal(e.insideBoundary,true);a.deepEqual(p.point,b.facilityEvidence.matchedFeature.point);a.equal(p.sourceSHA256,b.facilityEvidence.sha256);a.equal(e.corroborationSHA256,b.vector.sha256);a.ok(d(p.point,b.vector.matchedFeature.point)<=25);a.equal(r.facilityVectorMeters,Math.round(d(p.point,b.vector.matchedFeature.point)*100)/100);a.equal(r.sourceInsideBoundary,true);a.match(p.license,/PDL1.0/);a.equal(groups().has(c),false);}
- a.deepEqual(v.counts,N.counts);a.deepEqual(N.review7Summary,v);
+ a.deepEqual(v.counts,N7.counts);a.deepEqual(N7.review7Summary,v);
+});
+
+test('review8 exact verified delta, historical master unchanged outside added codes',()=>{
+ const v=require('../geo-municipal-review/review8-validation-results.json'),input=require('../geo-municipal-review/review8-selected-input.json');
+ a.deepEqual(v,N.review8Summary);a.equal(v.candidatePairs,45);a.equal(v.selectedCount,14);a.equal(input.allPairs.length,45);
+ const add=new Set(v.addedCodes),old=new Map(N7.rows.map(x=>[x.code,x])),rows=new Map(N.rows.map(x=>[x.code,x])),entries=new Map(P.entries.map(x=>[x.code,x]));
+ a.equal(N7.rows.length,1892);a.equal(P7.entries.length,317);a.equal(rows.size,1892);a.equal(entries.size,317+add.size);
+ a.deepEqual(v.addedCodes,v.results.filter(x=>x.decision==='verified-prototype').map(x=>x.code).sort());a.equal(v.unchangedOtherRows,1892-add.size);
+ for(const p of P7.entries)a.deepEqual(entries.get(p.code),p);
+ for(const [c,r] of rows){if(!add.has(c)){a.deepEqual(r,old.get(c));continue;}const x=v.results.find(y=>y.code===c),p=entries.get(c),q=input.selected.find(y=>y.code===c);a.ok(['hold','missing'].includes(old.get(c).status));a.equal(r.status,'verified-prototype');a.equal(x.officialAddressMatched,true);a.equal(x.insideBoundary,true);a.equal(x.vectorInsideBoundary,true);a.equal(x.sourceCode,c);a.deepEqual(p.point,q.point);a.deepEqual(r.representativePoint,p.point);a.equal(p.sourceSHA256,q.source.sha256);a.equal(x.vectorSource.sha256,q.vector.sha256);a.equal(x.officialURL,q.official[0]);a.ok(x.distanceMeters<=25);a.match(p.license,/PDL1.0/);}
+ a.equal(N.counts['verified-prototype'],317+add.size);a.equal(v.targetVerified,34);a.deepEqual(v.remainingTargetCodes,['41202']);for(const c of ['41202','32206','46303','46304','47381'])a.equal(entries.has(c),false);
 });
