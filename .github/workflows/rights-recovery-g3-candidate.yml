@@ -2,7 +2,7 @@ name: Rights recovery G3 approved candidate (isolated, no deployment)
 on:
   push:
     branches: [common/rights-recovery-20261207-v1]
-    paths: ['.github/workflows/rights-recovery-g3-candidate.yml']
+    paths: ['.github/workflows/rights-recovery-g3-candidate.yml', 'tests/rights-recovery-formal.browser.cjs']
 permissions:
   contents: write
 jobs:
