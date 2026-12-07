@@ -35,6 +35,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
           python -m pip install --disable-pip-version-check shapely==2.0.7
           echo 'ba8e92bcb091e4afe1160bdc26868d2fb6616cc3cee138b3d973854eb7662333  .qa-assets/municipalities.topojson' | sha256sum -c
           node -e "const fs=require('fs'),t=JSON.parse(fs.readFileSync('.qa-assets/municipalities.topojson'));fs.writeFileSync('/tmp/display-boundaries.geojson',JSON.stringify(require('topojson-client').feature(t,t.objects.municipalities||Object.values(t.objects)[0])))"
