@@ -8,8 +8,8 @@ const groups=(r=R,p=P,selected=null,owned=new Set(),idx=index)=>M.build(idx,r,p,
 test('fixed production input bytes and nationwide inventory',()=>{
  a.equal(sha(fs.readFileSync('sengoku/v2/approved-c-20261206-normal-soma-95.json')),'bb2dcd87b0788ee46fac88ef2ed7659d083f53064655d88f53e05c4f092fe0f0');
  a.deepEqual([index.people.size,index.histories.size,index.sites.size,[...index.sites.values()].filter(x=>x.publicPin).length],[95,1699,606,565]);
- a.deepEqual([N.rows.length,new Set(N.rows.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,310);
- a.equal(N.version,'20261207-review5');a.deepEqual(N.counts,{hold:1575,missing:7,'verified-prototype':310});
+ a.deepEqual([N.rows.length,new Set(N.rows.map(x=>x.code)).size],[1892,1892]);a.equal(P.entries.length,311);
+ a.equal(N.version,'20261207-review5b');a.deepEqual(N.counts,{hold:1575,missing:6,'verified-prototype':311});
 });
 test('actual reviewed sites, grouping and missing office fallback',()=>{
  const g=groups(),display=[...g.values()].filter(x=>x.office);a.equal(g.size,35);a.equal(display.length,34);
@@ -109,5 +109,17 @@ test('review5 strict three-source verification and all 121 prior points preserve
    a.equal(p.sourceSHA256,N.sourceSHA256);a.equal(r.officeChecks.filter(z=>z.insideBoundary&&z.nameClassMatch&&z.address===e.p05Address&&JSON.stringify(z.point)===JSON.stringify(p.point)).length,1);
  }
  for(const x of s.held){a.ok(!added.has(x.code));a.equal(rows.get(x.code).status,'hold');a.equal(rows.get(x.code).representativePoint,null);a.equal(offices.has(x.code),false);}
- a.equal(rows.get('01204').status,'missing');a.equal(offices.has('01204'),false);a.equal(v.specialChecks[0].matched.length,0);
+ a.equal(v.specialChecks[0].matched.length,0); // original flat GIS extraction was incomplete; review5b independently resolved it
+});
+
+test('review5b city GIS coordinate and Karatsu conflicting buildings remain fail-closed',()=>{
+ const rows=new Map(N.rows.map(x=>[x.code,x])),offices=new Map(P.entries.map(x=>[x.code,x]));
+ const old=JSON.parse(require('node:child_process').execFileSync('git',['show','0137f56b6ffcca871244041bace4128018957b4d:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8'}));
+ a.equal(old.entries.length,310);for(const x of old.entries)a.deepEqual(offices.get(x.code),x);
+ const s=N.review5bSummary; a.deepEqual(s.addedCodes,['01204']);a.equal(s.previous310Preserved,true);
+ const v=require('../geo-municipal-review/review5b-validation-results.json');
+ a.equal(v.targetVerified,34);a.equal(v.targetSiteCoverage,35);a.deepEqual(v.remainingTargetCodes,['41202']);
+ const x=rows.get('01204'),p=offices.get('01204');a.equal(x.status,'verified-prototype');a.equal(p.facility,'旭川市役所総合庁舎');a.equal(p.license,'CC BY 2.1 JP');a.match(x.supplementReview.sourceCRS,/EPSG:6680/);a.equal(x.supplementReview.apparentDistanceMeters,30.43);a.equal(x.supplementReview.insideBoundary,true);a.deepEqual(p.point,v.results.find(x=>x.code==='01204').matched[0].point);
+ const k=v.results.find(x=>x.code==='41202');a.equal(rows.get('41202').status,'hold');a.equal(rows.get('41202').representativePoint,null);a.equal(offices.has('41202'),false);a.equal(k.recentOfficeLabel.distanceMeters,53.9);
+ const b=k.buildingChecks.flatMap(x=>x.relevantBuildingPolygons??[]);a.ok(b.some(x=>x.cityPointInside&&!x.recentOfficeLabelInside));a.ok(b.some(x=>!x.cityPointInside&&x.recentOfficeLabelInside));a.ok(!b.some(x=>x.cityPointInside&&x.recentOfficeLabelInside));a.match(k.reason,/共通建物/);
 });
