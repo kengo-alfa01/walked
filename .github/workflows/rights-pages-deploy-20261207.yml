@@ -1,0 +1,96 @@
+# MGMT-RIGHTS-FINAL-AUDIT-20261207-v1. No push trigger; no grant exists in this candidate.
+name: Rights Pages release (G5 grant only)
+run-name: rights-pages:${{ inputs.grant_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      grant_id:
+        description: 'One-time G5 grant ID issued after owner approval'
+        required: true
+        type: string
+concurrency:
+  group: rights-pages-release
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  package:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify one-time G5 release grant
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RIGHTS_RELEASE_GRANT_JSON: ${{ vars.RIGHTS_PAGES_GRANT_JSON }}
+          REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
+        run: python3 scripts/rights-pages-gate-20261207.py authorize
+      - name: Generate and verify exact 99-file Pages stage
+        run: |
+          python3 scripts/rights-pages-package-20261207.py build
+          python3 scripts/rights-pages-package-20261207.py verify
+          python3 scripts/rights-pages-package-20261207.py archive
+      - name: Upload only approved Pages directory
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .pages-release-stage
+          retention-days: 1
+  deploy:
+    needs: package
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reconfirm grant and current main immediately before deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RIGHTS_RELEASE_GRANT_JSON: ${{ vars.RIGHTS_PAGES_GRANT_JSON }}
+          REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
+        run: python3 scripts/rights-pages-gate-20261207.py authorize
+      - name: Deploy only the authorized Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Confirm unchanged production origin
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python3 -c 'import os; assert os.environ["PAGES_URL"].rstrip("/") + "/" == "https://kengo-alfa01.github.io/walked/"'
+  postflight:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: G6 independent live bytes and exclusion checks
+        run: python3 scripts/rights-pages-package-20261207.py live-http
+      - name: Save metadata only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rights-pages-g6-live-metadata-only
+          path: .pages-route-proof/live-http-proof.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7
