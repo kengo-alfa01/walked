@@ -123,21 +123,6 @@
       "reason": "P05本庁欠損"
     },
     {
-      "code": "22138",
-      "name": "浜松市中央区",
-      "reason": "P05本庁欠損"
-    },
-    {
-      "code": "22139",
-      "name": "浜松市浜名区",
-      "reason": "P05本庁欠損"
-    },
-    {
-      "code": "22140",
-      "name": "浜松市天竜区",
-      "reason": "P05本庁欠損"
-    },
-    {
       "code": "23234",
       "name": "北名古屋市",
       "reason": "P05本庁欠損"
@@ -213,13 +198,12 @@
   "supplementReview3": {
     "addedCodes": [
       "37201",
-      "40203"
-    ],
-    "heldCodes": [
+      "40203",
       "22138",
       "22139",
       "22140"
     ],
+    "heldCodes": [],
     "formatEvidence": {
       "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
       "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
@@ -285,7 +269,19 @@
           ]
         }
       ],
-      "datum": null
+      "gifEvidence": {
+        "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/fe5f0631-c978-42db-8416-6759cfa7e53a/54b95da8/20241001_policies_development_management_outline_02.pdf",
+        "sha256": "0ee53eaf6b39706119cdebbaaf0185ff7cb5f74af8dccc9b00d938e4b52f72ad",
+        "page": 2,
+        "rule": "一般行政事務の座標参照系はJGD2011を原則とする",
+        "revision": "2024-09-30; 2022 principle retained",
+        "priorRuleURL": "https://cio.go.jp/sites/default/files/uploads/documents/1015-4_gyousei_data_model_geo.pdf",
+        "priorRulePage": 1,
+        "datasetStandardClassification": "https://opendata.pref.shizuoka.jp/dataset/10980.html",
+        "qualification": "公式カタログの自治体標準ODS分類およびGIF標準に基づく表示用変換。個別CSVの実測測地系・測定時期は未記載。公開承認は別。"
+      },
+      "datumBasis": "standard-ODS-GIF-default-not-file-declared",
+      "datum": "EPSG:6668"
     }
   }
 }

@@ -344,6 +344,66 @@
       "state": "verified-prototype"
     },
     {
+      "code": "22138",
+      "name": "浜松市中央区",
+      "prefecture": "静岡県",
+      "facility": "中央区役所",
+      "facilityClass": "1",
+      "point": [
+        137.726132,
+        34.711085
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.hamamatsu.shizuoka.jp/siminkj/sinsei/jyumin/madoguchi_search3.html",
+      "sourceURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+      "sourceVersion": "2024-02-28",
+      "sourceSHA256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 2.1 JP",
+      "attribution": "浜松市「公共施設一覧」を区役所の抽出・行政区コード照合に利用（CC BY 2.1 日本 https://creativecommons.org/licenses/by/2.1/jp/）",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "22139",
+      "name": "浜松市浜名区",
+      "prefecture": "静岡県",
+      "facility": "浜名区役所",
+      "facilityClass": "1",
+      "point": [
+        137.783231,
+        34.791664
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.hamamatsu.shizuoka.jp/siminkj/sinsei/jyumin/madoguchi_search3.html",
+      "sourceURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+      "sourceVersion": "2024-02-28",
+      "sourceSHA256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 2.1 JP",
+      "attribution": "浜松市「公共施設一覧」を区役所の抽出・行政区コード照合に利用（CC BY 2.1 日本 https://creativecommons.org/licenses/by/2.1/jp/）",
+      "state": "verified-prototype"
+    },
+    {
+      "code": "22140",
+      "name": "浜松市天竜区",
+      "prefecture": "静岡県",
+      "facility": "天竜区役所",
+      "facilityClass": "1",
+      "point": [
+        137.81625,
+        34.872645
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.hamamatsu.shizuoka.jp/siminkj/sinsei/jyumin/madoguchi_search3.html",
+      "sourceURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+      "sourceVersion": "2024-02-28",
+      "sourceSHA256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 2.1 JP",
+      "attribution": "浜松市「公共施設一覧」を区役所の抽出・行政区コード照合に利用（CC BY 2.1 日本 https://creativecommons.org/licenses/by/2.1/jp/）",
+      "state": "verified-prototype"
+    },
+    {
       "code": "25203",
       "name": "長浜市",
       "prefecture": "滋賀県",

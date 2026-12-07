@@ -14,8 +14,8 @@
   "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
   "counts": {
     "hold": 1840,
-    "missing": 19,
-    "verified-prototype": 33
+    "missing": 16,
+    "verified-prototype": 36
   },
   "structuralCounts": {
     "unique-structural": 1868,
@@ -24518,10 +24518,13 @@
       "code": "22138",
       "name": "浜松市中央区",
       "prefecture": "静岡県",
-      "status": "missing",
+      "status": "verified-prototype",
       "structuralStatus": "missing",
-      "reason": "P05本庁欠損",
-      "representativePoint": null,
+      "reason": "公式公共施設CSV・現行区役所住所・行政界・標準ODS/GIF座標規則照合（個別測地系未記載、隔離表示用）",
+      "representativePoint": [
+        137.726132,
+        34.711085
+      ],
       "officeChecks": [],
       "officialEvidence": null,
       "supplementReview": {
@@ -24537,7 +24540,7 @@
         "matchedWardCode": "22138",
         "currentOfficeEvidence": "https://www.city.hamamatsu.shizuoka.jp/siminkj/sinsei/jyumin/madoguchi_search3.html",
         "licenseEvidence": "https://www.city.hamamatsu.shizuoka.jp/koho2/opendata/kiyaku.html",
-        "sourceCRS": null,
+        "sourceCRS": "EPSG:6668",
         "formatEvidence": {
           "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
           "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
@@ -24603,25 +24606,46 @@
               ]
             }
           ],
-          "datum": null
+          "gifEvidence": {
+            "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/fe5f0631-c978-42db-8416-6759cfa7e53a/54b95da8/20241001_policies_development_management_outline_02.pdf",
+            "sha256": "0ee53eaf6b39706119cdebbaaf0185ff7cb5f74af8dccc9b00d938e4b52f72ad",
+            "page": 2,
+            "rule": "一般行政事務の座標参照系はJGD2011を原則とする",
+            "revision": "2024-09-30; 2022 principle retained",
+            "priorRuleURL": "https://cio.go.jp/sites/default/files/uploads/documents/1015-4_gyousei_data_model_geo.pdf",
+            "priorRulePage": 1,
+            "datasetStandardClassification": "https://opendata.pref.shizuoka.jp/dataset/10980.html",
+            "qualification": "公式カタログの自治体標準ODS分類およびGIF標準に基づく表示用変換。個別CSVの実測測地系・測定時期は未記載。公開承認は別。"
+          },
+          "datumBasis": "standard-ODS-GIF-default-not-file-declared",
+          "datum": "EPSG:6668"
         },
         "sourcePoint": [
           137.726132,
           34.711085
         ],
-        "insideBoundary": true,
-        "decision": "hold",
-        "reason": "明示的な測地系または行政界の確認が不足。座標未採用。"
+        "insideBoundary": true
+      },
+      "selectedSource": {
+        "sourceURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+        "sourceVersion": "2024-02-28",
+        "sourceSHA256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+        "license": "CC BY 2.1 JP",
+        "attribution": "浜松市「公共施設一覧」を区役所の抽出・行政区コード照合に利用（CC BY 2.1 日本 https://creativecommons.org/licenses/by/2.1/jp/）",
+        "crs": "EPSG:4326"
       }
     },
     {
       "code": "22139",
       "name": "浜松市浜名区",
       "prefecture": "静岡県",
-      "status": "missing",
+      "status": "verified-prototype",
       "structuralStatus": "missing",
-      "reason": "P05本庁欠損",
-      "representativePoint": null,
+      "reason": "公式公共施設CSV・現行区役所住所・行政界・標準ODS/GIF座標規則照合（個別測地系未記載、隔離表示用）",
+      "representativePoint": [
+        137.783231,
+        34.791664
+      ],
       "officeChecks": [],
       "officialEvidence": null,
       "supplementReview": {
@@ -24637,7 +24661,7 @@
         "matchedWardCode": "22139",
         "currentOfficeEvidence": "https://www.city.hamamatsu.shizuoka.jp/siminkj/sinsei/jyumin/madoguchi_search3.html",
         "licenseEvidence": "https://www.city.hamamatsu.shizuoka.jp/koho2/opendata/kiyaku.html",
-        "sourceCRS": null,
+        "sourceCRS": "EPSG:6668",
         "formatEvidence": {
           "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
           "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
@@ -24703,25 +24727,46 @@
               ]
             }
           ],
-          "datum": null
+          "gifEvidence": {
+            "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/fe5f0631-c978-42db-8416-6759cfa7e53a/54b95da8/20241001_policies_development_management_outline_02.pdf",
+            "sha256": "0ee53eaf6b39706119cdebbaaf0185ff7cb5f74af8dccc9b00d938e4b52f72ad",
+            "page": 2,
+            "rule": "一般行政事務の座標参照系はJGD2011を原則とする",
+            "revision": "2024-09-30; 2022 principle retained",
+            "priorRuleURL": "https://cio.go.jp/sites/default/files/uploads/documents/1015-4_gyousei_data_model_geo.pdf",
+            "priorRulePage": 1,
+            "datasetStandardClassification": "https://opendata.pref.shizuoka.jp/dataset/10980.html",
+            "qualification": "公式カタログの自治体標準ODS分類およびGIF標準に基づく表示用変換。個別CSVの実測測地系・測定時期は未記載。公開承認は別。"
+          },
+          "datumBasis": "standard-ODS-GIF-default-not-file-declared",
+          "datum": "EPSG:6668"
         },
         "sourcePoint": [
           137.783231,
           34.791664
         ],
-        "insideBoundary": true,
-        "decision": "hold",
-        "reason": "明示的な測地系または行政界の確認が不足。座標未採用。"
+        "insideBoundary": true
+      },
+      "selectedSource": {
+        "sourceURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+        "sourceVersion": "2024-02-28",
+        "sourceSHA256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+        "license": "CC BY 2.1 JP",
+        "attribution": "浜松市「公共施設一覧」を区役所の抽出・行政区コード照合に利用（CC BY 2.1 日本 https://creativecommons.org/licenses/by/2.1/jp/）",
+        "crs": "EPSG:4326"
       }
     },
     {
       "code": "22140",
       "name": "浜松市天竜区",
       "prefecture": "静岡県",
-      "status": "missing",
+      "status": "verified-prototype",
       "structuralStatus": "missing",
-      "reason": "P05本庁欠損",
-      "representativePoint": null,
+      "reason": "公式公共施設CSV・現行区役所住所・行政界・標準ODS/GIF座標規則照合（個別測地系未記載、隔離表示用）",
+      "representativePoint": [
+        137.81625,
+        34.872645
+      ],
       "officeChecks": [],
       "officialEvidence": null,
       "supplementReview": {
@@ -24737,7 +24782,7 @@
         "matchedWardCode": "22140",
         "currentOfficeEvidence": "https://www.city.hamamatsu.shizuoka.jp/siminkj/sinsei/jyumin/madoguchi_search3.html",
         "licenseEvidence": "https://www.city.hamamatsu.shizuoka.jp/koho2/opendata/kiyaku.html",
-        "sourceCRS": null,
+        "sourceCRS": "EPSG:6668",
         "formatEvidence": {
           "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
           "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
@@ -24803,15 +24848,33 @@
               ]
             }
           ],
-          "datum": null
+          "gifEvidence": {
+            "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/fe5f0631-c978-42db-8416-6759cfa7e53a/54b95da8/20241001_policies_development_management_outline_02.pdf",
+            "sha256": "0ee53eaf6b39706119cdebbaaf0185ff7cb5f74af8dccc9b00d938e4b52f72ad",
+            "page": 2,
+            "rule": "一般行政事務の座標参照系はJGD2011を原則とする",
+            "revision": "2024-09-30; 2022 principle retained",
+            "priorRuleURL": "https://cio.go.jp/sites/default/files/uploads/documents/1015-4_gyousei_data_model_geo.pdf",
+            "priorRulePage": 1,
+            "datasetStandardClassification": "https://opendata.pref.shizuoka.jp/dataset/10980.html",
+            "qualification": "公式カタログの自治体標準ODS分類およびGIF標準に基づく表示用変換。個別CSVの実測測地系・測定時期は未記載。公開承認は別。"
+          },
+          "datumBasis": "standard-ODS-GIF-default-not-file-declared",
+          "datum": "EPSG:6668"
         },
         "sourcePoint": [
           137.81625,
           34.872645
         ],
-        "insideBoundary": true,
-        "decision": "hold",
-        "reason": "明示的な測地系または行政界の確認が不足。座標未採用。"
+        "insideBoundary": true
+      },
+      "selectedSource": {
+        "sourceURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+        "sourceVersion": "2024-02-28",
+        "sourceSHA256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+        "license": "CC BY 2.1 JP",
+        "attribution": "浜松市「公共施設一覧」を区役所の抽出・行政区コード照合に利用（CC BY 2.1 日本 https://creativecommons.org/licenses/by/2.1/jp/）",
+        "crs": "EPSG:4326"
       }
     },
     {
@@ -46194,13 +46257,12 @@
   "supplementSummary": {
     "addedCodes": [
       "37201",
-      "40203"
-    ],
-    "heldCodes": [
+      "40203",
       "22138",
       "22139",
       "22140"
     ],
+    "heldCodes": [],
     "formatEvidence": {
       "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
       "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
@@ -46266,7 +46328,19 @@
           ]
         }
       ],
-      "datum": null
+      "gifEvidence": {
+        "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/fe5f0631-c978-42db-8416-6759cfa7e53a/54b95da8/20241001_policies_development_management_outline_02.pdf",
+        "sha256": "0ee53eaf6b39706119cdebbaaf0185ff7cb5f74af8dccc9b00d938e4b52f72ad",
+        "page": 2,
+        "rule": "一般行政事務の座標参照系はJGD2011を原則とする",
+        "revision": "2024-09-30; 2022 principle retained",
+        "priorRuleURL": "https://cio.go.jp/sites/default/files/uploads/documents/1015-4_gyousei_data_model_geo.pdf",
+        "priorRulePage": 1,
+        "datasetStandardClassification": "https://opendata.pref.shizuoka.jp/dataset/10980.html",
+        "qualification": "公式カタログの自治体標準ODS分類およびGIF標準に基づく表示用変換。個別CSVの実測測地系・測定時期は未記載。公開承認は別。"
+      },
+      "datumBasis": "standard-ODS-GIF-default-not-file-declared",
+      "datum": "EPSG:6668"
     }
   }
 }
