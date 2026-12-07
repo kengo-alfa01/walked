@@ -27,7 +27,9 @@ jobs:
         with:
           node-version: '22'
       - name: Stage exact approved production files plus three UI changes
-        run: python3 scripts/build-ui-pin-priority-20261208.py
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python3 scripts/build-ui-pin-priority-20261208.py
       - name: Local isolated HTTP server and pinned external dependencies
         shell: bash
         run: |
