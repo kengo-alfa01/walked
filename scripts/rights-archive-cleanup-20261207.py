@@ -17,7 +17,7 @@ def req(path, method="GET", allowed=(200,)):
     global N
     N += 1
     if N > 850: raise Block("bounded API request budget exceeded")
-    if not path.startswith("/"): raise Block("invalid relative endpoint")
+    if path != "" and not path.startswith("/"): raise Block("invalid relative endpoint")
     if method not in ("GET","DELETE"): raise Block("unsupported method")
     rq = urllib.request.Request(URL + path, method=method, headers={"Authorization":"Bearer "+TOKEN,
         "Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"walked-g4-archive-cleanup"})
