@@ -1,0 +1,319 @@
+{
+  "schema": "RIGHTS-ARCHIVE-CLEANUP-20261207-v1",
+  "decision": "MGMT-RIGHTS-ARCHIVE-SCOPE-20261207-v1",
+  "authorization": "User approved conditional deletion of the 41 branch and 2 artifact rows on 2026-12-07 JST",
+  "repository": "kengo-alfa01/walked",
+  "maintenanceBranch": "qa/rights-archive-cleanup-20261207-v1",
+  "main": "16846973d8c40b4ac219fec1837a2c68472c967d",
+  "candidate": "8bc8578dc5c9666be73337f60db9d2237002aa1a",
+  "candidateBranch": "common/rights-recovery-20261207-v1",
+  "branches": [
+    {
+      "row": 5,
+      "name": "c/approved-ui-technical-20261122",
+      "sha": "b637eb03d582a973431c6486f38896603b56c48a",
+      "basis": "merged-main",
+      "pr": 51
+    },
+    {
+      "row": 6,
+      "name": "c/desktop-sengoku-bottom-sheet-20261122",
+      "sha": "9622f9df5f199661bf1b3fbc442191c3be865f25",
+      "basis": "merged-main",
+      "pr": 54
+    },
+    {
+      "row": 8,
+      "name": "c/fixed57-20261119-approval",
+      "sha": "50729607e507333d6b94e830005defd6d14efa5f",
+      "basis": "merged-main",
+      "pr": 47
+    },
+    {
+      "row": 9,
+      "name": "c/hide-legacy-card-count-ui-20261122",
+      "sha": "96af8500d7c661ed3379ab4932dcb44b1f74e35e",
+      "basis": "merged-main",
+      "pr": 55
+    },
+    {
+      "row": 10,
+      "name": "c/katsuyori-tano-v10-20261125",
+      "sha": "0e83c3bce513f46531b003cb80b91e6ff5027f31",
+      "basis": "merged-main",
+      "pr": 62
+    },
+    {
+      "row": 12,
+      "name": "c/mobile-sengoku-pin-sheet-20261122",
+      "sha": "de86d558260435ec42d4513c65216e11b2e94a35",
+      "basis": "merged-main",
+      "pr": 53
+    },
+    {
+      "row": 14,
+      "name": "c/new9-approved80-20261120",
+      "sha": "141bac8d8cbcb811149513bd588602483c313e45",
+      "basis": "merged-main",
+      "pr": 49
+    },
+    {
+      "row": 16,
+      "name": "c/pin-display-approved16-20261122",
+      "sha": "60144d0e77fb22a0daab37f1dc32feed8e27f2b0",
+      "basis": "merged-main",
+      "pr": 52
+    },
+    {
+      "row": 18,
+      "name": "c/purge-retired-sengoku-card-records-20261122",
+      "sha": "58d7a63e94c878539d094745a5595d9ff83541c6",
+      "basis": "merged-main",
+      "pr": 56
+    },
+    {
+      "row": 21,
+      "name": "c/v9-public-integrity-20261125",
+      "sha": "1b0f3ed4cf9368b5ef451f1bc35f9f8933fab4d0",
+      "basis": "merged-main",
+      "pr": 61
+    },
+    {
+      "row": 28,
+      "name": "common/normal-release-20261206-01",
+      "sha": "708b87c271f3cf74564631d32ee03c4ba0718053",
+      "basis": "ancestor",
+      "pr": null
+    },
+    {
+      "row": 29,
+      "name": "common/normal-soma-kana-20261206-01",
+      "sha": "16846973d8c40b4ac219fec1837a2c68472c967d",
+      "basis": "ancestor",
+      "pr": null
+    },
+    {
+      "row": 33,
+      "name": "common/recovery-v2-20261206",
+      "sha": "6d1f89e265f3497b6a536bef19d6677703e2d0d6",
+      "basis": "ancestor",
+      "pr": null
+    },
+    {
+      "row": 35,
+      "name": "feat/sengoku-v2-three-person-staging-20261107",
+      "sha": "43d59b7e742abdf837530069dd2cdb2ab33f545b",
+      "basis": "merged-main",
+      "pr": 20
+    },
+    {
+      "row": 37,
+      "name": "feature/auto-c-release-sync-20261112",
+      "sha": "8b4c9cf73d2a76f006185d87b321b065b611a0e7",
+      "basis": "merged-main",
+      "pr": 41
+    },
+    {
+      "row": 42,
+      "name": "feature/homebase-dashboard-preview-20261114",
+      "sha": "9b126389de46314c9db560c8f74c4b19c9adbc99",
+      "basis": "merged-main",
+      "pr": 44
+    },
+    {
+      "row": 48,
+      "name": "feature/municipal-prefecture-colors-20261113",
+      "sha": "4487ae2f7b1273d642f9101516efd2e78920b665",
+      "basis": "merged-main",
+      "pr": 43
+    },
+    {
+      "row": 49,
+      "name": "feature/nationwide-municipal-borders-20261115",
+      "sha": "9f3c33abb95d5d39203d86437d89b9d610ce6ac1",
+      "basis": "merged-main",
+      "pr": 45
+    },
+    {
+      "row": 52,
+      "name": "feature/regional-map-popup-mode-guard",
+      "sha": "4a9bcd62081e13ee873e173be3721d10de3cd3f9",
+      "basis": "merged-main",
+      "pr": 26
+    },
+    {
+      "row": 54,
+      "name": "feature/sengoku-20-ujimasa-20261111",
+      "sha": "01af1164349e119ce4033e196d5f4cc703a004fe",
+      "basis": "merged-main",
+      "pr": 32
+    },
+    {
+      "row": 55,
+      "name": "feature/sengoku-43-muneshige-20261112",
+      "sha": "9101e91e1da57a75e03bc733409400a7213f2d5a",
+      "basis": "merged-main",
+      "pr": 40
+    },
+    {
+      "row": 56,
+      "name": "feature/sengoku-234-approved-pins-20261111",
+      "sha": "d8113675f1bd495503aa719cd7f596a435a37f53",
+      "basis": "merged-main",
+      "pr": 35
+    },
+    {
+      "row": 57,
+      "name": "feature/sengoku-chronology-gated-20261110",
+      "sha": "7f0481ed2d7351db333b773af29fdfc9c4ad71b5",
+      "basis": "merged-main",
+      "pr": 27
+    },
+    {
+      "row": 58,
+      "name": "feature/sengoku-earned-history-cards-20261111",
+      "sha": "57ea7fdfe816e4e9b56981b1cbd00fa03ee6ec04",
+      "basis": "merged-main",
+      "pr": 36
+    },
+    {
+      "row": 60,
+      "name": "feature/sengoku-unpinned-area-pulse",
+      "sha": "9845f8259da1a57ea8bf034bbaa9894a758bde03",
+      "basis": "merged-main",
+      "pr": 25
+    },
+    {
+      "row": 61,
+      "name": "feature/sengoku-v2-approved-46-pins",
+      "sha": "b2adbba87c010a927808c7f703b7969db708d52c",
+      "basis": "merged-main",
+      "pr": 23
+    },
+    {
+      "row": 62,
+      "name": "feature/ship-approved-43-pins100-20261112",
+      "sha": "5ea9a82b8ca10443291d52291d88a75555f7de24",
+      "basis": "merged-main",
+      "pr": 42
+    },
+    {
+      "row": 67,
+      "name": "fix/c-v8-earned-visual-20261124",
+      "sha": "e3a956e4f9a1ab99e05914a4a110a063b21b8544",
+      "basis": "merged-main",
+      "pr": 60
+    },
+    {
+      "row": 68,
+      "name": "fix/ieyasu-edo-castle-approved-pin-20261110",
+      "sha": "bc7657589b0fc0c3b93db3645e9af79b41dc2409",
+      "basis": "merged-main",
+      "pr": 28
+    },
+    {
+      "row": 69,
+      "name": "fix/ios-sengoku-pin-tap-popup-20261110",
+      "sha": "dec6f2787763cf2a0722eb1d3d58ad52001bbb22",
+      "basis": "merged-main",
+      "pr": 30
+    },
+    {
+      "row": 70,
+      "name": "fix/sengoku-card-only-published-site-20261111",
+      "sha": "452f2a8b1360bf5497b3b1f5fdcf8d2ae0213a70",
+      "basis": "merged-main",
+      "pr": 37
+    },
+    {
+      "row": 71,
+      "name": "fix/sengoku-pins-above-area-fills",
+      "sha": "7b799c940c48445be5a631eb4b9c4f64798d84ca",
+      "basis": "merged-main",
+      "pr": 24
+    },
+    {
+      "row": 72,
+      "name": "fix/sengoku-popup-controls-and-taiheiji-review-20261110",
+      "sha": "7ad6035e33c9ef7c71eab2c924d8e8b5955801c2",
+      "basis": "merged-main",
+      "pr": 31
+    },
+    {
+      "row": 73,
+      "name": "fix/sengoku-published-pin-count-20261111",
+      "sha": "da52d3ba2f8a37caa0cc31c3a2538c60e3743d29",
+      "basis": "merged-main",
+      "pr": 34
+    },
+    {
+      "row": 74,
+      "name": "fix/sengoku-solid-white-pin-ring-20261111",
+      "sha": "7b94a3a7364e90fd98967d21cb6cd46b456fd8b7",
+      "basis": "merged-main",
+      "pr": 39
+    },
+    {
+      "row": 75,
+      "name": "fix/sengoku-v2-year-municipality-20261107",
+      "sha": "d60e395599798e2044df40958089ee899d148356",
+      "basis": "merged-main",
+      "pr": 22
+    },
+    {
+      "row": 76,
+      "name": "fix/sengoku-white-pin-halo-20261111",
+      "sha": "c2c41d8d1ad22a42f8cd19922eecdaee70488384",
+      "basis": "merged-main",
+      "pr": 38
+    },
+    {
+      "row": 78,
+      "name": "hotfix/sengoku-stale-js-cache-edo47-20261110",
+      "sha": "be43ab63cfd42b29cf865da5e47a27a2b6c18c1b",
+      "basis": "merged-main",
+      "pr": 29
+    },
+    {
+      "row": 83,
+      "name": "refactor/sengoku-v2-only-20261107",
+      "sha": "7e1e6f14a05df79f4e7aff5427c9a2c8406d4fa9",
+      "basis": "merged-main",
+      "pr": 21
+    },
+    {
+      "row": 85,
+      "name": "release/c-phase1-minimal-20261124",
+      "sha": "dba672050c8699d3c51ac99907b1cdb555393abb",
+      "basis": "merged-main",
+      "pr": 58
+    },
+    {
+      "row": 87,
+      "name": "release/c-phase2-minimal-20261124",
+      "sha": "144817409066c06b002d4129aa601bd8ed58ff1c",
+      "basis": "merged-main",
+      "pr": 59
+    }
+  ],
+  "artifacts": [
+    {
+      "row": 122,
+      "id": 14927220978,
+      "name": "phase1-74p-473pins-release-candidate",
+      "run": 45406957950,
+      "digest": "sha256:635a25e2e7b14abea94598c47ff358d350144304cde5fa92515b72350a2d31dd",
+      "expires": "2026-12-24T13:47:43Z",
+      "head": "1083fc67238e28749a3f83cfb5d638d6228000ae"
+    },
+    {
+      "row": 128,
+      "id": 14925599779,
+      "name": "phase2-88p-517pins-release-candidate",
+      "run": 45408983282,
+      "digest": "sha256:4a3b4fbeaf49f401120c1a6f0aaaa03ff185a5a847ccfa7f2ec8a833d8093f81",
+      "expires": "2026-12-24T13:59:34Z",
+      "head": "8ab84510dddde2ce7d0d31a2d0f05da050ff0c70"
+    }
+  ]
+}

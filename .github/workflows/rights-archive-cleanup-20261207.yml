@@ -1,0 +1,40 @@
+name: G4 authorized finite archive cleanup (no deployment)
+on:
+  push:
+    branches: [qa/rights-archive-cleanup-20261207-v1]
+    paths:
+      - .github/workflows/rights-archive-cleanup-20261207.yml
+      - scripts/rights-archive-cleanup-20261207.py
+      - docs/rights-recovery/20261207-archive-cleanup-authorized-scope.json
+permissions:
+  contents: write
+  actions: write
+  pull-requests: read
+  pages: read
+  deployments: read
+concurrency:
+  group: rights-archive-cleanup-20261207-v1
+  cancel-in-progress: false
+jobs:
+  cleanup:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/rights-archive-cleanup-20261207-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Conditional approved ref and artifact cleanup
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/rights-archive-cleanup-20261207.py
+      - name: Save metadata-only result (even on block)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rights-archive-cleanup-result-metadata-only
+          path: .archive-cleanup-proof/archive-cleanup-result.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7
