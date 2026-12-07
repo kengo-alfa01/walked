@@ -1,6 +1,7 @@
 'use strict';
 const {test}=require('node:test'),a=require('node:assert/strict'),p=require('node:path');
 const {chromium,webkit}=require('playwright');
+const {scope}=require('../scripts/project-rights-g4-six-links.cjs');
 const root=p.resolve(__dirname,'..'),origin='http://127.0.0.1:8765';
 for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:717}}],['iPhone',webkit,{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:3}]])test('G4 all geography modes '+label,{timeout:180000},async()=>{
  const browser=await engine.launch({headless:true});const context=await browser.newContext(opts);const page=await context.newPage(),errors=[],responses=[];
@@ -16,7 +17,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
  const record={first:'2020-01-01',last:'2020-01-01',source:'QA-only'};
  const oldId='sg2hist-katsuyori-1562-takato',oldRecord={at:'2020-01-01',basis:'approved'};
  await page.addInitScript(({record,oldId,oldRecord})=>{
-  localStorage.setItem('walked_municipal_v2',JSON.stringify({'13209':record,'14151':record}));
+  localStorage.setItem('walked_municipal_v2',JSON.stringify({'13209':record,'14151':record,'22102':record,'04101':record,'26101':record,'07202':record}));
   localStorage.setItem('walked_sengoku_cards_v1',JSON.stringify({[oldId]:oldRecord}));
   localStorage.setItem('walked_home_base_v1',JSON.stringify('13209'));
  },{record,oldId,oldRecord});
@@ -62,6 +63,19 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   a.equal(await page.evaluate(()=>regionEncyclopedia.previewArea('13209').status),'open');
   await page.locator('[data-collection-mode="sengoku"]').click();
   await page.waitForFunction(()=>sengokuPins.getLayers().length===554&&municipalRepUI.markers.length===46);
+  // Read each actual earned history card's displayed sources (never follow the links).
+  const checks=await page.evaluate(scope=>scope.map(t=>{
+   const h=sengokuV2Catalog.histories.get(t.historyId);
+   if(!h||!ownsSengokuCard(h.historyId))throw Error('six-link fixture missing earned history');
+   const p=sengokuV2Catalog.people.get(h.personId);showSengokuPerson({id:p.personId,name:p.name});
+   const rows=[...document.querySelectorAll('#sengokuDetail .sengoku-era')].filter(r=>r.textContent.includes(h.title)&&r.textContent.includes(h.text));
+   if(rows.length!==1)throw Error('six-link history DOM not unique');
+   const urls=[...rows[0].querySelectorAll('.sengoku-source-links a')].map(e=>e.getAttribute('href'));
+   return {historyId:t.historyId,count:urls.length,match:JSON.stringify(urls)===JSON.stringify(h.sourceUrls),oldAbsent:urls.every(u=>!u.includes('mapfan.com')),sourceIdPreserved:h.sourceIds.includes(t.sourceId)};
+  }),scope);
+  a.equal(checks.length,6);a.ok(checks.every((x,i)=>x.count===scope[i].retainedUrls&&x.match&&x.oldAbsent&&x.sourceIdPreserved));
+  result.linksChecked=checks.length;result.retainedLinks=checks.reduce((n,x)=>n+x.count,0);
+  a.equal(result.retainedLinks,26);
   // Switching maps and collections must not write or discard ownership, visits, titles or home base.
   a.equal(await snapshot(),baseline);
   a.equal(await page.evaluate(()=>homeBaseCode),'13209');

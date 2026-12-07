@@ -5,10 +5,11 @@ on:
     paths:
       - .github/workflows/rights-recovery-g4-local-stage.yml
       - scripts/build-rights-g4-local-stage.cjs
+      - scripts/project-rights-g4-six-links.cjs
       - tests/rights-g4-geography.browser.cjs
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   verify:
     if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/rights-recovery-20261207-v1'
@@ -20,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          persist-credentials: false
+          persist-credentials: true
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -29,6 +30,8 @@ jobs:
         run: |
           set -euo pipefail
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          node scripts/project-rights-g4-six-links.cjs --apply
+          node scripts/export-c-release-ledger.cjs --check
           node scripts/build-rights-g4-local-stage.cjs
       - name: Verify 24 local disposition URLs and bytes of retained assets
         shell: bash
@@ -190,10 +193,33 @@ jobs:
           const fs=require('fs'),a=require('assert/strict');
           const f='.g4-proof/stage-manifest.json',m=JSON.parse(fs.readFileSync(f,'utf8'));
           const results=fs.readFileSync('/tmp/g4-geography.log','utf8').split('\n').filter(l=>l.startsWith('# G4_GEOGRAPHY_PASS ')).map(l=>JSON.parse(l.slice('# G4_GEOGRAPHY_PASS '.length)));
-          a.equal(results.length,2);a.ok(results.every(r=>r.storagePreserved&&r.collectionModes===2&&r.prefecture===47&&r.municipal>=1892&&r.nearby>0&&r.nationwideDetail>0));
+          a.equal(results.length,2);a.ok(results.every(r=>r.storagePreserved&&r.collectionModes===2&&r.prefecture===47&&r.municipal>=1892&&r.nearby>0&&r.nationwideDetail>0&&r.linksChecked===6&&r.retainedLinks===26));
           m.geography={results,scope:'four modes on local allowlisted stage; pinned boundaries; local bundled detail; external raster tiles excluded'};
           fs.writeFileSync(f,JSON.stringify(m,null,2)+'\n');
           console.log('G4_GEOGRAPHY_PASS: 4 modes x 2 browser engines; both collection modes; storage preserved');
+          NODE
+      - name: Save tested six-link candidate to isolated branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = 'common/rights-recovery-20261207-v1'
+          node scripts/project-rights-g4-six-links.cjs
+          node scripts/export-c-release-ledger.cjs --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html sengoku/v2/approved-c-20261207-rights-recovery-95.json data/municipal-representative-release.json data/c-release/status.csv docs/rights-recovery/20261207-g4-six-links-candidate-manifest.json
+          if ! git diff --cached --quiet; then
+            test "$(git diff --cached --name-only | wc -l)" = 5
+            test -z "$(git diff --name-only)"
+            git commit -m 'G4: exact six-link projection tested; no deployment'
+            git push origin HEAD:refs/heads/common/rights-recovery-20261207-v1
+          fi
+          node <<'NODE'
+          const fs=require('fs'),cp=require('child_process');
+          const f='.g4-proof/stage-manifest.json',m=JSON.parse(fs.readFileSync(f,'utf8'));
+          m.candidateCommit=cp.execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim();
+          fs.writeFileSync(f,JSON.stringify(m,null,2)+'\n');
+          console.log('G4_SIX_LINKS_CANDIDATE='+m.candidateCommit);
           NODE
       - name: Upload hash and status evidence only
         if: always()
@@ -208,4 +234,4 @@ jobs:
         shell: bash
         run: |
           test -z "$(git status --porcelain --untracked-files=no)"
-          echo 'G4 proof only; no deploy, push, Pages artifact, data upload or original data changes'
+          echo 'G4 proof only; isolated candidate only; no deploy, Pages artifact, data upload or original approval changes'

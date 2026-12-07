@@ -10,7 +10,10 @@ const tracked=new Set(cp.execFileSync('git',['ls-tree','-r','--name-only',base],
 a.ok(!fs.existsSync(stage),'stage must be fresh');
 a.ok(!fs.existsSync(proof),'proof must be fresh');
 fs.mkdirSync(stage);fs.mkdirSync(proof);
-const manifest=json('docs/rights-recovery/20261207-g3-candidate-manifest.json');
+const projection=require('./project-rights-g4-six-links.cjs');
+const projected=projection.expected();
+const manifest=json(projection.manifestPath);
+a.ok(JSON.stringify(manifest)===JSON.stringify(projected.manifest));
 const disposition=json('docs/rights-recovery/20261207-residual-disposition-proposal.json');
 a.equal(manifest.baseline,'16846973d8c40b4ac219fec1837a2c68472c967d');
 a.equal(manifest.permissionToPublish,false);
@@ -83,7 +86,8 @@ for(const f of allowed){
  a.ok(fs.lstatSync(f).isFile()&&!fs.lstatSync(f).isSymbolicLink(),'not a regular file: '+f);
  const raw=fs.readFileSync(f);
  const prior=cp.execFileSync('git',['show',base+':'+f],{maxBuffer:32*1024*1024});
- a.equal(hash(raw),hash(prior),'unexpected candidate asset change: '+f);
+ const expectedBytes=Object.prototype.hasOwnProperty.call(projected.files,f)?Buffer.from(projected.files[f],'utf8'):prior;
+ a.ok(hash(raw)===hash(expectedBytes),'unexpected candidate asset change: '+f);
  const dst=p.join(stage,f);fs.mkdirSync(p.dirname(dst),{recursive:true});fs.writeFileSync(dst,raw);
  files.push({path:f,sha256:hash(raw),bytes:raw.length,reason:fixed[f]});
 }
@@ -100,10 +104,21 @@ a.equal(doc.sites.filter(s=>s.publicPin).length,554);
 const targets=doc.sites.filter(s=>ids.has(s.siteId));a.equal(targets.length,11);
 for(const s of targets){a.ok(s.publicPin===false&&s.point===null&&strip.every(k=>!(k in s))&&s.noneApproval?.precision==='none'&&!/mapfan/i.test(JSON.stringify(s)),'target structural check failed');}
 const grey=json('data/municipal-representative-release.json');a.equal(grey.prototypeOnly,false);a.equal(grey.entries.length,47);a.equal(new Set(grey.entries.flatMap(e=>e.codes)).size,46);
-const remaining=doc.histories.filter(h=>/mapfan/i.test(JSON.stringify(h))).map(h=>h.historyId).sort();
-a.deepEqual(remaining,[...manifest.otherHistoryMapFanLinks].sort());
-const pendingLinks=doc.histories.filter(h=>remaining.includes(h.historyId)).map(h=>({historyId:h.historyId,linkCount:h.sourceUrls.filter(u=>/mapfan/i.test(u)).length,otherSourceCount:h.sourceUrls.filter(u=>! /mapfan/i.test(u)).length}));
-a.ok(pendingLinks.every(x=>x.linkCount===1&&x.otherSourceCount>=1));
+const pendingLinks=[];
+a.ok(!/mapfan\.com/i.test(JSON.stringify(doc)),'old link in catalogue');
+const removedDisplayLinks=projection.scope.map(t=>{
+ const h=doc.histories.find(x=>x.historyId===t.historyId);
+ a.ok(h&&h.approval.sheetRow===t.approvalRow&&h.approval.version===t.version&&h.sourceIds.includes(t.sourceId)&&h.sourceUrls.length===t.retainedUrls);
+ return {historyId:t.historyId,approvalRow:t.approvalRow,version:t.version,sourceId:t.sourceId,retainedUrls:h.sourceUrls.length,removed:1};
+});
+a.equal(removedDisplayLinks.length,6);
+a.equal(removedDisplayLinks.reduce((n,x)=>n+x.retainedUrls,0),26);
+const prohibitedHashes=new Set(projection.scope.map(t=>t.urlSHA256));
+for(const f of allowed.filter(f=>/\.(?:html|js|json|css|csv|md|txt|webmanifest)$/.test(f))){
+ const raw=fs.readFileSync(p.join(stage,f),'utf8');
+ const links=raw.match(/https:\/\/mapfan\.com\/spots\/[^"' \t\r\n<>()]+/gi)||[];
+ a.ok(links.every(u=>!prohibitedHashes.has(hash(u))),'prohibited link remains in stage: '+f);
+}
 const core=fs.readFileSync('sengoku-v2-core.js','utf8'),coreHits=core.split('\n').filter(l=>[...ids].some(id=>l.includes(id)));
 a.equal(coreHits.length,1);a.ok(coreHits[0].includes('const RIGHTS_NONE=Object.freeze('));
 const literal=coreHits[0].match(/Object\.freeze\((\{.*\})\);/);a.ok(literal);const none=JSON.parse(literal[1]);a.equal(Object.keys(none).length,11);
@@ -122,6 +137,6 @@ a.ok(!/mapfan/i.test(ledger));
 for(const e of grey.entries.filter(e=>ids.has(e.siteId)))a.ok(ledger.includes(e.siteId));
 const paths=disposition.paths.map(e=>({path:e.path,classification:e.proposal,inStage:!!find(e.path),sha256:find(e.path)?.sha256||null,expectedHttp:banned.has(e.path)?404:200,structuralCheck:banned.has(e.path)?'excluded':'verified',dependency:fixed[e.path]||'none (excluded)'}));
 for(const e of paths)a.equal(e.inStage,!banned.has(e.path));
-const report={schema:'RIGHTS-RECOVERY-G4-LOCAL-STAGE-PROOF-v1',deletedPaths,candidateTreeDeletionVerified:true,baselineG3:base,finalRelease:false,permissionToPublish:false,proofOnly:true,sourceUnchanged:true,stageContainsSixPendingLinks:true,stageMustNotBeUploaded:true,pendingLinks,files,paths,counts:{files:files.length,excluded:21,retained:3,targets:11,grey:47,greyMunicipalities:46,ordinaryPins:554,people:95,histories:1699,sites:606,ledger:2495,representativeCodes:1892}};
+const report={schema:'RIGHTS-RECOVERY-G4-LOCAL-STAGE-PROOF-v1',deletedPaths,candidateTreeDeletionVerified:true,baselineG3:base,finalRelease:false,permissionToPublish:false,proofOnly:true,approvedRecordsUnchangedExceptSixDisplayUrls:true,stageContainsSixPendingLinks:false,stageMustNotBeUploaded:true,pendingLinks,removedDisplayLinks,files,paths,counts:{files:files.length,excluded:21,retained:3,targets:11,grey:47,greyMunicipalities:46,ordinaryPins:554,people:95,histories:1699,sites:606,ledger:2495,representativeCodes:1892}};
 fs.writeFileSync(p.join(proof,'stage-manifest.json'),JSON.stringify(report,null,2)+'\n');
 console.log('G4_STAGE_LOCAL_PREVIEW_READY',JSON.stringify(report.counts));
