@@ -36,7 +36,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
     precision:normal.filter(m=>m.options.geoPrecision==='approximate').length,acquired:halos.filter(m=>m.options.fillColor==='#151515').length};
   });
   const check=v=>{a.deepEqual([v.normal,v.halo,v.grey,v.greySites],[554,554,46,47]);a.ok(v.orderCorrect&&v.haloBefore);a.ok(v.byColor.every(n=>n>0));a.ok(v.ordinaryZ>v.greyZ&&v.greyZ>600);a.equal(v.greyHeight,23);a.ok(v.greyWidth>=23&&v.greyWidth<29);a.deepEqual([v.hitWidth,v.hitHeight],[44,44]);a.equal(v.font,'12px');a.equal(v.border,'2px');a.equal(v.background,'rgb(96, 96, 96)');a.deepEqual(v.legendOrder,['pin-green','pin-yellow','pin-red','grey']);a.equal(v.precision,1);};
-  const v=await read();check(v);
+  const v=await read();console.log('PIN_PRIORITY_METRICS',JSON.stringify({label,...v}));check(v);
   // Choose an actual ordinary/grey overlap in the nationwide view. Test the real sheet ordering;
   // use identifiers only and never print the geographic values.
   const overlap=await page.evaluate(()=>{

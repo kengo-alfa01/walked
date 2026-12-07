@@ -46,7 +46,7 @@ jobs:
         run: |
           set -euo pipefail
           if ! node --test tests/ui-pin-priority-20261208.browser.cjs >/tmp/pin-ui.log 2>&1; then
-            grep -E '^(not ok|  location:|  failureType:|  error:|  code:|    TestContext)' /tmp/pin-ui.log | cut -c1-220 || true
+            grep -E '^(# PIN_PRIORITY_METRICS|not ok|  location:|  failureType:|  error:|  code:|    TestContext)' /tmp/pin-ui.log | cut -c1-1600 || true
             exit 1
           fi
           if ! node --test tests/rights-g4-geography.browser.cjs >/tmp/pin-geography.log 2>&1; then
