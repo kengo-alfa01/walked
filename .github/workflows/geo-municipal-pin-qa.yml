@@ -201,4 +201,5 @@ jobs:
         with:
           name: municipal-prototype-pc-iphone
           path: .qa-artifacts/
-          if-no-files-found: ignore
+          include-hidden-files: true
+          if-no-files-found: error
