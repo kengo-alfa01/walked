@@ -28,7 +28,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
    const haloBefore=halos.every(m=>order.indexOf(m._path)>=0&&order.indexOf(m._path)<centers[0].order);
    const grey=document.querySelector('.mpin-number'),icon=grey.closest('.mpin-icon'),style=getComputedStyle(grey),legend=document.querySelector('.sengoku-pin-legend');
    const legendOrder=[...legend.querySelectorAll('b')].filter(b=>b.matches('.pin-green,.pin-yellow,.pin-red')||b.closest('#municipalRepLegend')).map(b=>b.closest('#municipalRepLegend')?'grey':b.className);
-   return {normal:normal.length,halo:halos.length,grey:municipalRepUI.markers.length,greySites:[...municipalRepUI.groups.values()].reduce((n,g)=>n+g.sites.length,0),
+   return {normal:normal.length,halo:halos.length,grey:municipalRepUI.markers.length,greySites:new Set([...municipalRepUI.groups.values()].flatMap(g=>g.sites.map(s=>s.id))).size,greyMemberships:[...municipalRepUI.groups.values()].reduce((n,g)=>n+g.sites.length,0),
     orderCorrect:centers.every((c,i)=>c.order>=0&&c.rank&&(!i||centers[i-1].rank<=c.rank)),byColor,haloBefore,
     ordinaryZ:Number(map.getPane('sengoku-pins').style.zIndex),greyZ:Number(map.getPane('municipal-representatives').style.zIndex),
     greyWidth:grey.getBoundingClientRect().width,greyHeight:grey.getBoundingClientRect().height,hitWidth:icon.getBoundingClientRect().width,hitHeight:icon.getBoundingClientRect().height,
