@@ -1,0 +1,40 @@
+name: GEO municipal representative acquisition and inventory
+on:
+  push:
+    branches: [common/geo-municipal-pin-20261207]
+    paths: ['.github/workflows/geo-municipal-pin-acquisition.yml']
+permissions:
+  contents: write
+concurrency:
+  group: geo-municipal-pin-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/geo-municipal-pin-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Acquire official P05 ZIP and inventory
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check pyshp==2.3.1 pyproj==3.7.0 shapely==2.0.7
+          python scripts/geo-municipal-pin-acquire.py
+      - name: Preserve isolated generated evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = 'common/geo-municipal-pin-20261207'
+          git diff --exit-code -- index.html sengoku/v2 data/c-release regional/catalog.json walked-core.js sengoku-v2-core.js
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add geo-municipal-review/
+          git commit -m 'Record national P05 acquisition and municipal site inventory (not public)'
+          git push origin HEAD:refs/heads/common/geo-municipal-pin-20261207
+          echo "GEO_MUNICIPAL_ACQUIRE_COMMIT=$(git rev-parse HEAD)"
