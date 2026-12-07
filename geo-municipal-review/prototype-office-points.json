@@ -4,6 +4,26 @@
   "catalogVersion": "v2-approved-c-20261206-normal-soma-95",
   "entries": [
     {
+      "code": "01204",
+      "name": "旭川市",
+      "prefecture": "北海道",
+      "facility": "旭川市役所総合庁舎",
+      "facilityClass": "1",
+      "point": [
+        142.36530175232988,
+        43.77148157137351
+      ],
+      "crs": "EPSG:4326",
+      "officialEvidence": "https://www.city.asahikawa.hokkaido.jp/700/701/summary/d077720.html",
+      "sourceURL": "https://www.city.asahikawa.hokkaido.jp/700/735/755/756/d083431_d/fil/012041_GIS_010101.zip",
+      "sourceVersion": "2026-03-02",
+      "sourceSHA256": "c260623f92ae300a0081e8c335747bf0fd038014e74fd8e8a277e2ba6eeb3cfc",
+      "checkedAt": "2026-12-07",
+      "license": "CC BY 2.1 JP",
+      "attribution": "旭川市「あさひかわデジタルマップ」公共施設データ（2026年3月2日）を座標変換・抽出。CC BY 2.1 JP",
+      "state": "verified-prototype"
+    },
+    {
       "code": "01559",
       "name": "湧別町",
       "prefecture": "北海道",

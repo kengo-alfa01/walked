@@ -1,6 +1,6 @@
 {
   "schema": "GEO-MUNICIPAL-OFFICE-MASTER-v1",
-  "version": "20261207-review5",
+  "version": "20261207-review5b",
   "prototypeOnly": true,
   "catalogRegistry": "municipalities-2025-stage1",
   "registrySHA256": "fbbdc633b2538d7cb9b40ad5bc08595a03653b5c26cd6b676cabe2a4692bc0ad",
@@ -14,8 +14,8 @@
   "attribution": "国土交通省「国土数値情報（市町村役場等及び公的集会施設データ）2022年版」（CC BY 4.0）を日本見風録が加工。",
   "counts": {
     "hold": 1575,
-    "missing": 7,
-    "verified-prototype": 310
+    "verified-prototype": 311,
+    "missing": 6
   },
   "structuralCounts": {
     "unique-structural": 1868,
@@ -327,12 +327,42 @@
       "code": "01204",
       "name": "旭川市",
       "prefecture": "北海道",
-      "status": "missing",
+      "status": "verified-prototype",
       "structuralStatus": "missing",
-      "reason": "P05本庁欠損",
-      "representativePoint": null,
+      "reason": "市公式2026公共施設GIS・現行庁舎住所・明示測地系・行政界・経緯度標照合",
+      "representativePoint": [
+        142.36530175232988,
+        43.77148157137351
+      ],
       "officeChecks": [],
-      "officialEvidence": null
+      "officialEvidence": null,
+      "supplementReview": {
+        "method": "city-current-public-facility-GIS-and-monument",
+        "currentOfficeEvidence": "https://www.city.asahikawa.hokkaido.jp/700/701/summary/d077720.html",
+        "sourcePage": "https://www.city.asahikawa.hokkaido.jp/700/735/755/756/d083431.html",
+        "sourcePageSHA256": "b9db6c68779074b50be6a98884f1fbbf4f3dd10dd9feeee541509707d54c962f",
+        "sourceLicensePage": "https://www.city.asahikawa.hokkaido.jp/700/jouhouseisaku/jouhouseisaku004/d054760.html",
+        "sourceDate": "2026-03-02",
+        "sourceAddress": "旭川市7条通9丁目",
+        "sourceFacility": "総合庁舎",
+        "sourceCRS": "EPSG:6680 (official data page explicitly specifies JGD2011 zone XII; no PRJ in ZIP)",
+        "rawXY": [
+          9282.40749679619,
+          -25381.684932442226
+        ],
+        "monumentDate": "2023-09-01",
+        "apparentDistanceMeters": 30.43,
+        "qualification": "市GIS点を公式明記のJGD2011第12系からWGS84へ変換。経緯度標は照合用のみ。",
+        "insideBoundary": true
+      },
+      "selectedSource": {
+        "sourceURL": "https://www.city.asahikawa.hokkaido.jp/700/735/755/756/d083431_d/fil/012041_GIS_010101.zip",
+        "sourceVersion": "2026-03-02",
+        "sourceSHA256": "c260623f92ae300a0081e8c335747bf0fd038014e74fd8e8a277e2ba6eeb3cfc",
+        "license": "CC BY 2.1 JP",
+        "attribution": "旭川市「あさひかわデジタルマップ」公共施設データ（2026年3月2日）を座標変換・抽出。CC BY 2.1 JP",
+        "crs": "EPSG:4326"
+      }
     },
     {
       "code": "01205",
@@ -60228,5 +60258,135 @@
         "reason": "現行地図注記との見かけ距離25m超"
       }
     ]
+  },
+  "review5bSummary": {
+    "addedCodes": [
+      "01204"
+    ],
+    "results": [
+      {
+        "code": "01204",
+        "name": "旭川市",
+        "sourcePage": "https://www.city.asahikawa.hokkaido.jp/700/735/755/756/d083431.html",
+        "sourceURL": "https://www.city.asahikawa.hokkaido.jp/700/735/755/756/d083431_d/fil/012041_GIS_010101.zip",
+        "licensePage": "https://www.city.asahikawa.hokkaido.jp/700/jouhouseisaku/jouhouseisaku004/d054760.html",
+        "sha256": "c260623f92ae300a0081e8c335747bf0fd038014e74fd8e8a277e2ba6eeb3cfc",
+        "archiveNotes": [
+          {
+            "name": "âfü[â^é╠Éαû╛.txt",
+            "text": "■Shapeデータ名、データの内容\r\n012041_GIS_kokyosisetu\t公共施設\r\n\r\n\r\n■利用上の注意事項等"
+          }
+        ],
+        "sourcePageSHA256": "b9db6c68779074b50be6a98884f1fbbf4f3dd10dd9feeee541509707d54c962f",
+        "matched": [
+          {
+            "facility": "総合庁舎",
+            "address": "旭川市7条通9丁目",
+            "rawXY": [
+              9282.40749679619,
+              -25381.684932442226
+            ],
+            "point": [
+              142.36530175232988,
+              43.77148157137351
+            ],
+            "sourceCRS": "EPSG:6680",
+            "insideBoundary": true
+          }
+        ],
+        "monumentDistanceMeters": 30.43,
+        "decision": "verified-prototype"
+      },
+      {
+        "code": "41202",
+        "name": "唐津市",
+        "datasetPage": "https://www.open-data-portal.jp/opendata/id/dataset/administrative",
+        "officePage": "https://www.city.karatsu.lg.jp/page/2190.html",
+        "catalog": {
+          "id": "18177a60-676c-44fe-877b-1632cd2c4ed1",
+          "name": "administrative",
+          "title": "行政施設（本庁、市民センター等）",
+          "license_id": "cc-by",
+          "license_title": "Creative Commons Attribution",
+          "license_url": "http://www.opendefinition.org/licenses/cc-by",
+          "metadata_modified": "2024-03-26T10:04:26.721905",
+          "notes": "唐津市内の行政施設の名称・所在地・電話番号などを付与した位置情報です。 詳しい内容などについては，各施設へお問い合わせください。\r\n",
+          "url": "https://www.open-data-portal.jp/opendata/api/3/action/package_show?id=administrative",
+          "sha256": "1e1f1fe3ab0265c0bea3e5ad187f81714b550354c9a3da1a5cce858cea19f5bd",
+          "resources": [
+            {
+              "id": "36fb6978-6870-47d1-8fd4-7f41024e9416",
+              "name": "行政施設（本庁、市民センター等）",
+              "url": "https://www.open-data-portal.jp/opendata/dataset/18177a60-676c-44fe-877b-1632cd2c4ed1/resource/36fb6978-6870-47d1-8fd4-7f41024e9416/download/.zip",
+              "format": "SHP",
+              "last_modified": "2024-03-25T02:20:09.982390",
+              "created": "2024-03-25T02:20:09.994845"
+            }
+          ]
+        },
+        "qualification": "市公式GISは2024年公開、他公式地図注記との差は残る。建物形状の照合が成立しなければ採用しない。",
+        "cityPoint": [
+          129.96812199863368,
+          33.450114997061235
+        ],
+        "sourceSHA256": "b4b0bb5845599ccaf6124513a9d9d7979c8b35358047e61d0bccf1f78a615fa2",
+        "sourceDate": "2024-03-19 11:33:46",
+        "sourceCRS": "EPSG:2444",
+        "recentOfficeLabel": {
+          "point": [
+            129.96767699718475,
+            33.4498034385489
+          ],
+          "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/14/14106/6574.pbf",
+          "sha256": "69aeea5f81752b8fb24a1a38154450dc82204193e29391d4b085930f85311774",
+          "lastModified": "Wed, 18 Nov 2026 23:55:08 GMT",
+          "distanceMeters": 53.9
+        },
+        "buildingChecks": [
+          {
+            "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56427/26299.pbf",
+            "sha256": "77a70fb278b37dcd3d710a092bf6f41d8d6e121a31c111434e6498f37d4096cd",
+            "lastModified": "Tue, 24 Nov 2026 02:46:22 GMT",
+            "layers": [
+              "building",
+              "label",
+              "symbol",
+              "road",
+              "elevation",
+              "river",
+              "waterarea"
+            ],
+            "relevantBuildingPolygons": [
+              {
+                "layer": "building",
+                "cityPointInside": false,
+                "recentOfficeLabelInside": true,
+                "properties": {
+                  "orgGILvl": "2500",
+                  "ftCode": 3102,
+                  "lvOrder": 0
+                }
+              },
+              {
+                "layer": "building",
+                "cityPointInside": true,
+                "recentOfficeLabelInside": false,
+                "properties": {
+                  "orgGILvl": "2500",
+                  "ftCode": 3102,
+                  "lvOrder": 0
+                }
+              }
+            ]
+          },
+          {
+            "url": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/17/112855/52599.pbf",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "reason": "市公式GIS点と現行地図同名注記の共通建物を確認できず、保留維持"
+      }
+    ],
+    "previous310Preserved": true
   }
 }
