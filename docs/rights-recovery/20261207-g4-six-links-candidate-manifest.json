@@ -1,0 +1,109 @@
+{
+  "schema": "RIGHTS-RECOVERY-G4-SIX-LINKS-CANDIDATE-v1",
+  "baseline": "16846973d8c40b4ac219fec1837a2c68472c967d",
+  "releaseVersion": "v2-approved-c-20261207-rights-recovery-95",
+  "approvalInputSHA256": "026ba068c1ded0677a6f365f79ad0164ca73275653d2f896c3a676a2c90bd4de",
+  "catalogPath": "sengoku/v2/approved-c-20261207-rights-recovery-95.json",
+  "catalogSHA256": "1c4ed49f5a5a7424fac4ba35c04ea90798630d86ac8413c474613bd220a2e11c",
+  "runtimeCatalogSHA256": "f1beeb8e4ffa65f1e4fa484de037b99bc4b4bef893476ae1e793da3cf1e8ddce",
+  "manifestSHA256": "28654f0de0703963170526227752ddecedd94b28c6f048120760cbad9ff7bf2a",
+  "pointsSHA256": "a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d",
+  "recordsSHA256": "5ee1371b9a9da9b0aab93b71b5bb1a20b4ecd191bba9803bc4a076decb028e77",
+  "statusSHA256": "dd97aac94caaaa0bd142913a5a461f43685861ee6b86bd3fa82e23b2d2d356ce",
+  "coreSHA256": "03ab6b5bd27cf6002e8de802579d69eaebe2a0fe97160d06d897f6f176c3074a",
+  "indexSHA256": "945a6bfdf7af0415fceabf8afae505b76fed6d6735a984ad0ab2544c79bdbdd2",
+  "relatedSHA256": "d66ffc02ed0fa30db710ff18617a37188f82911ff505a9f87ae3c46fe92f7ca4",
+  "targetIds": [
+    "sg2site-ieyasu-kunozan",
+    "sg2site-ieyasu-oyama-council-tradition",
+    "sg2site-masamune-kurokawa",
+    "sg2site-masamune-zuihoden",
+    "sg2site-motonari-tsutsumigaura",
+    "sg2site-ujiyasu-toumyoji",
+    "sg2site-yoshiaki-ichijoin",
+    "sg2site-rikyu-nanshuji",
+    "sg2site-rikyu-jukoin",
+    "sg2site-a-iehisa-okuchi-castle",
+    "sg2site-a-kazumasu-hinaga-koshoji-20261111"
+  ],
+  "changedLedger": [
+    "sg2site-ieyasu-kunozan",
+    "sg2site-ieyasu-oyama-council-tradition",
+    "sg2site-masamune-kurokawa",
+    "sg2site-masamune-zuihoden",
+    "sg2site-motonari-tsutsumigaura",
+    "sg2site-ujiyasu-toumyoji",
+    "sg2site-a-iehisa-okuchi-castle",
+    "sg2site-rikyu-nanshuji",
+    "sg2site-rikyu-jukoin",
+    "sg2site-yoshiaki-ichijoin",
+    "sg2site-a-kazumasu-hinaga-koshoji-20261111"
+  ],
+  "greySites": 47,
+  "greyMunicipalities": 46,
+  "ordinaryPins": 554,
+  "sites": 606,
+  "histories": 1699,
+  "people": 95,
+  "relations": 931,
+  "ledgerRows": 2495,
+  "otherHistoryMapFanLinks": [],
+  "permissionToPublish": false,
+  "scope": "Six exact display URLs removed; all source IDs and approved content preserved; no deployment authorized.",
+  "baseG3": "c1c2c91c6ef63ba11d8f4d99f797906b01dd84e0",
+  "priorG4": "5157ca25a68c371361b010b3fd15f66c640fd0d4",
+  "decision": "MGMT-RIGHTS-LINKS-CONFIRM-20261207-v1",
+  "independentReview": "B-RIGHTS-RESIDUAL-LINKS-20261207-v1",
+  "catalogBlobSHA": "d57b7573771b4692abfc0f60bb13c5bb8e8c5110",
+  "removedDisplayLinks": [
+    {
+      "historyId": "sg2hist-ieyasu-1616-death",
+      "approvalRow": 3998,
+      "version": "v2",
+      "sourceId": "sg2src-b-pin-newrule-59-20261107",
+      "urlSHA256": "6ddfc0163f586a8d7a2e8addc656155099d65d1c951992a73b60dbfd4fade45f",
+      "retainedUrls": 5
+    },
+    {
+      "historyId": "sg2hist-masamune-1636-death",
+      "approvalRow": 3999,
+      "version": "v5",
+      "sourceId": "sg2src-b-pin-others-128-20261107",
+      "urlSHA256": "26702ad3fb873d4881709beac19259f28fb5ba01e2821eae5c0d1c9d545d17ee",
+      "retainedUrls": 4
+    },
+    {
+      "historyId": "sg2hist-rikyu-1591-death",
+      "approvalRow": 4018,
+      "version": "v2",
+      "sourceId": "sg2src-b-rikyu-jukoin-map-20261109",
+      "urlSHA256": "046e8985c91af7e66df61133e040ace80710c17e1e202103625ecb361ab59851",
+      "retainedUrls": 7
+    },
+    {
+      "historyId": "sg2hist-new14-gamou-ujisato-1590-1-20261120",
+      "approvalRow": 4066,
+      "version": "v1",
+      "sourceId": "sg2src-b-pin-others-118-20261107",
+      "urlSHA256": "8662d13c6b7eb6650fa779aa6c90e3581464d01c37e10067ecea0b1d835ebf51",
+      "retainedUrls": 4
+    },
+    {
+      "historyId": "sg2hist-new14-ashina-moriuji-1553-kurokawa-20261120",
+      "approvalRow": 4075,
+      "version": "v1",
+      "sourceId": "sg2src-b-pin-others-118-20261107",
+      "urlSHA256": "8662d13c6b7eb6650fa779aa6c90e3581464d01c37e10067ecea0b1d835ebf51",
+      "retainedUrls": 3
+    },
+    {
+      "historyId": "sg2hist-new14-ashina-moriuji-1574-succession-20261120",
+      "approvalRow": 4076,
+      "version": "v1",
+      "sourceId": "sg2src-b-pin-others-118-20261107",
+      "urlSHA256": "8662d13c6b7eb6650fa779aa6c90e3581464d01c37e10067ecea0b1d835ebf51",
+      "retainedUrls": 3
+    }
+  ],
+  "retainedDisplayLinks": 26
+}

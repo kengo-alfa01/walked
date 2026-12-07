@@ -764,8 +764,8 @@ const sengokuPinPane=map.createPane('sengoku-pins');
 sengokuPinPane.style.zIndex='625'; // Below tooltip/popup panes, above polygon and marker panes.
 const sengokuPinRenderer=L.svg({pane:'sengoku-pins'});
 const geoPrecision=GeoPrecisionRuntime.create(L,GeoPrecisionPreview,PublicationRuntime.sha256);
-const geoPrecisionManifest={"schema":"GEO-PRECISION-RELEASE-v1","catalogVersion":"v2-approved-c-20261207-rights-recovery-95","catalogSHA256":"593ab431d88730535db3fc20bc3f81f7462e332b838fcf8f1a70aa231e7e7040","entries":[{"siteId":"sg2site-a-ujiteru-hachioji-20261113","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4860,"approvalVersion":"v4","approvalSHA256":"4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059","positionReviewRow":387,"point":[139.256515,35.652617],"reviewEvidenceSHA256":"0587e6e93cc87c3bc931bc91a5c61e447bb439befb61097258856f94541f0fbb"}]};
-const geoPrecisionManifestSHA="f242f3deb5d2b9e958dcb0245a0b59d3a19a6173f36a237a7362d275da5b97cc";
+const geoPrecisionManifest={"schema":"GEO-PRECISION-RELEASE-v1","catalogVersion":"v2-approved-c-20261207-rights-recovery-95","catalogSHA256":"f1beeb8e4ffa65f1e4fa484de037b99bc4b4bef893476ae1e793da3cf1e8ddce","entries":[{"siteId":"sg2site-a-ujiteru-hachioji-20261113","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4860,"approvalVersion":"v4","approvalSHA256":"4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059","positionReviewRow":387,"point":[139.256515,35.652617],"reviewEvidenceSHA256":"0587e6e93cc87c3bc931bc91a5c61e447bb439befb61097258856f94541f0fbb"}]};
+const geoPrecisionManifestSHA="0be549c4d4346adb286a2c6751c957dc758d9597f36431504209ff48e11d8e65";
 const sengokuPinHalos=L.layerGroup().addTo(map);
 const sengokuPins=L.layerGroup().addTo(map);
 // Municipality-wide collection areas with no approved public pin use a gentle, non-interactive SVG overlay.
@@ -814,7 +814,7 @@ const municipalRepUI=MunicipalRepresentativePins.create({L,map,document,sheet:si
 let municipalRepData=null;
 // Keep null until the exact approved release manifest and catalogue are fixed.
 // A non-null contract must be pinned by the limited release; no prototype fallback.
-const municipalRepRelease={"catalogSHA256":"593ab431d88730535db3fc20bc3f81f7462e332b838fcf8f1a70aa231e7e7040","manifestSHA256":"506b6ef8001b47bcf3dec0b097aa54b5aefc55ee559e1ca536d7c520cbf52651","pointsSHA256":"a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d"};
+const municipalRepRelease={"catalogSHA256":"f1beeb8e4ffa65f1e4fa484de037b99bc4b4bef893476ae1e793da3cf1e8ddce","manifestSHA256":"28654f0de0703963170526227752ddecedd94b28c6f048120760cbad9ff7bf2a","pointsSHA256":"a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d"};
 async function loadMunicipalRepData(catalogSHA){
  const catalog=sengokuV2Catalog;
  municipalRepData=null;
@@ -1195,7 +1195,7 @@ async function loadSengoku(){
   ]);
   if(!r.ok||!areas.ok)throw Error('承認済み戦国v2のデータを読み込めません');
   const doc=await r.json(),registry=await areas.json();
-  if(doc.version!=="v2-approved-c-20261207-rights-recovery-95"||PublicationRuntime.sha256(JSON.stringify(doc))!=="593ab431d88730535db3fc20bc3f81f7462e332b838fcf8f1a70aa231e7e7040")throw Error('C候補の統合版・ハッシュが一致しません');
+  if(doc.version!=="v2-approved-c-20261207-rights-recovery-95"||PublicationRuntime.sha256(JSON.stringify(doc))!=="f1beeb8e4ffa65f1e4fa484de037b99bc4b4bef893476ae1e793da3cf1e8ddce")throw Error('C候補の統合版・ハッシュが一致しません');
   if(!Array.isArray(registry.areas))throw Error('自治体コード一覧が不正です');
   const baseReviewed=SengokuV2.validate(doc,new Set(registry.areas.map(a=>a.code)),PublicationRuntime.sha256);
   // Invalid or missing UI-only classification must not block the base catalogue,
