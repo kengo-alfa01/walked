@@ -22,13 +22,13 @@ def collect(get):
     repo=get("");pages=get("/pages");m=get("/branches/main")
     need(repo.get("full_name")==REPO and repo.get("visibility")=="public" and repo.get("default_branch")=="main","repository identity changed")
     need(pages_url(pages)==ORIGIN,"Pages origin differs")
-    deployments=get("/deployments?per_page=100")
-    need(isinstance(deployments,list) and len(deployments)<100,"deployment metadata limit reached")
-    latest=next((x for x in deployments if x.get("environment")=="github-pages"),None)
-    if not latest:latest=next((x for x in deployments if x.get("ref")=="main"),None)
-    need(latest,"Pages deployment metadata missing")
+    # Only the latest Pages deployment is relevant; avoid an unbounded history scan.
+    deployments=get("/deployments?environment=github-pages&per_page=1")
+    need(isinstance(deployments,list) and len(deployments)<=1,"unexpected Pages deployment metadata")
+    latest=deployments[0] if deployments else None
+    need(latest and latest.get("environment")=="github-pages","latest Pages deployment metadata missing")
     st=get("/deployments/"+str(latest["id"])+"/statuses?per_page=1")
-    need(isinstance(st,list) and st,"deployment status metadata missing")
+    need(isinstance(st,list) and st and st[0].get("state")=="success","latest Pages deployment not confirmed successful")
     return {"repo":repo["full_name"],"visibility":repo["visibility"],"main":m["commit"]["sha"],"origin":pages_url(pages),"buildType":pages.get("build_type"),"source":pages.get("source"),"latestDeployment":{"id":latest["id"],"ref":latest.get("ref"),"sha":latest.get("sha"),"state":st[0].get("state")}}
 def preview(get):
     d=collect(get);need(d["main"]==BASE and d["buildType"]=="legacy" and (d["source"] or {}).get("branch")=="main" and (d["source"] or {}).get("path")=="/","current Pages source differs from fixed baseline")
