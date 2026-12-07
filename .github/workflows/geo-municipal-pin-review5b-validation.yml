@@ -1,0 +1,42 @@
+name: GEO municipal review5b verify official office sources and boundary
+on:
+  push:
+    branches: [common/geo-municipal-pin-20261207]
+    paths: ['.github/workflows/geo-municipal-pin-review5b-validation.yml']
+permissions:
+  contents: write
+jobs:
+  validate:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/geo-municipal-pin-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify current city GIS supplement only
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check shapely==2.0.7 mapbox-vector-tile==2.2.0 pyshp==2.3.1 pyproj==3.7.0 beautifulsoup4==4.13.4
+          npm install --no-save --no-package-lock --ignore-scripts topojson-client@3.1.0
+          curl --fail --location --max-time 60 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/municipalities.topojson' -o /tmp/boundaries.topojson
+          echo 'ba8e92bcb091e4afe1160bdc26868d2fb6616cc3cee138b3d973854eb7662333  /tmp/boundaries.topojson' | sha256sum -c
+          node -e "const fs=require('fs'),t=JSON.parse(fs.readFileSync('/tmp/boundaries.topojson'));fs.writeFileSync('/tmp/municipal-boundaries.geojson',JSON.stringify(require('topojson-client').feature(t,t.objects.municipalities||Object.values(t.objects)[0])))"
+          python scripts/geo-municipal-pin-review5b-validate.py
+          git diff --exit-code 16846973d8c40b4ac219fec1837a2c68472c967d -- sengoku/v2 data/c-release regional walked-core.js sengoku-v2-core.js data/title-registry.json
+      - name: Record verified isolation master
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = 'common/geo-municipal-pin-20261207'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add geo-municipal-review/national-office-master.json geo-municipal-review/prototype-office-points.json geo-municipal-review/office-followup.json geo-municipal-review/review5b-validation-results.json
+          git commit -m 'Extend review5b verified municipal office master'
+          git push origin HEAD:refs/heads/common/geo-municipal-pin-20261207
+          echo "GEO_REVIEW5B_VALIDATION_COMMIT=$(git rev-parse HEAD)"
