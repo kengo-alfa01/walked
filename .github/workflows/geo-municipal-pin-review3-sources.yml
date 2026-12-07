@@ -1,0 +1,28 @@
+name: GEO municipal review3 official supplement source inspection
+on:
+  push:
+    branches: [common/geo-municipal-pin-20261207]
+    paths: ['.github/workflows/geo-municipal-pin-review3-sources.yml']
+permissions:
+  contents: write
+jobs:
+  inspect:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/common/geo-municipal-pin-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/geo-municipal-pin-review3-sources.py
+      - name: Save source results to isolation branch only
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = 'common/geo-municipal-pin-20261207'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add geo-municipal-review/supplement-review3-source-results.json
+          git commit -m 'Inspect official supplement sources for review3'
+          git push origin HEAD:refs/heads/common/geo-municipal-pin-20261207
+          echo "REVIEW3_SOURCE_COMMIT=$(git rev-parse HEAD)"
