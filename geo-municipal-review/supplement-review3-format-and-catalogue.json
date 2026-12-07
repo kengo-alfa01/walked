@@ -1,0 +1,182 @@
+{
+  "schema": "GEO-MUNICIPAL-SUPPLEMENT-DOCS-v1",
+  "checkedAt": "2026-12-07",
+  "specification": {
+    "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/9ba1a134/20260801_resources_open_data_municipal-standard-open-dataset_table_a.xlsx",
+    "sha256": "855c852532c20920152ed9bd44f68b46bff1fc44086bb73d133571740344d0e8",
+    "version": "2026-08-01",
+    "sheets": [
+      "表紙",
+      "改訂履歴",
+      "データ項目定義書について",
+      "01.公共施設一覧",
+      "02.文化財一覧",
+      "03.指定緊急避難場所一覧",
+      "04.地域・年齢別人口",
+      "05.子育て施設一覧",
+      "06.オープンデータ一覧",
+      "07.公衆無線LANアクセスポイント一覧",
+      "08.AED設置箇所一覧",
+      "09.介護サービス事業所一覧",
+      "10.医療機関一覧",
+      "11.観光施設一覧",
+      "12.イベント一覧",
+      "13.公衆トイレ一覧",
+      "14.消防水利施設一覧",
+      "15.食品等営業許可・届出一覧",
+      "16-1.学校給食献立情報メタデータ",
+      "16-2.学校給食献立情報",
+      "17-1.小中学校通学区域情報メタデータ",
+      "17-2.小中学校通学区域情報",
+      "ファイル名命名規則",
+      "データ項目特記事項"
+    ],
+    "coordinateRows": [
+      {
+        "sheet": "01.公共施設一覧",
+        "row": 22,
+        "cells": [
+          "19",
+          "緯度",
+          "○",
+          "公共施設（No.4）の緯度を記載。※記載方法について、「データ項目特記事項」シートの【共通ルール】を参照。",
+          "文字列（半角文字）",
+          "43.064310",
+          "latitude",
+          "施設>地理座標>緯度",
+          "xsd:string",
+          "施設＞施設住所＞緯度"
+        ]
+      },
+      {
+        "sheet": "01.公共施設一覧",
+        "row": 23,
+        "cells": [
+          "20",
+          "経度",
+          "○",
+          "公共施設（No.4）の経度を記載。※記載方法について、「データ項目特記事項」シートの【共通ルール】を参照。",
+          "文字列（半角文字）",
+          "141.346814",
+          "longitude",
+          "施設>地理座標>経度",
+          "xsd:string",
+          "施設＞施設住所＞経度"
+        ]
+      },
+      {
+        "sheet": "データ項目特記事項",
+        "row": 42,
+        "cells": [
+          "緯度・経度"
+        ]
+      }
+    ]
+  },
+  "catalogues": [
+    {
+      "code": "072095",
+      "name": "相馬市",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A072095+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "412023",
+      "name": "唐津市",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A412023+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "012041",
+      "name": "旭川市",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A012041+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "052118",
+      "name": "潟上市",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A052118+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "052159",
+      "name": "仙北市",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A052159+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "075477",
+      "name": "浪江町",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A075477+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "075647",
+      "name": "飯舘村",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A075647+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "092151",
+      "name": "那須烏山市",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A092151+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "204528",
+      "name": "筑北村",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A204528+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "232343",
+      "name": "北名古屋市",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A232343+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "244725",
+      "name": "南伊勢町",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A244725+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "322067",
+      "name": "安来市",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A322067+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    },
+    {
+      "code": "325058",
+      "name": "吉賀町",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A325058+AND+%28%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD+OR+%E5%BA%81%E8%88%8E+OR+%E5%B8%82%E5%BD%B9%E6%89%80+OR+%E5%BD%B9%E5%A0%B4%29&rows=50",
+      "sha256": "d3bdf36675a0aa6a2ce3d0f6bf09b9f468a766bab7c71f29fba791c26f13d8cb",
+      "count": 0,
+      "datasets": []
+    }
+  ]
+}
