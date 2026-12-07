@@ -16,11 +16,13 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
  await page.route('https://cyberjapandata.gsi.go.jp/**',r=>r.abort());
  const record={first:'2020-01-01',last:'2020-01-01',source:'QA-only'};
  const oldId='sg2hist-katsuyori-1562-takato',oldRecord={at:'2020-01-01',basis:'approved'};
- await page.addInitScript(({record,oldId,oldRecord})=>{
+ // This is a display regression, not an acquisition test. Seed valid synthetic previously-earned cards for the six approved IDs, without altering real data or award rules.
+ const earnedIds=scope.map(t=>t.historyId);
+ await page.addInitScript(({record,oldId,oldRecord,earnedIds})=>{
   localStorage.setItem('walked_municipal_v2',JSON.stringify({'13209':record,'14151':record,'22102':record,'04101':record,'26101':record,'07202':record}));
-  localStorage.setItem('walked_sengoku_cards_v1',JSON.stringify({[oldId]:oldRecord}));
+  localStorage.setItem('walked_sengoku_cards_v1',JSON.stringify(Object.fromEntries([oldId,...earnedIds].map(id=>[id,{...oldRecord}]))));
   localStorage.setItem('walked_home_base_v1',JSON.stringify('13209'));
- },{record,oldId,oldRecord});
+ },{record,oldId,oldRecord,earnedIds});
  const result={label};
  try{
   await page.goto(origin+'/index.html',{waitUntil:'domcontentloaded'});
@@ -66,7 +68,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   // Read each actual earned history card's displayed sources (never follow the links).
   const checks=await page.evaluate(scope=>scope.map(t=>{
    const h=sengokuV2Catalog.histories.get(t.historyId);
-   if(!h||!ownsSengokuCard(h.historyId))throw Error('six-link fixture missing earned history');
+   if(!h||!ownsSengokuCard(h.historyId))throw Error('six-link fixture missing earned history: '+t.historyId);
    const p=sengokuV2Catalog.people.get(h.personId);showSengokuPerson({id:p.personId,name:p.name});
    const rows=[...document.querySelectorAll('#sengokuDetail .sengoku-era')].filter(r=>r.textContent.includes(h.title)&&r.textContent.includes(h.text));
    if(rows.length!==1)throw Error('six-link history DOM not unique');
