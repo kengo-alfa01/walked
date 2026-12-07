@@ -37,11 +37,16 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   // Exercise real map pointer for Kurokawa's new display-only representative.
   const t=q.targets.find(x=>x.managementRow===52);
   await page.locator('[data-mode="municipal"]').click();
-  await page.locator('#map').scrollIntoViewIfNeeded();
-  await page.evaluate(code=>{const g=municipalRepUI.groups.get(code);document.querySelector('#map').scrollIntoView({block:'center',behavior:'instant'});map.stop();map.invalidateSize({pan:false});map.setView([g.office.point[1],g.office.point[0]],14,{animate:false});},t.code);
+  await page.waitForFunction(()=>state.mode==='municipal'&&state.featureById.size>=1892);
   const title=await page.evaluate(c=>municipalRepUI.groups.get(c).office.name,t.code);
   const marker=page.locator('.mpin-icon[title^="'+title+'の位置非表示史跡"]');
-  await marker.scrollIntoViewIfNeeded();
+  // Fit after the asynchronous mode load. Use the actual map centre and a real
+  // pointer/touch action, not a direct invocation of the marker's click handler.
+  await page.locator('#map').scrollIntoViewIfNeeded();
+  for(let n=0;n<3;n++){
+   await page.evaluate(code=>{const g=municipalRepUI.groups.get(code);document.querySelector('#map').scrollIntoView({block:'center',behavior:'instant'});map.stop();map.invalidateSize({pan:false});map.setView([g.office.point[1],g.office.point[0]],14,{animate:false});},t.code);
+   try{await page.waitForFunction(title=>{const m=[...document.querySelectorAll('.mpin-icon')].find(e=>e.title.startsWith(title+'の位置非表示史跡'));if(!m)return false;const r=m.getBoundingClientRect(),b=document.querySelector('#map').getBoundingClientRect();return r.width>0&&r.height>0&&r.left>=Math.max(0,b.left)&&r.right<=Math.min(innerWidth,b.right)&&r.top>=Math.max(0,b.top)&&r.bottom<=Math.min(innerHeight,b.bottom)},title,{timeout:5000});break;}catch(e){if(n===2)throw e;}
+  }
   if(label==='iPhone')await marker.tap();else await marker.click();
   if((await page.locator('#sengokuPinSheetTitle').textContent())==='ピンを選択')await page.locator('#sengokuPinSheet .mpin-choice').filter({hasText:title+'の位置非表示史跡'}).click();
   a.equal(await page.locator('#sengokuPinSheet [data-site-id="'+t.siteId+'"]').count(),1);
@@ -49,7 +54,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   a.deepEqual(style,['rgb(96, 96, 96)','rgb(255, 255, 255)','2px']);
   fs.mkdirSync('.qa-artifacts',{recursive:true});await page.screenshot({path:'.qa-artifacts/rights-'+label+'-grey.png'});
   await page.locator('#sengokuPinSheet .sps-close').click();
-  const personFilter=await page.evaluate(t=>{showSengokuPerson({id:t.approval.personId,name:sengokuV2Catalog.people.get(t.approval.personId).name});return municipalRepUI.groups.get(t.code)?.sites.some(s=>s.id===t.siteId)&&[...municipalRepUI.groups.values()].every(g=>g.sites.every(s=>MunicipalRepresentativePins.relatedPeople(sengokuV2Catalog,sengokuV2Catalog.sites.get(s.id)).includes(t.approval.personId)))},t);
+  const personFilter=await page.evaluate(t=>{state.visited[t.code]={first:'2020-01-01',last:'2020-01-01',source:'QA-only'};reconcileSengokuVisits();if(countOwned(t.approval.personId)===0&&!collectedRelatedSengokuSites(t.approval.personId).length)throw Error('QA fixture requires an earned card or related site');showSengokuPerson({id:t.approval.personId,name:sengokuV2Catalog.people.get(t.approval.personId).name});return municipalRepUI.groups.get(t.code)?.sites.some(s=>s.id===t.siteId)&&[...municipalRepUI.groups.values()].every(g=>g.sites.every(s=>MunicipalRepresentativePins.relatedPeople(sengokuV2Catalog,sengokuV2Catalog.sites.get(s.id)).includes(t.approval.personId)))},t);
   a.equal(personFilter,true);
   await page.evaluate(()=>{selectedSengokuPersonId=null;refreshSengokuPins()});
   await page.locator('[data-collection-mode="regional"]').click();
