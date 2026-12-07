@@ -827,6 +827,8 @@
   ],
   "existingRepositoryFiles": [
     ".github/workflows/geo-municipal-pin-acquisition.yml",
+    "geo-municipal-review/national-office-candidates.json",
+    "geo-municipal-review/site-inventory.json",
     "scripts/geo-municipal-pin-acquire.py",
     "tests/municipal-border.test.cjs"
   ]
