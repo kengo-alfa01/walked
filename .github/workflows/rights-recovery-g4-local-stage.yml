@@ -5,6 +5,7 @@ on:
     paths:
       - .github/workflows/rights-recovery-g4-local-stage.yml
       - scripts/build-rights-g4-local-stage.cjs
+      - tests/rights-g4-geography.browser.cjs
   workflow_dispatch:
 permissions:
   contents: read
@@ -59,6 +60,7 @@ jobs:
           mkdir -p .qa-assets
           curl --fail --location --max-time 35 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/municipalities.topojson' --output .qa-assets/municipalities.topojson
           cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+          curl --fail --location --max-time 35 --silent --show-error 'https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/prefectures.topojson' --output .qa-assets/prefectures.topojson
       - name: PC and iPhone isolated stage regression
         shell: bash
         run: |
@@ -174,6 +176,24 @@ jobs:
           a.deepEqual([m.browser.ordinary,m.browser.grey,m.browser.navigationAndKana,m.browser.soma],[2,2,2,2]);
           fs.writeFileSync(f,JSON.stringify(m,null,2)+'\n');
           console.log('G4_BROWSER_PASS: existing 2/2, grey 2/2, navigation/kana 2/2, Soma 2/2');
+          NODE
+      - name: All four geography modes and storage regression
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! node --test tests/rights-g4-geography.browser.cjs >/tmp/g4-geography.log 2>&1; then
+            echo 'G4_GEOGRAPHY_FAILED'
+            grep -E '^(not ok|  location:|  failureType:|  error:|  code:|  stack:|    TestContext)' /tmp/g4-geography.log | cut -c1-200 || true
+            exit 1
+          fi
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          const f='.g4-proof/stage-manifest.json',m=JSON.parse(fs.readFileSync(f,'utf8'));
+          const results=fs.readFileSync('/tmp/g4-geography.log','utf8').split('\n').filter(l=>l.startsWith('# G4_GEOGRAPHY_PASS ')).map(l=>JSON.parse(l.slice('# G4_GEOGRAPHY_PASS '.length)));
+          a.equal(results.length,2);a.ok(results.every(r=>r.storagePreserved&&r.collectionModes===2&&r.prefecture===47&&r.municipal>=1892&&r.nearby>0&&r.nationwideDetail>0));
+          m.geography={results,scope:'four modes on local allowlisted stage; pinned boundaries; local bundled detail; external raster tiles excluded'};
+          fs.writeFileSync(f,JSON.stringify(m,null,2)+'\n');
+          console.log('G4_GEOGRAPHY_PASS: 4 modes x 2 browser engines; both collection modes; storage preserved');
           NODE
       - name: Upload hash and status evidence only
         if: always()
