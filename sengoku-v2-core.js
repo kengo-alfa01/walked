@@ -16,8 +16,11 @@
   const C20261128_VERSION="v2-approved-c-20261128-cv3-94";
   const RECOVERY_VERSION="v2-approved-c-20261206-recovery-v2-94";
   const NORMAL_SOMA_VERSION="v2-approved-c-20261206-normal-soma-95";
+  const RIGHTS_VERSION="v2-approved-c-20261207-rights-recovery-95";
+  const RIGHTS_NONE=Object.freeze({"sg2site-ieyasu-kunozan":{"approval":{"sheetRow":4894,"version":"v3","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"72da127c805d80d6ded5e6aae6e791fdfb5a60a420643609ec5d53b23abce633","kind":"史跡","personId":"sg-a7bb09927601","sourceId":"sg2site-ieyasu-kunozan"},"code":"22102","personIds":["sg-a7bb09927601"],"sourceIds":["sg2src-ieyasu-kunozan-shrine-history","sg2src-ieyasu-kunozan-shrine-grave"],"sourceUrls":["https://www.toshogu.or.jp/about/history.php","https://www.toshogu.or.jp/worship/precincts.php"],"noneApproval":{"precision":"none","approvalRow":4894,"version":"v3","approvalESHA256":"746fcb96ef91a6ff6e4ca853d7b869e8560e0afe08bcf6578f3b1e52c5b704ef","approvalNSHA256":"2d3a8a9aa9942e4080edce99fe963e4501773169657fff21b26fadd0dcd8c7f7","reviewEvidenceSHA256":"c3fa37b97c96c13d61b753691cdd76e077728d0538c96b7e894f5e12d5812567"}},"sg2site-ieyasu-oyama-council-tradition":{"approval":{"sheetRow":4895,"version":"v3","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"5a0786d8629b6f911b6240585d07128acfc72a78528cbf5ee193d7b665caea6f","kind":"史跡","personId":"sg-a7bb09927601","sourceId":"sg2site-ieyasu-oyama-council-tradition"},"code":"09208","personIds":["sg-a7bb09927601"],"sourceIds":["sg2src-ieyasu-oyama-council-monument","sg2src-ieyasu-oyama-campaign-1600"],"sourceUrls":["https://www.city.oyama.tochigi.jp/kankou-bunka/rekishi_bunka/bunkazai/page000031.html","https://www.city.oyama.tochigi.jp/kankou-bunka/rekishi_bunka/bunkazai/page000011.html"],"noneApproval":{"precision":"none","approvalRow":4895,"version":"v3","approvalESHA256":"15659e10379a29e23bbcaf1384b4de32838d121e899c4cd82a8649841195c7bb","approvalNSHA256":"4c532b9f3da46c7a2cde39cdf2de7269845236ca2aea67f0ec8f162f463ba390","reviewEvidenceSHA256":"fb649005c3dda4f7ba1ef87d9fbc2f7fd213bb9e4f43dc75cb25623a1313390a"}},"sg2site-masamune-kurokawa":{"approval":{"sheetRow":4896,"version":"v5","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"64120346313521713a72574bbdaee5f3165b5d01417936195d45c37d5592b573","kind":"史跡","personId":"sg-31e0e85d7a10","sourceId":"sg2site-masamune-kurokawa"},"code":"07202","personIds":["sg-31e0e85d7a10","sg-master-0680","sg-added-new14-ashina-moriuji-20261120"],"sourceIds":["sg2src-masamune-aizu","sg2src-masamune-museum-chron"],"sourceUrls":["https://www.kw.city.aizuwakamatsu.fukushima.jp/docs/2012110600030/","https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-21.html"],"noneApproval":{"precision":"none","approvalRow":4896,"version":"v5","approvalESHA256":"0499d55f589a19ce81cb93dcc3dec788fe18b939b202b97d26ff79078b178210","approvalNSHA256":"dd7ec2d5b109442461624c7128aca3c8b3e3aabdd45eaf3236625459acdb2de0","reviewEvidenceSHA256":"cb62bdd798129a9b0f01c0b75e509a5a52da85aa9a84c9981b100d3102dd749f"}},"sg2site-masamune-zuihoden":{"approval":{"sheetRow":4897,"version":"v3","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"af13bc85a3f911d2f5784edb0e942295039ccecb880144472b24f35a0ca793dd","kind":"史跡","personId":"sg-31e0e85d7a10","sourceId":"sg2site-masamune-zuihoden"},"code":"04101","personIds":["sg-31e0e85d7a10"],"sourceIds":["sg2src-masamune-zuihoden","sg2src-masamune-sendai-museum-death"],"sourceUrls":["https://www.zuihoden.com/document/qa/zuihoden/","https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-20.html"],"noneApproval":{"precision":"none","approvalRow":4897,"version":"v3","approvalESHA256":"72cb098b6133276d4152c3adbce5a7ec44c23ecb148aebf862a7502912c40a23","approvalNSHA256":"2ea484ae4e3a8fb5272df7ff15a862391a0a6a5d958d886fbc6c00c7d18b6ab1","reviewEvidenceSHA256":"5129f2cbc64487073fbb0bf65cf5a281f26d5f9df48cc698cfeb1960ca742a22"}},"sg2site-motonari-tsutsumigaura":{"approval":{"sheetRow":4898,"version":"v5","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"ee4ed00d315eb3e772bcd130e092948535d01f06ba95a6170426af31132591cb","kind":"史跡","personId":"sg-98139e31efb2","sourceId":"sg2site-motonari-tsutsumigaura"},"code":"34213","personIds":["sg-98139e31efb2"],"sourceIds":["sg2src-motonari-miyajima-battle","sg2src-motonari-miyajima-history"],"sourceUrls":["https://www.miyajima.or.jp/history/gassen.html","https://www.miyajima.or.jp/history/miyajimahistory.html"],"noneApproval":{"precision":"none","approvalRow":4898,"version":"v5","approvalESHA256":"17c9de7a4e14d64cf46077fec94e6bc92aec319e79e0b4079fcd1fd861324c3e","approvalNSHA256":"ffcbeb3eb4882409a50c1f186662e45794f891eab965929f20c412b29c7ff8e8","reviewEvidenceSHA256":"d6e2b63171ed3325f858fd01f2f3439b11726364a6b2c73e0ce7dbaf32d01560"}},"sg2site-ujiyasu-toumyoji":{"approval":{"sheetRow":4899,"version":"v4","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"a3d7b80449c6ab8a53b79f62d901d9801a18885d4482b79b073b8ca21b2e0d48","kind":"史跡","personId":"sg-22f595e1c616","sourceId":"sg2site-ujiyasu-toumyoji"},"code":"11201","personIds":["sg-22f595e1c616"],"sourceIds":["sg2src-ujiyasu-kawagoe-toumyoji","sg2src-ujiyasu-kawagoe-night"],"sourceUrls":["https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html","https://www.city.kawagoe.saitama.jp/shisei/mayor/1018956.html"],"noneApproval":{"precision":"none","approvalRow":4899,"version":"v4","approvalESHA256":"95902e062a9caf2df16b8e74b769b5d43bfb071704dc6071b74bf506ee84e6ed","approvalNSHA256":"bfde64e8a09d00bd06a564ab26a26c60490b8fd262c12637d63a03e7c3405ac8","reviewEvidenceSHA256":"b4a8e3899134699a155980e85c9ea2ac80fab01522b8e7fbeb72ce05995a8316"}},"sg2site-yoshiaki-ichijoin":{"approval":{"sheetRow":4900,"version":"v3","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"3824b90a6fb8d8a2f925e259e03daa4094ab565f007b2de69abec5f108f763da","kind":"史跡","personId":"sg-master-0077","sourceId":"sg2site-yoshiaki-ichijoin"},"code":"29201","personIds":["sg-master-0077"],"sourceIds":["sg2src-yoshiaki-kotobank-life","sg2src-yoshiaki-nara-ichijoin-history"],"sourceUrls":["https://kotobank.jp/word/%E8%B6%B3%E5%88%A9%E7%BE%A9%E6%98%AD-14542","https://www.city.nara.lg.jp/site/bunkazai/221035.html"],"noneApproval":{"precision":"none","approvalRow":4900,"version":"v3","approvalESHA256":"096fdc3ae0efe22702225574ec1b6d8fc38ae24f33a949fc640d316d7ec1a765","approvalNSHA256":"738c900346c4bffe49a25cc36acf09b814b129eaf6a79752db988897ac89e79c","reviewEvidenceSHA256":"e9a20ff1517c7e525c44051920eaed459d2914403ca17e5b6ff64733aaaaf39a"}},"sg2site-rikyu-nanshuji":{"approval":{"sheetRow":4901,"version":"v4","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"91440e0fc2f9bfff1b42a1cfae461536be10f49ef119c4c03fe9927018994b5a","kind":"史跡","personId":"sg-31e7289f7720","sourceId":"sg2site-rikyu-nanshuji"},"code":"27141","personIds":["sg-31e7289f7720"],"sourceIds":["sg2src-rikyu-sakai-nanshuji-20261109","sg2src-rikyu-omotesenke-1571-1580-20261109","sg2src-a13-rikyu-jissoan-sakailibrary-20261121"],"sourceUrls":["https://www.city.sakai.lg.jp/kanko/sakai/alacarte/jinja.html","https://www.omotesenke.jp/chanoyu/nenpyo/r_nenpyo_4_1.html","https://www.lib-sakai.jp/kyoudo/sakai_taikan/sakaiTaikan_11.htm"],"noneApproval":{"precision":"none","approvalRow":4901,"version":"v4","approvalESHA256":"002d391a3c8c5fe7703b8b65f5dbb9e68863b5b773feece03ee33829ad2b14d3","approvalNSHA256":"eb69dab0fa98530bab05e7d5e28e82a8e53c9d312e74e89ac03b27838247e283","reviewEvidenceSHA256":"17d268d06e793779537ce4ecdc158b152f4d5edb6a94e43d574094c217da3c61"}},"sg2site-rikyu-jukoin":{"approval":{"sheetRow":4902,"version":"v4","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"b75ddf458d39d368496363fd0b16fa751206b1fba3600981c40c24094a7ad55d","kind":"史跡","personId":"sg-31e7289f7720","sourceId":"sg2site-rikyu-jukoin"},"code":"26101","personIds":["sg-31e7289f7720"],"sourceIds":["sg2src-rikyu-kyoto-jukoin-20261109","sg2src-rikyu-omotesenke-1581-1590-20261109","sg2src-rikyu-omotesenke-after-20261109"],"sourceUrls":["https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=21","https://www.omotesenke.jp/chanoyu/nenpyo/r_nenpyo_5_2.html","https://www.omotesenke.jp/chanoyu/7_2_31b.html"],"noneApproval":{"precision":"none","approvalRow":4902,"version":"v4","approvalESHA256":"e4acbc921ea68a667275839f84a0f367c77e6435f86cc07320639857004ccc01","approvalNSHA256":"e73fc6f65e87e983d05e4a89df37287c15a099442897b846b1e1dff20c2bbcf7","reviewEvidenceSHA256":"62a1826007cbeebd8f8b414b17da0dc8cc0a019cbad71d3a9b0b5421a0c2e7d5"}},"sg2site-a-iehisa-okuchi-castle":{"approval":{"sheetRow":4903,"version":"v3","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"71c06b673bb4e1aee655a0605ceb85aea0843e7844438b9a93e3f9161128f0ff","kind":"史跡","personId":"sg-41b3835895a3","sourceId":"sg2site-a-iehisa-okuchi-castle"},"code":"46224","personIds":["sg-41b3835895a3","sg-added-sagara-yoshihi-20261119"],"sourceIds":["sg2src-a-iehisa-isa-okuchi-site-20261109","sg2src-a-iehisa-miyazaki-niina-2017-20261109"],"sourceUrls":["https://www.city.isa.kagoshima.jp/blog/info-prompt/info-niro500/71943/","https://www2.lib.pref.miyazaki.lg.jp/07_history/040/010/040/44_1.pdf"],"noneApproval":{"precision":"none","approvalRow":4903,"version":"v3","approvalESHA256":"b3256618ef8ecc4e776e3636f079ad216384903ef6ca25a3fd8064256bf2344d","approvalNSHA256":"256a1582daca3189dc6c74f27a61ff605082160e0d39e626adcc46ceadffb36b","reviewEvidenceSHA256":"fcc9fe094fdf53a93de4d5e0875cd4a4925178dcd9966a0fe315fdb1676b3d95"}},"sg2site-a-kazumasu-hinaga-koshoji-20261111":{"approval":{"sheetRow":4904,"version":"v4","user":"公開OK","quality":"品質合格","rights":"自治体確認済・権利OK","handoff":"C候補（別途公開承認）","sourceMatch":"一致","sha256":"bc92d27758517effd8cebcbb70ce6ce0e5a796e3b140f71fe5726b134d7d06ab","kind":"史跡","personId":"sg-6b9e823e7bf5","sourceId":"sg2site-a-kazumasu-hinaga-koshoji-20261111"},"code":"24202","personIds":["sg-6b9e823e7bf5"],"sourceIds":["sg2src-a-kazumasu-yokkaichi-20261111"],"sourceUrls":["https://www.city.yokkaichi.lg.jp/www/contents/1616648028915/index.html"],"noneApproval":{"precision":"none","approvalRow":4904,"version":"v4","approvalESHA256":"bea6f6b18e04a0a52a200cde14ec4dc64185ee99046b70cf1275becc4a93d7e5","approvalNSHA256":"2412cbce4bcbce6e3925692709f844637e0d9695b1b0f0b433a158dba7d5a82f","reviewEvidenceSHA256":"b1e01dc96ebe44d1722f4c5de2771bb281838faba1842b879236555dcc70a7fd"}}});
+  const isSomaVersion=v=>v===NORMAL_SOMA_VERSION||v===RIGHTS_VERSION;
   const SOMA_PID="sg-added-soma-moritane-20261128";
-  const is94Version=v=>v===C20261128_VERSION||v===RECOVERY_VERSION||v===NORMAL_SOMA_VERSION;
+  const is94Version=v=>v===C20261128_VERSION||v===RECOVERY_VERSION||isSomaVersion(v);
   const C20261128_PEOPLE=new Set(["sg-added-kono-michinobu-20261126","sg-added-arima-harunobu-20261127"]);
   const C20261128_PIN_META=Object.freeze({"sg2site-a-kono-zennoji-20261126":[4611,601,132.793079,33.948894,"green","2026-11-26","v1"],"sg2site-a-kono-iwagara-20261126":[4612,602,132.883685,33.838182,"yellow","2026-11-26","v1"],"sg2site-a-kono-senyuji-20261126":[4613,603,132.977532,34.013435,"green","2026-11-26","v1"],"sg2site-a-kono-iwashimizu-20261126":[4614,604,135.699585,34.879768,"green","2026-11-26","v1"],"sg2site-a-kono-kannenji-20261126":[4615,606,133.035492,33.929977,"yellow","2026-11-26","v1"],"sg2site-a-kono-oyamazumi-20261126":[4616,607,133.00518,34.24812,"green","2026-11-26","v1"],"sg2site-a-arima-hinoe-20261127":[4627,608,130.25286,32.659933,"green","2026-11-27","v1"],"sg2site-a-arima-katsumoto-20261127":[4628,615,129.693611,33.845833,"green","2026-11-27","v1"],"sg2site-a-arima-urakami-20261127":[4633,613,129.8609,32.79293,"yellow","2026-11-27","v2"],"sg2site-a-arima-kuchino-20261127":[4640,610,130.1826393,32.6122961,"green","2026-11-27","v3"],"sg2site-a-arima-nagasaki-20261127":[4641,612,129.873662,32.744507,"yellow","2026-11-27","v3"],"sg2site-a-arima-kora-20261127":[4642,614,130.562833,33.304952,"yellow","2026-11-27","v3"]});
   const C20261126_4_PEOPLE=new Set(["sg-17496a5d9dfa","sg-master-0365","sg-added-matsumae-yoshihiro-20261125","sg-added-anegakoji-yoritsuna-20261125"]);
@@ -535,27 +538,11 @@
     "green",
     "2026-11-07"
   ],
-  "sg2site-ieyasu-kunozan": [
-    507,
-    59,
-    138.4676128,
-    34.9648125,
-    "green",
-    "2026-11-07"
-  ],
   "sg2site-ieyasu-nagakute": [
     508,
     60,
     137.049856,
     35.171566,
-    "green",
-    "2026-11-07"
-  ],
-  "sg2site-ieyasu-oyama-council-tradition": [
-    509,
-    61,
-    139.800754,
-    36.3145282,
     "green",
     "2026-11-07"
   ],
@@ -592,7 +579,6 @@
   "sg2site-masamune-nihonmatsu": [1613,115,140.42824,37.59989,"green","2026-11-07","v2"],
   "sg2site-masamune-tateyama": [518,116,140.062511,37.912059,"green","2026-11-08","v2"],
   "sg2site-masamune-suriagehara": [1614,117,140.062231,37.56031,"green","2026-11-08","v2"],
-  "sg2site-masamune-kurokawa": [1615,118,139.9298613,37.4877537,"green","2026-11-07","v2"],
   "sg2site-masamune-sukagawa": [1228,119,140.37443,37.28955,"green","2026-11-08","v2"],
   "sg2site-masamune-iwadeyama": [1616,120,140.862615,38.655615,"green","2026-11-07","v2"],
   "sg2site-masamune-sendai": [1617,121,140.856128,38.253414,"green","2026-11-07","v2"],
@@ -602,7 +588,6 @@
   "sg2site-masamune-zuiganji": [522,125,141.060089,38.372021,"green","2026-11-07","v2"],
   "sg2site-masamune-tsukinoura": [1618,126,141.4299055,38.3816572,"green","2026-11-08","v3"],
   "sg2site-masamune-wakabayashi": [1619,127,140.902586,38.238366,"red","2026-11-09","v3"],
-  "sg2site-masamune-zuihoden": [525,128,140.866679,38.2504692,"green","2026-11-07","v2"],
   "sg2site-motonari-sarukake": [1620,129,132.664167,34.679929,"green","2026-11-07","v3"],
   "sg2site-motonari-koriyama": [1621,130,132.710575,34.670078,"green","2026-11-07","v3"],
   "sg2site-motonari-arita": [1622,131,132.530306,34.670739,"green","2026-11-08","v3"],
@@ -611,7 +596,6 @@
   "sg2site-motonari-ginzan": [1624,134,132.448479,34.455998,"green","2026-11-08","v3"],
   "sg2site-motonari-sakurao": [1625,135,132.34226,34.357514,"green","2026-11-07","v3"],
   "sg2site-motonari-miyanoo": [1626,136,132.322299,34.300531,"green","2026-11-08","v3"],
-  "sg2site-motonari-tsutsumigaura": [1627,137,132.3416439,34.2957216,"yellow","2026-11-08","v3"],
   "sg2site-motonari-tounooka": [1628,138,132.320279,34.297321,"yellow","2026-11-09","v3"],
   "sg2site-motonari-niitakayama": [1629,139,132.976328,34.419327,"green","2026-11-07","v3"],
   "sg2site-motonari-toda": [1630,140,133.185265,35.360805,"green","2026-11-07","v3"],
@@ -658,7 +642,6 @@
   "sg2site-sanada-sanadamaru": [1642,157,135.5269375,34.6729375,"green","2026-11-08","v2"],
   "sg2site-ujiyasu-ozawa": [1645,160,139.521689,35.631602,"green","2026-11-08","v2"],
   "sg2site-ujiyasu-kawagoe": [1646,161,139.491683,35.924396,"green","2026-11-08","v2"],
-  "sg2site-ujiyasu-toumyoji": [1647,162,139.484827,35.9286264,"green","2026-11-08","v2"],
   "sg2site-ujiyasu-matsuyama": [1650,165,139.421053,36.036729,"green","2026-11-08","v2"],
   "sg2site-maeda-arako": [1652,167,136.856367,35.135202,"green","2026-11-08","v2"],
   "sg2site-maeda-fuchu": [1653,168,136.169444,35.903502,"green","2026-11-08","v2"],
@@ -756,7 +739,6 @@
   "sg2site-nagamasa-yamamotoyama": [2014,237,136.206693,35.4501,"green","2026-11-08","v2"],
   "sg2site-nagamasa-toragozen": [2015,238,136.263011,35.444945,"green","2026-11-08","v2"],
   "sg2site-nagamasa-tokushoji": [2016,239,136.272202,35.373634,"green","2026-11-08","v2"],
-  "sg2site-yoshiaki-ichijoin": [2017,240,135.8304491,34.6850809,"yellow","2026-11-09","v2"],
   "sg2site-yoshiaki-honkokuji": [2018,241,135.7503867,34.9950566,"green","2026-11-09","v2"],
   "sg2site-yoshiaki-old-nijo": [2019,242,135.75786111,35.01997222,"green","2026-11-08","v2"],
   "sg2site-yoshiaki-makishima": [2020,243,135.797342,34.897606,"green","2026-11-09","v2"],
@@ -803,13 +785,10 @@
   "sg2site-iehisa-sadowara": [2061,300,131.425852,32.047864,"yellow","2026-11-09","v2"],
   "sg2site-iehisa-okitanawate": [2062,301,130.36618,32.80131,"green","2026-11-09","v2"],
   "sg2site-rikyu-sakai-residence": [2063,303,135.47069,34.57584,"green","2026-11-09","v2"],
-  "sg2site-rikyu-nanshuji": [2064,304,135.4684138,34.5690338,"green","2026-11-09","v2"],
   "sg2site-rikyu-taian": [2065,305,135.680362,34.892241,"yellow","2026-11-09","v2"],
   "sg2site-rikyu-juraku-residence": [2066,306,135.7512778,35.0276667,"green","2026-11-09","v2"],
   "sg2site-rikyu-daitokuji-sanmon": [2067,307,135.7461,35.0426,"yellow","2026-11-09","v2"],
-  "sg2site-rikyu-jukoin": [2068,308,135.7454306,35.0440188,"yellow","2026-11-09","v2"],
   "sg2site-a-muromachi-stones": [2069,312,135.7576389,35.02863889,"yellow","2026-11-12","v2"],
-  "sg2site-a-iehisa-okuchi-castle": [2070,313,130.6166875,32.0590625,"green","2026-11-09","v2"],
   "sg2site-a-iehisa-kushikino-castle": [2071,314,130.295221,31.720944,"green","2026-11-09","v2"],
   "sg2site-a-iehisa-takaharu-castle": [2072,315,131.0125625,31.9355625,"yellow","2026-11-09","v2"],
   "sg2site-a-iehisa-mie-matsuo-castle": [2073,316,131.6140625,32.9719375,"yellow","2026-11-09","v2"],
@@ -822,7 +801,6 @@
   "sg2site-kanbei-soufuku": [2080,153,130.413028,33.605625,"yellow","2026-11-08","v1"],
   "sg2site-a-joun-iwaya-20261111": [2081,321,130.520297,33.525867,"green","2026-11-12","v2"],
   "sg2site-a-kazumasu-choshoji-20261111": [2082,327,139.061264,36.385208,"yellow","2026-11-12","v2"],
-  "sg2site-a-kazumasu-hinaga-koshoji-20261111": [2083,328,136.603493,34.95296,"yellow","2026-11-12","v2"],
   "sg2site-a-katsuyori-akechi-20261111": [2084,330,137.394414,35.303722,"green","2026-11-12","v2"],
   "sg2site-a-katsuyori-shinpu-20261111": [2085,331,138.42524,35.735151,"green","2026-11-12","v2"],
   "sg2site-a-katsuyori-keitokuin-20261111": [2086,333,138.803513,35.64085,"green","2026-11-12","v2"],
@@ -876,7 +854,7 @@
     const known=codeSet(knownCodes), personMap=new Map(),siteMap=new Map(),historyMap=new Map(),linkKeys=new Set(),regionMap=new Map(),linkSites=new Map(),approvalRows=new Set(),municipalityAwards=new Map();
     function uniqueApproval(a){check(!approvalRows.has(a.sheetRow),'⑥の同じ承認行を重複流用できません');approvalRows.add(a.sheetRow);}
     for(const p of doc.people){
-      check((PEOPLE.has(p.personId)||C20261119_PEOPLE.has(p.personId)||C20261120_9_PEOPLE.has(p.personId)||C20261124_14_PEOPLE.has(p.personId)||((doc.version==='v2-approved-c-20261126-new4-v12'||is94Version(doc.version))&&C20261126_4_PEOPLE.has(p.personId))||(is94Version(doc.version)&&C20261128_PEOPLE.has(p.personId))||(doc.version===NORMAL_SOMA_VERSION&&p.personId===SOMA_PID))&&!personMap.has(p.personId)&&typeof p.name==='string','対象外・重複人物');
+      check((PEOPLE.has(p.personId)||C20261119_PEOPLE.has(p.personId)||C20261120_9_PEOPLE.has(p.personId)||C20261124_14_PEOPLE.has(p.personId)||((doc.version==='v2-approved-c-20261126-new4-v12'||is94Version(doc.version))&&C20261126_4_PEOPLE.has(p.personId))||(is94Version(doc.version)&&C20261128_PEOPLE.has(p.personId))||(isSomaVersion(doc.version)&&p.personId===SOMA_PID))&&!personMap.has(p.personId)&&typeof p.name==='string','対象外・重複人物');
       for(const type of ['introduction','story']){
         const t=p[type];if(type==='story'&&t===null&&(doc.version==='v2-approved-c-20261126-new4-v12'||is94Version(doc.version))&&C20261126_STORY_PENDING.has(p.personId))continue;if(type==='introduction'&&!t&&doc.people.length===20&&INTRO_PENDING.has(p.personId))continue;
         check(plain(t),'人物紹介・通史の欠落 '+p.personId);
@@ -889,13 +867,13 @@
       check(plain(unlock)&&Number.isInteger(unlock.requiredHistoryCount)&&unlock.requiredHistoryCount>0&&Number.isInteger(unlock.requiredPlaceHistoryCount)&&unlock.requiredPlaceHistoryCount>=0&&unlock.requiredPlaceHistoryCount<=unlock.requiredHistoryCount&&/^[a-f0-9]{64}$/.test(unlock.historyIdsSHA256||''),'完成版ストーリーの全経歴解放条件が不正です');
       personMap.set(p.personId,p);
     }
-    check(([3,20,43,65,74,88].includes(personMap.size)||((doc.version==='v2-approved-c-20261126-new4-v12'||is94Version(doc.version))&&personMap.size===92)||(is94Version(doc.version)&&personMap.size===(doc.version===NORMAL_SOMA_VERSION?95:94))),'承認済み3・20・43・65・74・88人物以外を混入させないでください');
+    check(([3,20,43,65,74,88].includes(personMap.size)||((doc.version==='v2-approved-c-20261126-new4-v12'||is94Version(doc.version))&&personMap.size===92)||(is94Version(doc.version)&&personMap.size===(isSomaVersion(doc.version)?95:94))),'承認済み3・20・43・65・74・88人物以外を混入させないでください');
     if(personMap.size===65)check([...C20261119_PEOPLE].every(id=>personMap.has(id)),'C20261119の承認済み新人物が欠けています');
     if(personMap.size===74)check([...C20261119_PEOPLE,...C20261120_9_PEOPLE].every(id=>personMap.has(id)),'C20261120の承認済み9人物が欠けています');
-    if(is94Version(doc.version))check(personMap.size===(doc.version===NORMAL_SOMA_VERSION?95:94)&&(doc.version!==NORMAL_SOMA_VERSION||personMap.has(SOMA_PID))&&[...PEOPLE,...C20261119_PEOPLE,...C20261120_9_PEOPLE,...C20261124_14_PEOPLE,...C20261126_4_PEOPLE,...C20261128_PEOPLE].every(id=>personMap.has(id)),'承認済み94人物が欠けています');
+    if(is94Version(doc.version))check(personMap.size===(isSomaVersion(doc.version)?95:94)&&(!isSomaVersion(doc.version)||personMap.has(SOMA_PID))&&[...PEOPLE,...C20261119_PEOPLE,...C20261120_9_PEOPLE,...C20261124_14_PEOPLE,...C20261126_4_PEOPLE,...C20261128_PEOPLE].every(id=>personMap.has(id)),'承認済み94人物が欠けています');
     if(personMap.size===92)check([...PEOPLE,...C20261119_PEOPLE,...C20261120_9_PEOPLE,...C20261124_14_PEOPLE,...C20261126_4_PEOPLE].every(id=>personMap.has(id)),'承認済み92人物が欠けています');
     if(personMap.size===88)check([...PEOPLE,...C20261119_PEOPLE,...C20261120_9_PEOPLE,...C20261124_14_PEOPLE].every(id=>personMap.has(id)),'C v6の既存74人物と承認済み新14人物がそろっていません');
-    const recoveryPinMeta=(doc.version===RECOVERY_VERSION||doc.version===NORMAL_SOMA_VERSION)?Object.freeze({"sg2site-a-ujiteru-hachioji-20261113":[4860,387,139.256515,35.652617,"red","2026-12-05","v4"],...(doc.version===NORMAL_SOMA_VERSION?{"sg2site-a-soma-odaka-2026-11-28":[4667,618,140.990557,37.568151,"green","2026-11-28","v1"],"sg2site-a-soma-shinchi-2026-11-28":[4668,620,140.922909,37.880348,"yellow","2026-11-28","v1"],"sg2site-a-soma-koma-2026-11-28":[4669,621,140.916483,37.851835,"yellow","2026-11-28","v1"],"sg2site-a-soma-kosai-2026-11-28":[4670,625,140.827905,37.92077,"yellow","2026-11-28","v1"],"sg2site-a-soma-nakamura-2026-11-28":[4676,619,140.914716,37.798046,"green","2026-11-28","v2"],"sg2site-a-soma-kitame-2026-11-28":[4681,629,140.89724,38.22331,"yellow","2026-11-28","v1"],"sg2site-a-soma-maruyama-2026-11-28":[4684,623,140.774372,37.91057,"yellow","2026-11-28","v2"],"sg2site-a-soma-kaneyama-2026-11-28":[4685,624,140.800358,37.89655,"red","2026-11-28","v2"],"sg2site-a-soma-hozouji-2026-11-28":[4691,628,140.995441,37.708721,"yellow","2026-12-06","v2"]}:{})}):{};
+    const recoveryPinMeta=(doc.version===RECOVERY_VERSION||isSomaVersion(doc.version))?Object.freeze({"sg2site-a-ujiteru-hachioji-20261113":[4860,387,139.256515,35.652617,"red","2026-12-05","v4"],...(isSomaVersion(doc.version)?{"sg2site-a-soma-odaka-2026-11-28":[4667,618,140.990557,37.568151,"green","2026-11-28","v1"],"sg2site-a-soma-shinchi-2026-11-28":[4668,620,140.922909,37.880348,"yellow","2026-11-28","v1"],"sg2site-a-soma-koma-2026-11-28":[4669,621,140.916483,37.851835,"yellow","2026-11-28","v1"],"sg2site-a-soma-kosai-2026-11-28":[4670,625,140.827905,37.92077,"yellow","2026-11-28","v1"],"sg2site-a-soma-nakamura-2026-11-28":[4676,619,140.914716,37.798046,"green","2026-11-28","v2"],"sg2site-a-soma-kitame-2026-11-28":[4681,629,140.89724,38.22331,"yellow","2026-11-28","v1"],"sg2site-a-soma-maruyama-2026-11-28":[4684,623,140.774372,37.91057,"yellow","2026-11-28","v2"],"sg2site-a-soma-kaneyama-2026-11-28":[4685,624,140.800358,37.89655,"red","2026-11-28","v2"],"sg2site-a-soma-hozouji-2026-11-28":[4691,628,140.995441,37.708721,"yellow","2026-12-06","v2"]}:{})}):{};
     for(const s of doc.sites){
       check(id(s.siteId)&&!siteMap.has(s.siteId),'史跡IDの重複・欠落');
       check(Array.isArray(s.personIds)&&s.personIds.length>0&&s.personIds.every(x=>personMap.has(x)),'史跡承認に対象外人物を含む');
@@ -905,7 +883,7 @@
       const textPersonIds=s.approvedPersonIds||s.personIds;
       check(Array.isArray(textPersonIds)&&(textPersonIds.length>0||s.approval.personId==='')&&textPersonIds.every(id=>s.personIds.includes(id)),'史跡の⑥承認済み人物が失われました: '+s.siteId+' / '+JSON.stringify(textPersonIds)+' -> '+JSON.stringify(s.personIds));
       approval(s.approval,s.description,sha256,{kind:'史跡',personId:textPersonIds.join('\n'),sourceId:s.siteId});
-      if((doc.version===RECOVERY_VERSION||doc.version===NORMAL_SOMA_VERSION)&&s.siteId==="sg2site-a-ujiteru-hachioji-20261113")check(s.approval.sheetRow===4860&&s.approval.version==='v4'&&s.approval.sha256==="4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059"&&s.personIds.length===1&&s.personIds[0]==="sg-fc948f16832f"&&s.pinReview?.approvedE&&sha256(s.pinReview.approvedE)==="4f0eca1cdc037ede3ceef3a383afd3f8a012714ef226223ec496d3096ffe744b",'限定是正の承認・帰属・E不一致');
+      if((doc.version===RECOVERY_VERSION||isSomaVersion(doc.version))&&s.siteId==="sg2site-a-ujiteru-hachioji-20261113")check(s.approval.sheetRow===4860&&s.approval.version==='v4'&&s.approval.sha256==="4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059"&&s.personIds.length===1&&s.personIds[0]==="sg-fc948f16832f"&&s.pinReview?.approvedE&&sha256(s.pinReview.approvedE)==="4f0eca1cdc037ede3ceef3a383afd3f8a012714ef226223ec496d3096ffe744b",'限定是正の承認・帰属・E不一致');
       uniqueApproval(s.approval);
       check(['自治体確認済・権利OK','地点確認済・権利OK'].includes(s.approval.rights),'史跡の権利・所在地確認が未承認');
       check(typeof s.name==='string'&&s.name&&typeof s.description==='string'&&s.description,'史跡の表示名・本文がありません');
@@ -953,8 +931,15 @@
       }else{
         check(s.publicPin===false&&s.point===null&&!s.pinApproval&&!s.pinReview,'未承認史跡に位置情報が混入しています');
       }
+      if(doc.version===RIGHTS_VERSION){
+        const e=RIGHTS_NONE[s.siteId];
+        if(e){
+          check(s.publicPin===false&&s.point===null&&["pinApproval","pinReview","pinApprovalText","pinPersonIds","pinOwnerEvidence","pinPrecision","locationAccuracy"].every(k=>!(k in s))&&JSON.stringify(s.approval)===JSON.stringify(e.approval)&&JSON.stringify(s.noneApproval)===JSON.stringify(e.noneApproval)&&JSON.stringify(s.sourceIds)===JSON.stringify(e.sourceIds)&&JSON.stringify(s.sourceUrls)===JSON.stringify(e.sourceUrls)&&JSON.stringify(s.personIds)===JSON.stringify(e.personIds)&&codes.length===1&&codes[0]===e.code,"限定是正11件の版・位置非表示・帰属・出典不一致");
+        }else check(!s.noneApproval,"対象外の限定位置改訂を混入");
+      }
       siteMap.set(s.siteId,{...s,codes});
     }
+    if(doc.version===RIGHTS_VERSION)check(Object.keys(RIGHTS_NONE).every(id=>siteMap.has(id))&&siteMap.size===606&&doc.sites.filter(s=>s.publicPin).length===554,'限定是正対象集合不一致');
     for(const h of doc.histories){
       check(id(h.historyId)&&h.historyId.startsWith('sg2hist-')&&!historyMap.has(h.historyId),'経歴IDの重複・形式不正');
       check(personMap.has(h.personId)&&['place','nonplace'].includes(h.kind),'対象外人物・経歴種別');
@@ -963,10 +948,10 @@
       uniqueApproval(h.approval);
       // This release has ⑥-approved location-free prose, independently linked to B-qualified ④ sites.
       // The original ⑥ I is preserved: municipality acquisition is from ④, not a new text-location approval.
-      const new9MunicipalHistory=(doc.version==='v2-approved-c-20261120-new9-80'||doc.version.startsWith('v2-approved-c-20261124-')||personMap.size===88||personMap.size===92||personMap.size===94||(doc.version===NORMAL_SOMA_VERSION&&personMap.size===95))&&C20261120_9_LINKED_HISTORIES.has(h.historyId);
+      const new9MunicipalHistory=(doc.version==='v2-approved-c-20261120-new9-80'||doc.version.startsWith('v2-approved-c-20261124-')||personMap.size===88||personMap.size===92||personMap.size===94||(isSomaVersion(doc.version)&&personMap.size===95))&&C20261120_9_LINKED_HISTORIES.has(h.historyId);
       // An approved 88-person package may use a municipality acquisition for a
       // location-free ⑥ prose record only when it has a separately B-approved ④ link.
-      const cV6QualifiedPlace=((personMap.size===88||personMap.size===92||personMap.size===94||(doc.version===NORMAL_SOMA_VERSION&&personMap.size===95))||doc.version.startsWith('v2-approved-c-20261124-p1-'))&&doc.relations.some(r=>r.historyId===h.historyId&&r.personId===h.personId&&r.bStatus==='合格'&&r.linkDecision==='関係上対象'&&['本人直接','出来事直接（史料）','出来事直接（公的伝承）'].includes(r.classification));
+      const cV6QualifiedPlace=((personMap.size===88||personMap.size===92||personMap.size===94||(isSomaVersion(doc.version)&&personMap.size===95))||doc.version.startsWith('v2-approved-c-20261124-p1-'))&&doc.relations.some(r=>r.historyId===h.historyId&&r.personId===h.personId&&r.bStatus==='合格'&&r.linkDecision==='関係上対象'&&['本人直接','出来事直接（史料）','出来事直接（公的伝承）'].includes(r.classification));
       check((h.kind==='place'&&(['自治体確認済・権利OK','地点確認済・権利OK'].includes(h.approval.rights)||((new9MunicipalHistory||cV6QualifiedPlace)&&h.approval.rights==='位置不要・権利OK')))||(h.kind==='nonplace'&&(h.approval.rights==='位置不要・権利OK'||((doc.version.startsWith('v2-approved-c-20261124-')||(doc.version==='v2-approved-c-20261126-new4-v12'||is94Version(doc.version)))&&h.approval.rights==='自治体確認済・権利OK'&&(['sg2hist-tadakatsu-1610-death','sg2hist-masanobu-1563-ikko'].includes(h.historyId)||C20261124_NO_AWARD_HISTORY_IDS.has(h.historyId))&&!doc.relations.some(r=>r.historyId===h.historyId)))),'経歴の場所区分と権利承認が一致しません: '+h.historyId+' kind='+h.kind+' rights='+h.approval.rights);
       check(Array.isArray(h.sourceUrls)&&h.sourceUrls.every(x=>typeof x==='string'&&/^https:\/\//.test(x)),'経歴出典URL不正');
       historyMap.set(h.historyId,h);
@@ -993,7 +978,7 @@
       if(a?.classification==='墓所特例'){
         const h=historyMap.get(a.historyId),s=siteMap.get(a.relatedSiteId);
         if(a.historyId==='sg2hist-a-soma-death-2026-11-28'){
-          check(doc.version===NORMAL_SOMA_VERSION&&a.personId===SOMA_PID&&a.relatedSiteId==='sg2site-a-soma-ennouji-2026-11-28'&&a.municipalityCode==='07209'&&a.graveReviewSheetRow===106&&a.exceptionId==='TOMB-SOMA-MORITANE-A-20261128'&&a.bStatus==='墓所として合格'&&a.linkDecision==='墓所OR承認済'&&a.approvalRow===4688&&a.approvalVersion==='v3'&&a.graveSiteApprovalRow===4678&&a.graveSiteApprovalVersion==='v2'&&h?.personId===SOMA_PID&&h.kind==='place'&&h.approval.sheetRow===4688&&h.approval.version==='v3'&&s?.approval.sheetRow===4678&&s.approval.version==='v2'&&s.personIds.includes(SOMA_PID)&&s.codes.includes('07209')&&!municipalityAwards.has(a.historyId)&&linkSites.get(a.historyId)?.has('sg2site-a-soma-nakamura-2026-11-28')&&regionMap.get(a.historyId)?.size===1&&regionMap.get(a.historyId).has('07209'),'相馬盛胤墓所特例の承認・同一自治体不一致');
+          check(isSomaVersion(doc.version)&&a.personId===SOMA_PID&&a.relatedSiteId==='sg2site-a-soma-ennouji-2026-11-28'&&a.municipalityCode==='07209'&&a.graveReviewSheetRow===106&&a.exceptionId==='TOMB-SOMA-MORITANE-A-20261128'&&a.bStatus==='墓所として合格'&&a.linkDecision==='墓所OR承認済'&&a.approvalRow===4688&&a.approvalVersion==='v3'&&a.graveSiteApprovalRow===4678&&a.graveSiteApprovalVersion==='v2'&&h?.personId===SOMA_PID&&h.kind==='place'&&h.approval.sheetRow===4688&&h.approval.version==='v3'&&s?.approval.sheetRow===4678&&s.approval.version==='v2'&&s.personIds.includes(SOMA_PID)&&s.codes.includes('07209')&&!municipalityAwards.has(a.historyId)&&linkSites.get(a.historyId)?.has('sg2site-a-soma-nakamura-2026-11-28')&&regionMap.get(a.historyId)?.size===1&&regionMap.get(a.historyId).has('07209'),'相馬盛胤墓所特例の承認・同一自治体不一致');
           municipalityAwards.set(a.historyId,a);continue;
         }
         if(a.historyId==='sg2hist-a-yoshihiro-death1578-20261125'){

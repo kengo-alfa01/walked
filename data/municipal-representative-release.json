@@ -1,0 +1,788 @@
+{
+  "schema": "GEO-MUNICIPAL-RELEASE-v1",
+  "prototypeOnly": false,
+  "catalogVersion": "v2-approved-c-20261207-rights-recovery-95",
+  "catalogSHA256": "593ab431d88730535db3fc20bc3f81f7462e332b838fcf8f1a70aa231e7e7040",
+  "pointsSHA256": "a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d",
+  "entries": [
+    {
+      "siteId": "sg2site-a-anegakoji-ema_grave-20261125",
+      "name": "江馬輝盛の墓（八日町合戦の追善地）",
+      "codes": [
+        "21203"
+      ],
+      "version": "v1",
+      "approvalRow": 4569,
+      "approvalSHA256": "57c653045bdc9a9300e3e6e9dffd3478b112ce74704863ea63b11eb1234e843a",
+      "reviewEvidenceSHA256": "31c3fae0e78c463271f32fcf7e0706bda6cbcd47f1d5f0848967458239e805f7",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-anegakoji-yoka-20261125",
+      "name": "八日町合戦伝承地（1582年江馬輝盛敗死）",
+      "codes": [
+        "21203"
+      ],
+      "version": "v1",
+      "approvalRow": 4568,
+      "approvalSHA256": "f4502acf704fe45eb8fce7313732a71ddd671c6b20ffb0a08929156cdb4d6350",
+      "reviewEvidenceSHA256": "f1d091aa1a57027e43a6dddb09081413e87cc8eb915665bb9b9542962d7d6594",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-arima-exile-20261127",
+      "name": "有馬晴信謫居の跡（初鹿野・丸林）",
+      "codes": [
+        "19213"
+      ],
+      "version": "v3",
+      "approvalRow": 4643,
+      "approvalSHA256": "08e5034916aca054b273fae3f3e8a66087f1fe87e00d7a61376dafd31497fdf6",
+      "reviewEvidenceSHA256": "1519295fd150fbc71e458dfc110409f66644c71c101a35a7d4761baa39d70f8b",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-arima-kazusa-20261127",
+      "name": "加津佐コレジヨ・セミナリヨ跡（推定地）",
+      "codes": [
+        "42214"
+      ],
+      "version": "v2",
+      "approvalRow": 4636,
+      "approvalSHA256": "680190b7ed2d7a2d6eaa00f812d3a3158defdb7f0c7524cefe88084d7bffea4f",
+      "reviewEvidenceSHA256": "0f775aa001111b5ab2de299b7e75dfc3d049d07590185aec24696501713c3218",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-arima-seminario-20261127",
+      "name": "有馬セミナリヨ跡（推定地・案内点）",
+      "codes": [
+        "42214"
+      ],
+      "version": "v2",
+      "approvalRow": 4635,
+      "approvalSHA256": "7f127fe1845f39ea14cf22a75281a59cb487b7c8dc84a88b913c0ebbc4c95ba0",
+      "reviewEvidenceSHA256": "f356059ee13dd1e2e14c049a1f086fef42c7edb8014393f4a90972faebc210af",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-dosetsu-kitano-camp-20261111",
+      "name": "立花道雪陣没の地（筑後北野付近）",
+      "codes": [
+        "40203"
+      ],
+      "version": "v3",
+      "approvalRow": 3337,
+      "approvalSHA256": "2080e7aecf619c9bfd215d958ae206e61edfc2f36054fd8e175e2e2b95fe1636",
+      "reviewEvidenceSHA256": "7e8309417ddb1cb0a0cfb9092530523cdd06ec87981cb2f019f12815aefdcb1c",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-hirotsuna-takouhara-20261125",
+      "name": "多功原合戦の伝承地域（1572年）",
+      "codes": [
+        "09301"
+      ],
+      "version": "v1",
+      "approvalRow": 4529,
+      "approvalSHA256": "5a227698f1f51a7507a71024fdcf9bc9a66b10318f4f64aad1b1e2f79cec4c71",
+      "reviewEvidenceSHA256": "d1c104406940de95c149f4473969b9a471a31603418d73b1b7fde007085e54fb",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-joun-head-mound-20261111",
+      "name": "高橋紹運首塚伝承地（二日市北）",
+      "codes": [
+        "40217"
+      ],
+      "version": "v3",
+      "approvalRow": 3326,
+      "approvalSHA256": "b634ea60878dac0f7fa311999148362c5c01a2ef6a54f60e369761defc231288",
+      "reviewEvidenceSHA256": "716dfc5d67652e6c9eb6bfe1ab6f793a1b826d4be4329fb7e0ab389bece3a5b3",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-joun-homan-20261111",
+      "name": "宝満城跡（紹運の高橋家城督拠点）",
+      "codes": [
+        "40221",
+        "40217"
+      ],
+      "version": "v3",
+      "approvalRow": 3325,
+      "approvalSHA256": "02303db83202d672a9048c711e6f04406e92f187e1f4aa22448b65a79150a5c3",
+      "reviewEvidenceSHA256": "f83699194d1455adb00e7080705a88d245d8e53682dcfb1ce50535efe2ff92bf",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-kazumasu-kannagawa-20261111",
+      "name": "神流川古戦場（上里町・1582年6月）",
+      "codes": [
+        "11385"
+      ],
+      "version": "v3",
+      "approvalRow": 3328,
+      "approvalSHA256": "7d916822bfa9ec75c16973739dc35cecf66f32824a0cf08a8879f2efa0d5bddc",
+      "reviewEvidenceSHA256": "b40d91fb9bbcac8d94e140b4d05e4f751cc2d183d504c9ab5288bd7e435ab697",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-kazumasu-otakiji-20261111",
+      "name": "大滝寺旧地（1575年一益の越前一向一揆攻撃）",
+      "codes": [
+        "18209"
+      ],
+      "version": "v3",
+      "approvalRow": 3331,
+      "approvalSHA256": "17c250258d098288f471f19173e5d5b318be64f5401c9213b9f505ef71f7e79a",
+      "reviewEvidenceSHA256": "eba20f48fcdaba5c7f0670b927e97341d2d9c7dce6262c24ac01c3d556edab66",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-muneshige-egami-yain-20261111",
+      "name": "江上・八院合戦伝承地域（1600年）",
+      "codes": [
+        "40203",
+        "40212",
+        "40522"
+      ],
+      "version": "v2",
+      "approvalRow": 3340,
+      "approvalSHA256": "8d894e4d76f84cd75ef897d2b26bf8f437021f06732c587eb074bd14184eee46",
+      "reviewEvidenceSHA256": "33e43df17727ebb339470d7047e24c06a83d3c99f5bdc61cabf365bd10984034",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-nabe-birth-honjo-20261114",
+      "name": "本庄館跡（鍋島直茂誕生伝承地）",
+      "codes": [
+        "41201"
+      ],
+      "version": "v1",
+      "approvalRow": 3359,
+      "approvalSHA256": "e7c0086729ae33db4749fb49f936a0d962551e9994caadefa525cedffd060507",
+      "reviewEvidenceSHA256": "09bf016c289a8c297f361be2cb704b817a31ad60dd63276954b874a5f2995baa",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-rikyu-old-myokakuji-20261109",
+      "name": "旧妙覚寺二条衣棚旧地（1573年信長茶会）",
+      "codes": [
+        "26104"
+      ],
+      "version": "v3",
+      "approvalRow": 3323,
+      "approvalSHA256": "592662f3e3173d738123ce545d085269c114d6b6a961cb3a03e2735e0556b220",
+      "reviewEvidenceSHA256": "5fdfd51d57b5061d48f85d26c95cad24130cba7ef44cc9a1c5e780d07fd904ce",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-soma-ennouji-2026-11-28",
+      "name": "円応寺（相馬盛胤墓所）",
+      "codes": [
+        "07209"
+      ],
+      "version": "v2",
+      "approvalRow": 4678,
+      "approvalSHA256": "a47c8d5b6253d62dc23f209fd905cd4589baab8289e95c03ba61a1c5ef0e0705",
+      "reviewEvidenceSHA256": "a5ba81a6d33cd9adf8b25e439881ea1209fed47b24bee6375622fd6d30338b6e",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-soma-kinsyoji-2026-11-28",
+      "name": "金性寺（現寺院）",
+      "codes": [
+        "07212"
+      ],
+      "version": "v2",
+      "approvalRow": 4677,
+      "approvalSHA256": "6cb7ff04ca7ee7d6cb7db7549b9a7bcbad1b180b3099059742db7c10f41312bb",
+      "reviewEvidenceSHA256": "030f1cc5387cf4087c700744cea8e8a8cc3b5492dad3cdda9228ddb9c0ad1e2a",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-soma-somahi-2026-11-28",
+      "name": "相馬碑（孫沢原の戦い）",
+      "codes": [
+        "08202"
+      ],
+      "version": "v1",
+      "approvalRow": 4679,
+      "approvalSHA256": "800b8900c6ab283eb6504c032bdf035ecfb3eee75b6c1fdc42edc43cc1e78ab1",
+      "reviewEvidenceSHA256": "eb0138164d1f496b7f99e806afcb35f5dadfdffed39196dc5ffc96a0c8ee4c38",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a18-nobutora-kawarabe-1531-20261121",
+      "name": "河原辺合戦古戦場跡（1531年武田信虎）",
+      "codes": [
+        "19207"
+      ],
+      "version": "v1",
+      "approvalRow": 4449,
+      "approvalSHA256": "a08b161c6c74ae4c984275ac0956468adf29c5882e13b2ae41d6cdc61d9accb0",
+      "reviewEvidenceSHA256": "afb1c4762673588afdff38eec98c8df0e53aa16b8c2e8a38a51f44c30b8a6bed",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a20-dosetsu-ikinomatsubara-20261121",
+      "name": "生の松原合戦伝承地（1579年戸次・原田勢）",
+      "codes": [
+        "40135"
+      ],
+      "version": "v1",
+      "approvalRow": 3985,
+      "approvalSHA256": "b895d6cbacd26a1fa7b915426b745928f05806bef86683513a2ebdc437a6448d",
+      "reviewEvidenceSHA256": "6e837f3ab6642e03b59c83b0572a0628a1c8ad7c1b325986ac4624b217616e8f",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a26-nabe-korean-potter-memorial-20261121",
+      "name": "高麗人の墓碑・逆修碑（佐賀の朝鮮陶工ゆかりの史跡）",
+      "codes": [
+        "41201"
+      ],
+      "version": "v1",
+      "approvalRow": 3952,
+      "approvalSHA256": "45f18199bac8bf962c3e294f9e51e31b27ac552597fa00454028d2dbed6852ae",
+      "reviewEvidenceSHA256": "2b904af9c62a89c29ffc8f6ee1e1efe37a8f0bc0c6b597889aa6023ee2d67192",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a43-ishida-nagoya-camp-20261121",
+      "name": "石田三成陣跡（肥前名護屋・私有地）",
+      "codes": [
+        "41202"
+      ],
+      "version": "v1",
+      "approvalRow": 3927,
+      "approvalSHA256": "0ef17f53b5c133be68ac530a215551bb0faedeea897b57ff781a914adf42e07f",
+      "reviewEvidenceSHA256": "31f8a942a171157c484bc78f7f1182b1aa8c4b69d975031a4b6848d6930b2457",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a44-miyoshi-eguchi-battle-castle-20261121",
+      "name": "江口合戦の広域伝承地（江口城の位置未確定）",
+      "codes": [
+        "27114"
+      ],
+      "version": "v2",
+      "approvalRow": 4451,
+      "approvalSHA256": "ebace45c641399b0770b1a3c0d0769833a01870bfaeec761dc8b3b490beebc8d",
+      "reviewEvidenceSHA256": "b6454008019fb853af528056466b23239c11830b77deb09a7c82bb578b0a63ff",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a45-asakura-gosho-anyo-20261121",
+      "name": "御所・安養寺跡（足利義秋の1567年滞在地）",
+      "codes": [
+        "18201"
+      ],
+      "version": "v1",
+      "approvalRow": 3981,
+      "approvalSHA256": "c8b94943ccd0dd01c8c80d340072e531a32679d4e110159dfbe064f7874619db",
+      "reviewEvidenceSHA256": "2e1c51509ec04369cff2df1633bbdfd2588a2ca42c7e2fe7c1971a208e1673a3",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a45-asakura-tonezaka-wide-20261121",
+      "name": "刀根坂古戦場関連地（柳ヶ瀬～刀根の旧北国街道）",
+      "codes": [
+        "18202",
+        "25203"
+      ],
+      "version": "v1",
+      "approvalRow": 3928,
+      "approvalSHA256": "71363c4835f4a2f3dbd74f0fa8a430d3e072e1d08b895ed1b71eb59ecf20c023",
+      "reviewEvidenceSHA256": "e22765a02544696b4136a96ecdc040121af4a2d54abfbece8e0d5b90061b27d1",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a47-ujiteru-kurihashi-20261121",
+      "name": "栗橋城跡（北条氏照の北関東支配拠点）",
+      "codes": [
+        "08542"
+      ],
+      "version": "v1",
+      "approvalRow": 3931,
+      "approvalSHA256": "f560bd848b8611d925c381179280d363168560fb51754446ce9b09a20c55ff01",
+      "reviewEvidenceSHA256": "3ecc6edd879ec2259e999d7e6c604ea3c1ac77c58158b276e55b318a72feac5f",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a48-satake-tenno-yakata-20261121",
+      "name": "天王館跡（1579年佐竹勢が攻略した城館）",
+      "codes": [
+        "07205"
+      ],
+      "version": "v1",
+      "approvalRow": 3960,
+      "approvalSHA256": "c3ac79f44dbc78b446b9bdbad4730decfcc88f9f011a494d4b22e3642da57731",
+      "reviewEvidenceSHA256": "d739db2d2d050bc0155fc3bf42d59b9635db983b96b631217f834b44778fdd9f",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a50-sagara-usonohara-battle-20261121",
+      "name": "獺野原古戦場（1559年相良家中の争い）",
+      "codes": [
+        "43505"
+      ],
+      "version": "v1",
+      "approvalRow": 3975,
+      "approvalSHA256": "4c5214a75d01b15d741f128e2ccd13f03bf289308753d8d8b68236d92d8edf31",
+      "reviewEvidenceSHA256": "98cf0765a314e22945142070933ffd93e4fb45aac579552a61c891cd6186744f",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a53-oda-fujisawa-castle-20261121",
+      "name": "藤沢城跡（小田氏治晩年の拠点）",
+      "codes": [
+        "08203"
+      ],
+      "version": "v1",
+      "approvalRow": 3990,
+      "approvalSHA256": "119d920a44527b973d23a7cc732e9a38dd0062d69bebd45da15c663eb50cd98c",
+      "reviewEvidenceSHA256": "13ff8033c2e3e2607e72d95e0b00357539cc88e8a53363c001623bbab8ae8c04",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a54-ando-pushiko-tegata-20261121",
+      "name": "推子山古戦場（現・手形山／1570年）",
+      "codes": [
+        "05201"
+      ],
+      "version": "v1",
+      "approvalRow": 3936,
+      "approvalSHA256": "729d76d5bf12a0367eb89befd0eaa8fa84e2658e481247ee3891f7b7f8b17ac5",
+      "reviewEvidenceSHA256": "ede269b3ec2d3290ce528247f90700e0c3ca0de14f7c3592e0034846019b38ba",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a55-tozawa-akeno-battle-20261121",
+      "name": "阿気野古戦場（戸沢・小野寺氏の戦い）",
+      "codes": [
+        "05203"
+      ],
+      "version": "v1",
+      "approvalRow": 3992,
+      "approvalSHA256": "469f4dfafa633a3e1f4cf4bdafff2947a18748a4035a8ae3256e7f7df7cc2d29",
+      "reviewEvidenceSHA256": "4b35cc2e5d087f400651d9b7ecdddc732d391a4c1a4b0b33964ab75f2a244352",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a55-tozawa-karamatsuno-battle-20261121",
+      "name": "唐松野古戦場（戸沢・安東氏の戦い）",
+      "codes": [
+        "05212"
+      ],
+      "version": "v1",
+      "approvalRow": 3993,
+      "approvalSHA256": "9406a38d76b134d420c6a5e249b365afa20ae3cf96a603f343cf500a052a3179",
+      "reviewEvidenceSHA256": "a1e5589d3053d179d220bc5f63532b876299626313a8f0a210ce5fcceb336b75",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a56-sogo-nakatomigawa-battle-20261121",
+      "name": "中富川古戦場（1582年三好・長宗我部の決戦）",
+      "codes": [
+        "36403",
+        "36404"
+      ],
+      "version": "v1",
+      "approvalRow": 3937,
+      "approvalSHA256": "1ecb2060f892a7a741dd39711a85d0d1a3b3c75ba0806b2eed33160be2dd5eb6",
+      "reviewEvidenceSHA256": "9e963f97c924b9548fe1f467ea68f5058a9667c3a31c2e887563e9b677af4b32",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a56-sogo-shikakuji-hara-20261121",
+      "name": "四覚寺原寺内再興地（1583年・現三木町）",
+      "codes": [
+        "37341"
+      ],
+      "version": "v1",
+      "approvalRow": 3938,
+      "approvalSHA256": "ddef13e6d81b5ad4179922d53de1c75b82800911a34ddca61950cfb883e630fd",
+      "reviewEvidenceSHA256": "700f946bb66ab9d33e80b803004d807061b9e037d8b3bbefd52638948482307e",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a57-soteki-kuzuryu-nakanogo-20261121",
+      "name": "九頭竜川・中ノ郷合戦推定地（1506年）",
+      "codes": [
+        "18201"
+      ],
+      "version": "v1",
+      "approvalRow": 3939,
+      "approvalSHA256": "5c0942c8204479ad6baf564673bc6436af68a0780597eaf41db2543d82225764",
+      "reviewEvidenceSHA256": "4c85ae7ced4b864e9edc1557653267b409377be2a0b96cb4602290aa366c2ebe",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a59-ashina-nakaji-battle-20261121",
+      "name": "中地合戦推定地（1550年・蘆名と田村の戦い）",
+      "codes": [
+        "07203"
+      ],
+      "version": "v1",
+      "approvalRow": 3995,
+      "approvalSHA256": "57d6e1266b19f1d43fe5392ffe1d6d0c461d5a8564226b266d2b16206c78ca86",
+      "reviewEvidenceSHA256": "cd48f9c570022c793f0a17231d06cfd7c6e1a0a221b2758ba1b955cc81bf0a07",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a61-sogo-graves-takamatsu-20261121",
+      "name": "十河一存・存保・千松丸墓所（十川東町）",
+      "codes": [
+        "37201"
+      ],
+      "version": "v1",
+      "approvalRow": 3997,
+      "approvalSHA256": "a5304bc5e4044ae09b78464813d01f31ec320b63d1d9d0442118ee3c0540c02a",
+      "reviewEvidenceSHA256": "ab922337df099f47780cf2e113d95da3d5c36d10331c9fbef3eeb42f3e84cdc7",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-ieyasu-kunozan",
+      "name": "久能山東照宮・家康神廟（没後の埋葬地）",
+      "codes": [
+        "22102"
+      ],
+      "version": "v3",
+      "approvalRow": 4894,
+      "approvalSHA256": "72da127c805d80d6ded5e6aae6e791fdfb5a60a420643609ec5d53b23abce633",
+      "reviewEvidenceSHA256": "c3fa37b97c96c13d61b753691cdd76e077728d0538c96b7e894f5e12d5812567",
+      "approvalESHA256": "746fcb96ef91a6ff6e4ca853d7b869e8560e0afe08bcf6578f3b1e52c5b704ef",
+      "approvalNSHA256": "2d3a8a9aa9942e4080edce99fe963e4501773169657fff21b26fadd0dcd8c7f7",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-ieyasu-oyama-council-tradition",
+      "name": "小山評定跡（後世の伝承史跡）",
+      "codes": [
+        "09208"
+      ],
+      "version": "v3",
+      "approvalRow": 4895,
+      "approvalSHA256": "5a0786d8629b6f911b6240585d07128acfc72a78528cbf5ee193d7b665caea6f",
+      "reviewEvidenceSHA256": "fb649005c3dda4f7ba1ef87d9fbc2f7fd213bb9e4f43dc75cb25623a1313390a",
+      "approvalESHA256": "15659e10379a29e23bbcaf1384b4de32838d121e899c4cd82a8649841195c7bb",
+      "approvalNSHA256": "4c532b9f3da46c7a2cde39cdf2de7269845236ca2aea67f0ec8f162f463ba390",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-masamune-kurokawa",
+      "name": "黒川城跡（のちの若松城・鶴ヶ城）",
+      "codes": [
+        "07202"
+      ],
+      "version": "v5",
+      "approvalRow": 4896,
+      "approvalSHA256": "64120346313521713a72574bbdaee5f3165b5d01417936195d45c37d5592b573",
+      "reviewEvidenceSHA256": "cb62bdd798129a9b0f01c0b75e509a5a52da85aa9a84c9981b100d3102dd749f",
+      "approvalESHA256": "0499d55f589a19ce81cb93dcc3dec788fe18b939b202b97d26ff79078b178210",
+      "approvalNSHA256": "dd7ec2d5b109442461624c7128aca3c8b3e3aabdd45eaf3236625459acdb2de0",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-masamune-zuihoden",
+      "name": "瑞鳳殿（伊達政宗の没後埋葬・霊屋）",
+      "codes": [
+        "04101"
+      ],
+      "version": "v3",
+      "approvalRow": 4897,
+      "approvalSHA256": "af13bc85a3f911d2f5784edb0e942295039ccecb880144472b24f35a0ca793dd",
+      "reviewEvidenceSHA256": "5129f2cbc64487073fbb0bf65cf5a281f26d5f9df48cc698cfeb1960ca742a22",
+      "approvalESHA256": "72cb098b6133276d4152c3adbce5a7ec44c23ecb148aebf862a7502912c40a23",
+      "approvalNSHA256": "2ea484ae4e3a8fb5272df7ff15a862391a0a6a5d958d886fbc6c00c7d18b6ab1",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-motonari-tsutsumigaura",
+      "name": "包ヶ浦（厳島合戦・毛利軍上陸伝承地）",
+      "codes": [
+        "34213"
+      ],
+      "version": "v5",
+      "approvalRow": 4898,
+      "approvalSHA256": "ee4ed00d315eb3e772bcd130e092948535d01f06ba95a6170426af31132591cb",
+      "reviewEvidenceSHA256": "d6e2b63171ed3325f858fd01f2f3439b11726364a6b2c73e0ce7dbaf32d01560",
+      "approvalESHA256": "17c9de7a4e14d64cf46077fec94e6bc92aec319e79e0b4079fcd1fd861324c3e",
+      "approvalNSHA256": "ffcbeb3eb4882409a50c1f186662e45794f891eab965929f20c412b29c7ff8e8",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-ujiyasu-toumyoji",
+      "name": "東明寺・川越夜戦跡（1546年合戦の市指定伝承地）",
+      "codes": [
+        "11201"
+      ],
+      "version": "v4",
+      "approvalRow": 4899,
+      "approvalSHA256": "a3d7b80449c6ab8a53b79f62d901d9801a18885d4482b79b073b8ca21b2e0d48",
+      "reviewEvidenceSHA256": "b4a8e3899134699a155980e85c9ea2ac80fab01522b8e7fbeb72ce05995a8316",
+      "approvalESHA256": "95902e062a9caf2df16b8e74b769b5d43bfb071704dc6071b74bf506ee84e6ed",
+      "approvalNSHA256": "bfde64e8a09d00bd06a564ab26a26c60490b8fd262c12637d63a03e7c3405ac8",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-yoshiaki-ichijoin",
+      "name": "興福寺一乗院跡（覚慶が入った旧門跡寺院）",
+      "codes": [
+        "29201"
+      ],
+      "version": "v3",
+      "approvalRow": 4900,
+      "approvalSHA256": "3824b90a6fb8d8a2f925e259e03daa4094ab565f007b2de69abec5f108f763da",
+      "reviewEvidenceSHA256": "e9a20ff1517c7e525c44051920eaed459d2914403ca17e5b6ff64733aaaaf39a",
+      "approvalESHA256": "096fdc3ae0efe22702225574ec1b6d8fc38ae24f33a949fc640d316d7ec1a765",
+      "approvalNSHA256": "738c900346c4bffe49a25cc36acf09b814b129eaf6a79752db988897ac89e79c",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-rikyu-nanshuji",
+      "name": "南宗寺（千利休ゆかりの禅寺）",
+      "codes": [
+        "27141"
+      ],
+      "version": "v4",
+      "approvalRow": 4901,
+      "approvalSHA256": "91440e0fc2f9bfff1b42a1cfae461536be10f49ef119c4c03fe9927018994b5a",
+      "reviewEvidenceSHA256": "17d268d06e793779537ce4ecdc158b152f4d5edb6a94e43d574094c217da3c61",
+      "approvalESHA256": "002d391a3c8c5fe7703b8b65f5dbb9e68863b5b773feece03ee33829ad2b14d3",
+      "approvalNSHA256": "eb69dab0fa98530bab05e7d5e28e82a8e53c9d312e74e89ac03b27838247e283",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-rikyu-jukoin",
+      "name": "大徳寺聚光院（千利休の墓所）",
+      "codes": [
+        "26101"
+      ],
+      "version": "v4",
+      "approvalRow": 4902,
+      "approvalSHA256": "b75ddf458d39d368496363fd0b16fa751206b1fba3600981c40c24094a7ad55d",
+      "reviewEvidenceSHA256": "62a1826007cbeebd8f8b414b17da0dc8cc0a019cbad71d3a9b0b5421a0c2e7d5",
+      "approvalESHA256": "e4acbc921ea68a667275839f84a0f367c77e6435f86cc07320639857004ccc01",
+      "approvalNSHA256": "e73fc6f65e87e983d05e4a89df37287c15a099442897b846b1e1dff20c2bbcf7",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-iehisa-okuchi-castle",
+      "name": "大口城跡（1569年島津氏の大口攻略）",
+      "codes": [
+        "46224"
+      ],
+      "version": "v3",
+      "approvalRow": 4903,
+      "approvalSHA256": "71c06b673bb4e1aee655a0605ceb85aea0843e7844438b9a93e3f9161128f0ff",
+      "reviewEvidenceSHA256": "fcc9fe094fdf53a93de4d5e0875cd4a4925178dcd9966a0fe315fdb1676b3d95",
+      "approvalESHA256": "b3256618ef8ecc4e776e3636f079ad216384903ef6ca25a3fd8064256bf2344d",
+      "approvalNSHA256": "256a1582daca3189dc6c74f27a61ff605082160e0d39e626adcc46ceadffb36b",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-kazumasu-hinaga-koshoji-20261111",
+      "name": "日永興正寺（滝川一益寄進状の伝来寺）",
+      "codes": [
+        "24202"
+      ],
+      "version": "v4",
+      "approvalRow": 4904,
+      "approvalSHA256": "bc92d27758517effd8cebcbb70ce6ce0e5a796e3b140f71fe5726b134d7d06ab",
+      "reviewEvidenceSHA256": "b1e01dc96ebe44d1722f4c5de2771bb281838faba1842b879236555dcc70a7fd",
+      "approvalESHA256": "bea6f6b18e04a0a52a200cde14ec4dc64185ee99046b70cf1275becc4a93d7e5",
+      "approvalNSHA256": "2412cbce4bcbce6e3925692709f844637e0d9695b1b0f0b433a158dba7d5a82f",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    }
+  ]
+}
