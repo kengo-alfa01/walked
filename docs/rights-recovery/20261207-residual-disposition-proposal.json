@@ -1,0 +1,164 @@
+{
+  "schema": "RIGHTS-RECOVERY-RESIDUAL-DISPOSITION-PROPOSAL-v1",
+  "baseline": "16846973d8c40b4ac219fec1837a2c68472c967d",
+  "scope": "HEAD status on known Pages URL; path matches by target ID or MapFan text, not a legal determination. No coordinate values extracted. Not a final allowlist or permission to deploy/delete.",
+  "qaCommit": "8135b7d4f87911b7f47e29e7c5dfd362b3797a62",
+  "run": 47803131992,
+  "artifact": 16052186555,
+  "paths": [
+    {
+      "path": "data/c-release/records.csv",
+      "httpStatus": 200,
+      "proposal": "replace-ledger-verify-identifier-only",
+      "mapfanMention": false
+    },
+    {
+      "path": "docs/c-release/20261119-approved-source-projection.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "docs/c-release/20261119-delta-qa.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": false
+    },
+    {
+      "path": "docs/c-release/20261119-existing-approved-audit.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": false
+    },
+    {
+      "path": "docs/c-release/20261119-fixed-approved-snapshot.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": false
+    },
+    {
+      "path": "docs/qa/sengoku-v2-approved-46-pins-20261108.md",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": false
+    },
+    {
+      "path": "docs/sengoku-v2-approval-queue-histories-20261107.csv",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": false
+    },
+    {
+      "path": "docs/sengoku-v2-approval-queue-sites-20261107.csv",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": false
+    },
+    {
+      "path": "sengoku-v2-core.js",
+      "httpStatus": 200,
+      "proposal": "runtime-dependency-check-and-redact-before-allow",
+      "mapfanMention": false
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261119-57.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261119.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261120-new9-80.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261124-p1-74.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261124-p2-88.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261126-new4.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261128-cv3-94.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261206-normal-soma-95.json",
+      "httpStatus": 200,
+      "proposal": "replace-active-and-exclude-old-url",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-c-20261206-recovery-v2-94.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-three-person-staging.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-up-to-muneshige-pins-100.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-up-to-muneshige.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/approved-up-to-ujimasa.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": true
+    },
+    {
+      "path": "sengoku/v2/pin-release-20261111.json",
+      "httpStatus": 200,
+      "proposal": "proposed-exclude-from-pages-stage-preserve-git",
+      "mapfanMention": false
+    },
+    {
+      "path": "sengoku/v2/related-site-presentation-cv3.js",
+      "httpStatus": 200,
+      "proposal": "runtime-dependency-check-and-redact-before-allow",
+      "mapfanMention": false
+    }
+  ],
+  "requiredBeforeRelease": [
+    "正式11件の本人承認版・依存・固定E/N・J/P/実Jを読戻し",
+    "11件の現行史実出典URLを⑤の既存確定出典だけから固定",
+    "正式版のコア版ゲート・旧11位置メタ除去・既存他ピン保全",
+    "統括による24パスの処置裁定、Pages配信方式と新規配信allowlist固定",
+    "隔離ステージで旧URL非配信と必要機能の合成QA、実行前main/Pages/CSV照合",
+    "本人明示本番指示・統括限定実行権発行"
+  ],
+  "noDeletes": true,
+  "noPublish": true
+}
