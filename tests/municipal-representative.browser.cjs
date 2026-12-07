@@ -15,6 +15,9 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.waitForFunction(()=>typeof municipalRepData!=='undefined'&&municipalRepData&&sengokuV2Catalog?.sites.size===606&&state.featureById.has('13209'));
   await page.locator('[data-collection-mode="sengoku"]').click();
   await page.waitForFunction(()=>municipalRepUI.markers.length===7);
+  // Use the nationwide municipality view before focusing the office. Late asynchronous nearby-boundary loads must not refit the map.
+  await page.locator('[data-mode="municipal"]').click();
+  await page.locator('#map').scrollIntoViewIfNeeded();
   await page.evaluate(()=>{document.querySelector('#map').scrollIntoView({block:'center',behavior:'instant'});map.invalidateSize({pan:false});});
   const initial=await page.evaluate(()=>{
     const g=[...municipalRepUI.groups.values()].filter(g=>g.office&&g.sites.length>1)[0];
