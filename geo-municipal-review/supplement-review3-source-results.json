@@ -1,0 +1,163 @@
+{
+  "schema": "GEO-MUNICIPAL-SUPPLEMENT-REVIEW3-v1",
+  "date": "2026-12-07",
+  "sources": [
+    {
+      "name": "Takamatsu official municipal GeoJSON",
+      "requestedURL": "https://opendata.takamatsu-fact.com/citizen_service_center/data.geojson",
+      "url": "https://opendata.takamatsu-fact.com/citizen_service_center/data.geojson",
+      "sha256": "d46b33b6a460056582c92b88c4ca9f4a88a25b1e0494ffcc2aba724b3bc8b81c",
+      "bytes": 1374,
+      "type": "FeatureCollection",
+      "crs": null,
+      "rows": [
+        {
+          "properties": {
+            "name": "高松市役所本庁舎",
+            "address": "高松市番町一丁目8番15号",
+            "availableDate": "月火水木金",
+            "availableDateNote": "国民の祝日に関する法律に規定する休日及び年末年始（12月29日から翌年の1月3日）は終日利用不可。"
+          },
+          "point": [
+            134.046553,
+            34.343092
+          ]
+        }
+      ],
+      "featureCount": 2
+    },
+    {
+      "name": "Hamamatsu official public facility CSV",
+      "requestedURL": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+      "url": "https://opendata.pref.shizuoka.jp/dataset/10980/resource/84483/221309_public_facility.csv",
+      "sha256": "babdda7009ef98d5c9b06bb7d0a38f5a5bcfd9adadb160af161a037f1e3450ae",
+      "bytes": 103261,
+      "rowCount": 337,
+      "rows": [
+        {
+          "全国地方公共団体コード": "221309",
+          "ID": "AA00000126",
+          "名称": "天竜区役所",
+          "所在地_全国地方公共団体コード": "221309",
+          "所在地_連結表記": "静岡県浜松市天竜区二俣町二俣481",
+          "緯度": "34.872645",
+          "経度": "137.81625",
+          "備考": ""
+        },
+        {
+          "全国地方公共団体コード": "221309",
+          "ID": "AA00000160",
+          "名称": "浜名区役所",
+          "所在地_全国地方公共団体コード": "221309",
+          "所在地_連結表記": "静岡県浜松市浜名区貴布祢3000",
+          "緯度": "34.791664",
+          "経度": "137.783231",
+          "備考": ""
+        },
+        {
+          "全国地方公共団体コード": "221309",
+          "ID": "AA00000183",
+          "名称": "中央区役所",
+          "所在地_全国地方公共団体コード": "221309",
+          "所在地_連結表記": "静岡県浜松市中央区元城町103-2",
+          "緯度": "34.711085",
+          "経度": "137.726132",
+          "備考": ""
+        }
+      ]
+    },
+    {
+      "name": "Kurume official CKAN office catalogue",
+      "requestedURL": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A402036+%E5%BA%81%E8%88%8E&rows=100",
+      "url": "https://data.bodik.jp/api/3/action/package_search?q=organization%3A402036+%E5%BA%81%E8%88%8E&rows=100",
+      "sha256": "f4a24c59a5c3ac55bb85ebc05dda5279810372f84e7daf171c0c2c6d555d71e5",
+      "bytes": 77855,
+      "count": 3,
+      "packages": [
+        {
+          "id": "7c841048-6e79-4a0b-bfb6-0e10d29c3b43",
+          "name": "402036_0009900_00003",
+          "title": "市施設情報（庁舎等）（久留米市）",
+          "license_id": "cc-by",
+          "license_title": "Creative Commons Attribution",
+          "license_url": "http://www.opendefinition.org/licenses/cc-by",
+          "metadata_modified": "2022-04-21T00:14:07.977787",
+          "notes": "久留米市の庁舎等の施設情報です。久留米広域連携中枢都市圏で共通公開しているデータセットです。",
+          "resources": [
+            {
+              "id": "84f8f4b3-3ca0-406d-9f6c-b5423a8e2fd8",
+              "name": "市役所等一覧",
+              "url": "https://data.bodik.jp/dataset/7c841048-6e79-4a0b-bfb6-0e10d29c3b43/resource/84f8f4b3-3ca0-406d-9f6c-b5423a8e2fd8/download/40203699000000300003.csv",
+              "last_modified": "2022-04-21T00:14:07.955959",
+              "format": "CSV",
+              "sha256": "d44f423f4cfdef347dfcac6caf62e201eac8aefd4a724c0f08d934dceeb69b6a",
+              "fields": [
+                "名称",
+                "名称かな表記",
+                "住所表記",
+                "郵便番号",
+                "緯度",
+                "経度",
+                "電話番号",
+                "FAX番号",
+                "Eメールアドレス",
+                "Webサイト",
+                "種別"
+              ],
+              "rows": [
+                {
+                  "名称": "久留米市役所本庁舎",
+                  "名称かな表記": "くるめしやくしょほんちょうしゃ",
+                  "住所表記": "福岡県久留米市城南町15-3",
+                  "緯度": "33.31932",
+                  "経度": "130.508205"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ASTI 2026 nationwide source terms discovery",
+      "requestedURL": "https://amano-tec.com/data/localgovernments.html",
+      "url": "https://amano-tec.com/data/localgovernments.html",
+      "sha256": "26a91a89f5d7c6170031a5cef311fcbcf259aa24ecb8055a2a51989256f8d036",
+      "bytes": 51579,
+      "downloadLinks": [
+        "https://amano-tec.com/data/localgovernments.html",
+        "localgovernments.css?1794445513326c0100",
+        "https://www.googletagmanager.com/gtm.js?id=",
+        "download.php",
+        "localgovernments.html",
+        "localgovernments.html",
+        "localgovernments.html#us",
+        "localgovernments.html",
+        "../_module/lib/lib.js?v=15.0.8",
+        "../_module/scripts/bind.js?v=15.0.8",
+        "../_module/lib/html5shiv.min.js?v=15.0.8",
+        "../_userdata/astilocalgovs.min.js",
+        "../_userdata/jquery-3.6.1.slim.min.js"
+      ],
+      "relevantHTML": [
+        "<meta property=\"og:url\" content=\"https://amano-tec.com/data/localgovernments.html\">",
+        "<link rel=\"canonical\" href=\"https://amano-tec.com/data/localgovernments.html\">",
+        "<link rel=\"stylesheet\" type=\"text/css\" href=\"localgovernments.css?1794445513326c0100\" id=\"page-css\">",
+        "<form method=\"post\" action=\"download.php\">",
+        "<input type=\"image\" src=\"../_userdata/link-dl.png\" width=\"154\" height=\"38\" alt=\"ダウンロード\" onmouseover=\"this.src='../_userdata/link-dl2.png'\" onmouseout=\"this.src='../_userdata/link-dl.png'\">",
+        "<p class=\" c-body\">2026年（令和8年）1月現在の全国の地方公共団体（都道府県市区町村の役所）全1,959件の所在地・位置座標（緯度経度）データです。庁舎移転や仮庁舎も可能な限り反映させています。データの詳細はダウンロードファイルに含まれるreadme.txtを参照してください。本データは<a href=\"../apps/altchecker.html\" data-pid=\"29\">標高計算機</a>の日本の都市リストで使用しているものとほぼ同じ内容です。地方公共団体一覧としてもお使いいただけます。<br>&nbsp;<br>パッケージにはShift_JIS（CRLF，Windows用）とUTF-8（LF，macOS用）の2種類のタブ区切りCSV（Character-Separated Values）ファイルが入っています。CSVのCはComma（カンマ）ではなくCharacter（記号）である点ご注意ください。<span style=\"background-color:#ffff00;\">「タブ区切りなのでCSVではなくTSVである」などといったご指摘も対応に苦慮",
+        "<a href=\"localgovernments.html\" data-mypid=\"42\">",
+        "<a href=\"localgovernments.html\" data-mypid=\"42\">地方公共団体の位置データ</a>",
+        "<a href=\"localgovernments.html#us\" data-mypid=\"42\" class=\" js-link_scroller\">Location Data of Local Governments</a>",
+        "<li><a href=\"localgovernments.html\" data-mypid=\"42\">地方公共団体の位置データ</a></li>",
+        "<script defer src=\"../_userdata/astilocalgovs.min.js\"></script>"
+      ],
+      "decision": "source discovery; redistribution and underlying source rights not yet verified"
+    }
+  ],
+  "notes": [
+    "All data in this review is candidate evidence only; no change to verified master.",
+    "Source retrieval failure, empty rows, current address mismatch and unconfirmed CRS or rights remain hold.",
+    "ASTI source discovery only; no private dataset coordinates stored."
+  ]
+}
