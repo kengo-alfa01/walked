@@ -71,7 +71,7 @@ test('review3 supplemental provenance, bounded coverage, and no unreviewed site 
 
 test('review4 exact corroboration, frozen earlier points, and outside-office exclusions',()=>{
  const rows=new Map(N.rows.map(x=>[x.code,x])),offices=new Map(P.entries.map(x=>[x.code,x]));
- const prior=JSON.parse(require('node:child_process').execFileSync('git',['show','594b688fda59b65a48bfbc9edd024b4925dffe5b:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8'}));
+ const prior=JSON.parse(require('node:child_process').execFileSync('git',['show','594b688fda59b65a48bfbc9edd024b4925dffe5b:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  a.equal(prior.entries.length,36);
  for(const p of prior.entries)a.deepEqual(offices.get(p.code),p);
  const summary=N.review4Summary;
@@ -92,7 +92,7 @@ test('review4 exact corroboration, frozen earlier points, and outside-office exc
 
 test('review5 strict three-source verification and all 121 prior points preserved',()=>{
  const rows=new Map(N.rows.map(x=>[x.code,x])),offices=new Map(P.entries.map(x=>[x.code,x]));
- const prior=JSON.parse(require('node:child_process').execFileSync('git',['show','80820effdef901b3b6c04002ee467e6fef26c81c:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8'}));
+ const prior=JSON.parse(require('node:child_process').execFileSync('git',['show','80820effdef901b3b6c04002ee467e6fef26c81c:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  a.equal(prior.entries.length,121);
  for(const p of prior.entries)a.deepEqual(offices.get(p.code),p);
  const v=require('../geo-municipal-review/review5-validation-results.json'),s=N.review5Summary;
@@ -108,8 +108,8 @@ test('review5 strict three-source verification and all 121 prior points preserve
    for(const hash of [e.prefectureSHA256,e.corroborationSHA256,h.sha256])a.match(hash,/^[a-f0-9]{64}$/);
    a.equal(p.sourceSHA256,N.sourceSHA256);a.equal(r.officeChecks.filter(z=>z.insideBoundary&&z.nameClassMatch&&z.address===e.p05Address&&JSON.stringify(z.point)===JSON.stringify(p.point)).length,1);
  }
- const historicN=JSON.parse(require('node:child_process').execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/national-office-master.json'],{encoding:'utf8'}));
- const historicP=JSON.parse(require('node:child_process').execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8'}));
+ const historicN=JSON.parse(require('node:child_process').execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/national-office-master.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
+ const historicP=JSON.parse(require('node:child_process').execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  const oldRows=new Map(historicN.rows.map(x=>[x.code,x])),oldOffices=new Set(historicP.entries.map(x=>x.code)),recovered=new Set(N.review7Summary.addedCodes);
  for(const x of s.held){a.ok(!added.has(x.code));a.equal(oldRows.get(x.code).status,'hold');a.equal(oldRows.get(x.code).representativePoint,null);a.equal(oldOffices.has(x.code),false);if(!recovered.has(x.code)){a.deepEqual(rows.get(x.code),oldRows.get(x.code));a.equal(offices.has(x.code),false);}}
  a.equal(v.specialChecks[0].matched.length,0); // original flat GIS extraction was incomplete; review5b independently resolved it
@@ -117,7 +117,7 @@ test('review5 strict three-source verification and all 121 prior points preserve
 
 test('review5b city GIS coordinate and Karatsu conflicting buildings remain fail-closed',()=>{
  const rows=new Map(N.rows.map(x=>[x.code,x])),offices=new Map(P.entries.map(x=>[x.code,x]));
- const old=JSON.parse(require('node:child_process').execFileSync('git',['show','0137f56b6ffcca871244041bace4128018957b4d:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8'}));
+ const old=JSON.parse(require('node:child_process').execFileSync('git',['show','0137f56b6ffcca871244041bace4128018957b4d:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  a.equal(old.entries.length,310);for(const x of old.entries)a.deepEqual(offices.get(x.code),x);
  const s=N.review5bSummary; a.deepEqual(s.addedCodes,['01204']);a.equal(s.previous310Preserved,true);
  const v=require('../geo-municipal-review/review5b-validation-results.json');
@@ -129,7 +129,7 @@ test('review5b city GIS coordinate and Karatsu conflicting buildings remain fail
 
 
 test('review7 alternate GSI evidence and exact six-row delta; all 311 prior entries preserved',()=>{
- const cp=require('node:child_process'),oldN=JSON.parse(cp.execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/national-office-master.json'],{encoding:'utf8'})),oldP=JSON.parse(cp.execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8'}));
+ const cp=require('node:child_process'),oldN=JSON.parse(cp.execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/national-office-master.json'],{encoding:'utf8',maxBuffer:32*1024*1024})),oldP=JSON.parse(cp.execFileSync('git',['show','55a9817d06b9a024c8b222c34486d76246e47fdd:geo-municipal-review/prototype-office-points.json'],{encoding:'utf8',maxBuffer:32*1024*1024}));
  const v=require('../geo-municipal-review/review7-validation-results.json'),prior=require('../geo-municipal-review/review5-validation-results.json'),oldRows=new Map(oldN.rows.map(x=>[x.code,x])),rows=new Map(N.rows.map(x=>[x.code,x])),points=new Map(P.entries.map(x=>[x.code,x]));
  const expected=["13102","30383","30424","31384","31401","36203"],added=new Set(v.addedCodes);a.deepEqual(v.addedCodes,expected);a.equal(oldP.entries.length,311);for(const p of oldP.entries)a.deepEqual(points.get(p.code),p);
  a.equal(v.pairedAudit.length,18);a.equal(v.remainingReview5Held,122);a.equal(v.targetVerified,34);a.equal(v.targetSiteCoverage,35);
