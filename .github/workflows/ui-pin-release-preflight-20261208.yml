@@ -1,0 +1,139 @@
+name: UI pin priority release route preflight (no deployment)
+on:
+  push:
+    branches: [qa/ui-pin-priority-20261208-release-prep]
+    paths:
+      - .github/workflows/ui-pin-release-preflight-20261208.yml
+      - .github/workflows/ui-pin-release-20261208.yml
+      - scripts/ui-pin-release-gate-20261208.py
+      - scripts/ui-pin-release-package-20261208.py
+      - docs/release-prep/20261208-ui-pin-priority-allowlist-lock.json
+permissions:
+  contents: read
+  actions: read
+  pages: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/ui-pin-priority-20261208-release-prep'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exact package, archive and synthetic grant rejection tests
+        run: |
+          set -euo pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python3 scripts/ui-pin-release-gate-20261208.py self-test
+          python3 scripts/ui-pin-release-package-20261208.py build
+          python3 scripts/ui-pin-release-package-20261208.py verify
+          python3 scripts/ui-pin-release-package-20261208.py archive
+      - name: Read-only current Pages route and baseline bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 scripts/ui-pin-release-gate-20261208.py metadata
+          python3 scripts/ui-pin-release-package-20261208.py baseline-live-http
+      - name: Local isolated HTTP server and pinned external dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/ui-pin-release-package-20261208.py serve >/tmp/pin-ui-http.log 2>&1 &
+          for i in $(seq 1 30); do if curl -fsSI http://127.0.0.1:8765/walked/ >/dev/null 2>&1; then break; fi; sleep 1; done
+          python3 scripts/ui-pin-release-package-20261208.py prefix-http
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0 yaml@2.8.1
+          mkdir -p .qa-assets
+          for f in municipalities prefectures; do
+            curl --fail --location --max-time 35 --silent --show-error "https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/${f}.topojson" --output ".qa-assets/${f}.topojson"
+          done
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: PC and iPhone priority and full geography regression at /walked/
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          const prefix=(s,geo)=>{
+            const old="origin='http://127.0.0.1:8765'";
+            a.equal(s.split(old).length,2);
+            s=s.replace(old,"origin='http://127.0.0.1:8765/walked'");
+            if(geo){
+              for(const [x,y] of [["x.path==='/town-data/13201.topojson'","x.path==='/walked/town-data/13201.topojson'"],["x.path==='/'+f","x.path==='/walked/'+f"]]){
+                a.equal(s.split(x).length,2);s=s.replace(x,y);
+              }
+            }
+            return s;
+          };
+          fs.writeFileSync('tests/ui-pin-release-prefix.browser.cjs',prefix(fs.readFileSync('tests/ui-pin-priority-20261208.browser.cjs','utf8'),false));
+          fs.writeFileSync('tests/ui-pin-release-geography-prefix.browser.cjs',prefix(fs.readFileSync('tests/rights-g4-geography.browser.cjs','utf8'),true));
+          NODE
+          if ! node --test tests/ui-pin-release-prefix.browser.cjs >/tmp/pin-ui.log 2>&1; then
+            grep -E '^(# PIN_PRIORITY_METRICS|not ok|  location:|  failureType:|  error:|  code:|    TestContext)' /tmp/pin-ui.log | cut -c1-1600 || true
+            exit 1
+          fi
+          if ! node --test tests/ui-pin-release-geography-prefix.browser.cjs >/tmp/pin-geography.log 2>&1; then
+            grep -E '^(not ok|  location:|  failureType:|  error:|  code:|    TestContext)' /tmp/pin-geography.log | cut -c1-220 || true
+            exit 1
+          fi
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          const read=(f,key)=>fs.readFileSync(f,'utf8').split('\n').filter(l=>l.startsWith('# '+key+' ')).map(l=>JSON.parse(l.slice(('# '+key+' ').length)));
+          const priority=read('/tmp/pin-ui.log','PIN_PRIORITY_PASS'),geography=read('/tmp/pin-geography.log','G4_GEOGRAPHY_PASS');
+          a.equal(priority.length,2);a.equal(geography.length,2);
+          a.ok(priority.every(x=>x.orderCorrect&&x.overlapFourColors&&x.overlapChoiceAndDetails&&x.storagePreserved&&x.greyHeight===23));
+          a.ok(geography.every(x=>x.storagePreserved&&x.linksChecked===6&&x.retainedLinks===26));
+          fs.writeFileSync('.ui-pin-release-proof/qa.json',JSON.stringify({priority,geography,permissionToPublish:false},null,2)+'\n');
+          console.log('PIN_PRIORITY_BROWSER_PASS: PC/iPhone 2/2; 4 colors; 23px visual/44px touch; 4 geography modes; storage; six links');
+          NODE
+      - name: Audit manual route, permissions and workflow isolation
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict'),yaml=require('yaml'),cp=require('child_process'),crypto=require('crypto');
+          const dir='.github/workflows',deploy='ui-pin-release-20261208.yml',preflight='ui-pin-release-preflight-20261208.yml',old='rights-pages-deploy-20261207.yml';
+          const files=fs.readdirSync(dir).filter(f=>/\.ya?ml$/.test(f)),risks=[];
+          for(const f of files){
+            const raw=fs.readFileSync(dir+'/'+f,'utf8'),doc=yaml.parse(raw),on=doc.on;
+            const mainPush=on==='push'||Array.isArray(on)&&on.includes('push')||on&&typeof on==='object'&&Object.prototype.hasOwnProperty.call(on,'push')&&(!on.push?.branches||on.push.branches.some(x=>x==='main'||x==='*'||x==='**'||x.includes('*')));
+            const deployRef=/actions\/deploy-pages@|actions\/upload-pages-artifact@|peaceiris\/actions-gh-pages@|github-pages-deploy-action@|vercel\s+--prod|gh\s+api[^\n]*\/pages[^\n]*-X\s+(?:POST|PUT|PATCH)/i.test(raw);
+            if(deployRef&&mainPush)risks.push(f);
+          }
+          a.deepEqual(risks,[],'auto-main deployment route found');
+          const raw=fs.readFileSync(dir+'/'+deploy,'utf8'),d=yaml.parse(raw),q=yaml.parse(fs.readFileSync(dir+'/'+preflight,'utf8')),r=yaml.parse(fs.readFileSync(dir+'/'+old,'utf8'));
+          a.deepEqual(Object.keys(d.on),['workflow_dispatch']);
+          a.equal(d.concurrency.group,r.concurrency.group);
+          a.equal(d.concurrency['cancel-in-progress'],false);
+          a.ok(raw.includes('vars.UI_PIN_PRIORITY_RELEASE_GRANT_JSON')&&!raw.includes('vars.RIGHTS_PAGES_GRANT_JSON'));
+          a.ok(raw.includes('path: .ui-pin-release-stage'));
+          a.equal(d.jobs.package.permissions.pages,'read');
+          a.equal(d.jobs.deploy.permissions.pages,'write');
+          a.equal(d.jobs.deploy.permissions['id-token'],'write');
+          a.equal(d.jobs.deploy.needs,'package');
+          a.equal(d.jobs.postflight.needs,'deploy');
+          a.ok(Object.values(q.permissions).every(v=>v==='read'));
+          a.deepEqual(q.on.push.branches,['qa/ui-pin-priority-20261208-release-prep']);
+          a.ok(!Object.values(q.jobs).flatMap(j=>j.steps||[]).some(s=>/^actions\/(?:deploy-pages|upload-pages-artifact)@/.test(s.uses||'')));
+          const lock='docs/release-prep/20261208-ui-pin-priority-allowlist-lock.json';
+          const digest=crypto.createHash('sha256').update(fs.readFileSync(lock)).digest('hex');
+          a.equal(digest,'48cc55162625c8ba2b5c81b31dc84ac0952353051304705950203f6f4328b901');
+          fs.writeFileSync('.ui-pin-release-proof/route-audit.json',JSON.stringify({head:cp.execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),lockSHA256:digest,workflowsChecked:files.length,automaticMainDeployment:risks,manualOwnerOnly:true,sharedConcurrencyGroup:d.concurrency.group,preflightReadOnly:true,permissionToPublish:false},null,2)+'\n');
+          console.log('UI_PIN_ROUTE_AUDIT_PASS: manual owner grant; shared lock; no automatic main deployment; read-only preflight');
+          NODE
+          python3 scripts/ui-pin-release-package-20261208.py verify
+      - name: Upload metadata-only evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-pin-release-route-preflight-proof-only
+          path: .ui-pin-release-proof/*.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7
