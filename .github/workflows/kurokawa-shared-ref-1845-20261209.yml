@@ -1,0 +1,31 @@
+name: Kurokawa 1845 v4 finite shared-none generator QA
+on:
+  push:
+    branches: [qa/kurokawa-shared-ref-1845-20261209-v1]
+    paths:
+      - scripts/operational-versioned-preview-20261208.cjs
+      - tests/kurokawa-shared-ref-1845-20261209.test.cjs
+      - .github/workflows/kurokawa-shared-ref-1845-20261209.yml
+permissions:
+  contents: read
+jobs:
+  finite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Only new history 1845 v4 with synthetic receipt
+        run: node tests/kurokawa-shared-ref-1845-20261209.test.cjs
+      - name: Verify previous QA branch and data files untouched
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --exit-code 5517d7a7872d67eaa9449ccd483d4f630b9991c6 HEAD -- index.html sengoku-v2-core.js sengoku/v2 data/c-release scripts/export-c-release-ledger.cjs
+          git diff --exit-code
+          echo 'KUROKAWA_QA_ONLY: no publish, no grants, no data artifacts, no prior regression rerun'
