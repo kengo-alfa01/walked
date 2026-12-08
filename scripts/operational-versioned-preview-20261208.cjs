@@ -40,6 +40,12 @@ function sharedNoneHistory(base,plan,p,rels){
  const keys=["siteKey","approvalRow","approvalVersion","approvalSHA256","approvalESHA256","approvalNSHA256","approvedOwners","legacyPersons","legacyRelationKeys","municipalityCode","precision","engineer","relationVersionKey","classification","bStatus","linkDecision"];
  need(sameSet(Object.keys(r),keys),"unexpected shared reference field (position/owner leak)");
  const relation=rels[0],site=findOne(base.sites,s=>s.siteId===relation.siteId,"shared site not unique"),a=site.approval,n=site.noneApproval;
+ // This finite Kurokawa v4 case must not fall back to v3/v4 location data.
+ if(site.siteId==="sg2site-masamune-kurokawa"&&plan.person==="sg-334f0ad961e2"){
+  need(plan.id==="sg2hist-a-kagekatsu-aizu-20261130"&&plan.version==="v4"&&r.approvalRow===4896&&r.approvalVersion==="v5"&&r.relationVersionKey===("関係|"+relationKey(relation)+"|v4"),"Kurokawa finite version contract");
+  need(r.legacyPersons.length===3&&r.legacyRelationKeys.length===6&&r.approvedOwners.length===1,"Kurokawa legacy scope count");
+ }
+ need(["point","geometry","position","pinReview","pinApproval","pinPrecision","color","coordinates","publicPin","personIds","approvedPersonIds","site","siteOutput","locationAccuracy"].every(k=>!(k in plan)),"history contains prohibited site/position fields");
  need(r.siteKey==="史跡|"+site.siteId+"|"+a?.version&&r.approvalVersion===a?.version&&r.approvalRow===a?.sheetRow&&r.approvalSHA256===a?.sha256&&a.user==="公開OK"&&a.sourceMatch==="一致"&&a.quality==="品質合格"&&a.handoff==="C候補（別途公開承認）","shared approval row/version mismatch");
  need(n?.precision==="none"&&n.approvalRow===a.sheetRow&&n.version===a.version&&n.approvalESHA256===r.approvalESHA256&&n.approvalNSHA256===r.approvalNSHA256&&r.precision==="none"&&site.publicPin===false&&site.point===null&&["pinApproval","pinReview","pinApprovalText","pinPersonIds","pinOwnerEvidence","pinPrecision","locationAccuracy"].every(k=>!(k in site)),"shared none or rights metadata mismatch");
  need(sameSet(r.approvedOwners,site.approvedPersonIds||[])&&sameSet(r.approvedOwners,String(a.personId).split("\n"))&&sameSet(r.legacyPersons,site.personIds)&&!r.approvedOwners.includes(plan.person)&&!r.legacyPersons.includes(plan.person)&&r.engineer===plan.person,"old approval M / engineer separation mismatch");
@@ -88,7 +94,7 @@ function projectRecord(base,plan,receipt){
   const needsShared=rels.some(r=>base.sites.some(s=>s.siteId===r.siteId&&s.noneApproval?.precision==="none"));
   const shared=needsShared?sharedNoneHistory(base,plan,p,rels):null;
   need(needsShared||!plan.sharedNoneReference,"unexpected shared reference");
-  return{key:plan.key,kind:"経歴",id:plan.id,version:plan.version,record:{historyId:plan.id,personId:plan.person,title:f[2],yearText:f[1],text:f[3],kind:rels.length?"place":"nonplace",eventYear:f[4]?Number(f[4]):null,eventYearEnd:f[5]?Number(f[5]):null,displayOrder:f[7]?Number(f[7]):null,sourceIds:[...plan.sources],approval:null},relations:rels,...(shared?{sharedReference:shared}:{}),requiresUnpublishedPerson:!base.people.some(x=>x.personId===plan.person),publicationAuthorized:false};
+  return{key:plan.key,kind:"経歴",id:plan.id,version:plan.version,record:{historyId:plan.id,personId:plan.person,title:f[2],yearText:f[1],text:f[3],kind:rels.length?"place":"nonplace",eventYear:f[4]?Number(f[4]):null,eventYearEnd:f[5]?Number(f[5]):null,displayOrder:f[7]?Number(f[7]):null,sourceIds:[...plan.sources],approval:null},relations:shared?rels.map(r=>({...r,classification:shared.classification,bStatus:shared.bStatus,linkDecision:shared.linkDecision,sourceIds:[...plan.sources],dependencyVersion:shared.relationVersionKey.split("|")[2]})):rels,...(shared?{sharedReference:shared}:{}),requiresUnpublishedPerson:!base.people.some(x=>x.personId===plan.person),publicationAuthorized:false};
  }
  if(plan.type==="related"){
   need(k[0]==="経歴"&&p.body.length===2&&p.related&&p.body[1]==="","related-only direct acquisition must be empty");
