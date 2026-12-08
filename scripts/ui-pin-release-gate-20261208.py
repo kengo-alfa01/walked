@@ -11,6 +11,8 @@ LOT="UI-PIN-PRIORITY-20261208-v1"
 RESUME="NORMAL-RELEASE-RESUME-20261208-v1"
 WORKFLOW="ui-pin-release-20261208.yml"
 PREFIX="ui-pin-release:"
+PREFLIGHT="/actions/workflows/ui-pin-release-preflight-20261208.yml/runs?event=push&per_page=100&head_sha="
+PREP_BRANCH="qa/ui-pin-priority-20261208-release-prep"
 GRANT_ENV="UI_PIN_PRIORITY_RELEASE_GRANT_JSON"
 RUNS="/actions/workflows/"+WORKFLOW+"/runs?event=workflow_dispatch&per_page=100"
 PROOF=pathlib.Path(".ui-pin-release-proof")
@@ -67,10 +69,15 @@ def validate(env,get,now):
     sha=g.get("deployment_commit","")
     need(isinstance(sha,str) and re.fullmatch(r"[0-9a-f]{40}",sha) and sha==env.get("GITHUB_SHA"),"deployment commit mismatch")
     need(g.get("preflight_commit")==sha,"preflight must cover exact deployment commit")
+    preflight_id=g.get("preflight_run_id")
+    need(type(preflight_id) is int and preflight_id>0,"preflight run ID missing")
     expires=dt.datetime.fromisoformat(g["expires_at"].replace("Z","+00:00"))
     need(expires.tzinfo is not None and now<expires<=now+dt.timedelta(hours=24),"expired or overlong grant")
     repo_and_route(get)
     need(get("/branches/main")["commit"]["sha"]==sha,"main changed")
+    checked=get(PREFLIGHT+sha)
+    checks=checked.get("workflow_runs",[])
+    need(any(r.get("id")==preflight_id and r.get("head_sha")==sha and r.get("head_branch")==PREP_BRANCH and r.get("event")=="push" and r.get("status")=="completed" and r.get("conclusion")=="success" for r in checks),"exact preflight run not confirmed successful")
     history=get(RUNS)
     total=history.get("total_count")
     runs=history.get("workflow_runs")
@@ -89,12 +96,12 @@ def self_test():
     now=dt.datetime(2026,12,8,3,0,tzinfo=dt.timezone.utc)
     head="a"*40
     gid="UI-PIN-RELEASE-TESTONLY01"
-    g={"grant_id":gid,"decision":"OWNER_PUBLICATION_APPROVED","lot":LOT,"resume_decision":RESUME,"repository":REPO,"origin":ORIGIN,"baseline_main":BASE,"content_commit":CONTENT,"allowlist_sha256":LOCK,"deployment_commit":head,"preflight_commit":head,"approval_record":"SYNTHETIC-TEST-ONLY","expires_at":"2026-12-08T04:00:00Z"}
+    g={"grant_id":gid,"decision":"OWNER_PUBLICATION_APPROVED","lot":LOT,"resume_decision":RESUME,"repository":REPO,"origin":ORIGIN,"baseline_main":BASE,"content_commit":CONTENT,"allowlist_sha256":LOCK,"deployment_commit":head,"preflight_commit":head,"preflight_run_id":123,"approval_record":"SYNTHETIC-TEST-ONLY","expires_at":"2026-12-08T04:00:00Z"}
     env={"GITHUB_REPOSITORY":REPO,"GITHUB_REF":"refs/heads/main","GITHUB_EVENT_NAME":"workflow_dispatch","GITHUB_ACTOR":OWNER,"GITHUB_TRIGGERING_ACTOR":OWNER,"GITHUB_RUN_ATTEMPT":"1","GITHUB_SHA":head,"GITHUB_RUN_ID":"2","REQUESTED_GRANT_ID":gid,GRANT_ENV:json.dumps(g)}
     repo={"full_name":REPO,"default_branch":"main","visibility":"public"}
     pages={"html_url":ORIGIN,"build_type":"workflow"}
     run={"id":2,"display_title":PREFIX+gid,"head_sha":head}
-    responses={"":repo,"/pages":pages,"/branches/main":{"commit":{"sha":head}},RUNS:{"total_count":1,"workflow_runs":[run]}}
+    responses={"":repo,"/pages":pages,"/branches/main":{"commit":{"sha":head}},RUNS:{"total_count":1,"workflow_runs":[run]},PREFLIGHT+head:{"workflow_runs":[{"id":123,"head_sha":head,"head_branch":PREP_BRANCH,"event":"push","status":"completed","conclusion":"success"}]}}
     def check(e=env,r=responses):
         return validate(e,lambda path:r[path],now)
     def with_grant(**values):
@@ -117,6 +124,9 @@ def self_test():
         (with_grant(content_commit="0"*40),responses),
         (with_grant(baseline_main="0"*40),responses),
         (with_grant(preflight_commit="b"*40),responses),
+        (with_grant(preflight_run_id=124),responses),
+        (env,{**responses,PREFLIGHT+head:{"workflow_runs":[]}}),
+        (env,{**responses,PREFLIGHT+head:{"workflow_runs":[{**responses[PREFLIGHT+head]["workflow_runs"][0],"conclusion":"failure"}]}}),
         (with_grant(deployment_commit="b"*40),responses),
         (with_grant(expires_at="2026-12-08T02:59:59Z"),responses),
         (with_grant(expires_at="2026-12-10T04:00:00Z"),responses),
