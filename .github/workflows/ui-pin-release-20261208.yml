@@ -1,0 +1,102 @@
+# UI-PIN-PRIORITY-20261208-v1. No push trigger; no actual grant is issued by this workflow.
+name: UI pin priority release (owner grant only)
+run-name: ui-pin-release:${{ inputs.grant_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      grant_id:
+        description: 'One-time UI-PIN-RELEASE grant ID issued after explicit owner approval'
+        required: true
+        type: string
+concurrency:
+  group: rights-pages-release
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  package:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify new one-time owner release grant
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UI_PIN_PRIORITY_RELEASE_GRANT_JSON: ${{ vars.UI_PIN_PRIORITY_RELEASE_GRANT_JSON }}
+          REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
+        run: python3 scripts/ui-pin-release-gate-20261208.py authorize
+      - name: Verify still-live baseline bytes before preparing artifact
+        run: python3 scripts/ui-pin-release-package-20261208.py baseline-live-http
+      - name: Generate and verify exact 99-file Pages stage
+        run: |
+          python3 scripts/ui-pin-release-package-20261208.py build
+          python3 scripts/ui-pin-release-package-20261208.py verify
+          python3 scripts/ui-pin-release-package-20261208.py archive
+      - name: Upload only approved Pages directory
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .ui-pin-release-stage
+          retention-days: 1
+  deploy:
+    needs: package
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Recheck still-live baseline bytes immediately before deploy
+        run: python3 scripts/ui-pin-release-package-20261208.py baseline-live-http
+      - name: Reconfirm grant and current main immediately before deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UI_PIN_PRIORITY_RELEASE_GRANT_JSON: ${{ vars.UI_PIN_PRIORITY_RELEASE_GRANT_JSON }}
+          REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
+        run: python3 scripts/ui-pin-release-gate-20261208.py authorize
+      - name: Deploy only the authorized Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Confirm unchanged production origin
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python3 -c 'import os; assert os.environ["PAGES_URL"].rstrip("/") + "/" == "https://kengo-alfa01.github.io/walked/"'
+  postflight:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Independent live bytes and exclusion checks
+        run: python3 scripts/ui-pin-release-package-20261208.py live-http
+      - name: Save metadata only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-pin-release-live-metadata-only
+          path: .ui-pin-release-proof/live-http-proof.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7
