@@ -1,0 +1,91 @@
+name: Sengoku operational generator and related display isolation QA
+on:
+  push:
+    branches: [qa/sengoku-operational-preview-20261208-v1]
+    paths:
+      - 'scripts/operational-versioned-preview-20261208.cjs'
+      - 'scripts/export-c-release-ledger.cjs'
+      - 'tests/operational-versioned-preview-20261208*'
+      - 'index.html'
+      - 'sengoku-v2-core.js'
+      - '.github/workflows/sengoku-operational-preview-20261208.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Private temp generator and runtime regression (synthetic approvals only)
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          node tests/operational-versioned-preview-20261208.test.cjs
+      - name: Build local-only stage from exact 99-file baseline plus two reviewed QA code overlays
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, hashlib, json, subprocess
+          root=pathlib.Path('.')
+          base='afc67fa68a3dbd41c5438ada7c17b25856bfe323'
+          lock=root/'docs/release-prep/20261208-ui-pin-priority-allowlist-lock.json'
+          assert hashlib.sha256(lock.read_bytes()).hexdigest()=='48cc55162625c8ba2b5c81b31dc84ac0952353051304705950203f6f4328b901'
+          m=json.loads(lock.read_bytes())
+          stage=root/'.ui-pin-release-stage'
+          assert not stage.exists()
+          stage.mkdir()
+          overlay={'index.html','sengoku-v2-core.js'}
+          assert len(m['files'])==99 and len(m['excluded'])==21
+          for f in m['files']:
+              name=f['path']
+              raw=subprocess.check_output(['git','show',base+':'+name])
+              assert hashlib.sha256(raw).hexdigest()==f['sha256'] and len(raw)==f['bytes'],name
+              if name in overlay:
+                  raw=(root/name).read_bytes()
+              else:
+                  assert (root/name).read_bytes()==raw,name
+              out=stage/name
+              out.parent.mkdir(parents=True,exist_ok=True)
+              out.write_bytes(raw)
+          got={str(x.relative_to(stage)) for x in stage.rglob('*') if x.is_file()}
+          assert got=={x['path'] for x in m['files']}
+          assert not got.intersection(m['excluded'])
+          print('LOCAL_QA_STAGE_PASS: 99 local files; 97 exact baseline; 2 isolated code overlays; no data changes; no upload')
+          PY
+      - name: Start localhost and pinned public browser dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/ui-pin-release-package-20261208.py serve >/tmp/versioned-qa-http.log 2>&1 &
+          for i in $(seq 1 20); do if curl -fsSI http://127.0.0.1:8765/walked/ >/dev/null 2>&1; then break; fi; sleep 1; done
+          curl -fsSI http://127.0.0.1:8765/walked/ >/dev/null
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          for f in municipalities prefectures; do
+            curl --fail --location --max-time 35 --silent --show-error "https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/$f.topojson" --output ".qa-assets/$f.topojson"
+          done
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: Dedicated related display in PC and iPhone browser
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --test tests/operational-versioned-preview-20261208.browser.cjs
+      - name: Verify original release ledger and no data file edits
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/export-c-release-ledger.cjs --check
+          git diff --exit-code afc67fa68a3dbd41c5438ada7c17b25856bfe323 HEAD -- sengoku/v2 data/c-release data/municipal-representative-release.json geo-municipal-review regional
+          git diff --exit-code
+          echo "QA_ONLY: no deployment, no release grant, no data artifact upload"
