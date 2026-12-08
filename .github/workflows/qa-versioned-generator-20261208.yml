@@ -1,0 +1,27 @@
+name: Isolated versioned generator QA 20261208
+on:
+  push:
+    branches:
+      - qa/sengoku-versioned-generator-20261208-v1
+permissions:
+  contents: read
+jobs:
+  packet-and-ledger-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generator rejection tests and unchanged release bytes
+        run: node scripts/test-qa-versioned-packets-20261208.cjs
+      - name: Current production catalogue and exact release ledger check
+        run: node scripts/export-c-release-ledger.cjs --check
+      - name: No release path changed
+        run: |
+          git diff --exit-code afc67fa68a3dbd41c5438ada7c17b25856bfe323 HEAD -- index.html sengoku-v2-core.js municipal-representative-pins.js municipal-representative-pins.css sengoku/v2 data/c-release
+          git diff --exit-code
