@@ -28,6 +28,7 @@ jobs:
         with:
           node-version: '22'
       - name: Exact package, archive and synthetic grant rejection tests
+        shell: bash
         run: |
           set -euo pipefail
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
@@ -36,6 +37,7 @@ jobs:
           python3 scripts/ui-pin-release-package-20261208.py verify
           python3 scripts/ui-pin-release-package-20261208.py archive
       - name: Read-only current Pages route and baseline bytes
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -94,6 +96,7 @@ jobs:
           console.log('PIN_PRIORITY_BROWSER_PASS: PC/iPhone 2/2; 4 colors; 23px visual/44px touch; 4 geography modes; storage; six links');
           NODE
       - name: Audit manual route, permissions and workflow isolation
+        shell: bash
         run: |
           set -euo pipefail
           node <<'NODE'
