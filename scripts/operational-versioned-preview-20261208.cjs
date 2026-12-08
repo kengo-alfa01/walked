@@ -32,6 +32,26 @@ function relationKey(r){return `${r.personId}>${r.historyId}>${r.siteId}`}
 
 function checkBase(base){need(base&&base.schemaVersion==="walked.sengoku.v2.approved.v1"&&Array.isArray(base.people)&&Array.isArray(base.histories)&&Array.isArray(base.sites)&&Array.isArray(base.relations),"validated base catalogue required")}
 
+// An existing position-none approval can only be REFERENCED. It cannot
+// authorize a different person's history or recreate the site.
+function sharedNoneHistory(base,plan,p,rels){
+ const r=plan.sharedNoneReference;
+ need(r&&rels.length===1&&plan.relationVersions.length===1,"shared none reference missing or ambiguous");
+ const keys=["siteKey","approvalRow","approvalVersion","approvalSHA256","approvalESHA256","approvalNSHA256","approvedOwners","legacyPersons","legacyRelationKeys","municipalityCode","precision","engineer","relationVersionKey","classification","bStatus","linkDecision"];
+ need(sameSet(Object.keys(r),keys),"unexpected shared reference field (position/owner leak)");
+ const relation=rels[0],site=findOne(base.sites,s=>s.siteId===relation.siteId,"shared site not unique"),a=site.approval,n=site.noneApproval;
+ need(r.siteKey==="史跡|"+site.siteId+"|"+a?.version&&r.approvalVersion===a?.version&&r.approvalRow===a?.sheetRow&&r.approvalSHA256===a?.sha256&&a.user==="公開OK"&&a.sourceMatch==="一致"&&a.quality==="品質合格"&&a.handoff==="C候補（別途公開承認）","shared approval row/version mismatch");
+ need(n?.precision==="none"&&n.approvalRow===a.sheetRow&&n.version===a.version&&n.approvalESHA256===r.approvalESHA256&&n.approvalNSHA256===r.approvalNSHA256&&r.precision==="none"&&site.publicPin===false&&site.point===null&&["pinApproval","pinReview","pinApprovalText","pinPersonIds","pinOwnerEvidence","pinPrecision","locationAccuracy"].every(k=>!(k in site)),"shared none or rights metadata mismatch");
+ need(sameSet(r.approvedOwners,site.approvedPersonIds||[])&&sameSet(r.approvedOwners,String(a.personId).split("\n"))&&sameSet(r.legacyPersons,site.personIds)&&!r.approvedOwners.includes(plan.person)&&!r.legacyPersons.includes(plan.person)&&r.engineer===plan.person,"old approval M / engineer separation mismatch");
+ const old=base.relations.filter(x=>x.siteId===site.siteId).map(relationKey);
+ need(sameSet(r.legacyRelationKeys,old)&&!old.includes(relationKey(relation))&&r.relationVersionKey===plan.relationVersions[0]&&r.relationVersionKey.split("|")[1]===relationKey(relation)&&r.classification==="本人直接"&&r.bStatus==="合格"&&r.linkDecision==="関係上対象","shared relation version/scope mismatch");
+ need(sameSet(site.municipalityCodes,[r.municipalityCode])&&site.municipalityCode===r.municipalityCode&&sameSet(relation.codes,[r.municipalityCode]),"shared acquisition code mismatch");
+ need(plan.N===plan.sources.join("\n"),"history source set mismatch");
+ const E=["【隔離模擬E｜共有既承認参照・経歴専用】","人物ID="+plan.person,"経歴ID="+plan.id+"｜版="+plan.version,"関係="+r.relationVersionKey,"史跡参照="+r.siteKey+"｜旧⑥="+r.approvalRow,"自治体OR="+r.municipalityCode,"通常経歴獲得=対象｜個別位置なし｜史跡再出力禁止"].join("\n");
+ need(plan.E===E,"shared history E mismatch");
+ return{siteId:site.siteId,approvalRow:a.sheetRow,approvalVersion:a.version,approvalSHA256:a.sha256,municipalityCode:r.municipalityCode,precision:"none",relationVersionKey:r.relationVersionKey,classification:r.classification,bStatus:r.bStatus,linkDecision:r.linkDecision,siteOutput:false,personScopeChanged:false};
+}
+
 function projectRecord(base,plan,receipt){
  checkBase(base);checkMock(plan,receipt);need(plan.rights===true&&plan.fixed===true,"A/B fixation or rights absent");const k=plan.key.split("|");need(k.length===3&&k[1]===plan.id&&k[2]===plan.version,"record identity");ver(plan.version);need(unique(plan.sources)&&plan.sources.length>0,"source scope");
  const p=parsePacket(plan.AN,plan.key);
@@ -65,7 +85,10 @@ function projectRecord(base,plan,receipt){
   const rels=list(p.body[1]).map(x=>{const a=x.split(">");need(a.length===4&&a[0]===plan.person&&a[1]===plan.id&&a[3].split(",").every(c=>/^\d{5}$/.test(c)),"relation packet");return{personId:a[0],historyId:a[1],siteId:a[2],codes:a[3].split(",")}});
   need(unique(rels.map(relationKey))&&sameSet(rels.map(relationKey),plan.relations),"versioned relation scope mismatch");need(plan.relationVersions.length===rels.length&&unique(plan.relationVersions)&&plan.relationVersions.every(x=>/^関係\|[^|]+\|v[1-9]\d*$/.test(x)&&plan.relations.includes(x.split("|")[1])),"versioned relation dependency missing");
   need(!base.histories.some(x=>x.historyId===plan.id),"history already exists");
-  return{key:plan.key,kind:"経歴",id:plan.id,version:plan.version,record:{historyId:plan.id,personId:plan.person,title:f[2],yearText:f[1],text:f[3],kind:rels.length?"place":"nonplace",eventYear:f[4]?Number(f[4]):null,eventYearEnd:f[5]?Number(f[5]):null,displayOrder:f[7]?Number(f[7]):null,sourceIds:[...plan.sources],approval:null},relations:rels,requiresUnpublishedPerson:!base.people.some(x=>x.personId===plan.person),publicationAuthorized:false};
+  const needsShared=rels.some(r=>base.sites.some(s=>s.siteId===r.siteId&&s.noneApproval?.precision==="none"));
+  const shared=needsShared?sharedNoneHistory(base,plan,p,rels):null;
+  need(needsShared||!plan.sharedNoneReference,"unexpected shared reference");
+  return{key:plan.key,kind:"経歴",id:plan.id,version:plan.version,record:{historyId:plan.id,personId:plan.person,title:f[2],yearText:f[1],text:f[3],kind:rels.length?"place":"nonplace",eventYear:f[4]?Number(f[4]):null,eventYearEnd:f[5]?Number(f[5]):null,displayOrder:f[7]?Number(f[7]):null,sourceIds:[...plan.sources],approval:null},relations:rels,...(shared?{sharedReference:shared}:{}),requiresUnpublishedPerson:!base.people.some(x=>x.personId===plan.person),publicationAuthorized:false};
  }
  if(plan.type==="related"){
   need(k[0]==="経歴"&&p.body.length===2&&p.related&&p.body[1]==="","related-only direct acquisition must be empty");
