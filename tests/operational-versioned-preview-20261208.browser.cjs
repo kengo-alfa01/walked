@@ -11,10 +11,16 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
  for(const f of ['leaflet.js','leaflet.css'])await page.route('**/leaflet@1.9.4/dist/'+f,r=>r.fulfill({path:p.join(root,'node_modules/leaflet/dist',f),contentType:f.endsWith('.css')?'text/css':'application/javascript'}));
  await page.route('https://cyberjapandata.gsi.go.jp/**',r=>r.abort());
  await page.route('https://geoshape.ex.nii.ac.jp/**',r=>r.abort());
- await page.addInitScript(seed=>{localStorage.setItem('walked_sengoku_cards_v1',JSON.stringify({[seed]:{at:'2020-01-01',basis:'approved'}}));},seed);
+ await page.addInitScript(seed=>{localStorage.setItem('walked_municipal_v2',JSON.stringify({'13209':{first:'2020-01-01',last:'2020-01-01',source:'TEST-ONLY'}}));localStorage.setItem('walked_sengoku_cards_v1',JSON.stringify({[seed]:{at:'2020-01-01',basis:'approved'}}));},seed);
  try{
   await page.goto(origin+'/index.html',{waitUntil:'domcontentloaded'});
-  await page.waitForFunction(()=>sengokuV2Catalog?.version==='v2-approved-c-20261207-rights-recovery-95'&&municipalRepData&&state.prefFeatures.length===47&&window.regionEncyclopedia?.previewArea('13209').status==='open',null,{timeout:60000});
+  try{
+   await page.waitForFunction(()=>sengokuV2Catalog?.version==='v2-approved-c-20261207-rights-recovery-95'&&municipalRepData&&state.prefFeatures.length===47&&window.regionEncyclopedia?.previewArea('13209').status==='open',null,{timeout:60000});
+  }catch(e){
+   const diagnostic=await page.evaluate(()=>({catalog:typeof sengokuV2Catalog==='undefined'?'missing':sengokuV2Catalog?.version,representatives:typeof municipalRepData==='undefined'?'missing':!!municipalRepData,prefectures:typeof state==='undefined'?null:state.prefFeatures?.length,regional:window.regionEncyclopedia?.previewArea('13209')?.status,quality:document.getElementById('sengokuQuality')?.textContent}));
+   console.log('TEST_ONLY_STARTUP_DIAGNOSTIC '+JSON.stringify({label,diagnostic,errors:errors.slice(0,5)}));
+   throw e;
+  }
   await page.locator('[data-collection-mode="sengoku"]').click();
   const proof=await page.evaluate(({person,hid,siteId,seed})=>{
    const core=SengokuV2,sha=PublicationRuntime.sha256,base=sengokuV2Catalog,h=base.histories.get(hid),s=base.sites.get(siteId);
