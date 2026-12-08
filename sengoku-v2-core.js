@@ -1117,6 +1117,30 @@
   }
   // relatedOnly remains a presentation classification, not an acquisition
   // gate. Do not promote unclassified sites or infer new person attributions.
+  // History-version-bound presentation only. A legacy site's owner, pin,
+  // acquisition links and approved text are not rewritten by this path.
+  function withHistoryRelatedPresentation(index,manifest,catalogSHA,expectedSHA,hash){
+    check(index?.people&&index?.histories&&index?.sites&&typeof hash==='function'&&manifest?.schema==='walked.sengoku.history-related.v1'&&manifest.sourceSpreadsheetId===SOURCE&&manifest.catalogVersion===index.version&&manifest.catalogSHA256===catalogSHA&&/^[a-f0-9]{64}$/.test(catalogSHA||'')&&/^[a-f0-9]{64}$/.test(expectedSHA||'')&&hash(JSON.stringify(manifest))===expectedSHA&&Array.isArray(manifest.entries),'関連表示専用版の固定manifest不一致');
+    check(!index.historyRelated,'関連表示専用版の重複適用');
+    const entries=new Map(),seen=new Set();
+    const pack=(v)=>{v=String(v??'');return v.length+':'+v};
+    const unpack=(s)=>{const out=[];let at=0;while(at<s.length){const m=/^(0|[1-9]\d*):/.exec(s.slice(at));check(m,'関連承認パケット長');at+=m[0].length;const n=Number(m[1]);check(Number.isSafeInteger(n)&&at+n<=s.length,'関連承認パケット範囲');out.push(s.slice(at,at+n));at+=n;if(at<s.length){check(s[at]==='␞'&&at+1<s.length,'関連承認パケット区切り');at++;}}return out};
+    for(const e of manifest.entries){
+      const h=index.histories.get(e.historyId),s=index.sites.get(e.siteId),a=h?.approval,key=e.personId+'|'+e.siteId;
+      check(h&&s&&index.people.has(e.personId)&&h.personId===e.personId&&h.kind==='nonplace'&&!index.codes.has(e.historyId)&&!index.linkSites.has(e.historyId)&&!index.municipalityAwards?.has(e.historyId),'関連表示と取得条件の分離不成立');
+      check(!seen.has(key)&&!(s.relatedOnly===true&&(s.relatedPersonIds||s.approvedPersonIds||s.personIds||[]).includes(e.personId)),'関連表示の重複');seen.add(key);
+      check(a?.user==='公開OK'&&a.sourceMatch==='一致'&&a.quality==='品質合格'&&a.kind==='経歴'&&a.sourceId===e.historyId&&a.personId===e.personId&&a.sheetRow===e.approvalRow&&a.version===e.approvalVersion&&a.sha256===hash(h.text)&&e.bDecision==='間接関連・合格・関係上対象外'&&e.aAccepted===true,'関連経歴の新版承認不一致');
+      check(s.approval?.user==='公開OK'&&s.approval.sheetRow===e.siteApprovalRow&&s.approval.version===e.siteApprovalVersion&&s.approval.sha256===e.siteApprovalSHA256&&s.codes.includes(e.municipalityCode)&&/^\d{5}$/.test(e.municipalityCode),'関連先の既存史跡承認不一致');
+      check(typeof e.displayText==='string'&&e.displayText.trim()&&typeof e.approvedE==='string'&&typeof e.packet==='string'&&/^[a-f0-9]{64}$/.test(a.relatedPacketSHA256||'')&&/^[a-f0-9]{64}$/.test(a.relatedESHA256||'')&&hash(e.packet)===a.relatedPacketSHA256&&hash(e.approvedE)===a.relatedESHA256,'関連表示専用E/AN/AO証跡不一致');
+      const block=['【人物別関連史跡・承認対象｜RELATED-20261206-v1】','人物ID='+e.personId,'経歴ID='+e.historyId,'史跡ID='+e.siteId,'自治体='+e.municipalityCode,'通常経歴獲得=対象外','表示文='+e.displayText].join('\n');
+      const parts=e.packet.split('␝');
+      check(parts.length===5&&parts[0]==='PUBLIC-v1'&&parts[1]==='経歴|'+e.historyId+'|'+a.version&&parts[3]==='RELATED-v1'&&parts[4]===pack(block)&&e.approvedE.endsWith('\n'+block)&&e.approvedE.split('【人物別関連史跡・承認対象｜RELATED-20261206-v1】').length===2,'関連表示の固定ブロック不一致');
+      const body=unpack(parts[2]);check(body.length===2&&body[1]==='','関連経歴取得リンクが追加されています');const fields=unpack(body[0]);check(fields.length===8&&fields[2]===h.title&&fields[3]===h.text&&fields[6]===h.personId,'関連経歴本文不一致');
+      if(!entries.has(e.personId))entries.set(e.personId,[]);
+      entries.get(e.personId).push(Object.freeze({siteId:e.siteId,historyId:e.historyId,displayText:e.displayText}));
+    }
+    return {...index,historyRelated:entries};
+  }
   function relatedSites(index,visited,personId,found,ownedIds){
     if(!index?.people?.has(personId))return [];
     const seen=visitedCodes(visited),owned=ownedIds||acquiredSiteIds(index,visited,found),items=[];
@@ -1125,6 +1149,11 @@
       if(!(site.relatedPersonIds||site.approvedPersonIds||site.personIds||[]).includes(personId))continue;
       const matched=site.codes.filter(code=>seen.has(code));
       items.push({siteId:site.siteId,site,acquired:owned.has(site.siteId),visitedMunicipalityCodes:matched});
+    }
+    for(const e of index.historyRelated?.get(personId)||[]){
+      const site=index.sites.get(e.siteId);
+      if(!site||items.some(x=>x.siteId===e.siteId))continue;
+      items.push({siteId:site.siteId,site,displayText:e.displayText,acquired:owned.has(site.siteId),visitedMunicipalityCodes:site.codes.filter(code=>seen.has(code))});
     }
     return items.sort((a,b)=>a.siteId.localeCompare(b.siteId));
   }
@@ -1198,5 +1227,5 @@
       noRouting:p.accessStatus==='red'
     };
   }
-  return {SCHEMA,SOURCE,PEOPLE,normalizeCodes,municipalityFromKey,visitedCodes,earnedMunicipalities,validate,award,acquired,acquiredSiteIds,withRelatedSitePresentation,relatedSites,collectedRelatedSites,acquiredPinSiteIds,canUnlockStory,pinPresentation,pinDetails};
+  return {SCHEMA,SOURCE,PEOPLE,normalizeCodes,municipalityFromKey,visitedCodes,earnedMunicipalities,validate,award,acquired,acquiredSiteIds,withRelatedSitePresentation,withHistoryRelatedPresentation,relatedSites,collectedRelatedSites,acquiredPinSiteIds,canUnlockStory,pinPresentation,pinDetails};
 });
