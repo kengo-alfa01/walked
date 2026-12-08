@@ -1116,7 +1116,7 @@ function showSengokuPerson(person){
    block.dataset.siteId=site.siteId;
    const title=document.createElement('strong');title.className='sengoku-card-title';title.textContent=site.name;
    const label=document.createElement('span');label.className='sengoku-card-status';label.textContent=entry.acquired?'史跡獲得済み':'未獲得';
-   const body=document.createElement('p');body.className='sengoku-card-description';body.textContent=site.description;
+   const body=document.createElement('p');body.className='sengoku-card-description';body.textContent=entry.displayText??site.description;
    const codes=document.createElement('p');codes.className='small-note';
    const areaNames=entry.visitedMunicipalityCodes.map(code=>titleRegistry?.areas?.find(a=>a.code===code)?.name||code);
    codes.textContent=(areaNames.length?'制覇：'+areaNames.join('・'):entry.acquired?'旧獲得記録あり':'対象：'+site.codes.map(code=>titleRegistry?.areas?.find(a=>a.code===code)?.name||code).join('・'))+(site.publicPin?' ／ 史跡ピン表示あり':' ／ ピンなし');
