@@ -1,0 +1,76 @@
+name: Sengoku priority sites isolated candidate QA (fixture only)
+on:
+  push:
+    branches: [qa/sengoku-priority-sites-20261209-v1]
+    paths:
+      - scripts/materialize-priority-sites-20261209.cjs
+      - scripts/stage-priority-sites-20261209.cjs
+      - .github/workflows/sengoku-priority-sites-20261209.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        lot: [shigisan, usui]
+    env:
+      LOT: ${{ matrix.lot }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Finite isolated materializer and exact 99-file stage
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          mkdir -m 700 /tmp/priority-candidate
+          node scripts/stage-priority-sites-20261209.cjs fixture "$LOT" /tmp/priority-candidate/walked
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/priority-candidate >/tmp/priority-http.log 2>&1 &
+          for i in $(seq 1 30); do if curl -fsSI http://127.0.0.1:8765/walked/ >/dev/null 2>&1; then break; fi; sleep 1; done
+          curl -fsSI http://127.0.0.1:8765/walked/ >/dev/null
+          for f in sengoku/v2/approved-c-20261207-rights-recovery-95.json docs/c-release/20261119-approved-source-projection.json scripts/stage-priority-sites-20261209.cjs; do
+            test "$(curl -s -o /dev/null -w '%{http_code}' -I "http://127.0.0.1:8765/walked/$f")" = 404
+          done
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          for f in municipalities prefectures; do
+            curl --fail --location --max-time 35 --silent --show-error "https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/$f.topojson" --output ".qa-assets/$f.topojson"
+          done
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: PC and iPhone candidate fixture regression and target details
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict'),lot=process.env.LOT,red=lot==='shigisan';
+          const v=red?'v2-approved-c-20261209-shigisan-red-95':'v2-approved-c-20261209-usui-geo-95';
+          const one=(s,x,y)=>{a.equal(s.split(x).length,2,x);return s.replace(x,y)};
+          const prefix=s=>one(one(s,"origin='http://127.0.0.1:8765'","origin='http://127.0.0.1:8765/walked'"),"v2-approved-c-20261207-rights-recovery-95",v);
+          let pin=prefix(fs.readFileSync('tests/ui-pin-priority-20261208.browser.cjs','utf8'));
+          if(!red)pin=one(pin,'a.equal(v.precision,1);','a.equal(v.precision,2);');
+          const target=red?'sg2site-a-junkei-shigisan-20261112':'sg2site-a-yoshihiro-usui-20261125';
+          pin=one(pin,'  const before=await snapshot();', '  const before=await snapshot();\n'+
+            '  const target=await page.evaluate(id=>{const s=sengokuV2Catalog.sites.get(id);sitePinSheet.open(s);const text=document.querySelector("#sengokuPinSheet").textContent;const result={row:s.pinApproval.sheetRow,version:s.pinApproval.version,precision:geoPrecision.kind(s),color:SengokuPinDisplay.statusFor(s,SengokuPinApprovedV2),owners:s.personIds.length,relations:[...sengokuV2Catalog.linkSites.values()].filter(x=>x.has(id)).length,notice:text.includes("TEST-ONLY"),credit:text.includes("CC BY 4.0"),redNotice:text.includes("立入制限のある場所への接近・経路案内は行いません"),triangleNotice:text.includes("概略位置")};sitePinSheet.close();return result;},'+JSON.stringify(target)+');\n'+
+            '  a.equal(target.row,'+(red?4925:4937)+');a.equal(target.version,'+JSON.stringify(red?'v5':'v3')+');a.equal(target.precision,'+JSON.stringify(red?'legacy':'approximate')+');a.equal(target.color,'+JSON.stringify(red?'red':'yellow')+');a.equal(target.owners,'+(red?2:1)+');a.equal(target.relations,'+(red?4:1)+');a.ok(target.notice&&target.credit);a.ok(target.'+(red?'redNotice':'triangleNotice')+');a.equal(await snapshot(),before);console.log("PRIORITY_TARGET_PASS",JSON.stringify({label,...target}));');
+          let geo=prefix(fs.readFileSync('tests/rights-g4-geography.browser.cjs','utf8'));
+          for(const [x,y] of [["x.path==='/town-data/13201.topojson'","x.path==='/walked/town-data/13201.topojson'"],["x.path==='/'+f","x.path==='/walked/'+f"]])geo=one(geo,x,y);
+          fs.writeFileSync('tests/priority-site-fixture.browser.cjs',pin);fs.writeFileSync('tests/priority-site-geography.browser.cjs',geo);
+          NODE
+          node --test tests/priority-site-fixture.browser.cjs
+          node --test tests/priority-site-geography.browser.cjs
+      - name: Verify repository unchanged and no publication
+        if: always()
+        shell: bash
+        run: |
+          git diff --exit-code
+          echo 'PRIORITY_QA_ONLY: fixture not actual approval; no deploy, no grant, no artifact upload'
