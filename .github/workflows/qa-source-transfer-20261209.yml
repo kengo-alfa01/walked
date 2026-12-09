@@ -1,0 +1,64 @@
+name: QA source transfer (public baseline only; no deployment)
+on:
+  push:
+    branches: [qa/source-transfer-20261209-v1]
+    paths: ['.github/workflows/qa-source-transfer-20261209.yml']
+permissions:
+  contents: read
+jobs:
+  source-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 4dde84261fcfb24e1b2d2ce4f1d031b85513a183
+          persist-credentials: false
+          sparse-checkout: |
+            docs/release-prep/20261208-ui-pin-priority-allowlist-lock.json
+          sparse-checkout-cone-mode: false
+      - name: Fixed public source allowlist only
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, subprocess, hashlib, zipfile, pathlib
+          ref='4dde84261fcfb24e1b2d2ce4f1d031b85513a183'
+          lockpath='docs/release-prep/20261208-ui-pin-priority-allowlist-lock.json'
+          extras={
+              lockpath:'157dc0da6f8bf6dbec00d978f99bd159023fd418',
+              'scripts/stage-priority-sites-20261209.cjs':'c04aa088ed860b8dd122d249c478fd244dcfacb6',
+              'scripts/materialize-priority-sites-20261209.cjs':'9adb6307bb5e624b695d554e0c31f9073599ceba',
+              'scripts/export-c-release-ledger.cjs':'b13973b65e335725c20fbe5212fb95371a982332',
+              'scripts/project-rights-g4-six-links.cjs':'ed197cdfcf9d2900748a246bf8f3b0806ee2a734',
+              'tests/ui-pin-priority-20261208.browser.cjs':'d5e265e6f54beb6e5539ae6b294be1c6e7f8dbcb',
+              'tests/rights-g4-geography.browser.cjs':'b0ce8347e070b03c7f90f9b86e18f73cff1028fb',
+              '.github/workflows/sengoku-priority-sites-20261209.yml':'ec4b70bf801099ca18f2517bffcd79627dffb3e4'
+          }
+          def read(p): return subprocess.check_output(['git','show',ref+':'+p],stderr=subprocess.DEVNULL)
+          def sha(b): return hashlib.sha256(b).hexdigest()
+          def blob(b): return hashlib.sha1(('blob '+str(len(b))+'\0').encode()+b).hexdigest()
+          lock=json.loads(read(lockpath))
+          assert lock['schema']=='UI-PIN-PRIORITY-20261208-v1'
+          assert len(lock['files'])==99 and len(lock['excluded'])==21
+          paths=[x['path'] for x in lock['files']]
+          assert len(set(paths))==99 and not set(paths)&set(lock['excluded']) and not set(extras)&set(lock['excluded'])
+          manifest={'schema':'QA-SOURCE-TRANSFER-20261209-v1','sourceCommit':ref,'baselineCount':99,'qaCodeCount':len(extras),'excludedCount':21,'actualCandidateIncluded':False,'publicationAuthorized':False,'files':[]}
+          dest=pathlib.Path('/tmp/qa-source-only.zip')
+          with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+              for f in lock['files']:
+                  p=f['path']; assert not p.startswith('/') and '..' not in p.split('/')
+                  raw=read(p); assert len(raw)==f['bytes'] and sha(raw)==f['sha256'],p
+                  z.writestr(p,raw); manifest['files'].append({'path':p,'sha256':sha(raw),'bytes':len(raw),'kind':'public-baseline'})
+              for p,expected in extras.items():
+                  raw=read(p); assert blob(raw)==expected,p
+                  z.writestr(p,raw); manifest['files'].append({'path':p,'sha256':sha(raw),'bytes':len(raw),'kind':'public-qa-code'})
+              z.writestr('QA-SOURCE-TRANSFER-MANIFEST.json',json.dumps(manifest,sort_keys=True,separators=(',',':')))
+          print('QA_SOURCE_ONLY_PASS baseline=99 code='+str(len(extras))+' excluded=21 candidate=0 zip_sha256='+sha(dest.read_bytes()))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qa-source-only-20261209-v1
+          path: /tmp/qa-source-only.zip
+          if-no-files-found: error
+          retention-days: 7
