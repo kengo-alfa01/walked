@@ -1,0 +1,48 @@
+name: Shigisan approved public-output delta builder (isolated ref only)
+on:
+  push:
+    branches: [qa/shigisan-red-builder-20261210-v1]
+    paths: ['.github/workflows/shigisan-red-builder-20261210.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/shigisan-red-builder-20261210-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate fixed public outputs only and verify all SHA values
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=afc67fa68a3dbd41c5438ada7c17b25856bfe323
+          target=refs/heads/qa/shigisan-red-fixed-payload-20261210-v1
+          test "$(git rev-parse HEAD^)" = "$base"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$base"
+          test -z "$(git ls-remote origin "$target")"
+          node scripts/build-shigisan-red-public-delta-20261210.cjs
+          node scripts/export-c-release-ledger.cjs --check
+          git read-tree "$base"
+          git add -- index.html sengoku-v2-core.js data/c-release/records.csv data/c-release/status.csv data/municipal-representative-release.json sengoku/v2/approved-c-20261209-shigisan-red-95.json sengoku/v2/approved-c-20261207-rights-recovery-95.json scripts/shigisan-red-release-20261210.py .github/workflows/shigisan-red-release-20261210.yml .github/workflows/shigisan-red-preflight-20261210.yml docs/release-prep/20261210-shigisan-red-allowlist.json
+          python3 - <<'PY'
+          import subprocess
+          expected=set("index.html sengoku-v2-core.js data/c-release/records.csv data/c-release/status.csv data/municipal-representative-release.json sengoku/v2/approved-c-20261209-shigisan-red-95.json sengoku/v2/approved-c-20261207-rights-recovery-95.json scripts/shigisan-red-release-20261210.py .github/workflows/shigisan-red-release-20261210.yml .github/workflows/shigisan-red-preflight-20261210.yml docs/release-prep/20261210-shigisan-red-allowlist.json".split())
+          actual=set(subprocess.check_output(["git","diff","--cached","--no-renames","--name-only","afc67fa68a3dbd41c5438ada7c17b25856bfe323"],text=True).splitlines())
+          assert actual==expected
+          PY
+          tree=$(git write-tree)
+          commit=$(printf '%s\n' 'Prepare isolated Shigisan red v5 release; owner-approved payload only; no deployment' | git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit-tree "$tree" -p "$base")
+          test "$(git rev-parse "$commit^")" = "$base"
+          test "$(git rev-parse "$commit:sengoku/v2/approved-c-20261209-shigisan-red-95.json")" = ccf27d77676f1fb74f9d86658e4cfcf0bf6fed5c
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$base"
+          test -z "$(git ls-remote origin "$target")"
+          git push origin "$commit:$target"
+          test "$(git ls-remote origin "$target" | cut -f1)" = "$commit"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$base"
+          printf 'FIXED_ISOLATED_COMMIT %s tree=%s main_unchanged=true grant_activated=false deployment=false\n' "$commit" "$tree"

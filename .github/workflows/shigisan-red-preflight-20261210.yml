@@ -1,0 +1,32 @@
+name: Shigisan red v5 exact commit preflight (no publication)
+on:
+  push:
+    branches: [qa/shigisan-red-release-20261210-v1]
+    paths:
+      - .github/workflows/shigisan-red-preflight-20261210.yml
+      - .github/workflows/shigisan-red-release-20261210.yml
+      - scripts/shigisan-red-release-20261210.py
+      - docs/release-prep/20261210-shigisan-red-allowlist.json
+      - sengoku/v2/approved-c-20261209-shigisan-red-95.json
+permissions:
+  contents: read
+  actions: read
+  pages: read
+  deployments: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/shigisan-red-release-20261210-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fixed source, synthetic gate and exact local package; baseline read-only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/shigisan-red-release-20261210.py preflight
