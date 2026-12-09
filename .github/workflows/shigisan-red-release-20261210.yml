@@ -1,0 +1,89 @@
+name: Shigisan red v5 release (owner one-time grant only)
+run-name: shigisan-red-release:${{ inputs.grant_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      grant_id:
+        description: Activated one-time Shigisan red v5 grant
+        required: true
+        type: string
+concurrency:
+  group: rights-pages-release
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  package:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      actions: read
+      pages: read
+      deployments: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Active exact grant and live baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHIGISAN_RED_RELEASE_GRANT_JSON: ${{ vars.SHIGISAN_RED_RELEASE_GRANT_JSON }}
+          REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
+        run: python3 scripts/shigisan-red-release-20261210.py authorize
+      - name: Exact allowlisted package
+        run: python3 scripts/shigisan-red-release-20261210.py stage
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/shigisan-stage
+          retention-days: 1
+  deploy:
+    needs: package
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      actions: read
+      deployments: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Recheck current grant, baseline and exclusive execution
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHIGISAN_RED_RELEASE_GRANT_JSON: ${{ vars.SHIGISAN_RED_RELEASE_GRANT_JSON }}
+          REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
+        run: python3 scripts/shigisan-red-release-20261210.py authorize
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Check production origin
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python3 -c 'import os; assert os.environ["PAGES_URL"].rstrip("/")+"/"=="https://kengo-alfa01.github.io/walked/"'
+  postflight:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+      deployments: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Live SHA and exclusion audit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/shigisan-red-release-20261210.py postflight

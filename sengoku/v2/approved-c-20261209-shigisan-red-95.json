@@ -1,7 +1,7 @@
 {
   "schemaVersion": "walked.sengoku.v2.approved.v1",
   "sourceSpreadsheetId": "1KirrKgmmK6j9boIzsOGlGqFAGVK7t8K5yoDvWsxfSsw",
-  "version": "v2-approved-c-20261207-rights-recovery-95",
+  "version": "v2-approved-c-20261209-shigisan-red-95",
   "people": [
     {
       "personId": "sg-6eaf66c3d7c8",
@@ -89757,8 +89757,8 @@
         "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/30/300000020100.html"
       ],
       "approval": {
-        "sheetRow": 3575,
-        "version": "v3",
+        "sheetRow": 4925,
+        "version": "v5",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -89773,8 +89773,8 @@
         "sg-master-1337"
       ],
       "pinApproval": {
-        "sheetRow": 3575,
-        "version": "v3",
+        "sheetRow": 4925,
+        "version": "v5",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -89794,8 +89794,8 @@
         "sourceSheetRow": 378,
         "municipality": "奈良県生駒郡平群町",
         "locationKind": "B確認済みの史跡歴史情報参照点（安全な入口ではありません）",
-        "checkedAt": "2026-11-19",
-        "restriction": "史跡に関する歴史情報の参照点です。人物が実際に立った場所や安全な入口・見学経路を示すものではありません。現地の案内と立入制限に従ってください。",
+        "checkedAt": "2026-12-08",
+        "restriction": "位置WGS84=34.616335,135.67871、見学信号色=赤（危険・一部立入制限）。整備された散策区域のみ見学できる案内がありますが、園路未整備の石積みは見学できません。急斜面・未整備園路・非公開区画へ立ち入らず、現地の案内・規制・天候を優先してください。情報点は史跡の所在地を示し、登山口・安全な経路・立入許可・現在の開放を保証しません。史跡ピンへの接近は獲得条件にせず、既存の獲得条件・既得を維持します。奈良県公式・平群町公式案内（2026年12月8日確認）：https://www.pref.nara.lg.jp/ikasu-nara/naranoshiro/shigisanjo/index.html ／ https://www.town.heguri.nara.jp/soshiki/14/1090.html 。CODH『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY4.0指定帰属表示。本文・画像・地図・図版の無断転載なし。",
         "officialInfoUrl": "https://www.town.heguri.nara.jp/soshiki/14/1090.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/30/300000020100.html",
         "positionSourceIds": [
@@ -89804,11 +89804,21 @@
           "sg2src-a-junkei-city-yearbook-20261112",
           "sg2src-b-pin-unified-378-20261114"
         ],
-        "approvedE": "【③378・史跡位置】奈良県生駒郡平群町［29342］。B公表参考点=34.616335,135.67871。本人の精密な所在・安全な入口とは限らない。B位置=地点確認済、史跡ピン接近不要。\n【④B直接獲得1件】筒井順慶 sg2hist-a-junkei-shigisan-20261112（④727）。④保留・不採用0件は獲得対象外。\n【C20261119-FOLLOWUP／CR20261119-031｜統合A・位置明示新版③378】位置WGS84=34.616335,135.67871、見学信号色=赤。B確定の史跡情報参照点であり、当時の人物一点所在・安全な見学入口・現在の開放保証ではない。見学注意：険しい山城。登山ルート・立入安全を保証しない。 現地の案内・規制を優先する。位置接近をカード獲得条件にせず、④B確定関係・既得履歴は保持。③K/⑤出典ID：sg2src-a-junkei-shigisan-castle-20261112、sg2src-a-junkei-tsutsui-castle-20261112、sg2src-a-junkei-city-yearbook-20261112、sg2src-b-pin-unified-378-20261114。事実の独自文章のみ利用し、原文・写真・地図/図版の転載禁止。CODH座標採用時はCC BY指定帰属を表示。",
-        "pinProcessId": "CR20261119-031"
+        "approvedE": "【③378・史跡位置】奈良県生駒郡平群町［29342］。B公表参考点=34.616335,135.67871。本人の精密な所在・安全な入口とは限らない。B位置=地点確認済、史跡ピン接近不要。\n【④B直接獲得1件】筒井順慶 sg2hist-a-junkei-shigisan-20261112（④727）。④保留・不採用0件は獲得対象外。\n【見学上の注意】位置WGS84=34.616335,135.67871、見学信号色=赤（危険・一部立入制限）。整備された散策区域のみ見学できる案内がありますが、園路未整備の石積みは見学できません。急斜面・未整備園路・非公開区画へ立ち入らず、現地の案内・規制・天候を優先してください。情報点は史跡の所在地を示し、登山口・安全な経路・立入許可・現在の開放を保証しません。史跡ピンへの接近は獲得条件にせず、既存の獲得条件・既得を維持します。奈良県公式・平群町公式案内（2026年12月8日確認）：https://www.pref.nara.lg.jp/ikasu-nara/naranoshiro/shigisanjo/index.html ／ https://www.town.heguri.nara.jp/soshiki/14/1090.html 。CODH『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY4.0指定帰属表示。本文・画像・地図・図版の無断転載なし。",
+        "pinProcessId": "CR20261119-031",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/30/300000020100.html"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
       },
       "pinOwnerEvidence": {
-        "approvalRow": 3575,
+        "approvalRow": 4925,
         "personIds": [
           "sg-master-1337"
         ]
