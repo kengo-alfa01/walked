@@ -1,0 +1,85 @@
+name: QA public dependency transfer only (no candidate or deployment)
+on:
+  push:
+    branches: [qa/dependency-transfer-20261209-v1]
+    paths: ['.github/workflows/qa-public-dependency-transfer-20261209.yml']
+permissions:
+  contents: read
+jobs:
+  map-dependencies:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Pinned public packages and boundary assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p /tmp/public-map/.qa-assets /tmp/public-map/licenses
+          cd /tmp/public-map
+          printf '%s\n' '{"name":"qa-public-map-deps","private":true,"version":"1.0.0","dependencies":{"playwright":"1.56.1","leaflet":"1.9.4","topojson-client":"3.1.0"}}' > package.json
+          npm install --ignore-scripts --no-audit --no-fund
+          pin=78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713
+          for f in municipalities prefectures; do
+            curl --fail --location --retry 2 --max-time 90 --silent --show-error "https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@$pin/data/topojson/$f.topojson" --output ".qa-assets/$f.topojson"
+          done
+          for f in LICENSE README.md; do
+            curl --fail --location --max-time 60 --silent --show-error "https://raw.githubusercontent.com/kyodo-official/japan-choropleth/$pin/$f" --output "licenses/choropleth-$f"
+          done
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/
+          python3 - <<'PY'
+          import json, pathlib
+          for f in ('municipalities','prefectures'):
+              p=pathlib.Path('.qa-assets')/(f+'.topojson')
+              assert json.loads(p.read_bytes())['type']=='Topology'
+          PY
+          printf '%s\n' 'Boundaries: National Land Numerical Information administrative areas 2025 (MLIT), processed by Kyodo News japan-choropleth at 78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713, CC BY 4.0. https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2025.html https://creativecommons.org/licenses/by/4.0/' > licenses/BOUNDARY-ATTRIBUTION.txt
+          find . -type f -not -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          tar -czf /tmp/qa-public-map-deps.tar.gz .qa-assets licenses node_modules package.json package-lock.json SHA256SUMS
+          sha256sum /tmp/qa-public-map-deps.tar.gz
+          echo 'PUBLIC_DEPENDENCIES_ONLY candidate=0 repository_checkout=0 deployment=0'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qa-public-map-deps-20261209-v1
+          path: /tmp/qa-public-map-deps.tar.gz
+          if-no-files-found: error
+          retention-days: 3
+  webkit-debian13:
+    runs-on: ubuntu-24.04
+    container: node:22-trixie-slim
+    timeout-minutes: 15
+    steps:
+      - name: Pinned public browser and Debian runtime dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          . /etc/os-release
+          test "$VERSION_ID" = 13
+          test "$(uname -m)" = x86_64
+          mkdir -p /tmp/public-webkit/browser /tmp/public-webkit/debs/partial /tmp/webkit-npm
+          cd /tmp/webkit-npm
+          npm install --ignore-scripts --no-audit --no-fund --no-save playwright@1.56.1
+          export PLAYWRIGHT_BROWSERS_PATH=/tmp/public-webkit/browser
+          ./node_modules/.bin/playwright install webkit
+          test -d /tmp/public-webkit/browser
+          apt-get update -q
+          apt-get -y --download-only --no-install-recommends -o Dir::Cache::archives=/tmp/public-webkit/debs install libenchant-2-2 libgles2 libgtk-4-1 libmanette-0.2-0 libnotify4 libsecret-1-0 libwoff1
+          rm -rf /tmp/public-webkit/debs/partial /tmp/public-webkit/debs/lock
+          cp node_modules/playwright-core/browsers.json /tmp/public-webkit/browsers.json
+          cp node_modules/playwright/LICENSE /tmp/public-webkit/PLAYWRIGHT-LICENSE
+          cd /tmp/public-webkit
+          for f in debs/*.deb; do dpkg-deb -f "$f" Package Version Architecture; done > DEBIAN-PACKAGES.txt
+          find . -type f -not -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          tar -czf /tmp/qa-public-webkit-debian13.tar.gz browser debs browsers.json PLAYWRIGHT-LICENSE DEBIAN-PACKAGES.txt SHA256SUMS
+          sha256sum /tmp/qa-public-webkit-debian13.tar.gz
+          echo 'PUBLIC_BROWSER_ONLY candidate=0 repository_checkout=0 deployment=0'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qa-public-webkit-debian13-20261209-v1
+          path: /tmp/qa-public-webkit-debian13.tar.gz
+          if-no-files-found: error
+          retention-days: 3
