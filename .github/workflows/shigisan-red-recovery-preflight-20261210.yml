@@ -1,0 +1,31 @@
+name: Shigisan red recovery exact commit preflight (read only)
+on:
+  push:
+    branches: [qa/shigisan-red-recovery-20261210-v1]
+    paths:
+      - .github/workflows/shigisan-red-recovery-preflight-20261210.yml
+      - .github/workflows/shigisan-red-recovery-20261210.yml
+      - scripts/shigisan-red-recovery-20261210.py
+      - tests/shigisan-red-recovery-20261210.py
+permissions:
+  contents: read
+  actions: read
+  pages: read
+  deployments: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/shigisan-red-recovery-20261210-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Actual anchor and HTTP readback plus isolated transition tests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/shigisan-red-recovery-20261210.py preflight
