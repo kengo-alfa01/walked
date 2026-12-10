@@ -1,0 +1,54 @@
+name: Usui execution-time audit (read only)
+on:
+  push:
+    branches: [qa/usui-execution-readonly-20261211-v1]
+    paths: [.github/workflows/usui-execution-readonly-20261211.yml]
+permissions:
+  contents: read
+  actions: read
+  pages: read
+  deployments: read
+jobs:
+  audit:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/usui-execution-readonly-20261211-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3ed878d3678a775f95024f7665ed000f08b24716
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fixed release tree, current Pages bytes and history, exclusive read-only audit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 - <<'PY'
+          import importlib.util,sys,os
+          spec=importlib.util.spec_from_file_location('usui','scripts/usui-release-20261211.py')
+          u=importlib.util.module_from_spec(spec)
+          sys.modules['usui']=u
+          spec.loader.exec_module(u)
+          h='3ed878d3678a775f95024f7665ed000f08b24716'
+          assert u.head()==h
+          old,new=u.read_locks()
+          u.fixed_tree(new)
+          u.ledger()
+          u.route(u.BASE)
+          u.verify_history_runs()
+          u.preflight_proof(48657245107,h)
+          for b in ('qa/usui-fixed-payload-20261211-v1','qa/usui-release-20261211-v1'):
+              assert u.g.api('/git/ref/heads/'+b)['object']['sha']==h
+          rows=u.read_history()
+          u.history_state(rows,'package',u.now())
+          rid=int(os.environ['GITHUB_RUN_ID'])
+          u.exclusive(rid)
+          dispatch=u.g.api('/actions/runs?event=workflow_dispatch&head_sha='+h+'&per_page=100')
+          assert dispatch['total_count']==0 and not dispatch['workflow_runs']
+          u.live_check(old,[u.NEW])
+          u.route(u.BASE)
+          assert u.read_history()==rows
+          u.exclusive(rid)
+          print('USUI_EXECUTION_READONLY_PASS fixed candidate and refs; old live 99/22; current route, history, zero candidate dispatches and exclusivity; no release actions')
+          PY
