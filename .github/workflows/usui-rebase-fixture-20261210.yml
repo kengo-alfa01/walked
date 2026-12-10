@@ -1,0 +1,61 @@
+name: Usui rebased synthetic browser QA (read only)
+on:
+  push:
+    branches: [qa/usui-rebase-fixture-20261210-v1]
+    paths: ['.github/workflows/usui-rebase-fixture-20261210.yml','scripts/usui-rebase-fixture-20261210.cjs']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/usui-rebase-fixture-20261210-v1'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build synthetic fixture from fixed published baseline only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          node scripts/usui-rebase-fixture-20261210.cjs /tmp/usui-fixture/walked
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/usui-fixture >/tmp/usui-fixture-http.log 2>&1 &
+          for i in $(seq 1 30); do if curl -fsSI http://127.0.0.1:8765/walked/ >/dev/null 2>&1; then break; fi; sleep 1; done
+          curl -fsSI http://127.0.0.1:8765/walked/ >/dev/null
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          for f in municipalities prefectures; do
+            curl --fail --location --max-time 35 --silent --show-error "https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/$f.topojson" --output ".qa-assets/$f.topojson"
+          done
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: Chromium PC and WebKit iPhone fixture regressions
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const fs=require('fs'),a=require('assert/strict');
+          const one=(s,x,y)=>{a.equal(s.split(x).length,2);return s.replace(x,y)};
+          const prefix=s=>one(one(s,"origin='http://127.0.0.1:8765'","origin='http://127.0.0.1:8765/walked'"),"v2-approved-c-20261207-rights-recovery-95","v2-approved-c-20261210-usui-geo-95");
+          let pin=prefix(fs.readFileSync('tests/ui-pin-priority-20261208.browser.cjs','utf8'));
+          pin=one(pin,'a.equal(v.precision,1);','a.equal(v.precision,2);');
+          pin=one(pin,'  const before=await snapshot();','  const before=await snapshot();\n'+
+            '  const t=await page.evaluate(()=>["sg2site-a-junkei-shigisan-20261112","sg2site-a-yoshihiro-usui-20261125"].map((id,i)=>{const s=sengokuV2Catalog.sites.get(id);sitePinSheet.open(s);const text=document.querySelector("#sengokuPinSheet").textContent;const result={row:s.pinApproval.sheetRow,version:s.pinApproval.version,precision:geoPrecision.kind(s),color:SengokuPinDisplay.statusFor(s,SengokuPinApprovedV2),owners:s.personIds.length,relations:[...sengokuV2Catalog.linkSites.values()].filter(x=>x.has(id)).length,notice:i?text.includes("TEST-ONLY")&&text.includes("概略位置"):text.includes("立入制限のある場所への接近・経路案内は行いません"),credit:text.includes("CC BY 4.0")};sitePinSheet.close();return result;}));\n'+
+            '  a.deepEqual(t.map(x=>[x.row,x.version,x.precision,x.color,x.owners,x.relations]),[[4925,"v5","legacy","red",2,4],[4937,"v3","approximate","yellow",1,1]]);a.ok(t.every(x=>x.notice&&x.credit));a.equal(await snapshot(),before);console.log("USUI_FIXTURE_TARGET_PASS",JSON.stringify({label,targets:t}));');
+          let geo=prefix(fs.readFileSync('tests/rights-g4-geography.browser.cjs','utf8'));
+          for(const [x,y] of [["x.path==='/town-data/13201.topojson'","x.path==='/walked/town-data/13201.topojson'"],["x.path==='/'+f","x.path==='/walked/'+f"]])geo=one(geo,x,y);
+          fs.writeFileSync('tests/usui-rebase-fixture-pin.browser.cjs',pin);fs.writeFileSync('tests/usui-rebase-fixture-geo.browser.cjs',geo);
+          NODE
+          node --test tests/usui-rebase-fixture-pin.browser.cjs
+          node --test tests/usui-rebase-fixture-geo.browser.cjs
+      - name: No production changes
+        if: always()
+        run: |
+          git diff --exit-code
+          echo 'FIXTURE QA ONLY; no actual private input, no artifact, no grant, no deployment'
