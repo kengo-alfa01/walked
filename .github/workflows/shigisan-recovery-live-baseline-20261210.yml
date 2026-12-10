@@ -1,0 +1,51 @@
+name: Shigisan recovery immediate baseline (read only)
+on:
+  push:
+    branches: [qa/shigisan-recovery-live-baseline-20261210-v1]
+    paths: ['.github/workflows/shigisan-recovery-live-baseline-20261210.yml']
+permissions:
+  contents: read
+  pages: read
+  deployments: read
+  actions: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/shigisan-recovery-live-baseline-20261210-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 31e16eb8c3e17cc9d053dade770dcb958292bb34
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify fixed recovery payload and actual old live, known failed history and exclusivity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import importlib.util,os,json
+          spec=importlib.util.spec_from_file_location('recovery','scripts/shigisan-red-recovery-20261210.py')
+          g=importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(g)
+          assert g.head()=='31e16eb8c3e17cc9d053dade770dcb958292bb34'
+          old,new=g.read_locks()
+          g.fixed_tree(new)
+          g.ledger()
+          g.route(g.PAYLOAD)
+          g.verify_failed()
+          g.verify_success()
+          hist=g.read_history()
+          g.history_state(hist,'package',g.now())
+          print('RECOVERY_ANCHOR_PASS',json.dumps([{'id':x['id'],'sha':x['sha'],'state':x['statuses'][0]['state']} for x in hist]))
+          g.live_check(old,[g.g.NEW])
+          g.route(g.PAYLOAD)
+          assert g.read_history()==hist
+          g.exclusive(int(os.environ['GITHUB_RUN_ID']))
+          runs=g.g.api('/actions/runs?event=workflow_dispatch&head_sha='+g.head()+'&per_page=100')
+          assert runs['total_count']==0 and not runs['workflow_runs']
+          assert g.now()<g.EXPIRY
+          print('RECOVERY_IMMEDIATE_BASELINE_PASS old 99/21 and new fixed 99/22; old success and known failure only; 2495 ledger one version change; no competing run or recovery dispatch; no deploy')
+          PY
