@@ -1,0 +1,48 @@
+name: Usui approved public output builder (isolated ref only)
+on:
+  push:
+    branches: [qa/usui-public-output-builder-20261211-v1]
+    paths: ['.github/workflows/usui-public-output-builder-20261211.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/usui-public-output-builder-20261211-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate exact approved public outputs, publish only isolated fixed Git ref
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=31e16eb8c3e17cc9d053dade770dcb958292bb34
+          target=refs/heads/qa/usui-fixed-payload-20261211-v1
+          test "$(git rev-parse HEAD^)" = "$base"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$base"
+          test -z "$(git ls-remote origin "$target")"
+          node scripts/build-usui-public-output-20261211.cjs
+          node scripts/export-c-release-ledger.cjs --check
+          git read-tree "$base"
+          git add -- index.html sengoku-v2-core.js data/c-release/records.csv data/c-release/status.csv data/municipal-representative-release.json sengoku/v2/approved-c-20261210-usui-geo-95.json sengoku/v2/approved-c-20261209-shigisan-red-95.json docs/release-prep/20261211-usui-allowlist.json scripts/usui-release-20261211.py tests/usui-release-20261211.py .github/workflows/usui-release-20261211.yml .github/workflows/usui-release-preflight-20261211.yml
+          python3 - <<'PY'
+          import subprocess
+          expected=set("index.html sengoku-v2-core.js data/c-release/records.csv data/c-release/status.csv data/municipal-representative-release.json sengoku/v2/approved-c-20261210-usui-geo-95.json sengoku/v2/approved-c-20261209-shigisan-red-95.json docs/release-prep/20261211-usui-allowlist.json scripts/usui-release-20261211.py tests/usui-release-20261211.py .github/workflows/usui-release-20261211.yml .github/workflows/usui-release-preflight-20261211.yml".split())
+          actual=set(subprocess.check_output(["git","diff","--cached","--no-renames","--name-only","31e16eb8c3e17cc9d053dade770dcb958292bb34"],text=True).splitlines())
+          assert actual==expected
+          PY
+          tree=$(git write-tree)
+          commit=$(printf '%s\n' 'Prepare isolated Usui yellow v3 normal release; approved 99-file payload; no deployment' | git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit-tree "$tree" -p "$base")
+          test "$(git rev-parse "$commit^")" = "$base"
+          test "$(git rev-parse "$commit:sengoku/v2/approved-c-20261210-usui-geo-95.json")" = fa73ac6957af4751356ff27dc7eecdb0bd3c149a
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$base"
+          test -z "$(git ls-remote origin "$target")"
+          git push origin "$commit:$target"
+          test "$(git ls-remote origin "$target" | cut -f1)" = "$commit"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$base"
+          printf 'USUI_FIXED_ISOLATED_COMMIT %s tree=%s main_unchanged=true grant_issued=false deployment=false\n' "$commit" "$tree"
