@@ -1,0 +1,31 @@
+name: Usui exact commit preflight (read only)
+on:
+  push:
+    branches: [qa/usui-release-20261211-v1]
+    paths:
+      - .github/workflows/usui-release-preflight-20261211.yml
+      - .github/workflows/usui-release-20261211.yml
+      - scripts/usui-release-20261211.py
+      - tests/usui-release-20261211.py
+permissions:
+  contents: read
+  actions: read
+  pages: read
+  deployments: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/usui-release-20261211-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Actual anchor and HTTP readback plus isolated transition tests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/usui-release-20261211.py preflight
