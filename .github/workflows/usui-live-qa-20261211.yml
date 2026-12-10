@@ -1,0 +1,156 @@
+name: Usui live browser and ledger proof (read only)
+on:
+  push:
+    branches: [qa/usui-live-qa-20261211-v1]
+    paths: ['.github/workflows/usui-live-qa-20261211.yml']
+permissions:
+  contents: read
+  pages: read
+  deployments: read
+  actions: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/usui-live-qa-20261211-v1'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3ed878d3678a775f95024f7665ed000f08b24716
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Current successful deployment, exact public bytes and ledger delta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python3 - <<'PY'
+          import importlib.util,sys
+          spec=importlib.util.spec_from_file_location('usui','scripts/usui-release-20261211.py')
+          m=importlib.util.module_from_spec(spec);sys.modules['usui']=m;spec.loader.exec_module(m)
+          old,new=m.read_locks();m.fixed_tree(new);m.ledger();m.route(m.head());m.verify_history_runs()
+          rid=48670313813;job=149594568362;gid='USUI-RELEASE-20261211-073907-v1'
+          r=m.g.api('/actions/runs/'+str(rid))
+          assert r['head_sha']==m.head() and r['head_branch']=='main' and r['actor']['login']==r['triggering_actor']['login']=='kengo-alfa01' and r['display_title']=='usui-release:'+gid and r['event']=='workflow_dispatch' and r['run_attempt']==1 and r['status']=='completed' and r['conclusion']=='success'
+          a=m.g.api('/actions/runs/'+str(rid)+'/attempts/1/jobs?per_page=100')
+          assert a['total_count']==len(a['jobs'])==3 and all(j['conclusion']=='success' for j in a['jobs'])
+          by={j['name']:j for j in a['jobs']};assert by['deploy']['id']==job
+          rows=m.read_history();anchors,inactive=m.check_anchors(rows,m.now(),True)
+          ctx={'run':rid,'sha':m.head(),'run_created':r['created_at'],'package_completed':by['package']['completed_at'],'deploy_started':by['deploy']['started_at'],'deploy_job':job}
+          _,own=m.history_state(rows,'postflight',m.now(),ctx,{'anchors':anchors})
+          assert own['id']==8456978246
+          m.live_check(new)
+          m.route(m.head());assert m.read_history()==rows
+          print('USUI_LIVE_RELEASE_PROOF_PASS deployment8456978246; actual HTTP99/23; ledger2495; one approval delta; no other payload delta')
+          PY
+          node scripts/export-c-release-ledger.cjs --check
+      - name: Pinned public map dependencies for real-browser read-only proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          for f in municipalities prefectures; do
+            curl --fail --location --max-time 45 --silent --show-error "https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/$f.topojson" --output ".qa-assets/$f.topojson"
+          done
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: PC Chromium and iPhone WebKit on actual live Pages (synthetic storage only)
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const fs=require('fs'),a=require('node:assert/strict');
+          const one=(s,x,y)=>{a.equal(s.split(x).length,2,'fixture anchor mismatch');return s.replace(x,y)};
+          const prefix=s=>one(one(s,"origin='http://127.0.0.1:8765'","origin='https://kengo-alfa01.github.io/walked'"),"v2-approved-c-20261207-rights-recovery-95","v2-approved-c-20261210-usui-geo-95");
+          let pin=prefix(fs.readFileSync('tests/ui-pin-priority-20261208.browser.cjs','utf8'));
+          pin=one(pin,"await page.addInitScript(oldId=>{localStorage.setItem(","await page.addInitScript(oldId=>{if(sessionStorage.getItem('usui-live-qa-seeded'))return;sessionStorage.setItem('usui-live-qa-seeded','1');localStorage.setItem('walked_home_base_v1',JSON.stringify('13209'));localStorage.setItem(");
+          pin=one(pin,'a.equal(v.precision,1);','a.equal(v.precision,2);');
+          const target=String.raw`
+            const target=await page.evaluate(()=>{
+              const id='sg2site-a-junkei-shigisan-20261112',s=sengokuV2Catalog.sites.get(id);
+              sitePinSheet.open(s);
+              const sheet=document.querySelector('#sengokuPinSheet'),text=sheet.textContent;
+              const links=[...sheet.querySelectorAll('a[href]')].map(e=>e.getAttribute('href'));
+              const result={row:s.pinApproval.sheetRow,version:s.pinApproval.version,precision:geoPrecision.kind(s),color:SengokuPinDisplay.statusFor(s,SengokuPinApprovedV2),owners:s.personIds.length,relations:[...sengokuV2Catalog.linkSites.values()].filter(x=>x.has(id)).length,
+                notice:['園路未整備の石積みは見学できません','安全な経路','100m接近は不要','立入制限のある場所への接近・経路案内は行いません','CC BY','10.20676/00000456','2026-12-08'].every(v=>text.includes(v)),
+                links:links.length,official:links.some(x=>x.includes('town.heguri.nara.jp')),credit:links.some(x=>x.includes('creativecommons.org/licenses/by/4.0'))};
+              sitePinSheet.close();return result;
+            });
+            a.deepEqual([target.row,target.version,target.precision,target.color,target.owners,target.relations],[4925,'v5','legacy','red',2,4]);
+            a.ok(target.notice&&target.official&&target.credit&&target.links===3);a.equal(await snapshot(),before);
+            console.log('LIVE_TARGET_PASS',JSON.stringify({label,...target}));
+            const usui=await page.evaluate(()=>{
+              const id='sg2site-a-yoshihiro-usui-20261125',s=sengokuV2Catalog.sites.get(id),hid='sg2hist-a-yoshihiro-usui1566-20261125';
+              map.setView([s.point[1],s.point[0]],13,{animate:false});refreshSengokuPins();
+              const same=m=>m.options.geoPrecision==='approximate'&&Math.abs(m.getLatLng().lat-s.point[1])<1e-9&&Math.abs(m.getLatLng().lng-s.point[0])<1e-9;
+              const mm=sengokuPins.getLayers().filter(same),hh=sengokuPinHalos.getLayers().filter(same),m=mm[0],h=hh[0];
+              const shape=mm.length===1&&hh.length===1&&m.getElement().getAttribute('d').includes('Q')&&h.getElement().getAttribute('d').includes('Q')&&m.options.fillColor==='#edb42d'&&h.options.fillColor==='#ffffff';
+              sitePinSheet.open(s);const sheet=document.querySelector('#sengokuPinSheet'),text=sheet.textContent,links=[...sheet.querySelectorAll('a[href]')].map(a=>a.getAttribute('href'));
+              const detail=SengokuV2.pinDetails(s);
+              const notices=['住所等から取得した概略位置です。実際の史跡位置と異なる場合があります。','歴史地名参照点','100m接近は不要','CC BY','10.20676/00000456'].every(v=>text.includes(v))&&!!detail.restriction&&text.includes(detail.restriction);
+              const result={row:s.pinApproval.sheetRow,version:s.pinApproval.version,precision:geoPrecision.kind(s),color:SengokuPinDisplay.statusFor(s,SengokuPinApprovedV2),owners:s.personIds.length,relations:[...sengokuV2Catalog.linkSites.values()].filter(x=>x.has(id)).length,
+               shape,notices,body:sheet.querySelector('.sengoku-pin-history').textContent===s.description,official:!!detail.officialInfoUrl&&links.includes(detail.officialInfoUrl),credit:links.some(x=>x.includes('creativecommons.org/licenses/by/4.0')),source:links.some(x=>x.includes('geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000134300.html')),
+               owner:s.personIds.includes('sg-17496a5d9dfa'),related:sengokuV2Catalog.linkSites.get(hid).has(id),unearned:!ownsSengokuCard(hid)&&!SengokuV2.acquiredPinSiteIds(sengokuV2Catalog,state.visited,sengokuFound).has(id),municipality:s.codes.includes('12212'),danger:!sheet.querySelector('.sps-risk').hidden};
+              sitePinSheet.close();return result;
+            });
+            a.deepEqual([usui.row,usui.version,usui.precision,usui.color,usui.owners,usui.relations],[4937,'v3','approximate','yellow',1,1]);
+            a.ok(usui.shape&&usui.notices&&usui.body&&usui.official&&usui.credit&&usui.source&&usui.owner&&usui.related&&usui.unearned&&usui.municipality&&!usui.danger,JSON.stringify(usui));
+            a.equal(await snapshot(),before);
+            console.log('USUI_TARGET_PASS',JSON.stringify({label,...usui}));
+          `;
+          pin=one(pin,'  const before=await snapshot();','  const before=await snapshot();\n'+target);
+          const restore=String.raw`
+            const prepared=await page.evaluate(()=>{
+              const prev=currentBackup(),visit={first:'2020-01-02',last:'2020-01-02',source:'QA-only'};
+              const incoming=WalkedCore.backupWithHomeBase({'12212':visit},{},{awards:{},selected:null},'13209');
+              const merged=WalkedCore.mergeBackup(prev,WalkedCore.parseBackup(incoming));
+              const already=new Set([...sengokuV2Catalog.histories.values()].filter(h=>h.kind==='place'&&Object.hasOwn(merged.cards,h.historyId)).map(h=>h.personId));
+              const expected=SengokuV2.award(sengokuV2Catalog,merged.visited,merged.cards,already);
+              return {incoming,prev,expected:Object.keys(expected.records).sort(),added:expected.added.length};
+            });
+            a.ok(prepared.added>0);
+            page.on('dialog',d=>d.accept());
+            await page.locator('#restoreFile').setInputFiles({name:'qa-only-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(prepared.incoming))});
+            await page.waitForFunction(()=>Object.hasOwn(state.visited,'12212')&&localStorage.getItem(restoreCheckpointKey)&&!localStorage.getItem(restoreJournalKey),null,{timeout:30000});
+            const verify=()=>page.evaluate(()=>({backup:currentBackup(),checkpoint:JSON.parse(localStorage.getItem(restoreCheckpointKey)),journal:localStorage.getItem(restoreJournalKey),home:homeBaseCode}));
+            const after=await verify();
+            a.deepEqual(Object.keys(after.backup.cards).sort(),prepared.expected);
+            const awarded=await page.evaluate(()=>{
+              const id='sg2site-a-yoshihiro-usui-20261125',s=sengokuV2Catalog.sites.get(id),hid='sg2hist-a-yoshihiro-usui1566-20261125';
+              map.setView([s.point[1],s.point[0]],13,{animate:false});refreshSengokuPins();
+              const h=sengokuPinHalos.getLayers().filter(m=>m.options.geoPrecision==='approximate'&&Math.abs(m.getLatLng().lat-s.point[1])<1e-9&&Math.abs(m.getLatLng().lng-s.point[0])<1e-9);
+              return {history:ownsSengokuCard(hid),site:SengokuV2.acquiredPinSiteIds(sengokuV2Catalog,state.visited,sengokuFound).has(id),blackTriangle:h.length===1&&h[0].options.fillColor==='#151515'&&h[0].getElement().getAttribute('d').includes('Q')};
+            });
+            a.deepEqual(awarded,{history:true,site:true,blackTriangle:true});
+            console.log('USUI_ACQUISITION_PASS',JSON.stringify({label,...awarded}));
+            for(const [k,v] of Object.entries(prepared.prev.cards))a.deepEqual(after.backup.cards[k],v);
+            for(const [k,v] of Object.entries(prepared.prev.visited))a.deepEqual(after.backup.visited[k],v);
+            for(const [k,v] of Object.entries(prepared.prev.titles.awards))a.deepEqual(after.backup.titles.awards[k],v);
+            a.equal(after.home,'13209');a.equal(after.journal,null);a.deepEqual(after.checkpoint.cards,prepared.prev.cards);a.deepEqual(after.checkpoint.visited,prepared.prev.visited);
+            await page.reload({waitUntil:'domcontentloaded'});
+            await page.waitForFunction(()=>sengokuV2Catalog?.version==='v2-approved-c-20261210-usui-geo-95'&&municipalRepData&&Object.hasOwn(state.visited,'12212'),null,{timeout:60000});
+            const reread=await verify();
+            a.ok(await page.evaluate(()=>ownsSengokuCard('sg2hist-a-yoshihiro-usui1566-20261125')&&SengokuV2.acquiredPinSiteIds(sengokuV2Catalog,state.visited,sengokuFound).has('sg2site-a-yoshihiro-usui-20261125')));
+            a.deepEqual(reread.backup.cards,after.backup.cards);a.deepEqual(reread.backup.visited,after.backup.visited);a.deepEqual(reread.backup.titles,after.backup.titles);a.equal(reread.home,after.home);a.equal(reread.journal,null);a.deepEqual(errors,[]);
+            console.log('LIVE_STORAGE_PASS',JSON.stringify({label,added:prepared.added,cards:Object.keys(after.backup.cards).length,visits:Object.keys(after.backup.visited).length,previousKept:true,restoreReload:true,checkpoint:true}));
+          `;
+          pin=one(pin," }finally{await browser.close();}",restore+"\n }finally{await browser.close();}");
+          let geo=prefix(fs.readFileSync('tests/rights-g4-geography.browser.cjs','utf8'));
+          for(const [x,y] of [["x.path==='/town-data/13201.topojson'","x.path==='/walked/town-data/13201.topojson'"],["x.path==='/'+f","x.path==='/walked/'+f"]])geo=one(geo,x,y);
+          fs.writeFileSync('tests/usui-live-pin-storage.browser.cjs',pin);fs.writeFileSync('tests/usui-live-geography.browser.cjs',geo);
+          NODE
+          node --test tests/usui-live-pin-storage.browser.cjs
+          node --test tests/usui-live-geography.browser.cjs
+      - name: Read-only main and candidate preservation
+        if: always()
+        shell: bash
+        run: |
+          git diff --exit-code
+          echo 'LIVE QA ONLY: no publication, no grants, synthetic user records only'
