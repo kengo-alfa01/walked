@@ -1,0 +1,55 @@
+name: Shigisan failed dispatch diagnostic (read only; no deployment)
+on:
+  push:
+    branches: [qa/shigisan-red-failure-diagnostic-20261210-v1]
+    paths: ['.github/workflows/shigisan-red-failure-diagnostic-20261210.yml']
+permissions:
+  contents: read
+  actions: read
+  pages: read
+  deployments: read
+jobs:
+  inspect:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/shigisan-red-failure-diagnostic-20261210-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5e069e49db001803a26c8f678f13d068ae2a126c
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Separate deployment records from actual Pages bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import importlib.util,json
+          spec=importlib.util.spec_from_file_location('gate','scripts/shigisan-red-release-20261210.py')
+          g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g)
+          old,new=g.locks()
+          g.fixed_tree(new)
+          pages=g.api('/pages')
+          main=g.api('/branches/main')['commit']['sha']
+          print('CURRENT_ROUTE',json.dumps({'origin':pages.get('html_url'),'source':pages.get('build_type'),'main':main}))
+          records=g.api('/deployments?environment=github-pages&per_page=10')
+          for d in records:
+              statuses=g.api('/deployments/'+str(d['id'])+'/statuses?per_page=10')
+              print('DEPLOYMENT_RECORD',json.dumps({'id':d['id'],'sha':d.get('sha'),'ref':d.get('ref'),'environment':d.get('environment'),'creator':d.get('creator',{}).get('login'),'created_at':d.get('created_at'),'statuses':[{k:s.get(k) for k in ('state','created_at','environment_url','log_url','target_url')} for s in statuses]}))
+          run=g.api('/actions/runs/48530557741')
+          print('FAILED_RUN',json.dumps({k:run.get(k) for k in ('id','head_sha','event','run_attempt','conclusion','created_at','updated_at')}))
+          try:
+              g.live(old,[g.NEW])
+              print('OLD_BASELINE_LIVE_PASS old 99 exact bytes, exclusions, root; new catalog absent')
+          except Exception as e:
+              print('OLD_BASELINE_LIVE_NOT_CONFIRMED',str(e)[:220])
+              try:
+                  g.live(new)
+                  print('NEW_CANDIDATE_LIVE_PASS new 99 exact bytes and 22 exclusions')
+              except Exception as e:
+                  print('NEW_CANDIDATE_LIVE_NOT_CONFIRMED',str(e)[:220])
+                  raise RuntimeError('Neither fixed baseline nor fixed candidate confirmed; escalate; do not publish')
+          print('DIAGNOSTIC_ONLY no grant change, no deploy, no main modification')
+          PY
