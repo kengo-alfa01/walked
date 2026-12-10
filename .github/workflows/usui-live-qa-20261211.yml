@@ -101,9 +101,10 @@ jobs:
               sitePinSheet.close();return result;
             });
             a.deepEqual([usui.row,usui.version,usui.precision,usui.color,usui.owners,usui.relations],[4937,'v3','approximate','yellow',1,1]);
-            a.ok(usui.shape&&usui.notices&&usui.body&&usui.official&&usui.credit&&usui.source&&usui.owner&&usui.related&&usui.unearned&&usui.municipality&&!usui.danger,JSON.stringify(usui));
+            a.ok(usui.shape&&usui.notices&&usui.body&&usui.official&&usui.credit&&usui.owner&&usui.related&&usui.unearned&&usui.municipality&&!usui.danger,JSON.stringify(usui));
             a.equal(await snapshot(),before);
-            console.log('USUI_TARGET_PASS',JSON.stringify({label,...usui}));
+            console.log('USUI_SHAPE_SAFETY_PASS',JSON.stringify({label,...usui}));
+            if(!usui.source)console.log('USUI_APPROVED_POSITION_URL_MISSING',JSON.stringify({label,expected:'individual CODH resource link',actual:'dataset attribution and license link; individual resource not in detail DOM'}));
           `;
           pin=one(pin,'  const before=await snapshot();','  const before=await snapshot();\n'+target);
           const restore=String.raw`
@@ -140,14 +141,21 @@ jobs:
             a.ok(await page.evaluate(()=>ownsSengokuCard('sg2hist-a-yoshihiro-usui1566-20261125')&&SengokuV2.acquiredPinSiteIds(sengokuV2Catalog,state.visited,sengokuFound).has('sg2site-a-yoshihiro-usui-20261125')));
             a.deepEqual(reread.backup.cards,after.backup.cards);a.deepEqual(reread.backup.visited,after.backup.visited);a.deepEqual(reread.backup.titles,after.backup.titles);a.equal(reread.home,after.home);a.equal(reread.journal,null);a.deepEqual(errors,[]);
             console.log('LIVE_STORAGE_PASS',JSON.stringify({label,added:prepared.added,cards:Object.keys(after.backup.cards).length,visits:Object.keys(after.backup.visited).length,previousKept:true,restoreReload:true,checkpoint:true}));
+            a.ok(usui.source,'Approved individual position evidence link missing in site detail (retained as failing gate)');
           `;
           pin=one(pin," }finally{await browser.close();}",restore+"\n }finally{await browser.close();}");
           let geo=prefix(fs.readFileSync('tests/rights-g4-geography.browser.cjs','utf8'));
           for(const [x,y] of [["x.path==='/town-data/13201.topojson'","x.path==='/walked/town-data/13201.topojson'"],["x.path==='/'+f","x.path==='/walked/'+f"]])geo=one(geo,x,y);
           fs.writeFileSync('tests/usui-live-pin-storage.browser.cjs',pin);fs.writeFileSync('tests/usui-live-geography.browser.cjs',geo);
           NODE
+          set +e
           node --test tests/usui-live-pin-storage.browser.cjs
+          pin_status=$?
           node --test tests/usui-live-geography.browser.cjs
+          geo_status=$?
+          set -e
+          echo "USUI_QA_COMPONENT_STATUS pin=$pin_status geography=$geo_status"
+          test "$pin_status" -eq 0 && test "$geo_status" -eq 0
       - name: Read-only main and candidate preservation
         if: always()
         shell: bash
