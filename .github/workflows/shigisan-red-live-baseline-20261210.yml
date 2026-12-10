@@ -1,0 +1,45 @@
+name: Shigisan red release immediate baseline recheck (read only)
+on:
+  push:
+    branches: [qa/shigisan-red-live-baseline-20261210-v1]
+    paths: ['.github/workflows/shigisan-red-live-baseline-20261210.yml']
+permissions:
+  contents: read
+  pages: read
+  deployments: read
+  actions: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/shigisan-red-live-baseline-20261210-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5e069e49db001803a26c8f678f13d068ae2a126c
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Read-only fixed candidate and current Pages baseline verification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import importlib.util, os
+          spec=importlib.util.spec_from_file_location('gate','scripts/shigisan-red-release-20261210.py')
+          gate=importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(gate)
+          assert gate.head()=='5e069e49db001803a26c8f678f13d068ae2a126c'
+          old,new=gate.locks()
+          gate.fixed_tree(new)
+          gate.route(gate.BASE,gate.BASE)
+          gate.live(old,[gate.NEW])
+          for state in ('in_progress','queued','waiting','requested','pending'):
+              jobs=gate.api('/actions/runs?status='+state+'&per_page=100')
+              assert jobs['total_count']==len(jobs['workflow_runs'])
+              assert all(str(x['id'])==os.environ['GITHUB_RUN_ID'] for x in jobs['workflow_runs']), 'other Actions run active'
+          history=gate.api('/actions/runs?event=workflow_dispatch&head_sha='+gate.head()+'&per_page=100')
+          assert history['total_count']==0 and not history['workflow_runs']
+          print('IMMEDIATE_BASELINE_PASS fixed candidate; 99 live bytes; 21 old exclusions; new catalog absent; no conflicting runs or prior dispatch; no publication')
+          PY
