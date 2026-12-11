@@ -6,6 +6,15 @@ const base='3ed878d3678a775f95024f7665ed000f08b24716';
 const version='v2-approved-c-20261210-usui-geo-95';
 const usui='sg2site-a-yoshihiro-usui-20261125',url='https://geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000134300.html';
 const gitFile=path=>execFileSync('git',['show',base+':'+path],{cwd:root,maxBuffer:20*1024*1024});
+// Fixed department-approved URLs independently recorded from audit X rows 226,227,228,293,296.
+const addedFive=Object.freeze({
+ 'sg2site-a-shinano-zenkoji':{url:'https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000298900.html',pos:1720,body:2698,color:'green',point:[138.187714,36.661549],sourceId:'sg2src-a-shinano-zenkoji-20261108',primary:'https://www.zenkoji.jp/about/'},
+ 'sg2site-a-kai-zenkoji':{url:'https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000088300.html',pos:1721,body:2647,color:'green',point:[138.592606,35.666664],sourceId:'sg2src-a-kai-zenkoji-20261108',primary:'https://www.kai-zenkoji.or.jp/cultural.html'},
+ 'sg2site-a-kenshin-kyoto-gosho':{url:'https://geoshape.ex.nii.ac.jp/nrct-poi/resource/27/270000202000.html',pos:1722,body:2885,color:'yellow',point:[135.762144,35.024098],sourceId:'sg2src-a-kunaicho-gosho-20261108',primary:'https://kyoto-gosho.kunaicho.go.jp/'},
+ 'sg2site-masayuki-yakata':{url:'https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000060500.html',pos:2053,body:3519,color:'green',point:[138.317503,36.431643],sourceId:'sg2src-b-location-286-20261108',primary:'https://ueda-kanko.or.jp/spot/yakataato/'},
+ 'sg2site-sakon-tsubai':{url:'https://geoshape.ex.nii.ac.jp/nrct-poi/resource/26/260000025400.html',pos:2057,body:3312,color:'yellow',point:[135.714679,34.621325],sourceId:'sg2src-b-rule-new-tsubai-20261108',primary:'https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/main10517.html',raw:'https://geoshape.ex.nii.ac.jp/nrct-poi/resource/26/260000025400.html。CODH'}
+});
+const approvedAdditions={...Object.fromEntries(Object.entries(addedFive).map(([id,e])=>[id,e.url])),[usui]:url};
 const json=JSON.parse(gitFile('sengoku/v2/approved-c-20261210-usui-geo-95.json'));
 const loadOld=path=>{const context={module:{exports:{}},URL};vm.runInNewContext(gitFile(path).toString('utf8'),context);return context.module.exports};
 const old=loadOld('sengoku-pin-display.js'),reg=loadOld('sengoku-pin-approved-v2.js');
@@ -24,8 +33,9 @@ const expected=publicSites.map(s=>{
  if(structured.has(s.siteId)){a.equal(r.positionSourceSheetRow,s.pinReview.sourceSheetRow);a.equal(JSON.stringify(r.expectedPoint),JSON.stringify(s.point));}
  const before=[r.officialInfoUrl,...(r.attributions||[]).map(x=>x.url)].filter(Boolean);
  const labels=(r.attributions||[]).map(x=>x.label);
- const hrefs=[...new Set(before.concat(s.siteId===usui?[url]:[]))];
- return {id:s.siteId,structured:structured.has(s.siteId),before,hrefs,labels,position:s.pinReview.positionEvidenceUrl||null,approvalRow:s.pinApproval.sheetRow,approvalVersion:s.pinApproval.version,color:r.accessStatus,notice:structured.has(s.siteId)?r.notice:s.pinReview.restriction,body:structured.has(s.siteId)?r.historyText:s.description};
+ const newHref=approvedAdditions[s.siteId]||null;
+ const hrefs=[...new Set(before.concat(newHref?[newHref]:[]))];
+ return {id:s.siteId,structured:structured.has(s.siteId),before,hrefs,labels,position:addedFive[s.siteId]?.url||s.pinReview.positionEvidenceUrl||null,newHref,approvalRow:s.pinApproval.sheetRow,approvalVersion:s.pinApproval.version,color:r.accessStatus,notice:structured.has(s.siteId)?r.notice:s.pinReview.restriction,body:structured.has(s.siteId)?r.historyText:s.description};
 });
 class Node{
  constructor(tag,text=''){this.tag=tag;this.own=text;this.children=[];}
@@ -53,9 +63,16 @@ test('Fixed prior 554-pin href contract, exact new additions, duplicate rejectio
   if(e.position&&!e.before.includes(e.position)&&e.hrefs.includes(e.position))counts.added++;
   if(e.position&&!e.hrefs.includes(e.position))counts.withheld++;
  }
- a.deepEqual([counts.already,counts.missing,counts.noUrl,counts.added,counts.withheld],[232,321,1,1,320]);
+ a.deepEqual([counts.already,counts.missing,counts.noUrl,counts.added,counts.withheld],[232,321,1,6,315]);
  a.ok(counts.duplicates>0);
  a.ok(hidden.every(s=>View.positionEvidence(s)===null));
+ a.equal(Object.keys(addedFive).length,5);
+ for(const [id,e] of Object.entries(addedFive)){
+  const s=publicSites.find(x=>x.siteId===id);a.ok(s);a.deepEqual([s.pinApproval.sheetRow,s.pinApproval.version,s.approval.sheetRow,s.approval.version,s.pinReview.accessStatus],[e.pos,'v2',e.body,'v3',e.color]);a.deepEqual(s.point,e.point);a.equal(s.pinReview.positionEvidenceUrl,e.raw||e.url);a.ok(s.sourceIds.includes(e.sourceId)&&s.pinReview.positionSourceIds.includes(e.sourceId)&&s.sourceUrls.includes(e.primary));a.equal(View.positionEvidence(s),e.url);
+  const node=View.makePopup(s,Core,doc,reg);a.ok(['日本歴史地名大系','施設・地点項目データセット','CODH','CC BY 4.0','10.20676/00000456'].every(v=>node.textContent.includes(v)),id+' required CODH credit');
+  a.equal(links(node).filter(x=>x===e.url).length,1);if(e.raw)a.ok(!links(node).includes(e.raw));
+ }
+ console.log('CONNECTED5_CONTRACT_PASS 5 exact canonical links; positions/body approvals/credit preserved');
  console.log('SOURCE_LINK_FIXED_CONTRACT_PASS',JSON.stringify({...counts,public:554,hidden:52,structured:18,legacy:536}));
 });
 test('Version-bound link and strict HTTPS reject injection, missing approval, unapproved and private positions',()=>{
@@ -74,6 +91,13 @@ test('Version-bound link and strict HTTPS reject injection, missing approval, un
  const unknown=clone(s);unknown.pinReview.positionEvidenceUrl='https://example.com/unapproved';unknown.sourceUrls.push(unknown.pinReview.positionEvidenceUrl);
  a.ok(!links(View.makePopup(unknown,Core,doc,reg)).includes(unknown.pinReview.positionEvidenceUrl));
  console.log('SOURCE_LINK_REJECTION_PASS',JSON.stringify({badUrls:badUrls.length,approvalMutations:changes.length,structuredFixture:true,unapprovedUrl:true}));
+ const rejected=[x=>x.approval=null,x=>x.approval.sheetRow++,x=>x.approval.version='v4',x=>x.approval.sha256='0'.repeat(64),x=>x.approval.personId='other',x=>x.approval.user='未承認',x=>x.approval.quality='未確認',x=>x.approval.rights='権利保留',x=>x.approval.sourceMatch='不一致',x=>x.pinApproval.sheetRow++,x=>x.pinApproval.sha256='0'.repeat(64),x=>x.pinReview.accessStatus='red',x=>x.pinReview.sourceSheetRow++,x=>x.pinReview.positionEvidenceUrl+='?unapproved=1',x=>x.sourceUrls=[],x=>x.sourceIds=[],x=>x.pinReview.positionSourceIds=[],x=>x.publicPin=false,x=>x.point[0]+=0.0001];
+ for(const [id,e] of Object.entries(addedFive)){
+  const s=publicSites.find(x=>x.siteId===id);
+  for(const mutate of rejected){const bad=clone(s);mutate(bad);a.equal(View.positionEvidence(bad),null,id);}
+  if(e.raw){const bad=clone(s);bad.pinReview.positionEvidenceUrl=e.url;a.equal(View.positionEvidence(bad),null,'raw evidence mutation must fail even though canonical href is fixed');}
+ }
+ console.log('CONNECTED5_REJECTION_PASS '+(5*rejected.length+1)+' negative mutations');
 });
 for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:717}}],['iPhone',webkit,{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:3}]])test('All 554 actual detail DOM hrefs '+label,{timeout:300000},async()=>{
  const browser=await engine.launch({headless:true}),ctx=await browser.newContext(opts),page=await ctx.newPage(),errors=[];
@@ -88,7 +112,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.waitForFunction(v=>sengokuV2Catalog?.version===v&&municipalRepData&&state.prefFeatures.length===47&&window.regionEncyclopedia?.previewArea('13209').status==='open',version,{timeout:60000});
   await page.locator('[data-collection-mode="sengoku"]').click();
   await page.waitForFunction(()=>sengokuPins.getLayers().length===554&&municipalRepUI.markers.length===46);
-  const result=await page.evaluate(({expected,usui,url})=>{
+  const result=await page.evaluate(({expected,addedFive})=>{
    const before=JSON.stringify({...currentBackup(),createdAt:null}),failure=[],seen=new Set();let linksChecked=0,structured=0,legacy=0,missing=0,noUrl=0,positionVisible=0,role=0;
    const check=(ok,message)=>{if(!ok)failure.push(message);};
    for(const e of expected){
@@ -111,7 +135,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
      linksChecked++;
     }
     if(!e.position)noUrl++;else if(hrefs.includes(e.position))positionVisible++;else missing++;
-    if(e.id===usui){const p=sheet.querySelector('.sengoku-pin-position-evidence');check(p?.querySelector('a')?.getAttribute('href')===url&&p.textContent.includes('個別位置根拠'),e.id+' role');role++;}
+    if(e.newHref){const p=sheet.querySelector('.sengoku-pin-position-evidence');check(p?.querySelector('a')?.getAttribute('href')===e.newHref&&p.textContent.includes('個別位置根拠'),e.id+' role');role++;if(addedFive[e.id]){const f=addedFive[e.id];check(s.pinApproval.sheetRow===f.pos&&s.pinApproval.version==='v2'&&s.approval.sheetRow===f.body&&s.approval.version==='v3'&&s.pinReview.accessStatus===f.color&&JSON.stringify(s.point)===JSON.stringify(f.point),e.id+' position/body binding');check(['日本歴史地名大系','施設・地点項目データセット','CODH','CC BY 4.0','10.20676/00000456'].every(v=>t.includes(v)),e.id+' required CODH credit');check(hrefs.includes(f.primary)&&(!f.raw||!hrefs.includes(f.raw)),e.id+' primary/raw URL');}}
     else check(!sheet.querySelector('.sengoku-pin-position-evidence'),e.id+' unapproved role added');
     sitePinSheet.close();
    }
@@ -119,10 +143,10 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
    check(hidden.length===52&&hidden.every(s=>SengokuPinDisplay.positionEvidence(s)===null),'nonpublic position exclusion');
    check(before===JSON.stringify({...currentBackup(),createdAt:null}),'storage changed');
    return {seen:seen.size,linksChecked,structured,legacy,positionVisible,missing,noUrl,role,hidden:hidden.length,failures:failure.slice(0,25),failureCount:failure.length};
-  },{expected,usui,url});
+  },{expected,addedFive});
   console.log('SOURCE_LINK_REAL_DOM_RESULT',JSON.stringify({label,...result}));
   a.equal(result.failureCount,0,JSON.stringify(result.failures));
-  a.deepEqual([result.seen,result.structured,result.legacy,result.positionVisible,result.missing,result.noUrl,result.role,result.hidden],[554,18,536,233,320,1,1,52]);
+  a.deepEqual([result.seen,result.structured,result.legacy,result.positionVisible,result.missing,result.noUrl,result.role,result.hidden],[554,18,536,238,315,1,6,52]);
   // Old regional mode only: representative existing article rendering regression,
   // not a new article-by-article rights or approval audit.
   await page.locator('[data-collection-mode="regional"]').click();
@@ -135,6 +159,6 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
    d.close();return {ok,links:links.length,storage:before===JSON.stringify({...currentBackup(),createdAt:null})};
   });
   a.ok(regional.ok&&regional.storage,JSON.stringify(regional));a.deepEqual(errors,[]);
-  console.log('SOURCE_LINK_REAL_DOM_PASS',JSON.stringify({label,public:554,hidden:52,links:result.linksChecked,positionVisible:233,withheld:320,regionalRegression:regional}));
+  console.log('SOURCE_LINK_REAL_DOM_PASS',JSON.stringify({label,public:554,hidden:52,links:result.linksChecked,positionVisible:238,withheld:315,regionalRegression:regional}));
  }finally{await browser.close();}
 });
