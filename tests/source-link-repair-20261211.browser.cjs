@@ -575,7 +575,7 @@ const addedFive=Object.freeze({
 const json=JSON.parse(gitFile('sengoku/v2/approved-c-20261210-usui-geo-95.json'));
 const loadOld=path=>{const context={module:{exports:{}},URL};vm.runInNewContext(gitFile(path).toString('utf8'),context);return context.module.exports};
 const old=loadOld('sengoku-pin-display.js'),reg=loadOld('sengoku-pin-approved-v2.js');
-const View=require('../sengoku-pin-display.js'),Core=require('../sengoku-v2-core.js');
+const View=require('../sengoku-pin-display.js'),Core=require('../sengoku-v2-core.js'),TextLinks=require('../sengoku-source-links.js');
 const structured=new Set([
 'sg2site-new9-aso-shrine-20261119','sg2site-new9-sagara-grave-20261119','sg2site-new9-oda-castle-20261119','sg2site-new9-ando-wakimoto-20261119','sg2site-new9-sweep-sagara-hitoyoshi-20261120','sg2site-new9-sweep-oda-tsuchiura-20261120','sg2site-new9-sweep-sogo-toramaru-20261120','sg2site-new9-sweep-matsu-todaiji-20261120','sg2site-new9-tozawa-kojoyama-20261119','sg2site-new9-sweep-aso-mifune-20261120','sg2site-new9-sweep-sagara-minamata-20261120','sg2site-new9-sweep-kikkawa-grave-20261120','sg2site-new9-sweep-ando-hiyama-20261120','sg2site-new9-sweep-ando-minato-20261120','sg2site-new9-sweep-aso-hama-20261120','sg2site-a-murakami-katsurao-20261114','sg2site-new9-sweep-sagara-furufumoto-20261120','sg2site-new9-sweep-yamana-fuse-20261120'
 ]);
@@ -1175,7 +1175,8 @@ test('Fixed prior 554-pin href contract, exact new additions, duplicate rejectio
 test('Version-bound link and strict HTTPS reject injection, missing approval, unapproved and private positions',()=>{
  const s=publicSites.find(x=>x.siteId===usui);a.equal(View.positionEvidence(s),url);
  const badUrls=['javascript:alert(1)','data:text/html,hello','http://geoshape.ex.nii.ac.jp/','//geoshape.ex.nii.ac.jp/','https://user:password@geoshape.ex.nii.ac.jp/','https://@geoshape.ex.nii.ac.jp/','https:///geoshape.ex.nii.ac.jp/','https://%67eoshape.ex.nii.ac.jp/','https://127.0.0.1/','https://[::1]/','https://localhost/','https://host.internal/','https://host.local/','https://host.lan/','https://host.test/','https://geoshape.ex.nii.ac.jp:444/','https://geoshape.ex.nii.ac.jp/%0a','https://geoshape.ex.nii.ac.jp/ bad','https://geoshape.ex.nii.ac.jp\\evil'];
- for(const v of badUrls)a.equal(View.safeUrl(v),false,v);
+ for(const v of badUrls){a.equal(View.safeUrl(v),false,v);a.equal(TextLinks.validSourceUrl(v),false,v);}
+ const rawNotes=json.sites.flatMap(x=>x.sourceUrls).filter(u=>/[。；、【】]/u.test(u));a.equal(rawNotes.length,3);for(const u of rawNotes)a.equal(TextLinks.validSourceUrl(u),false);console.log('OTHER_SOURCE_REJECTION_PASS',JSON.stringify({badUrls:badUrls.length,rawNotes:rawNotes.length}));
  a.equal(View.safeUrl(url),true);
  const changes=[x=>x.siteId='unknown',x=>x.publicPin=false,x=>x.rightsReviewed=false,x=>x.locationReviewed=false,x=>x.bStatus='保留',x=>x.pinApproval=null,x=>x.pinApproval.user='未承認',x=>x.pinApproval.quality='未確認',x=>x.pinApproval.rights='権利保留',x=>x.pinApproval.sourceMatch='不一致',x=>x.pinApproval.sheetRow++,x=>x.pinApproval.version='v4',x=>x.pinApproval.sha256='0'.repeat(64),x=>x.pinApproval.personId='other',x=>x.pinReview.sourceSheetRow++,x=>x.pinReview.decision='保留',x=>x.pinReview.positionEvidenceUrl='https://example.com/unapproved',x=>x.pinReview.positionSourceIds=[],x=>x.point[0]+=0.001,x=>x.sourceIds=[],x=>x.sourceUrls=[]];
  for(const mutate of changes){const x=clone(s);mutate(x);a.equal(View.positionEvidence(x),null);}
@@ -1302,12 +1303,13 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
      for(const row of related){const sid=row.dataset.siteId,urls=bySite.get(sid);ck(!!urls,sid+' fixed source');if(!urls)continue;checkAnchors(row,urls,sid+' related');ck(!urls.length||row.textContent.includes('史跡本文出典（個別位置根拠ではありません）'),sid+' related role');relatedCount++;relatedLinks+=hrefs(row).length;}
     }
     for(const k of Object.keys(sengokuFound))delete sengokuFound[k];Object.assign(sengokuFound,saved);
-    for(const p of sengokuV2Catalog.people.values()){if(!countOwned(p.personId))continue;showSengokuPerson({id:p.personId,name:p.name});for(const row of document.querySelectorAll('#sengokuDetail [data-history-id]'))if(!ownsSengokuCard(row.dataset.historyId)){ck(hrefs(row).length===0,row.dataset.historyId+' locked sources');lockedCount++;}break;}
+    const pair=[...byPerson.entries()].find(([,hs])=>hs.length>1&&hs.some(h=>h.urls.length));
+    ck(!!pair,'locked fixture present');if(pair){const [id,hs]=pair,p=sengokuV2Catalog.people.get(id);for(const h of hs)delete sengokuFound[h.id];const earned=hs[0];sengokuFound[earned.id]={at:'2020-01-01T00:00:00.000Z',basis:sengokuV2Catalog.version};showSengokuPerson({id,name:p.name});for(const row of document.querySelectorAll('#sengokuDetail [data-history-id]')){if(row.dataset.historyId===earned.id){checkAnchors(row,earned.urls,earned.id+' earned fixture');continue;}ck(row.textContent.includes('未発見の足跡')&&hrefs(row).length===0,row.dataset.historyId+' locked sources');lockedCount++;}ck(lockedCount===hs.length-1&&lockedCount>0,'locked fixture count');}
    }finally{for(const k of Object.keys(sengokuFound))delete sengokuFound[k];Object.assign(sengokuFound,saved);selectedSengokuPersonId=null;document.querySelector('#sengokuDetail').replaceChildren();refreshSengokuPins();refreshSengokuAreaHighlights();renderSengoku();}
    ck(before===JSON.stringify({...currentBackup(),createdAt:null}),'backup changed');ck(store===storage(),'storage changed');
    return {groups,memberships,groupLinks,historyCount,historyLinks,relatedCount,relatedLinks,lockedCount,errorCount:errors.length,errors:errors.slice(0,25)};
   },{histories,siteSources,offices});
-  console.log('SOURCE_OTHER_DOM_RESULT',JSON.stringify({label,...other}));a.equal(other.errorCount,0,JSON.stringify(other.errors));a.equal(other.groups,46);a.equal(other.memberships,52);a.equal(other.groupLinks,92);a.equal(other.historyCount,1699);a.equal(other.historyLinks,histories.reduce((n,x)=>n+x.urls.length,0));a.ok(other.relatedCount>0);console.log('SOURCE_OTHER_DOM_PASS',JSON.stringify({label,...other}));
+  console.log('SOURCE_OTHER_DOM_RESULT',JSON.stringify({label,...other}));a.equal(other.errorCount,0,JSON.stringify(other.errors));a.equal(other.groups,46);a.equal(other.memberships,52);a.equal(other.groupLinks,92);a.equal(other.historyCount,1699);a.equal(other.historyLinks,histories.reduce((n,x)=>n+x.urls.length,0));a.equal(other.relatedCount,103);a.ok(other.lockedCount>0);console.log('SOURCE_OTHER_DOM_PASS',JSON.stringify({label,...other}));
   // Old regional mode only: representative existing article rendering regression,
   // not a new article-by-article rights or approval audit.
   await page.locator('[data-collection-mode="regional"]').click();
