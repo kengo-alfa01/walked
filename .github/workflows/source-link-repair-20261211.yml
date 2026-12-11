@@ -1,7 +1,7 @@
-name: Five connected source links isolated DOM and full regression (read only)
+name: Integrated approved source links all-site DOM and full regression (read only)
 on:
   push:
-    branches: [qa/source-link-connected5-20261211-v1]
+    branches: [qa/source-link-integrated-20261211-v1]
     paths:
       - .github/workflows/source-link-repair-20261211.yml
       - tests/source-link-repair-20261211.browser.cjs
@@ -12,7 +12,7 @@ permissions:
   actions: read
 jobs:
   verify:
-    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/source-link-connected5-20261211-v1'
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/source-link-integrated-20261211-v1'
     runs-on: ubuntu-24.04
     container:
       image: mcr.microsoft.com/playwright:v1.56.1-noble
@@ -57,7 +57,7 @@ jobs:
           assert actual==changed
           assert set(str(p.relative_to(stage)) for p in stage.rglob('*') if p.is_file())=={e['path'] for e in out}
           assert not set(excluded)&{e['path'] for e in out}
-          result={'schema':'SOURCE-LINK-CONNECTED5-QA-v1','baseMain':base,'candidateCommit':os.environ['GITHUB_SHA'],'changedPaths':sorted(changed),'files':out,'excluded':excluded,'required':lock['required'],'publicationAuthorized':False}
+          result={'schema':'SOURCE-LINK-INTEGRATED-QA-v1','baseMain':base,'candidateCommit':os.environ['GITHUB_SHA'],'changedPaths':sorted(changed),'files':out,'excluded':excluded,'required':lock['required'],'publicationAuthorized':False}
           b=json.dumps(result,ensure_ascii=False,separators=(',',':')).encode()
           proof=pathlib.Path(os.environ['RUNNER_TEMP'])/'source-link-manifest.json';proof.write_bytes(b)
           print('SOURCE_LINK_STAGE_PASS 99 exact paths; 2 changed renderer/cache; 97 unchanged; 23 excluded; no data/approval/CSV changes')
