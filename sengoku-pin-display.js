@@ -2674,7 +2674,7 @@
    for(const kind of kinds){const name=kind==='poi'?'施設・地点項目データセット':'地名項目データセット',doi=kind==='poi'?'10.20676/00000456':'10.20676/00000448';
     if(!['日本歴史地名大系',name,'CODH','CC BY 4.0',doi].every(v=>popup.textContent.includes(v)))field('出典・ライセンス帰属：','『日本歴史地名大系』'+name+'（CODH作成、CC BY 4.0、doi:'+doi+'）','sengoku-pin-attribution');
    }
-   if(![...seen.keys()].some(u=>new RegExp("^https://creativecommons\\\\.org/licenses/by/4\\\\.0/(?:deed(?:\\\\.[a-zA-Z-]+)?|legalcode(?:\\\\.[a-zA-Z-]+)?)?$").test(u))){const line=document.createElement('p');line.className='sengoku-pin-attribution';appendLink(line,LICENSE_URL,'CC BY 4.0 利用条件');popup.append(line);}
+   if(![...seen.keys()].some(u=>new RegExp("^https://creativecommons\\.org/licenses/by/4\\.0/(?:deed(?:\\.[a-zA-Z-]+)?|legalcode(?:\\.[a-zA-Z-]+)?)?$").test(u))){const line=document.createElement('p');line.className='sengoku-pin-attribution';appendLink(line,LICENSE_URL,'CC BY 4.0 利用条件');popup.append(line);}
   }
   const note=document.createElement('p');note.className='pin-caution';
   const isRestricted=statusFor(site,registry)==='red';

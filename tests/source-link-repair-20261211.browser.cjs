@@ -1117,7 +1117,7 @@ const expected=publicSites.map(s=>{
  const kinds=[...new Set([spec.credit,fix?.credit?'poi':null,(r.attributions||[]).some(a=>a.label.includes('CODH')&&a.label.includes('10.20676/00000456'))?'poi':null,(r.attributions||[]).some(a=>a.label.includes('CODH')&&a.label.includes('10.20676/00000448'))?'name':null].filter(Boolean))];
  const needsLicense=kinds.length>0;
  const hrefs=[...new Set(before.filter(u=>!(fix?.mode==='drop'&&u===target)).map(u=>spec.replace===u?newHref:u).concat(newHref?[newHref]:[]))];
- if(needsLicense&&!hrefs.some(u=>new RegExp("^https://creativecommons\\\\.org/licenses/by/4\\\\.0/(?:deed(?:\\\\.[a-zA-Z-]+)?|legalcode(?:\\\\.[a-zA-Z-]+)?)?$").test(u)))hrefs.push(licenseUrl);
+ if(needsLicense&&!hrefs.some(u=>new RegExp("^https://creativecommons\\.org/licenses/by/4\\.0/(?:deed(?:\\.[a-zA-Z-]+)?|legalcode(?:\\.[a-zA-Z-]+)?)?$").test(u)))hrefs.push(licenseUrl);
  for(const k of kinds)labels.push('日本歴史地名大系',k==='poi'?'施設・地点項目データセット':'地名項目データセット','CODH','CC BY 4.0',k==='poi'?'10.20676/00000456':'10.20676/00000448');
  return {fix,target,needsLicense,id:s.siteId,structured:structured.has(s.siteId),before,hrefs,labels,position:s.pinReview.positionEvidenceUrl||null,newHref,spec,approvalRow:s.pinApproval.sheetRow,approvalVersion:s.pinApproval.version,color:r.accessStatus,notice:structured.has(s.siteId)?r.notice:s.pinReview.restriction,body:structured.has(s.siteId)?r.historyText:s.description};
 });
@@ -1155,9 +1155,9 @@ test('Fixed prior 554-pin href contract, exact new additions, duplicate rejectio
     a.ok(['日本歴史地名大系',name,'CODH','CC BY 4.0',doi].every(v=>after.textContent.includes(v)),s.siteId+' CODH credit');counts.credit++;}
   }else if(e.position&&e.hrefs.includes(e.position))counts.legacyLinks++;
   if(e.fix){if(e.fix.mode==='drop')a.ok(!links(after).includes(e.target),s.siteId+' forbidden old anchor');else a.equal(links(after).filter(u=>u===e.target).length,1,s.siteId+' retained one anchor');}
-  if(e.needsLicense)a.equal(links(after).filter(u=>new RegExp("^https://creativecommons\\\\.org/licenses/by/4\\\\.0/(?:deed(?:\\\\.[a-zA-Z-]+)?|legalcode(?:\\\\.[a-zA-Z-]+)?)?$").test(u)).length,1,s.siteId+' license anchor');
+  if(e.needsLicense)a.equal(links(after).filter(u=>new RegExp("^https://creativecommons\\.org/licenses/by/4\\.0/(?:deed(?:\\.[a-zA-Z-]+)?|legalcode(?:\\.[a-zA-Z-]+)?)?$").test(u)).length,1,s.siteId+' license anchor');
  }
- a.deepEqual(counts,{X:487,Y:11,hold:19,excluded:36,tano:1,duplicates:86,addedX:294,addedY:5,replaced:1,existingX:192,existingY:6,links:1297,legacyLinks:5,credit:245});
+ a.deepEqual(counts,{X:487,Y:11,hold:19,excluded:36,tano:1,duplicates:86,addedX:294,addedY:5,replaced:1,existingX:192,existingY:6,links:1211,legacyLinks:5,credit:245});
  a.equal(Object.keys(residual37).length,37);a.equal(Object.keys(receipt18).length,18);
  a.equal(Object.values(residual37).filter(x=>x.mode==='drop').length,28);
  console.log('RESIDUAL37_AND_RECEIPT18_CONTRACT_PASS');
@@ -1239,8 +1239,8 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
      linksChecked++;
     }
     if(e.fix){if(e.fix.mode==='drop')check(!hrefs.includes(e.target),e.id+' forbidden legacy anchor');else{const matching=anchors.filter(a=>a.getAttribute('href')===e.target);check(matching.length===1,e.id+' preserved role anchor');if(e.fix.mode==='label')check(matching[0]?.textContent===e.fix.label,e.id+' explicit guide role');}}
-    if(e.needsLicense){check(hrefs.filter(u=>new RegExp("^https://creativecommons\\\\.org/licenses/by/4\\\\.0/(?:deed(?:\\\\.[a-zA-Z-]+)?|legalcode(?:\\\\.[a-zA-Z-]+)?)?$").test(u)).length===1,e.id+' exact license link');licenseCount++;}
-    if(e.fix)residualProof.push({row:e.fix.row,id:e.id,mode:e.fix.mode,targetAnchors:hrefs.filter(u=>u===e.target).length,label:anchors.find(a=>a.getAttribute('href')===e.target)?.textContent||null,licenseRequired:e.needsLicense,licensePresent:hrefs.some(u=>new RegExp("^https://creativecommons\\\\.org/licenses/by/4\\\\.0/(?:deed(?:\\\\.[a-zA-Z-]+)?|legalcode(?:\\\\.[a-zA-Z-]+)?)?$").test(u))});
+    if(e.needsLicense){check(hrefs.filter(u=>new RegExp("^https://creativecommons\\.org/licenses/by/4\\.0/(?:deed(?:\\.[a-zA-Z-]+)?|legalcode(?:\\.[a-zA-Z-]+)?)?$").test(u)).length===1,e.id+' exact license link');licenseCount++;}
+    if(e.fix)residualProof.push({row:e.fix.row,id:e.id,mode:e.fix.mode,targetAnchors:hrefs.filter(u=>u===e.target).length,label:anchors.find(a=>a.getAttribute('href')===e.target)?.textContent||null,licenseRequired:e.needsLicense,licensePresent:hrefs.some(u=>new RegExp("^https://creativecommons\\.org/licenses/by/4\\.0/(?:deed(?:\\.[a-zA-Z-]+)?|legalcode(?:\\.[a-zA-Z-]+)?)?$").test(u))});
     const spec=e.spec,px=sheet.querySelector('.sengoku-pin-position-evidence'),gy=sheet.querySelector('.sengoku-pin-general-evidence');
     check(s.approval.sheetRow===spec.body&&s.approval.version===spec.bodyVersion&&s.pinApproval.sheetRow===spec.pos&&s.pinApproval.version===spec.posVersion,e.id+' both version bindings');
     if(spec.role==='X'||spec.role==='Y'){
@@ -1266,7 +1266,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   },{expected,addedFive});
   console.log('SOURCE_LINK_REAL_DOM_RESULT',JSON.stringify({label,...result}));
   a.equal(result.failureCount,0,JSON.stringify(result.failures));
-  a.deepEqual([result.seen,result.linksChecked,result.structured,result.legacy,result.xCount,result.yCount,result.holdCount,result.excludedCount,result.tanoCount,result.credits,result.legacyLinks.length,result.hidden],[554,1297,18,536,487,11,19,36,1,245,5,52]);
+  a.deepEqual([result.seen,result.linksChecked,result.structured,result.legacy,result.xCount,result.yCount,result.holdCount,result.excludedCount,result.tanoCount,result.credits,result.legacyLinks.length,result.hidden],[554,1211,18,536,487,11,19,36,1,245,5,52]);
   a.equal(result.licenseCount,294);a.equal(result.residualProof.length,37);a.equal(result.residualProof.filter(x=>x.mode==='drop'&&x.targetAnchors===0).length,28);
   console.log('RESIDUAL37_ROLE_PROOF',JSON.stringify({label,rows:result.residualProof}));
   console.log('CODH_LICENSE_EXACT_PASS',JSON.stringify({label,sites:result.licenseCount}));
