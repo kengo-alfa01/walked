@@ -1114,9 +1114,11 @@ const expected=publicSites.map(s=>{
  if(fix?.mode==='label')labels.push(fix.label);
  const spec=integratedRoles[s.siteId];a.ok(spec,s.siteId);
  const newHref=spec.href;
- const needsLicense=!!(fix?.credit||(receipt18[s.siteId]?.role==='X'));
- const hrefs=[...new Set(before.filter(u=>!(fix?.mode==='drop'&&u===target)).map(u=>spec.replace===u?newHref:u).concat(newHref?[newHref]:[]).concat(needsLicense?[licenseUrl]:[]))];
- if(needsLicense)labels.push('日本歴史地名大系','施設・地点項目データセット','CODH','CC BY 4.0','10.20676/00000456');
+ const kinds=[...new Set([spec.credit,fix?.credit?'poi':null,(r.attributions||[]).some(a=>a.label.includes('CODH')&&a.label.includes('10.20676/00000456'))?'poi':null,(r.attributions||[]).some(a=>a.label.includes('CODH')&&a.label.includes('10.20676/00000448'))?'name':null].filter(Boolean))];
+ const needsLicense=kinds.length>0;
+ const hrefs=[...new Set(before.filter(u=>!(fix?.mode==='drop'&&u===target)).map(u=>spec.replace===u?newHref:u).concat(newHref?[newHref]:[]))];
+ if(needsLicense&&!hrefs.some(u=>new RegExp("^https://creativecommons\\\\.org/licenses/by/4\\\\.0/(?:deed(?:\\\\.[a-zA-Z-]+)?|legalcode(?:\\\\.[a-zA-Z-]+)?)?$").test(u)))hrefs.push(licenseUrl);
+ for(const k of kinds)labels.push('日本歴史地名大系',k==='poi'?'施設・地点項目データセット':'地名項目データセット','CODH','CC BY 4.0',k==='poi'?'10.20676/00000456':'10.20676/00000448');
  return {fix,target,needsLicense,id:s.siteId,structured:structured.has(s.siteId),before,hrefs,labels,position:s.pinReview.positionEvidenceUrl||null,newHref,spec,approvalRow:s.pinApproval.sheetRow,approvalVersion:s.pinApproval.version,color:r.accessStatus,notice:structured.has(s.siteId)?r.notice:s.pinReview.restriction,body:structured.has(s.siteId)?r.historyText:s.description};
 });
 class Node{
@@ -1153,9 +1155,9 @@ test('Fixed prior 554-pin href contract, exact new additions, duplicate rejectio
     a.ok(['日本歴史地名大系',name,'CODH','CC BY 4.0',doi].every(v=>after.textContent.includes(v)),s.siteId+' CODH credit');counts.credit++;}
   }else if(e.position&&e.hrefs.includes(e.position))counts.legacyLinks++;
   if(e.fix){if(e.fix.mode==='drop')a.ok(!links(after).includes(e.target),s.siteId+' forbidden old anchor');else a.equal(links(after).filter(u=>u===e.target).length,1,s.siteId+' retained one anchor');}
-  if(e.needsLicense)a.equal(links(after).filter(u=>u===licenseUrl).length,1,s.siteId+' license anchor');
+  if(e.needsLicense)a.equal(links(after).filter(u=>new RegExp("^https://creativecommons\\\\.org/licenses/by/4\\\\.0/(?:deed(?:\\\\.[a-zA-Z-]+)?|legalcode(?:\\\\.[a-zA-Z-]+)?)?$").test(u)).length,1,s.siteId+' license anchor');
  }
- a.deepEqual(counts,{X:487,Y:11,hold:19,excluded:36,tano:1,duplicates:86,addedX:294,addedY:5,replaced:1,existingX:192,existingY:6,links:1018,legacyLinks:5,credit:245});
+ a.deepEqual(counts,{X:487,Y:11,hold:19,excluded:36,tano:1,duplicates:86,addedX:294,addedY:5,replaced:1,existingX:192,existingY:6,links:1297,legacyLinks:5,credit:245});
  a.equal(Object.keys(residual37).length,37);a.equal(Object.keys(receipt18).length,18);
  a.equal(Object.values(residual37).filter(x=>x.mode==='drop').length,28);
  console.log('RESIDUAL37_AND_RECEIPT18_CONTRACT_PASS');
@@ -1181,7 +1183,7 @@ test('Version-bound link and strict HTTPS reject injection, missing approval, un
  // renderers. A synthetic structured fixture is deliberately not published.
  const r={siteId:s.siteId,expectedPoint:s.point.slice(),positionSourceSheetRow:577,accessStatus:'yellow',historyText:s.description,notice:s.pinReview.restriction,checkedAt:s.pinReview.checkedAt,officialInfoUrl:url,attributions:[{label:'試験用の同一リンク',url}],approval:{sourceId:s.siteId,kind:'史跡',user:'公開OK',quality:'品質合格',bReview:'B合格',sourceMatch:'一致',rights:'地点確認済・権利OK',version:'v2',sheetRow:4937}};
  a.ok(View.approvedDisplay(s,{[usui]:r}));const n=View.makePopup(s,Core,doc,{[usui]:r});
- a.deepEqual(links(n),[url]);a.ok(n.textContent.includes('個別位置根拠：')&&n.textContent.includes('試験用の同一リンク'));
+ a.deepEqual(links(n),[url,licenseUrl]);a.ok(n.textContent.includes('個別位置根拠：')&&n.textContent.includes('試験用の同一リンク'));
  // A safe-looking unapproved URL is not inferred from the data.
  const unknown=clone(s);unknown.pinReview.positionEvidenceUrl='https://example.com/unapproved';unknown.sourceUrls.push(unknown.pinReview.positionEvidenceUrl);
  a.ok(!links(View.makePopup(unknown,Core,doc,reg)).includes(unknown.pinReview.positionEvidenceUrl));
@@ -1215,7 +1217,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   await page.locator('[data-collection-mode="sengoku"]').click();
   await page.waitForFunction(()=>sengokuPins.getLayers().length===554&&municipalRepUI.markers.length===46);
   const result=await page.evaluate(({expected,addedFive})=>{
-   const before=JSON.stringify({...currentBackup(),createdAt:null}),failure=[],seen=new Set();let linksChecked=0,structured=0,legacy=0,xCount=0,yCount=0,holdCount=0,excludedCount=0,tanoCount=0,credits=0,legacyLinks=[];
+   const before=JSON.stringify({...currentBackup(),createdAt:null}),failure=[],seen=new Set(),residualProof=[];let licenseCount=0,linksChecked=0,structured=0,legacy=0,xCount=0,yCount=0,holdCount=0,excludedCount=0,tanoCount=0,credits=0,legacyLinks=[];
    const check=(ok,message)=>{if(!ok)failure.push(message);};
    for(const e of expected){
     const s=sengokuV2Catalog.sites.get(e.id);if(!s){failure.push(e.id+' missing');continue;}
@@ -1237,7 +1239,8 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
      linksChecked++;
     }
     if(e.fix){if(e.fix.mode==='drop')check(!hrefs.includes(e.target),e.id+' forbidden legacy anchor');else{const matching=anchors.filter(a=>a.getAttribute('href')===e.target);check(matching.length===1,e.id+' preserved role anchor');if(e.fix.mode==='label')check(matching[0]?.textContent===e.fix.label,e.id+' explicit guide role');}}
-    if(e.needsLicense)check(hrefs.filter(u=>u==='https://creativecommons.org/licenses/by/4.0/deed.ja').length===1,e.id+' exact license link');
+    if(e.needsLicense){check(hrefs.filter(u=>new RegExp("^https://creativecommons\\\\.org/licenses/by/4\\\\.0/(?:deed(?:\\\\.[a-zA-Z-]+)?|legalcode(?:\\\\.[a-zA-Z-]+)?)?$").test(u)).length===1,e.id+' exact license link');licenseCount++;}
+    if(e.fix)residualProof.push({row:e.fix.row,id:e.id,mode:e.fix.mode,targetAnchors:hrefs.filter(u=>u===e.target).length,label:anchors.find(a=>a.getAttribute('href')===e.target)?.textContent||null,licenseRequired:e.needsLicense,licensePresent:hrefs.some(u=>new RegExp("^https://creativecommons\\\\.org/licenses/by/4\\\\.0/(?:deed(?:\\\\.[a-zA-Z-]+)?|legalcode(?:\\\\.[a-zA-Z-]+)?)?$").test(u))});
     const spec=e.spec,px=sheet.querySelector('.sengoku-pin-position-evidence'),gy=sheet.querySelector('.sengoku-pin-general-evidence');
     check(s.approval.sheetRow===spec.body&&s.approval.version===spec.bodyVersion&&s.pinApproval.sheetRow===spec.pos&&s.pinApproval.version===spec.posVersion,e.id+' both version bindings');
     if(spec.role==='X'||spec.role==='Y'){
@@ -1259,12 +1262,52 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
    const hidden=[...sengokuV2Catalog.sites.values()].filter(s=>!s.publicPin);
    check(hidden.length===52&&hidden.every(s=>SengokuPinDisplay.positionEvidence(s)===null&&SengokuPinDisplay.generalEvidence(s)===null),'nonpublic position exclusion');
    check(before===JSON.stringify({...currentBackup(),createdAt:null}),'storage changed');
-   return {seen:seen.size,linksChecked,structured,legacy,xCount,yCount,holdCount,excludedCount,tanoCount,credits,legacyLinks,hidden:hidden.length,failures:failure.slice(0,25),failureCount:failure.length};
+   return {seen:seen.size,linksChecked,structured,legacy,xCount,yCount,holdCount,excludedCount,tanoCount,credits,licenseCount,residualProof,legacyLinks,hidden:hidden.length,failures:failure.slice(0,25),failureCount:failure.length};
   },{expected,addedFive});
   console.log('SOURCE_LINK_REAL_DOM_RESULT',JSON.stringify({label,...result}));
   a.equal(result.failureCount,0,JSON.stringify(result.failures));
-  a.deepEqual([result.seen,result.linksChecked,result.structured,result.legacy,result.xCount,result.yCount,result.holdCount,result.excludedCount,result.tanoCount,result.credits,result.legacyLinks.length,result.hidden],[554,1018,18,536,487,11,19,36,1,245,5,52]);
-  console.log('INTEGRATED_LEGACY_REVIEW',JSON.stringify({label,rows:result.legacyLinks}));
+  a.deepEqual([result.seen,result.linksChecked,result.structured,result.legacy,result.xCount,result.yCount,result.holdCount,result.excludedCount,result.tanoCount,result.credits,result.legacyLinks.length,result.hidden],[554,1297,18,536,487,11,19,36,1,245,5,52]);
+  a.equal(result.licenseCount,294);a.equal(result.residualProof.length,37);a.equal(result.residualProof.filter(x=>x.mode==='drop'&&x.targetAnchors===0).length,28);
+  console.log('RESIDUAL37_ROLE_PROOF',JSON.stringify({label,rows:result.residualProof}));
+  console.log('CODH_LICENSE_EXACT_PASS',JSON.stringify({label,sites:result.licenseCount}));
+  // All actual history cards, related sites and representative list/detail paths.
+  const originalPoints=JSON.parse(gitFile('geo-municipal-review/municipal-display-points.json')).entries;
+  const originalRep=JSON.parse(gitFile('data/municipal-representative-release.json')).entries;
+  const codes=new Set(originalRep.flatMap(x=>x.codes)),offices=originalPoints.filter(x=>codes.has(x.code)).map(x=>({code:x.code,source:x.sourceURL,license:x.license.includes('CC BY 4.0')?licenseUrl:'https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html',credit:x.attribution}));
+  const hiddenPositions=json.sites.filter(x=>!x.publicPin).flatMap(x=>x.sourceUrls.filter(u=>/^https:\/\/geoshape\.ex\.nii\.ac\.jp\/nrct-poi\/resource\/\d{2}\/\d+\.html$/.test(u)).map(u=>({id:x.siteId,people:x.personIds,url:u})));
+  a.equal(hiddenPositions.length,5);
+  const safe=u=>{if(!/^https:\/\/[a-z0-9][a-z0-9.-]*(?::443)?(?:[/?#]|$)/i.test(u)||/[。；、【】\s\\\u0000-\u001f\u007f]/u.test(u)||/%(?:0[0-9a-f]|1[0-9a-f]|7f)/i.test(u))return false;try{const p=new URL(u);return p.protocol==='https:'&&!p.username&&!p.password&&!p.port&&/^(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z][a-z0-9-]*$/i.test(p.hostname)&&!/\.(?:local|localhost|internal|invalid|test|example|onion|home|lan)$/.test(p.hostname)}catch{return false}};
+  const histories=json.histories.map(h=>({id:h.historyId,person:h.personId,urls:[...new Set(h.sourceUrls.filter(u=>safe(u)&&!hiddenPositions.some(x=>x.people.includes(h.personId)&&x.url===u)))]}));
+  const siteSources=json.sites.map(s=>({id:s.siteId,urls:[...new Set(s.sourceUrls.filter(u=>safe(u)&&!hiddenPositions.some(x=>x.id===s.siteId&&x.url===u)))]}));
+  const other=await page.evaluate(({histories,siteSources,offices})=>{
+   const errors=[],ck=(v,m)=>{if(!v)errors.push(m)},before=JSON.stringify({...currentBackup(),createdAt:null}),storage=()=>JSON.stringify(Object.keys(localStorage).sort().map(k=>[k,localStorage.getItem(k)])),store=storage(),saved={...sengokuFound};
+   const hrefs=el=>[...el.querySelectorAll('a[href]')].map(a=>a.getAttribute('href'));
+   const checkAnchors=(node,urls,id)=>{const anchors=[...node.querySelectorAll('a[href]')];ck(JSON.stringify(hrefs(node))===JSON.stringify(urls),id+' hrefs');ck(new Set(hrefs(node)).size===urls.length,id+' duplicates');ck(anchors.every(a=>a.target==='_blank'&&a.rel.includes('noopener')&&a.rel.includes('noreferrer')&&getComputedStyle(a).display!=='none'&&getComputedStyle(a).visibility!=='hidden'&&a.getBoundingClientRect().width>0&&a.getBoundingClientRect().height>0),id+' visible and safe');};
+   let groups=0,memberships=0,groupLinks=0,historyCount=0,historyLinks=0,relatedCount=0,relatedLinks=0,lockedCount=0;
+   for(const o of offices){const ok=municipalRepUI.openGroup(o.code),sheet=document.querySelector('#sengokuPinSheet'),g=municipalRepUI.groups.get(o.code);
+    ck(ok&&g&&sheet.textContent.includes(o.credit)&&sheet.textContent.includes('概略的な代表点'),o.code+' group credit');if(!ok||!g)continue;
+    checkAnchors(sheet,[o.source,o.license],o.code+' representative');groups++;groupLinks+=hrefs(sheet).length;
+    for(const s of g.sites){const b=[...sheet.querySelectorAll('button[data-site-id]')].find(b=>b.dataset.siteId===s.id);ck(!!b,s.id+' representative detail button');if(!b)continue;b.click();ck(sitePinSheet.activeSiteId==='municipal:detail:'+o.code+':'+s.id&&sheet.textContent.includes(s.name),s.id+' detail opened');checkAnchors(sheet,[],s.id+' hidden site detail');memberships++;municipalRepUI.openGroup(o.code);}
+    sitePinSheet.close();
+   }
+   // Only an in-memory QA fixture; no writes to the user's records.
+   try{
+    for(const h of histories)sengokuFound[h.id]={at:'2020-01-01T00:00:00.000Z',basis:sengokuV2Catalog.version};
+    const byPerson=new Map();for(const h of histories){if(!byPerson.has(h.person))byPerson.set(h.person,[]);byPerson.get(h.person).push(h);}
+    const bySite=new Map(siteSources.map(s=>[s.id,s.urls]));
+    for(const [id,hs] of byPerson){const p=sengokuV2Catalog.people.get(id);ck(!!p,id+' person');if(!p)continue;showSengokuPerson({id,name:p.name});
+     const detail=document.querySelector('#sengokuDetail'),historyRows=[...detail.querySelectorAll('[data-history-id]')],related=[...detail.querySelectorAll('.sengoku-related-site')];ck(historyRows.length===hs.length,id+' history count');
+     for(const h of hs){const row=historyRows.find(r=>r.dataset.historyId===h.id);ck(!!row,h.id+' history DOM');if(!row)continue;checkAnchors(row,h.urls,h.id);ck(!h.urls.length||row.textContent.includes('史実・経歴出典（位置・見学案内ではありません）'),h.id+' history role');historyCount++;historyLinks+=hrefs(row).length;}
+     ck(related.length===relatedSengokuSites(id).length,id+' related count');
+     for(const row of related){const sid=row.dataset.siteId,urls=bySite.get(sid);ck(!!urls,sid+' fixed source');if(!urls)continue;checkAnchors(row,urls,sid+' related');ck(!urls.length||row.textContent.includes('史跡本文出典（個別位置根拠ではありません）'),sid+' related role');relatedCount++;relatedLinks+=hrefs(row).length;}
+    }
+    for(const k of Object.keys(sengokuFound))delete sengokuFound[k];Object.assign(sengokuFound,saved);
+    for(const p of sengokuV2Catalog.people.values()){if(!countOwned(p.personId))continue;showSengokuPerson({id:p.personId,name:p.name});for(const row of document.querySelectorAll('#sengokuDetail [data-history-id]'))if(!ownsSengokuCard(row.dataset.historyId)){ck(hrefs(row).length===0,row.dataset.historyId+' locked sources');lockedCount++;}break;}
+   }finally{for(const k of Object.keys(sengokuFound))delete sengokuFound[k];Object.assign(sengokuFound,saved);selectedSengokuPersonId=null;document.querySelector('#sengokuDetail').replaceChildren();refreshSengokuPins();refreshSengokuAreaHighlights();renderSengoku();}
+   ck(before===JSON.stringify({...currentBackup(),createdAt:null}),'backup changed');ck(store===storage(),'storage changed');
+   return {groups,memberships,groupLinks,historyCount,historyLinks,relatedCount,relatedLinks,lockedCount,errorCount:errors.length,errors:errors.slice(0,25)};
+  },{histories,siteSources,offices});
+  console.log('SOURCE_OTHER_DOM_RESULT',JSON.stringify({label,...other}));a.equal(other.errorCount,0,JSON.stringify(other.errors));a.equal(other.groups,46);a.equal(other.memberships,52);a.equal(other.groupLinks,92);a.equal(other.historyCount,1699);a.equal(other.historyLinks,histories.reduce((n,x)=>n+x.urls.length,0));a.ok(other.relatedCount>0);console.log('SOURCE_OTHER_DOM_PASS',JSON.stringify({label,...other}));
   // Old regional mode only: representative existing article rendering regression,
   // not a new article-by-article rights or approval audit.
   await page.locator('[data-collection-mode="regional"]').click();

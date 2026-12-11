@@ -38,8 +38,8 @@ jobs:
           def sha(b):return hashlib.sha256(b).hexdigest()
           assert git('rev-parse','HEAD').decode().strip()==os.environ['GITHUB_SHA']
           assert git('rev-parse','origin/main').decode().strip()==base
-          changed={'index.html','sengoku-pin-display.js'}
-          qa={'.github/workflows/source-link-repair-20261211.yml','tests/source-link-repair-20261211.browser.cjs'}
+          changed={'index.html','sengoku-pin-display.js','sengoku-source-links.js','municipal-representative-pins.js'}
+          qa={'.github/workflows/source-link-repair-20261211.yml','tests/source-link-repair-20261211.browser.cjs','tests/source-link-contract-20261211.json','scripts/verify-source-link-contract-20261211.cjs'}
           assert set(git('diff','--name-only',base,'HEAD').decode().splitlines())==changed|qa
           raw=git('show',base+':docs/release-prep/20261211-usui-allowlist.json')
           assert sha(raw)=='45da7b67d230ba0caf1d7d597112d8720c4cb8edf3a68e690e9d40f77d9ab2b7'
@@ -57,15 +57,16 @@ jobs:
           assert actual==changed
           assert set(str(p.relative_to(stage)) for p in stage.rglob('*') if p.is_file())=={e['path'] for e in out}
           assert not set(excluded)&{e['path'] for e in out}
-          result={'schema':'SOURCE-LINK-INTEGRATED-QA-v1','baseMain':base,'candidateCommit':os.environ['GITHUB_SHA'],'changedPaths':sorted(changed),'files':out,'excluded':excluded,'required':lock['required'],'publicationAuthorized':False}
+          result={'schema':'SOURCE-LINK-INTEGRATED-QA-v1','baseMain':base,'candidateCommit':os.environ['GITHUB_SHA'],'changedPaths':sorted(changed),'files':out,'excluded':excluded,'required':lock['required'],'publicationAuthorized':False,'qaInputs':[{'path':p,'sha256':sha((root/p).read_bytes()),'bytes':len((root/p).read_bytes())} for p in sorted(qa)],'expectedRoles':{'X':487,'Y':11,'residual':37}}
           b=json.dumps(result,ensure_ascii=False,separators=(',',':')).encode()
           proof=pathlib.Path(os.environ['RUNNER_TEMP'])/'source-link-manifest.json';proof.write_bytes(b)
-          print('SOURCE_LINK_STAGE_PASS 99 exact paths; 2 changed renderer/cache; 97 unchanged; 23 excluded; no data/approval/CSV changes')
+          print('SOURCE_LINK_STAGE_PASS 99 exact paths; 4 changed renderer/cache; 95 unchanged; 23 excluded; no data/approval/CSV changes')
           print('SOURCE_LINK_MANIFEST_SHA256',sha(b))
           print('SOURCE_LINK_CHANGED_SHA256',json.dumps([e for e in out if e['path'] in changed],ensure_ascii=False))
           print('SOURCE_LINK_CATALOG_SHA256',next(e['sha256'] for e in out if e['path']=='sengoku/v2/approved-c-20261210-usui-geo-95.json'))
           PY
           node scripts/export-c-release-ledger.cjs --check
+          node scripts/verify-source-link-contract-20261211.cjs
       - name: Fixed isolated stage HTTP
         shell: bash
         run: |
