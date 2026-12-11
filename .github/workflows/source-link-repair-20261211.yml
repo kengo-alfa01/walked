@@ -7,6 +7,10 @@ on:
       - tests/source-link-repair-20261211.browser.cjs
       - sengoku-pin-display.js
       - index.html
+      - sengoku-source-links.js
+      - municipal-representative-pins.js
+      - tests/source-link-contract-20261211.json
+      - scripts/verify-source-link-contract-20261211.cjs
 permissions:
   contents: read
   actions: read
