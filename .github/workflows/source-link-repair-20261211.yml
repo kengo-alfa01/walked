@@ -1,0 +1,209 @@
+name: Source link repair isolated DOM and full regression (read only)
+on:
+  push:
+    branches: [qa/source-link-repair-20261211-v1]
+    paths:
+      - .github/workflows/source-link-repair-20261211.yml
+      - tests/source-link-repair-20261211.browser.cjs
+      - sengoku-pin-display.js
+      - index.html
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/source-link-repair-20261211-v1'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exactly 99 isolated public files, retain all data bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python3 - <<'PY'
+          import hashlib,json,pathlib,subprocess,os
+          base='3ed878d3678a775f95024f7665ed000f08b24716'
+          root=pathlib.Path.cwd()
+          def git(*a):return subprocess.check_output(['git',*a])
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          assert git('rev-parse','HEAD').decode().strip()==os.environ['GITHUB_SHA']
+          assert git('rev-parse','origin/main').decode().strip()==base
+          changed={'index.html','sengoku-pin-display.js'}
+          qa={'.github/workflows/source-link-repair-20261211.yml','tests/source-link-repair-20261211.browser.cjs'}
+          assert set(git('diff','--name-only',base,'HEAD').decode().splitlines())==changed|qa
+          raw=git('show',base+':docs/release-prep/20261211-usui-allowlist.json')
+          assert sha(raw)=='45da7b67d230ba0caf1d7d597112d8720c4cb8edf3a68e690e9d40f77d9ab2b7'
+          lock=json.loads(raw);files=lock['files'];excluded=lock['excluded']
+          assert len(files)==99 and len(excluded)==23
+          stage=pathlib.Path(os.environ['RUNNER_TEMP'])/'source-link-stage';stage.mkdir(mode=0o700)
+          out=[];actual=set()
+          for e in files:
+              path=e['path'];old=git('show',base+':'+path);new=(root/path).read_bytes()
+              assert len(old)==e['bytes'] and sha(old)==e['sha256']
+              assert new==git('show','HEAD:'+path)
+              if new!=old:actual.add(path)
+              dst=stage/path;dst.parent.mkdir(parents=True,exist_ok=True);dst.write_bytes(new)
+              out.append({'path':path,'sha256':sha(new),'bytes':len(new)})
+          assert actual==changed
+          assert set(str(p.relative_to(stage)) for p in stage.rglob('*') if p.is_file())=={e['path'] for e in out}
+          assert not set(excluded)&{e['path'] for e in out}
+          result={'schema':'SOURCE-LINK-REPAIR-QA-v1','baseMain':base,'candidateCommit':os.environ['GITHUB_SHA'],'changedPaths':sorted(changed),'files':out,'excluded':excluded,'required':lock['required'],'publicationAuthorized':False}
+          b=json.dumps(result,ensure_ascii=False,separators=(',',':')).encode()
+          proof=pathlib.Path(os.environ['RUNNER_TEMP'])/'source-link-manifest.json';proof.write_bytes(b)
+          print('SOURCE_LINK_STAGE_PASS 99 exact paths; 2 changed renderer/cache; 97 unchanged; 23 excluded; no data/approval/CSV changes')
+          print('SOURCE_LINK_MANIFEST_SHA256',sha(b))
+          print('SOURCE_LINK_CHANGED_SHA256',json.dumps([e for e in out if e['path'] in changed],ensure_ascii=False))
+          print('SOURCE_LINK_CATALOG_SHA256',next(e['sha256'] for e in out if e['path']=='sengoku/v2/approved-c-20261210-usui-geo-95.json'))
+          PY
+          node scripts/export-c-release-ledger.cjs --check
+      - name: Fixed isolated stage HTTP
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory "$RUNNER_TEMP/source-link-stage" >"$RUNNER_TEMP/source-link-http.log" 2>&1 &
+          echo $! > "$RUNNER_TEMP/source-link-http.pid"
+          python3 - <<'PY'
+          import time,urllib.request,json,os,hashlib
+          origin='http://127.0.0.1:8765/'
+          m=json.load(open(os.environ['RUNNER_TEMP']+'/source-link-manifest.json'))
+          for _ in range(30):
+              try:
+                  urllib.request.urlopen(origin+'index.html',timeout=2).read();break
+              except Exception:time.sleep(1)
+          for e in m['files']:
+              b=urllib.request.urlopen(origin+e['path'],timeout=20).read()
+              assert len(b)==e['bytes'] and hashlib.sha256(b).hexdigest()==e['sha256'],e['path']
+          for p in m['excluded']:
+              try:
+                  urllib.request.urlopen(origin+p,timeout=10)
+                  raise AssertionError('excluded exposed')
+              except urllib.error.HTTPError as e:assert e.code==404
+          print('SOURCE_LINK_HTTP_PASS 99/99 and 23/23 excluded; isolated localhost only')
+          PY
+      - name: Pinned public map dependencies for real-browser read-only proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 leaflet@1.9.4 topojson-client@3.1.0
+          mkdir -p .qa-assets
+          for f in municipalities prefectures; do
+            curl --fail --location --max-time 45 --silent --show-error "https://cdn.jsdelivr.net/gh/kyodo-official/japan-choropleth@78f20994bcdd7afbbbf8bf0b8aeb88b9e314a713/data/topojson/$f.topojson" --output ".qa-assets/$f.topojson"
+          done
+          cp node_modules/topojson-client/dist/topojson-client.min.js .qa-assets/topojson-client.min.js
+      - name: All actual pin DOM, strict negative gates and cross-mode acquisition regressions
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const fs=require('fs'),a=require('node:assert/strict');
+          const one=(s,x,y)=>{a.equal(s.split(x).length,2,'fixture anchor mismatch');return s.replace(x,y)};
+          const prefix=s=>one(s,"v2-approved-c-20261207-rights-recovery-95","v2-approved-c-20261210-usui-geo-95");
+          let pin=prefix(fs.readFileSync('tests/ui-pin-priority-20261208.browser.cjs','utf8'));
+          pin=one(pin,"await page.addInitScript(oldId=>{localStorage.setItem(","await page.addInitScript(oldId=>{if(sessionStorage.getItem('source-link-qa-seeded'))return;sessionStorage.setItem('source-link-qa-seeded','1');localStorage.setItem('walked_home_base_v1',JSON.stringify('13209'));localStorage.setItem(");
+          pin=one(pin,'a.equal(v.precision,1);','a.equal(v.precision,2);');
+          const target=String.raw`
+            const target=await page.evaluate(()=>{
+              const id='sg2site-a-junkei-shigisan-20261112',s=sengokuV2Catalog.sites.get(id);
+              sitePinSheet.open(s);
+              const sheet=document.querySelector('#sengokuPinSheet'),text=sheet.textContent;
+              const links=[...sheet.querySelectorAll('a[href]')].map(e=>e.getAttribute('href'));
+              const result={row:s.pinApproval.sheetRow,version:s.pinApproval.version,precision:geoPrecision.kind(s),color:SengokuPinDisplay.statusFor(s,SengokuPinApprovedV2),owners:s.personIds.length,relations:[...sengokuV2Catalog.linkSites.values()].filter(x=>x.has(id)).length,
+                notice:['園路未整備の石積みは見学できません','安全な経路','100m接近は不要','立入制限のある場所への接近・経路案内は行いません','CC BY','10.20676/00000456','2026-12-08'].every(v=>text.includes(v)),
+                links:links.length,official:links.some(x=>x.includes('town.heguri.nara.jp')),credit:links.some(x=>x.includes('creativecommons.org/licenses/by/4.0'))};
+              sitePinSheet.close();return result;
+            });
+            a.deepEqual([target.row,target.version,target.precision,target.color,target.owners,target.relations],[4925,'v5','legacy','red',2,4]);
+            a.ok(target.notice&&target.official&&target.credit&&target.links===3);a.equal(await snapshot(),before);
+            console.log('LIVE_TARGET_PASS',JSON.stringify({label,...target}));
+            const usui=await page.evaluate(()=>{
+              const id='sg2site-a-yoshihiro-usui-20261125',s=sengokuV2Catalog.sites.get(id),hid='sg2hist-a-yoshihiro-usui1566-20261125';
+              map.setView([s.point[1],s.point[0]],13,{animate:false});refreshSengokuPins();
+              const same=m=>m.options.geoPrecision==='approximate'&&Math.abs(m.getLatLng().lat-s.point[1])<1e-9&&Math.abs(m.getLatLng().lng-s.point[0])<1e-9;
+              const mm=sengokuPins.getLayers().filter(same),hh=sengokuPinHalos.getLayers().filter(same),m=mm[0],h=hh[0];
+              const shape=mm.length===1&&hh.length===1&&m.getElement().getAttribute('d').includes('Q')&&h.getElement().getAttribute('d').includes('Q')&&m.options.fillColor==='#edb42d'&&h.options.fillColor==='#ffffff';
+              sitePinSheet.open(s);const sheet=document.querySelector('#sengokuPinSheet'),text=sheet.textContent,links=[...sheet.querySelectorAll('a[href]')].map(a=>a.getAttribute('href'));
+              const detail=SengokuV2.pinDetails(s);
+              const notices=['住所等から取得した概略位置です。実際の史跡位置と異なる場合があります。','歴史地名参照点','100m接近は不要','CC BY','10.20676/00000456'].every(v=>text.includes(v))&&!!detail.restriction&&text.includes(detail.restriction);
+              const result={row:s.pinApproval.sheetRow,version:s.pinApproval.version,precision:geoPrecision.kind(s),color:SengokuPinDisplay.statusFor(s,SengokuPinApprovedV2),owners:s.personIds.length,relations:[...sengokuV2Catalog.linkSites.values()].filter(x=>x.has(id)).length,
+               shape,notices,body:sheet.querySelector('.sengoku-pin-history').textContent===s.description,official:!!detail.officialInfoUrl&&links.includes(detail.officialInfoUrl),credit:links.some(x=>x.includes('creativecommons.org/licenses/by/4.0')),source:links.some(x=>x.includes('geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000134300.html')),
+               owner:s.personIds.includes('sg-17496a5d9dfa'),related:sengokuV2Catalog.linkSites.get(hid).has(id),unearned:!ownsSengokuCard(hid)&&!SengokuV2.acquiredPinSiteIds(sengokuV2Catalog,state.visited,sengokuFound).has(id),municipality:s.codes.includes('12212'),danger:!sheet.querySelector('.sps-risk').hidden};
+              sitePinSheet.close();return result;
+            });
+            a.deepEqual([usui.row,usui.version,usui.precision,usui.color,usui.owners,usui.relations],[4937,'v3','approximate','yellow',1,1]);
+            a.ok(usui.shape&&usui.notices&&usui.body&&usui.official&&usui.credit&&usui.source&&usui.owner&&usui.related&&usui.unearned&&usui.municipality&&!usui.danger,JSON.stringify(usui));
+            a.equal(await snapshot(),before);
+            console.log('USUI_TARGET_PASS',JSON.stringify({label,...usui}));
+          `;
+          pin=one(pin,'  const before=await snapshot();','  const before=await snapshot();\n'+target);
+          const restore=String.raw`
+            const prepared=await page.evaluate(()=>{
+              const prev=currentBackup(),visit={first:'2020-01-02',last:'2020-01-02',source:'QA-only'};
+              const incoming=WalkedCore.backupWithHomeBase({'12212':visit},{},{awards:{},selected:null},'13209');
+              const merged=WalkedCore.mergeBackup(prev,WalkedCore.parseBackup(incoming));
+              const already=new Set([...sengokuV2Catalog.histories.values()].filter(h=>h.kind==='place'&&Object.hasOwn(merged.cards,h.historyId)).map(h=>h.personId));
+              const expected=SengokuV2.award(sengokuV2Catalog,merged.visited,merged.cards,already);
+              return {incoming,prev,expected:Object.keys(expected.records).sort(),added:expected.added.length};
+            });
+            a.ok(prepared.added>0);
+            page.on('dialog',d=>d.accept());
+            await page.locator('#restoreFile').setInputFiles({name:'qa-only-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(prepared.incoming))});
+            await page.waitForFunction(()=>Object.hasOwn(state.visited,'12212')&&localStorage.getItem(restoreCheckpointKey)&&!localStorage.getItem(restoreJournalKey),null,{timeout:30000});
+            const verify=()=>page.evaluate(()=>({backup:currentBackup(),checkpoint:JSON.parse(localStorage.getItem(restoreCheckpointKey)),journal:localStorage.getItem(restoreJournalKey),home:homeBaseCode}));
+            const after=await verify();
+            a.deepEqual(Object.keys(after.backup.cards).sort(),prepared.expected);
+            const awarded=await page.evaluate(()=>{
+              const id='sg2site-a-yoshihiro-usui-20261125',s=sengokuV2Catalog.sites.get(id),hid='sg2hist-a-yoshihiro-usui1566-20261125';
+              map.setView([s.point[1],s.point[0]],13,{animate:false});refreshSengokuPins();
+              const h=sengokuPinHalos.getLayers().filter(m=>m.options.geoPrecision==='approximate'&&Math.abs(m.getLatLng().lat-s.point[1])<1e-9&&Math.abs(m.getLatLng().lng-s.point[0])<1e-9);
+              return {history:ownsSengokuCard(hid),site:SengokuV2.acquiredPinSiteIds(sengokuV2Catalog,state.visited,sengokuFound).has(id),blackTriangle:h.length===1&&h[0].options.fillColor==='#151515'&&h[0].getElement().getAttribute('d').includes('Q')};
+            });
+            a.deepEqual(awarded,{history:true,site:true,blackTriangle:true});
+            console.log('USUI_ACQUISITION_PASS',JSON.stringify({label,...awarded}));
+            for(const [k,v] of Object.entries(prepared.prev.cards))a.deepEqual(after.backup.cards[k],v);
+            for(const [k,v] of Object.entries(prepared.prev.visited))a.deepEqual(after.backup.visited[k],v);
+            for(const [k,v] of Object.entries(prepared.prev.titles.awards))a.deepEqual(after.backup.titles.awards[k],v);
+            a.equal(after.home,'13209');a.equal(after.journal,null);a.deepEqual(after.checkpoint.cards,prepared.prev.cards);a.deepEqual(after.checkpoint.visited,prepared.prev.visited);
+            await page.reload({waitUntil:'domcontentloaded'});
+            await page.waitForFunction(()=>sengokuV2Catalog?.version==='v2-approved-c-20261210-usui-geo-95'&&municipalRepData&&Object.hasOwn(state.visited,'12212'),null,{timeout:60000});
+            const reread=await verify();
+            a.ok(await page.evaluate(()=>ownsSengokuCard('sg2hist-a-yoshihiro-usui1566-20261125')&&SengokuV2.acquiredPinSiteIds(sengokuV2Catalog,state.visited,sengokuFound).has('sg2site-a-yoshihiro-usui-20261125')));
+            a.deepEqual(reread.backup.cards,after.backup.cards);a.deepEqual(reread.backup.visited,after.backup.visited);a.deepEqual(reread.backup.titles,after.backup.titles);a.equal(reread.home,after.home);a.equal(reread.journal,null);a.deepEqual(errors,[]);
+            console.log('LIVE_STORAGE_PASS',JSON.stringify({label,added:prepared.added,cards:Object.keys(after.backup.cards).length,visits:Object.keys(after.backup.visited).length,previousKept:true,restoreReload:true,checkpoint:true}));
+          `;
+          pin=one(pin," }finally{await browser.close();}",restore+"\n }finally{await browser.close();}");
+          let geo=prefix(fs.readFileSync('tests/rights-g4-geography.browser.cjs','utf8'));
+          fs.writeFileSync('tests/source-link-pin-storage.browser.cjs',pin);fs.writeFileSync('tests/source-link-geography.browser.cjs',geo);
+          NODE
+          set +e
+          node --test tests/source-link-repair-20261211.browser.cjs
+          source_status=$?
+          node --test tests/source-link-pin-storage.browser.cjs
+          pin_status=$?
+          node --test tests/source-link-geography.browser.cjs
+          geo_status=$?
+          set -e
+          echo "SOURCE_LINK_QA_COMPONENTS source=$source_status pin=$pin_status geography=$geo_status"
+          test "$source_status" -eq 0 && test "$pin_status" -eq 0 && test "$geo_status" -eq 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: source-link-qa-manifest-only
+          path: ${{ runner.temp }}/source-link-manifest.json
+          retention-days: 7
+          if-no-files-found: error
+      - name: Assert no tracked changes and no deployment
+        if: always()
+        shell: bash
+        run: |
+          git diff --exit-code
+          echo 'ISOLATED QA ONLY: no Pages upload, no grant, no main updates'
