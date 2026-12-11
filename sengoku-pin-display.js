@@ -11,10 +11,41 @@
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
  'use strict';
  const labels={green:'通常見学可能',yellow:'注意あり',red:'危険・立入制限あり'};
+ // Independently reviewed position links only. Do not promote arbitrary sourceUrls,
+ // positionEvidenceUrl, internal review text, or a catalogue's HTTPS strings to permission.
+ // This bounded entry is the published ⑥4937v3 / ③577 / ⑤2848 approval.
+ const POSITION_LINKS=Object.freeze({
+  'sg2site-a-yoshihiro-usui-20261125':Object.freeze({
+   row:4937,version:'v3',sha256:'d8a1f52db66b7ccbdbb2f046b58a5edf41d8048d6b4eeceae16fc296b1342001',
+   positionRow:577,personId:'sg-17496a5d9dfa',sourceId:'sg2src-a-kagekatsu-pos-1473-20261201',
+   point:Object.freeze([140.178667,35.738782]),
+   url:'https://geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000134300.html'
+  })
+ });
  const safeUrl=url=>{
-  if(typeof url!=='string'||!/^https:\/\/[^\s]+$/.test(url))return false;
-  try{const parsed=new URL(url);return parsed.protocol==='https:'&&!!parsed.hostname;}catch{return false}
+  if(typeof url!=='string'||!/^https:\/\/[^\s\\\u0000-\u001f\u007f]+$/.test(url)||
+   /%(?:0[0-9a-f]|1[0-9a-f]|7f)/i.test(url)||/^https:\/\/[^/?#]*@/.test(url))return false;
+  try{
+   const p=new URL(url),host=p.hostname.toLowerCase();
+   return p.protocol==='https:'&&!p.username&&!p.password&&!p.port&&
+    /^(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z][a-z0-9-]*$/i.test(host)&&
+    !/\.(?:local|localhost|internal|invalid|test|example|onion|home|lan)$/.test(host);
+  }catch{return false}
  };
+ function positionEvidence(site){
+  if(!site||site.publicPin!==true||site.locationReviewed!==true||site.rightsReviewed!==true||
+     site.bStatus!=='合格'||!Object.hasOwn(POSITION_LINKS,site.siteId))return null;
+  const e=POSITION_LINKS[site.siteId],a=site.pinApproval,p=site.pinReview;
+  if(!a||!p||a.kind!=='史跡'||a.user!=='公開OK'||a.quality!=='品質合格'||a.sourceMatch!=='一致'||
+     a.rights!=='地点確認済・権利OK'||a.sourceId!==site.siteId||a.personId!==e.personId||
+     a.sheetRow!==e.row||a.version!==e.version||a.sha256!==e.sha256||
+     p.decision!=='可'||p.sourceSheetRow!==e.positionRow||p.positionEvidenceUrl!==e.url||
+     !Array.isArray(site.point)||site.point.length!==2||!e.point.every((v,i)=>v===site.point[i])||
+     !Array.isArray(p.positionSourceIds)||!p.positionSourceIds.includes(e.sourceId)||
+     !Array.isArray(site.sourceIds)||!site.sourceIds.includes(e.sourceId)||
+     !Array.isArray(site.sourceUrls)||!site.sourceUrls.includes(e.url)||!safeUrl(e.url))return null;
+  return e.url;
+ }
  function approvedDisplay(site,registry){
   if(!site||site.publicPin!==true||!site.pinReview||!Array.isArray(site.point))return null;
   const r=registry?.[site.siteId],a=r?.approval;
@@ -42,6 +73,13 @@
  function makePopup(site,core,document,registry){
   const d=core.pinDetails(site),r=approvedDisplay(site,registry);
   const popup=document.createElement('div');popup.className='sengoku-pin-popup';
+  const seen=new Set();
+  // Keep the original role labels and one actionable anchor per exact approved href.
+  function appendLink(parent,url,label){
+   if(!safeUrl(url))return false;
+   if(seen.has(url)){parent.append(document.createTextNode(label+'（同一URLは上記リンク）'));return false;}
+   seen.add(url);parent.append(link(document,url,label));return true;
+  }
   const heading=document.createElement('h3');heading.textContent=d.name;popup.append(heading);
   const history=document.createElement('p');history.className='sengoku-pin-history';
   history.textContent=r?.historyText||site.description;popup.append(history);
@@ -61,13 +99,13 @@
    if(r.officialInfoUrl){
     const official=document.createElement('p'),strong=document.createElement('strong');
     official.className='sengoku-pin-official';strong.textContent='公式案内：';
-    official.append(strong,link(document,r.officialInfoUrl,'この史跡の公式案内を開く'));popup.append(official);
+    official.append(strong);appendLink(official,r.officialInfoUrl,'この史跡の公式案内を開く');popup.append(official);
    }
    const credit=document.createElement('p'),strong=document.createElement('strong');
    credit.className='sengoku-pin-attribution';strong.textContent='出典・ライセンス帰属：';credit.append(strong);
    r.attributions.forEach((a,i)=>{
     if(i)credit.append(document.createTextNode(' / '));
-    credit.append(link(document,a.url,a.label));
+    appendLink(credit,a.url,a.label);
    });
    popup.append(credit);
   }else{
@@ -76,9 +114,9 @@
    field('表示位置：',d.positionKind);
    if(d.restriction)field('立入制限：',d.restriction);
    field('情報確認日：',d.checkedAt);
-   if(d.officialInfoUrl){
+   if(safeUrl(d.officialInfoUrl)){
     const official=document.createElement('p');
-    official.append(link(document,d.officialInfoUrl,'見学案内・制限情報（外部サイト）'));
+    appendLink(official,d.officialInfoUrl,'見学案内・制限情報（外部サイト）');
     popup.append(official);
    }
    // Independently B/⑥-approved Phase1 pins carry their own position-license
@@ -93,10 +131,16 @@
     line.append(heading);
     for(let i=0;i<credits.length;i++){
      if(i)line.append(document.createTextNode(' / '));
-     line.append(link(document,credits[i].url,credits[i].label));
+     appendLink(line,credits[i].url,credits[i].label);
     }
     popup.append(line);
    }
+  }
+  const position=positionEvidence(site);
+  if(position){
+   const line=document.createElement('p'),label=document.createElement('strong');
+   line.className='sengoku-pin-position-evidence';label.textContent='個別位置根拠：';line.append(label);
+   appendLink(line,position,'位置の出典を読む');popup.append(line);
   }
   const note=document.createElement('p');note.className='pin-caution';
   const isRestricted=statusFor(site,registry)==='red';
@@ -104,5 +148,5 @@
   popup.append(note);
   return popup;
  }
- return {approvedDisplay,statusFor,makePopup,safeUrl,labels};
+ return {approvedDisplay,statusFor,makePopup,safeUrl,positionEvidence,labels};
 });
