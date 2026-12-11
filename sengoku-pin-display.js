@@ -24,7 +24,7 @@
  });
  const safeUrl=url=>{
   if(typeof url!=='string'||!/^https:\/\/[^\s\\\u0000-\u001f\u007f]+$/.test(url)||
-   /%(?:0[0-9a-f]|1[0-9a-f]|7f)/i.test(url)||/^https:\/\/[^/?#]*@/.test(url))return false;
+   /%(?:0[0-9a-f]|1[0-9a-f]|7f)/i.test(url)||!/^https:\/\/[a-z0-9][a-z0-9.-]*(?::443)?(?:[/?#]|$)/i.test(url))return false;
   try{
    const p=new URL(url),host=p.hostname.toLowerCase();
    return p.protocol==='https:'&&!p.username&&!p.password&&!p.port&&
