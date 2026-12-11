@@ -1,0 +1,38 @@
+name: REV18 private QA source transfer (no deployment)
+on:
+  push:
+    branches: ['qa/rev18-isolated-20261212-v1']
+    paths: ['.github/workflows/rev18-source-transfer-20261212.yml']
+permissions:
+  contents: read
+jobs:
+  transfer:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/qa/rev18-isolated-20261212-v1'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Transfer only previously fixed public-safe code (no actual candidate)
+        run: |
+          python3 - <<'PY'
+          import pathlib,subprocess,hashlib,json,zipfile
+          ref='0185742b27b13c0d2602b756e9841a1b01b31be4'
+          assert subprocess.check_output(['git','rev-parse','HEAD^']).decode().strip()==ref
+          paths=['index.html','sengoku-pin-display.js','sengoku-source-links.js','municipal-representative-pins.js','tests/source-link-contract-20261211.json','tests/source-link-repair-20261211.browser.cjs','scripts/verify-source-link-contract-20261211.cjs','docs/release-prep/20261211-usui-allowlist.json','scripts/export-c-release-ledger.cjs']
+          manifest=[]
+          with zipfile.ZipFile('rev18-fixed-source.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in paths:
+                  b=subprocess.check_output(['git','show',ref+':'+p])
+                  assert pathlib.Path(p).read_bytes()==b
+                  z.writestr(p,b)
+                  manifest.append({'path':p,'sha256':hashlib.sha256(b).hexdigest(),'bytes':len(b)})
+              z.writestr('SOURCE-MANIFEST.json',json.dumps({'source':ref,'files':manifest,'actualCandidateIncluded':False,'publicationAuthorized':False},indent=2))
+          print('Fixed source transfer only; actual REV18 input and output absent.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rev18-fixed-source-only
+          path: rev18-fixed-source.zip
+          retention-days: 1
