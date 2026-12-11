@@ -16,7 +16,26 @@
  // dataset credit kind, immutable live position/body/source signature, approved ⑤ row/ID.
  // Only already public URLs or canonical portions expressly fixed by the department are included.
  // No inference from arbitrary positionEvidenceUrl, internal notes or newly edited catalogues.
+ // MGMT-SOURCE-LINK-RECEIPT18-20261211-v1: 18 fixed same-approval connections.
  const SOURCE_LINKS=Object.freeze({
+  "sg2site-a-yoshihiro-hachi-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000452200.html",null,"poi",[true,true,true,"合格",[4512,"v1","f60af7bebb4b8e3481c07ef1890538518b25e23c51a2636ecf23cb26571e0389","sg2site-a-yoshihiro-hachi-20261125","sg-17496a5d9dfa","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4512,"v1","f60af7bebb4b8e3481c07ef1890538518b25e23c51a2636ecf23cb26571e0389","sg2site-a-yoshihiro-hachi-20261125","sg-17496a5d9dfa","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[139.866653,35.005272],576,"可","green","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000452200.html","https://www.city.tateyama.chiba.jp/satomi/kanzenban/kan_4shou/k4shou_3/k4shou_3min.html",["sg2src-a-yoshihiro-bio-20261125","sg2src-a-yoshihiro-hachi-20261125"],["sg2src-a-yoshihiro-bio-20261125","sg2src-a-yoshihiro-hachi-20261125"],["https://www.city.tateyama.chiba.jp/satomi/kanzenban/kan_4shou/k4shou_3/k4shou_3min.html","https://www.city.tateyama.chiba.jp/syougaigaku/page100234.html"]],[[2940,"sg2src-a-link-connection-576-20261211"]]],
+  "sg2site-a-hirotsuna-utsunomiya-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000131400.html",null,"poi",[true,true,true,"合格",[4524,"v1","2299c88ceb40820cf0c46af0b961266b32c632e690d37923621d995064c468a4","sg2site-a-hirotsuna-utsunomiya-20261125","sg-master-0365","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4524,"v1","2299c88ceb40820cf0c46af0b961266b32c632e690d37923621d995064c468a4","sg2site-a-hirotsuna-utsunomiya-20261125","sg-master-0365","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[139.885762,36.554456],579,"可","green","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000131400.html","https://www.city.utsunomiya.lg.jp/citypromotion/kanko/meisho/jyiousi/1007275.html",["sg2src-a-hirotsuna-castlechron-20261125","sg2src-a-hirotsuna-park-20261125"],["sg2src-a-hirotsuna-castlechron-20261125","sg2src-a-hirotsuna-park-20261125"],["https://utsunomiya-jo.jp/archive/materials/utsunomiya_pamph.pdf","https://www.city.utsunomiya.lg.jp/citypromotion/kanko/meisho/jyiousi/1007275.html"]],[[2941,"sg2src-a-link-connection-579-20261211"]]],
+  "sg2site-a-hirotsuna-tobiyama-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000154300.html",null,"poi",[true,true,true,"合格",[4526,"v1","795c7f5df2d2fa3f0b1816be549cd3d2c59db2e28dba5d093b186399091aa1d1","sg2site-a-hirotsuna-tobiyama-20261125","sg-master-0365","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4526,"v1","795c7f5df2d2fa3f0b1816be549cd3d2c59db2e28dba5d093b186399091aa1d1","sg2site-a-hirotsuna-tobiyama-20261125","sg-master-0365","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[139.96541,36.554253],581,"可","green","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000154300.html","https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E9%A3%9B%E5%B1%B1%E5%9F%8E%E8%B7%A1%E3%80%91/",["sg2src-a-hirotsuna-tobiyama-20261125","sg2src-a-hirotsuna-tobiyamapref-20261125"],["sg2src-a-hirotsuna-tobiyama-20261125","sg2src-a-hirotsuna-tobiyamapref-20261125"],["https://schit.net/tobiyama-official/tobiyamajyo_park","https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E9%A3%9B%E5%B1%B1%E5%9F%8E%E8%B7%A1%E3%80%91/"]],[[2942,"sg2src-a-link-connection-581-20261211"]]],
+  "sg2site-a-anegakoji-sakurabora-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000336100.html",null,"poi",[true,true,true,"合格",[4563,"v1","30c284c9393004fb720269a6145f6ad6e62cd0b58640713647a5dea6aef502c5","sg2site-a-anegakoji-sakurabora-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4563,"v1","30c284c9393004fb720269a6145f6ad6e62cd0b58640713647a5dea6aef502c5","sg2site-a-anegakoji-sakurabora-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[137.211639,35.880453],589,"可","red","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000336100.html","https://www.city.gero.lg.jp/uploaded/attachment/6905.pdf",["sg2src-a-anegakoji-geroexhibit-20261125","sg2src-a-anegakoji-gerocastle-20261125","sg2src-a-anegakoji-gerochron-20261125"],["sg2src-a-anegakoji-geroexhibit-20261125","sg2src-a-anegakoji-gerocastle-20261125","sg2src-a-anegakoji-gerochron-20261125"],["https://www.city.gero.lg.jp/uploaded/attachment/6905.pdf","https://www.kankou-gifu.jp/spot/detail_8428.html","https://sitereports.nabunken.go.jp/files/attach/30/30073/21791_1_%E6%A1%9C%E6%B4%9E%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"]],[[2943,"sg2src-a-link-connection-589-20261211"]]],
+  "sg2site-a-anegakoji-tenjinyama-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000359700.html",null,"poi",[true,true,true,"合格",[4564,"v1","592608c7d2ddfd95aeeeda1a01ea9ea3cbea1d351ece01413cd0e7221c020e5b","sg2site-a-anegakoji-tenjinyama-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4564,"v1","592608c7d2ddfd95aeeeda1a01ea9ea3cbea1d351ece01413cd0e7221c020e5b","sg2site-a-anegakoji-tenjinyama-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[137.263232,36.138093],590,"可","green","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000359700.html","https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1022317/1022318.html",["sg2src-a-anegakoji-takayamaold-20261125","sg2src-a-anegakoji-takayama-20261125","sg2src-a-anegakoji-takayamadefeated-20261125"],["sg2src-a-anegakoji-takayamaold-20261125","sg2src-a-anegakoji-takayama-20261125","sg2src-a-anegakoji-takayamadefeated-20261125"],["https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1022317/1022318.html","https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000846.html","https://adeac.jp/takayama-lib/texthtml/d100010/mp000002-100010/ht000070"]],[[2944,"sg2src-a-link-connection-590-20261211"]]],
+  "sg2site-a-anegakoji-senkoji-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000354500.html",null,"poi",[true,true,true,"合格",[4566,"v1","b126de5029c14f8507ed675484b83dcb488c5fcb116f28e5d8a3c9426b4d0d09","sg2site-a-anegakoji-senkoji-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4566,"v1","b126de5029c14f8507ed675484b83dcb488c5fcb116f28e5d8a3c9426b4d0d09","sg2site-a-anegakoji-senkoji-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[137.287567,36.189518],592,"可","green","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000354500.html","https://www.pref.gifu.lg.jp/page/6352.html",["sg2src-a-anegakoji-koseiji-20261125","sg2src-a-anegakoji-gifuimage-20261125"],["sg2src-a-anegakoji-koseiji-20261125","sg2src-a-anegakoji-gifuimage-20261125"],["https://www.pref.gifu.lg.jp/page/6352.html","https://www.pref.gifu.lg.jp/page/4426.html"]],[[2945,"sg2src-a-link-connection-592-20261211"]]],
+  "sg2site-a-anegakoji-kuzu-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000336400.html",null,"poi",[true,true,true,"合格",[4567,"v1","8594f9e092b1c695bdb98e8c6027e9cb69e0c31aec98f4503ad7c91c2f74c672","sg2site-a-anegakoji-kuzu-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4567,"v1","8594f9e092b1c695bdb98e8c6027e9cb69e0c31aec98f4503ad7c91c2f74c672","sg2site-a-anegakoji-kuzu-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[137.210581,35.875361],593,"可","green","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000336400.html","https://kunishitei.bunka.go.jp/bsys/maindetails/102/1097",["sg2src-a-anegakoji-kuzu-20261125","sg2src-a-anegakoji-gerochron-20261125"],["sg2src-a-anegakoji-kuzu-20261125","sg2src-a-anegakoji-gerochron-20261125"],["https://kunishitei.bunka.go.jp/bsys/maindetails/102/1097","https://sitereports.nabunken.go.jp/files/attach/30/30073/21791_1_%E6%A1%9C%E6%B4%9E%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"]],[[2946,"sg2src-a-link-connection-593-20261211"]]],
+  "sg2site-a-anegakoji-takahara-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000388400.html",null,"poi",[true,true,true,"合格",[4570,"v1","ca4da96d69b8c68b3be7cbbebdf5ce4c833ed1374f51fb5ba9129f9e4aac15c1","sg2site-a-anegakoji-takahara-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4570,"v1","ca4da96d69b8c68b3be7cbbebdf5ce4c833ed1374f51fb5ba9129f9e4aac15c1","sg2site-a-anegakoji-takahara-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[137.314644,36.323186],596,"可","yellow","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000388400.html","https://www.city.hida.gifu.jp/soshiki/32/88087.html",["sg2src-a-anegakoji-hidacity-20261125","sg2src-a-anegakoji-takahara-20261125","sg2src-a-anegakoji-takaharaguide-20261125"],["sg2src-a-anegakoji-hidacity-20261125","sg2src-a-anegakoji-takahara-20261125","sg2src-a-anegakoji-takaharaguide-20261125"],["https://hida-bunka.jp/asset/anegakojishi/","https://www.city.hida.gifu.jp/soshiki/32/88087.html","https://www.hida-kankou.jp/spot/402"]],[[2947,"sg2src-a-link-connection-596-20261211"]]],
+  "sg2site-a-anegakoji-kojima-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000375800.html",null,"poi",[true,true,true,"合格",[4572,"v1","a827fd88d01ff72c79143cff1f293cbf851407186e500f9690af938840a914db","sg2site-a-anegakoji-kojima-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4572,"v1","a827fd88d01ff72c79143cff1f293cbf851407186e500f9690af938840a914db","sg2site-a-anegakoji-kojima-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[137.174317,36.251702],598,"可","yellow","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000375800.html","https://www.city.hida.gifu.jp/site/castleruins/81659.html",["sg2src-a-anegakoji-hidacity-20261125","sg2src-a-anegakoji-hidaplan-20261125","sg2src-a-anegakoji-kojima-20261125"],["sg2src-a-anegakoji-hidacity-20261125","sg2src-a-anegakoji-hidaplan-20261125","sg2src-a-anegakoji-kojima-20261125"],["https://hida-bunka.jp/asset/anegakojishi/","https://www.city.hida.gifu.jp/site/castleruins/81659.html","https://www.hida-kankou.jp/spot/401"]],[[2948,"sg2src-a-link-connection-598-20261211"]]],
+  "sg2site-a-anegakoji-kotakari-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000378700.html",null,"poi",[true,true,true,"合格",[4573,"v1","6ed42ea5be9f1dce8828b793104e10972e0168ffb4ee96319ea26d5a88567fb9","sg2site-a-anegakoji-kotakari-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4573,"v1","6ed42ea5be9f1dce8828b793104e10972e0168ffb4ee96319ea26d5a88567fb9","sg2site-a-anegakoji-kotakari-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[137.106663,36.24975],599,"可","yellow","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000378700.html","https://sitereports.nabunken.go.jp/files/attach/30/30073/21791_1_%E6%A1%9C%E6%B4%9E%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",["sg2src-a-anegakoji-kotakari-20261125","sg2src-a-anegakoji-gerochron-20261125","sg2src-a-anegakoji-hidacity-20261125"],["sg2src-a-anegakoji-kotakari-20261125","sg2src-a-anegakoji-gerochron-20261125","sg2src-a-anegakoji-hidacity-20261125"],["https://www.hida-kankou.jp/spot/901","https://sitereports.nabunken.go.jp/files/attach/30/30073/21791_1_%E6%A1%9C%E6%B4%9E%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf","https://hida-bunka.jp/asset/anegakojishi/"]],[[2949,"sg2src-a-link-connection-599-20261211"]]],
+  "sg2site-a-anegakoji-hirose-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000371400.html",null,"poi",[true,true,true,"合格",[4574,"v1","e93a196f6c01dfeb4bb0a52485275513c1472dfef533df8a5bff830e8384ae3f","sg2site-a-anegakoji-hirose-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4574,"v1","e93a196f6c01dfeb4bb0a52485275513c1472dfef533df8a5bff830e8384ae3f","sg2site-a-anegakoji-hirose-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[137.219965,36.200248],600,"可","yellow","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000371400.html","https://sitereports.nabunken.go.jp/files/attach/30/30073/21791_1_%E6%A1%9C%E6%B4%9E%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",["sg2src-a-anegakoji-gerochron-20261125","sg2src-a-anegakoji-battleforts-20261125","sg2src-a-anegakoji-takayama-20261125"],["sg2src-a-anegakoji-gerochron-20261125","sg2src-a-anegakoji-battleforts-20261125","sg2src-a-anegakoji-takayama-20261125"],["https://sitereports.nabunken.go.jp/files/attach/30/30073/21791_1_%E6%A1%9C%E6%B4%9E%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf","https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/018/881/chapter8.pdf","https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000846.html"]],[[2950,"sg2src-a-link-connection-600-20261211"]]],
+  "sg2site-a-hirotsuna-moka-20261125":["Y","https://www.city.moka.lg.jp/kakuka/shokokanko/oshirase/27596.html",null,null,[true,true,true,"合格",[4575,"v2","e8d19daabb25a627e5cc222f5111a1e62c023a70e3bb54715ca9955c652aa252","sg2site-a-hirotsuna-moka-20261125","sg-master-0365","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4575,"v2","e8d19daabb25a627e5cc222f5111a1e62c023a70e3bb54715ca9955c652aa252","sg2site-a-hirotsuna-moka-20261125","sg-master-0365","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[140.0079375,36.4450625],580,"可","red","https://www.city.moka.lg.jp/kakuka/shokokanko/oshirase/27596.html","https://sitereports.nabunken.go.jp/files/attach/68/68236/24674_1_%E4%B8%8B%E9%99%B0%E9%81%BA%E8%B7%A1%E2%85%A0.pdf",["sg2src-a-hirotsuna-tochigiexcav-20261125","sg2src-a-hirotsuna-mokahistory-20261125","sg2src-a-hirotsuna-mokasite-20261125"],["sg2src-a-hirotsuna-tochigiexcav-20261125","sg2src-a-hirotsuna-mokahistory-20261125","sg2src-a-hirotsuna-mokasite-20261125"],["https://sitereports.nabunken.go.jp/files/attach/68/68236/24674_1_%E4%B8%8B%E9%99%B0%E9%81%BA%E8%B7%A1%E2%85%A0.pdf","https://www.city.moka.lg.jp/kakuka/bunka/gyomu/rekishi_bunka/rekishi_bunkazai/6/862.html","https://www.city.moka.lg.jp/material/files/group/30/mokajyou.pdf"]],[[2951,"sg2src-a-link-connection-580-20261211"]]],
+  "sg2site-a-hirotsuna-takou-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000127000.html",null,"poi",[true,true,true,"合格",[4577,"v2","47e8c36813756eef97b6779847de70911cf38411de4c35fd44275f20652394ca","sg2site-a-hirotsuna-takou-20261125","sg-master-0365","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4577,"v2","47e8c36813756eef97b6779847de70911cf38411de4c35fd44275f20652394ca","sg2site-a-hirotsuna-takou-20261125","sg-master-0365","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[139.874314,36.430618],583,"可","red","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000127000.html","https://www.town.kaminokawa.lg.jp/0243/info-0000000866-0.html",["sg2src-a-hirotsuna-takousite-20261125","sg2src-a-hirotsuna-tochigischool-20261125","sg2src-a-hirotsuna-kaminokawachron-20261125"],["sg2src-a-hirotsuna-takousite-20261125","sg2src-a-hirotsuna-tochigischool-20261125","sg2src-a-hirotsuna-kaminokawachron-20261125"],["https://www.town.kaminokawa.lg.jp/0243/info-0000000866-0.html","https://www.tochigi-edu.ed.jp/kaminokawa/nc3/blogs/blog_entries/view/294/ecdf6ee1b74040a5af4b2f8acda0b1d9?frame_id=304","https://www.town.kaminokawa.lg.jp/0135/info-0000000917-0.html"]],[[2952,"sg2src-a-link-connection-583-20261211"]]],
+  "sg2site-a-anegakoji-furukawa-20261125":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000377400.html",null,"poi",[true,true,true,"合格",[4578,"v2","517c8e92e6afc4e94606b86c38f166e93f27cca6d7ead6fdd9043846d06dd3a6","sg2site-a-anegakoji-furukawa-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4578,"v2","517c8e92e6afc4e94606b86c38f166e93f27cca6d7ead6fdd9043846d06dd3a6","sg2site-a-anegakoji-furukawa-20261125","sg-added-anegakoji-yoritsuna-20261125","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[137.172774,36.223218],597,"可","yellow","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000377400.html","https://www.city.hida.gifu.jp/site/castleruins/81659.html",["sg2src-a-anegakoji-hidacity-20261125","sg2src-a-anegakoji-hidaplan-20261125","sg2src-a-anegakoji-furukawa-20261125"],["sg2src-a-anegakoji-hidacity-20261125","sg2src-a-anegakoji-hidaplan-20261125","sg2src-a-anegakoji-furukawa-20261125"],["https://hida-bunka.jp/asset/anegakojishi/","https://www.city.hida.gifu.jp/site/castleruins/81659.html","https://www.hida-kankou.jp/spot/893"]],[[2953,"sg2src-a-link-connection-597-20261211"]]],
+  "sg2site-a-kono-zennoji-20261126":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000106500.html",null,"poi",[true,true,true,"合格",[4611,"v1","afdd94efd41e22c48812a1ba4b76f6435fae4bcff61cf33d6ba3c428dd0b0c30","sg2site-a-kono-zennoji-20261126","sg-added-kono-michinobu-20261126","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4611,"v1","afdd94efd41e22c48812a1ba4b76f6435fae4bcff61cf33d6ba3c428dd0b0c30","sg2site-a-kono-zennoji-20261126","sg-added-kono-michinobu-20261126","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[132.793079,33.948894],601,"可","green","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000106500.html",null,["sg2src-a-kono-zennoji-20261126","sg2src-a-kono-chron-20261126"],["sg2src-a-kono-zennoji-20261126","sg2src-a-kono-chron-20261126"],["https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/ken/zennoujibunsho_5kan.html","https://www.i-manabi.jp/system/regionals/regionals/ecode:2/67/view/8389"]],[[2954,"sg2src-a-link-connection-601-20261211"]]],
+  "sg2site-a-kono-iwagara-20261126":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000111700.html",null,"poi",[true,true,true,"合格",[4612,"v1","564417fff3f53c0064c2db615d4e747cc53d1bc01f307b276d29d999e6a4e7f8","sg2site-a-kono-iwagara-20261126","sg-added-kono-michinobu-20261126","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4612,"v1","564417fff3f53c0064c2db615d4e747cc53d1bc01f307b276d29d999e6a4e7f8","sg2site-a-kono-iwagara-20261126","sg-added-kono-michinobu-20261126","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[132.883685,33.838182],602,"可","yellow","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000111700.html",null,["sg2src-a-kono-clan-20261126","sg2src-a-kono-chron-20261126","sg2src-a-kono-iwagara-20261126"],["sg2src-a-kono-clan-20261126","sg2src-a-kono-chron-20261126","sg2src-a-kono-iwagara-20261126"],["https://www.i-manabi.jp/system/regionals/regionals/ecode:2/62/view/7847","https://www.i-manabi.jp/system/regionals/regionals/ecode:2/67/view/8389","https://www.hb.pei.jp/shiro/iyo/iwagara-jyo/"]],[[2955,"sg2src-a-link-connection-602-20261211"]]],
+  "sg2site-a-kono-senyuji-20261126":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000070100.html",null,"poi",[true,true,true,"合格",[4613,"v1","33d1444d391b151eeec0e88dc577f8ec8da9c29c3689b648be63caa0b978aa6c","sg2site-a-kono-senyuji-20261126","sg-added-kono-michinobu-20261126","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4613,"v1","33d1444d391b151eeec0e88dc577f8ec8da9c29c3689b648be63caa0b978aa6c","sg2site-a-kono-senyuji-20261126","sg-added-kono-michinobu-20261126","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[132.977532,34.013435],603,"可","green","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000070100.html",null,["sg2src-a-kono-senyuji-20261126","sg2src-a-kono-chron-20261126"],["sg2src-a-kono-senyuji-20261126","sg2src-a-kono-chron-20261126"],["https://www.city.imabari.ehime.jp/kanko/spot/?a=157","https://www.i-manabi.jp/system/regionals/regionals/ecode:2/67/view/8389"]],[[2956,"sg2src-a-link-connection-603-20261211"]]],
+  "sg2site-a-kono-iwashimizu-20261126":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/26/260000048200.html",null,"poi",[true,true,true,"合格",[4614,"v1","33b432eab2f413b41689760d2c89e7763e9e6b1a16a60df5c61abfc289cdeef5","sg2site-a-kono-iwashimizu-20261126","sg-added-kono-michinobu-20261126","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4614,"v1","33b432eab2f413b41689760d2c89e7763e9e6b1a16a60df5c61abfc289cdeef5","sg2site-a-kono-iwashimizu-20261126","sg-added-kono-michinobu-20261126","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[135.699585,34.879768],604,"可","green","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/26/260000048200.html",null,["sg2src-a-kono-iwashimizu-20261126","sg2src-a-kono-ndldip-20261126"],["sg2src-a-kono-iwashimizu-20261126","sg2src-a-kono-ndldip-20261126"],["https://www.city.yawata.kyoto.jp/0000001228.html","https://crd.ndl.go.jp/reference/entry/index.php?id=1000226245&page=ref_view"]],[[2957,"sg2src-a-link-connection-604-20261211"]]],
   "sg2site-nobu-okehazama-tradition":["X","https://heritagemap.nabunken.go.jp/statistic/98013685-%E6%A1%B6%E7%8B%AD%E9%96%93%E5%8F%A4%E6%88%A6%E5%A0%B4%E4%BC%9D%E8%AA%AC%E5%9C%B0%20_%E9%99%84_%E6%88%A6%E4%BA%BA%E5%A1%9A.html",null,null,[true,true,true,"合格",[465,"v2","78b77b20c4ea117417325bd053664a593aa3c16a0f246503244342668abca150","sg2site-nobu-okehazama-tradition","sg-6eaf66c3d7c8","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4049,"v4","ee981647d5d3215f68abb6758a8424fdd2cb1074925a14c0a557a0a224e3d426","sg2site-nobu-okehazama-tradition","sg-6eaf66c3d7c8","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[136.9807,35.05998],2,"可","green","https://heritagemap.nabunken.go.jp/statistic/98013685-%E6%A1%B6%E7%8B%AD%E9%96%93%E5%8F%A4%E6%88%A6%E5%A0%B4%E4%BC%9D%E8%AA%AC%E5%9C%B0%20_%E9%99%84_%E6%88%A6%E4%BA%BA%E5%A1%9A.html","https://www.city.toyoake.lg.jp/3938.htm",["sg2src-nobu-bunka-okehazama","sg2src-b-nabunken-okehazama-20261106"],["sg2src-nobu-bunka-okehazama","sg2src-b-nabunken-okehazama-20261106","sg2src-a-nobu-toyoake-okehazama-quality-20261115"],["https://kunishitei.bunka.go.jp/bsys/maindetails/401/1432","https://heritagemap.nabunken.go.jp/statistic/98013685-%E6%A1%B6%E7%8B%AD%E9%96%93%E5%8F%A4%E6%88%A6%E5%A0%B4%E4%BC%9D%E8%AA%AC%E5%9C%B0%20_%E9%99%84_%E6%88%A6%E4%BA%BA%E5%A1%9A.html","https://www.city.toyoake.lg.jp/2001.htm"]],[[143,"sg2src-b-nabunken-okehazama-20261106"]]],
   "sg2site-nobu-komakiyama":["X","https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/bunkazai/1_1/5/1/9473.html",null,null,[true,true,true,"合格",[466,"v2","0fee700877473e6c3ab467922e739c9d25797be25a75c816ab8df839ca6896d0","sg2site-nobu-komakiyama","sg-6eaf66c3d7c8\nsg-a7bb09927601","史跡","公開OK","品質合格","自治体確認済・権利OK","一致","C候補（別途公開承認）"],[4050,"v4","5e879f66bce09dd53a00363331405ce61570a3ba30462a541a3837e6137a00ef","sg2site-nobu-komakiyama","sg-6eaf66c3d7c8\nsg-a7bb09927601","史跡","公開OK","品質合格","自治体確認済・権利OK","一致","C候補（別途公開承認）"],[136.9133984,35.2924575],3,"可","green","https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/bunkazai/1_1/5/1/9473.html","https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/bunkazai/1_1/2/bunkazai/rekishikan/9156.html",["sg2src-nobu-komaki-history","sg2src-nobu-komaki-castle","sg2src-b-pin-komakiyama-20261107"],["sg2src-nobu-komaki-history","sg2src-nobu-komaki-castle","sg2src-b-pin-komakiyama-20261107","sg2src-a-nobu-komakiyama-quality-20261115"],["https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/komakiyama01/1/1/1/1/5413.html","https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/komakiyama01/1/1/1/1/5408.html","https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/bunkazai/1_1/5/1/9473.html"]],[[468,"sg2src-b-pin-komakiyama-20261107"]]],
   "sg2site-nobu-gifu":["X","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000161100.html",null,"poi",[true,true,true,"合格",[467,"v2","9c44d962723f3860311bbf447d393b5da4718eb3a7fed6f662ca0c53f6e3b902","sg2site-nobu-gifu","sg-6eaf66c3d7c8","史跡","公開OK","品質合格","自治体確認済・権利OK","一致","C候補（別途公開承認）"],[4051,"v4","e859d978243855c74fe2a247e82120afda505414ada731243cf5ed965f18e6fc","sg2site-nobu-gifu","sg-6eaf66c3d7c8","史跡","公開OK","品質合格","自治体確認済・権利OK","一致","C候補（別途公開承認）"],[136.782034,35.433927],4,"可","yellow","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000161100.html","https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1031926.html",["sg2src-nobu-bunka-gifu","sg2src-b-pin-newrule-4-20261107"],["sg2src-nobu-bunka-gifu","sg2src-b-pin-newrule-4-20261107","sg2src-kanbei-himeji-life","sg2src-a-dosan-01-20261114","sg2src-a-audit-dosan-gifu-kano1544-20261114"],["https://kunishitei.bunka.go.jp/heritage/detail/401/00003701","https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000161100.html","https://www.city.himeji.lg.jp/kanko/cmsfiles/contents/0000005/5242/kanbei_web.pdf","https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1034742/1034737.html","https://www.pref.gifu.lg.jp/page/128099.html"]],[[490,"sg2src-b-pin-newrule-4-20261107"]]],
@@ -498,6 +517,353 @@
   "sg2site-a-soma-kaneyama-2026-11-28":["Y","https://geoshape.ex.nii.ac.jp/nrct-poi/",null,"poi",[true,true,true,"合格",[4685,"v2","d2b009ce352770a50dcc0166c4705ee3002f81603684c13b33318cda54d60dc5","sg2site-a-soma-kaneyama-2026-11-28","sg-added-soma-moritane-20261128","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4685,"v2","d2b009ce352770a50dcc0166c4705ee3002f81603684c13b33318cda54d60dc5","sg2site-a-soma-kaneyama-2026-11-28","sg-added-soma-moritane-20261128","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[140.800358,37.89655],624,"可","red","https://geoshape.ex.nii.ac.jp/nrct-poi/",null,["sg2src-a-soma-kaneyama-2026-11-28","sg2src-a-soma-maruyama-2026-11-28","sg2src-a-soma-code-2026-11-28","sg2src-a-soma-poi-20261128"],["sg2src-a-soma-kaneyama-2026-11-28","sg2src-a-soma-maruyama-2026-11-28","sg2src-a-soma-code-2026-11-28","sg2src-a-soma-poi-20261128"],["https://marumori.jp/spot/kaneyamajyoshi/","https://marumori.jp/spot/marumori-jyoshi/","https://www.mlit.go.jp/plateaudocument01-01/Contents/%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AA%E3%82%B9%E3%83%88/Common_localPublicAuthorities.html","https://geoshape.ex.nii.ac.jp/nrct-poi/"]],[[2674,"sg2src-a-soma-poi-20261128"]]],
   "sg2site-a-soma-hozouji-2026-11-28":["X","https://cyberjapandata.gsi.go.jp/xyz/skhb05/10/913/396.geojson",null,null,[true,true,true,"合格",[4691,"v2","79d2d9c2217ded6bdd6854e57371d68641bd91b0b7a2a1bb68640f33d5a444b3","sg2site-a-soma-hozouji-2026-11-28","sg-added-soma-moritane-20261128","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[4691,"v2","79d2d9c2217ded6bdd6854e57371d68641bd91b0b7a2a1bb68640f33d5a444b3","sg2site-a-soma-hozouji-2026-11-28","sg-added-soma-moritane-20261128","史跡","公開OK","品質合格","地点確認済・権利OK","一致","C候補（別途公開承認）"],[140.995441,37.708721],628,"可","yellow","https://cyberjapandata.gsi.go.jp/xyz/skhb05/10/913/396.geojson","https://www.city.minamisoma.lg.jp/portal/sections/12/1240/12401/hinanjo/943.html",["sg2src-a-soma-kashima-history-2026-11-28","sg2src-a-soma-hozouji-city-2026-11-28","sg2src-a-soma-code-2026-11-28","sg2src-a-soma-hozouji-gsi-20261128"],["sg2src-a-soma-kashima-history-2026-11-28","sg2src-a-soma-hozouji-city-2026-11-28","sg2src-a-soma-code-2026-11-28","sg2src-a-soma-hozouji-gsi-20261128"],["https://www.pref.fukushima.lg.jp/uploaded/attachment/57926.pdf","https://www.city.minamisoma.lg.jp/portal/culture/geijutsu_bunka/3/3671.html","https://www.mlit.go.jp/plateaudocument01-01/Contents/%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AA%E3%82%B9%E3%83%88/Common_localPublicAuthorities.html","https://cyberjapandata.gsi.go.jp/xyz/skhb05/10/913/396.geojson"]],[[2694,"sg2src-a-soma-hozouji-gsi-20261128"]]]
  });
+ // MGMT-SOURCE-LINK-INTEGRATED-REVIEW-20261211-v1: scope to legacy anchors of the fixed site/approval pair.
+ const RECEIPT18=Object.freeze({"sg2site-a-yoshihiro-hachi-20261125":true,"sg2site-a-hirotsuna-utsunomiya-20261125":true,"sg2site-a-hirotsuna-tobiyama-20261125":true,"sg2site-a-anegakoji-sakurabora-20261125":true,"sg2site-a-anegakoji-tenjinyama-20261125":true,"sg2site-a-anegakoji-senkoji-20261125":true,"sg2site-a-anegakoji-kuzu-20261125":true,"sg2site-a-anegakoji-takahara-20261125":true,"sg2site-a-anegakoji-kojima-20261125":true,"sg2site-a-anegakoji-kotakari-20261125":true,"sg2site-a-anegakoji-hirose-20261125":true,"sg2site-a-hirotsuna-moka-20261125":true,"sg2site-a-hirotsuna-takou-20261125":true,"sg2site-a-anegakoji-furukawa-20261125":true,"sg2site-a-kono-zennoji-20261126":true,"sg2site-a-kono-iwagara-20261126":true,"sg2site-a-kono-senyuji-20261126":true,"sg2site-a-kono-iwashimizu-20261126":true});
+ const LEGACY_ROLES=Object.freeze({
+ "sg2site-nobu-shitaragahara": {
+  "row": 8,
+  "mode": "label",
+  "href": "https://www.city.shinshiro.lg.jp/kanko/meisyo/babousaku.html",
+  "label": "史跡現況・公式案内（個別位置根拠ではありません）",
+  "credit": false,
+  "pos": 1554,
+  "posVersion": "v2",
+  "body": 4053,
+  "bodyVersion": "v4"
+ },
+ "sg2site-hideyoshi-fushimi-kohata": {
+  "row": 39,
+  "mode": "label",
+  "href": "https://www.city.kyoto.lg.jp/kensetu/page/0000257048.html",
+  "label": "外堀公園の公式案内（個別位置根拠ではありません）",
+  "credit": false,
+  "pos": 1567,
+  "posVersion": "v2",
+  "body": 2856,
+  "bodyVersion": "v3"
+ },
+ "sg2site-mogami-sagae": {
+  "row": 250,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/06/060000133400.html",
+  "label": null,
+  "credit": false,
+  "pos": 2003,
+  "posVersion": "v2",
+  "body": 2638,
+  "bodyVersion": "v3"
+ },
+ "sg2site-nagamasa-norada": {
+  "row": 270,
+  "mode": "drop",
+  "href": null,
+  "label": null,
+  "credit": false,
+  "pos": 2012,
+  "posVersion": "v2",
+  "body": 3298,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-joun-iwaya-20261111": {
+  "row": 307,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000206300.html",
+  "label": null,
+  "credit": true,
+  "pos": 2081,
+  "posVersion": "v2",
+  "body": 4146,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-kazumasu-choshoji-20261111": {
+  "row": 309,
+  "mode": "drop",
+  "href": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8070005000007",
+  "label": null,
+  "credit": false,
+  "pos": 2082,
+  "posVersion": "v2",
+  "body": 3329,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-katsuyori-akechi-20261111": {
+  "row": 310,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000310500.html",
+  "label": null,
+  "credit": true,
+  "pos": 2084,
+  "posVersion": "v2",
+  "body": 4147,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-katsuyori-shinpu-20261111": {
+  "row": 311,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000156100.html",
+  "label": null,
+  "credit": true,
+  "pos": 2085,
+  "posVersion": "v2",
+  "body": 4148,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-katsuyori-keitokuin-20261111": {
+  "row": 312,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000052800.html",
+  "label": null,
+  "credit": true,
+  "pos": 2086,
+  "posVersion": "v2",
+  "body": 4149,
+  "bodyVersion": "v4"
+ },
+ "sg2site-a-nobutora-daisenji-20261111": {
+  "row": 315,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000083100.html",
+  "label": null,
+  "credit": true,
+  "pos": 2087,
+  "posVersion": "v2",
+  "body": 3522,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-nobutora-keisenin-20261111": {
+  "row": 316,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000137600.html",
+  "label": null,
+  "credit": true,
+  "pos": 2088,
+  "posVersion": "v2",
+  "body": 4152,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-hanbei-bodaizan-20261111": {
+  "row": 319,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000039200.html",
+  "label": null,
+  "credit": true,
+  "pos": 2090,
+  "posVersion": "v2",
+  "body": 4154,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-dosetsu-baigakuji-20261111": {
+  "row": 325,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000130200.html",
+  "label": null,
+  "credit": true,
+  "pos": 2093,
+  "posVersion": "v2",
+  "body": 4652,
+  "bodyVersion": "v4"
+ },
+ "sg2site-a-muneshige-takatorii-20261111": {
+  "row": 326,
+  "mode": "drop",
+  "href": null,
+  "label": null,
+  "credit": false,
+  "pos": 2094,
+  "posVersion": "v2",
+  "body": 3338,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-muneshige-otsu-20261111": {
+  "row": 327,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/25/250000024900.html",
+  "label": null,
+  "credit": true,
+  "pos": 2095,
+  "posVersion": "v2",
+  "body": 3339,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-muneshige-hara-20261111": {
+  "row": 329,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/43/430000112000.html",
+  "label": null,
+  "credit": true,
+  "pos": 2096,
+  "posVersion": "v2",
+  "body": 3342,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-muneshige-fukugonji-20261111": {
+  "row": 330,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000353700.html",
+  "label": null,
+  "credit": true,
+  "pos": 2097,
+  "posVersion": "v2",
+  "body": 3343,
+  "bodyVersion": "v3"
+ },
+ "sg2site-shingen-komaba": {
+  "row": 333,
+  "mode": "label",
+  "href": "https://www.vill.achi.lg.jp/soshiki/5/2009-11-post-94.html",
+  "label": "伝承に関する自治体資料（個別位置根拠ではありません）",
+  "credit": false,
+  "pos": 2077,
+  "posVersion": "v1",
+  "body": 2077,
+  "bodyVersion": "v1"
+ },
+ "sg2site-a5-kita-mise-yakata-20261121": {
+  "row": 419,
+  "mode": "drop",
+  "href": "https://web-odai.info/look/look-4776.html",
+  "label": null,
+  "credit": false,
+  "pos": 4477,
+  "posVersion": "v2",
+  "body": 4477,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a30-takanobu-seifukuji-1559-20261121": {
+  "row": 434,
+  "mode": "drop",
+  "href": "https://www.city.kanzaki.saga.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4480,
+  "posVersion": "v2",
+  "body": 4480,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a30-takanobu-suko-20261121": {
+  "row": 435,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/42/420000181600.html",
+  "label": null,
+  "credit": true,
+  "pos": 4481,
+  "posVersion": "v2",
+  "body": 4481,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a40-yoshimoto-ansho-20261121": {
+  "row": 450,
+  "mode": "drop",
+  "href": "https://www.city.anjo.aichi.jp/shisei/shisetsu/shisetsu1021.html",
+  "label": null,
+  "credit": false,
+  "pos": 3922,
+  "posVersion": "v1",
+  "body": 3922,
+  "bodyVersion": "v1"
+ },
+ "sg2site-a46-yoshihisa-maizuru-20261121": {
+  "row": 456,
+  "mode": "drop",
+  "href": "https://www.kagoshima-kankou.com/guide/10070",
+  "label": null,
+  "credit": false,
+  "pos": 4493,
+  "posVersion": "v2",
+  "body": 4493,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a49-aso-iwao-castle-20261121": {
+  "row": 479,
+  "mode": "drop",
+  "href": "https://www.town.kumamoto-yamato.lg.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4485,
+  "posVersion": "v2",
+  "body": 4485,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a51-yamana-hitoi-toge-tomb-20261121": {
+  "row": 485,
+  "mode": "drop",
+  "href": "https://www.town.mikata-kami.lg.jp/kanko-bunka-sports/rekishi-bunkazai/1/3/3797.html",
+  "label": null,
+  "credit": false,
+  "pos": 4494,
+  "posVersion": "v2",
+  "body": 4494,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a38-kiyomasa-myogyoji-20261121": {
+  "row": 487,
+  "mode": "drop",
+  "href": "https://www.myougyouji.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4483,
+  "posVersion": "v2",
+  "body": 4483,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a44-miyoshi-shibojyo-birthtradition-20261121": {
+  "row": 491,
+  "mode": "drop",
+  "href": "https://miyoshi-tourism.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4484,
+  "posVersion": "v2",
+  "body": 4484,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a33-haruhisa-yamabuki-1556-20261121": {
+  "row": 496,
+  "mode": "drop",
+  "href": "https://www.kankou-shimane.com/",
+  "label": null,
+  "credit": false,
+  "pos": 4482,
+  "posVersion": "v2",
+  "body": 4482,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a50-sagara-yunomae-castle-20261121": {
+  "row": 497,
+  "mode": "drop",
+  "href": "https://www.town.yunomae.lg.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4486,
+  "posVersion": "v2",
+  "body": 4486,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a53-oda-kidayu-castle-20261121": {
+  "row": 498,
+  "mode": "drop",
+  "href": "https://www.vr-ibaraki.jp/sightseeing-spots/ibaraki-tsuchiura-360vr-tour.html",
+  "label": null,
+  "credit": false,
+  "pos": 4495,
+  "posVersion": "v2",
+  "body": 4495,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a55-tozawa-numadate-castle-20261121": {
+  "row": 499,
+  "mode": "drop",
+  "href": "https://www.city.yokote.lg.jp/kanko/1004049/1004552.html",
+  "label": null,
+  "credit": false,
+  "pos": 4488,
+  "posVersion": "v2",
+  "body": 4488,
+  "bodyVersion": "v2"
+ }
+});
+ const LICENSE_URL="https://creativecommons.org/licenses/by/4.0/deed.ja";
+ const POI_CREDIT="『日本歴史地名大系』施設・地点項目データセット（CODH作成、CC BY 4.0、doi:10.20676/00000456）";
  const safeUrl=url=>{
   if(typeof url!=='string'||!/^https:\/\/[^\s\\\u0000-\u001f\u007f]+$/.test(url)||
    /%(?:0[0-9a-f]|1[0-9a-f]|7f)/i.test(url)||!/^https:\/\/[a-z0-9][a-z0-9.-]*(?::443)?(?:[/?#]|$)/i.test(url))return false;
@@ -551,8 +917,15 @@
   const popup=document.createElement('div');popup.className='sengoku-pin-popup';
   const evidence=approvedEvidence(site);
   const seen=new Map();
+  const candidate=Object.hasOwn(LEGACY_ROLES,site.siteId)?LEGACY_ROLES[site.siteId]:null;
+  const legacy=candidate&&site.pinApproval?.sheetRow===candidate.pos&&site.pinApproval?.version===candidate.posVersion&&site.approval?.sheetRow===candidate.body&&site.approval?.version===candidate.bodyVersion?candidate:null;
+  const legacyHref=legacy?.href??site.pinReview?.positionEvidenceUrl;
+  const suppressed=url=>legacy?.mode==='drop'&&url===legacyHref;
+  function oldLabel(url,label){return legacy?.mode==='label'&&url===legacyHref?legacy.label:label;}
   // Keep the original role labels and one actionable anchor per exact approved href.
   function appendLink(parent,url,label){
+   if(suppressed(url))return false;
+   label=oldLabel(url,label);
    if(evidence?.replace&&url===evidence.replace)url=evidence.url;
    if(!safeUrl(url))return false;
    if(seen.has(url)){parent.append(document.createTextNode(label+'（同一URLは上記リンク）'));return false;}
@@ -592,7 +965,7 @@
    field('表示位置：',d.positionKind);
    if(d.restriction)field('立入制限：',d.restriction);
    field('情報確認日：',d.checkedAt);
-   if(safeUrl(d.officialInfoUrl)){
+   if(safeUrl(d.officialInfoUrl)&&!suppressed(d.officialInfoUrl)){
     const official=document.createElement('p');
     appendLink(official,d.officialInfoUrl,'見学案内・制限情報（外部サイト）');
     popup.append(official);
@@ -600,7 +973,7 @@
    // Independently B/⑥-approved Phase1 pins carry their own position-license
    // credits. Keep earlier published legacy pin display and the 16 structured
    // v2 approvals unchanged. Never expose unapproved ③/⑤ management notes.
-   const credits=site.pinReview?.attributions;
+   const credits=Array.isArray(site.pinReview?.attributions)?site.pinReview.attributions.filter(a=>!suppressed(a?.url)):site.pinReview?.attributions;
    if(Array.isArray(credits)&&credits.length&&credits.every(a=>
      a&&typeof a.label==='string'&&a.label.trim()&&safeUrl(a.url))){
     const line=document.createElement('p'),heading=document.createElement('strong');
@@ -632,6 +1005,12 @@
      field('出典・ライセンス帰属：','『日本歴史地名大系』'+name+'（CODH作成、CC BY 4.0、doi:'+doi+'）','sengoku-pin-attribution');
     }
    }
+  }
+  // Attribution must survive removal of a misleading POI anchor; never revive that href.
+  // These 12 legacy POI uses and 17 accepted new connections have documented CC BY obligations.
+  if(legacy?.credit||(evidence?.credit==='poi'&&Object.hasOwn(RECEIPT18,site.siteId))){
+   if(!['日本歴史地名大系','施設・地点項目データセット','CODH','CC BY 4.0','10.20676/00000456'].every(v=>popup.textContent.includes(v)))field('出典・ライセンス帰属：',POI_CREDIT,'sengoku-pin-attribution');
+   if(!seen.has(LICENSE_URL)){const line=document.createElement('p');line.className='sengoku-pin-attribution';appendLink(line,LICENSE_URL,'CC BY 4.0 利用条件');popup.append(line);}
   }
   const note=document.createElement('p');note.className='pin-caution';
   const isRestricted=statusFor(site,registry)==='red';

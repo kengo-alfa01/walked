@@ -528,32 +528,32 @@ const addedFive=Object.freeze({
  "sg2site-a-hachijo-hideie-residence-20261123":{"row":512,"role":"X","href":"https://map.yahoo.co.jp/v3/place/CN2nNRRFBf6","replace":null,"pos":4446,"posVersion":"v1","body":4446,"bodyVersion":"v1","credit":null},
  "sg2site-a36-yoshitaka-hakozaki-honden-haiden-20261121":{"row":513,"role":"X","href":"https://bunkazai.city.fukuoka.lg.jp/sp/cultural_properties/detail/137","replace":null,"pos":4447,"posVersion":"v2","body":4447,"bodyVersion":"v2","credit":null},
  "sg2site-a-katsuyori-tano-20261111":{"row":514,"role":"tano","href":null,"replace":null,"pos":4496,"posVersion":"v3","body":4496,"bodyVersion":"v3","credit":null},
- "sg2site-a-yoshihiro-hachi-20261125":{"row":515,"role":"hold","href":null,"replace":null,"pos":4512,"posVersion":"v1","body":4512,"bodyVersion":"v1","credit":null},
+ "sg2site-a-yoshihiro-hachi-20261125":{"row":515,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000452200.html","replace":null,"pos":4512,"posVersion":"v1","body":4512,"bodyVersion":"v1","credit":"poi"},
  "sg2site-a-yoshihiro-usui-20261125":{"row":516,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000134300.html","replace":null,"pos":4937,"posVersion":"v3","body":4937,"bodyVersion":"v3","credit":"poi"},
  "sg2site-a-yoshihiro-okamoto-20261125":{"row":517,"role":"hold","href":null,"replace":null,"pos":4514,"posVersion":"v1","body":4514,"bodyVersion":"v1","credit":null},
- "sg2site-a-hirotsuna-utsunomiya-20261125":{"row":518,"role":"hold","href":null,"replace":null,"pos":4524,"posVersion":"v1","body":4524,"bodyVersion":"v1","credit":null},
- "sg2site-a-hirotsuna-tobiyama-20261125":{"row":519,"role":"hold","href":null,"replace":null,"pos":4526,"posVersion":"v1","body":4526,"bodyVersion":"v1","credit":null},
+ "sg2site-a-hirotsuna-utsunomiya-20261125":{"row":518,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000131400.html","replace":null,"pos":4524,"posVersion":"v1","body":4524,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-hirotsuna-tobiyama-20261125":{"row":519,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000154300.html","replace":null,"pos":4526,"posVersion":"v1","body":4526,"bodyVersion":"v1","credit":"poi"},
  "sg2site-a-hirotsuna-grave-20261125":{"row":520,"role":"X","href":"https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%AE%87%E9%83%BD%E5%AE%AE%E5%AE%B6%E3%81%AE%E5%A2%93%E6%89%80%E3%80%91/","replace":null,"pos":4530,"posVersion":"v1","body":4530,"bodyVersion":"v1","credit":null},
  "sg2site-a-matsumae-odate-20261125":{"row":521,"role":"X","href":"https://www.town.matsumae.hokkaido.jp/bunkazai/detail/00001634.html","replace":null,"pos":4545,"posVersion":"v1","body":4545,"bodyVersion":"v1","credit":null},
  "sg2site-a-matsumae-fukuyama-20261125":{"row":522,"role":"X","href":"https://www.town.matsumae.hokkaido.jp/bunkazai/detail_sp/00001681.html","replace":null,"pos":4546,"posVersion":"v1","body":4546,"bodyVersion":"v1","credit":null},
- "sg2site-a-anegakoji-sakurabora-20261125":{"row":523,"role":"hold","href":null,"replace":null,"pos":4563,"posVersion":"v1","body":4563,"bodyVersion":"v1","credit":null},
- "sg2site-a-anegakoji-tenjinyama-20261125":{"row":524,"role":"hold","href":null,"replace":null,"pos":4564,"posVersion":"v1","body":4564,"bodyVersion":"v1","credit":null},
+ "sg2site-a-anegakoji-sakurabora-20261125":{"row":523,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000336100.html","replace":null,"pos":4563,"posVersion":"v1","body":4563,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-anegakoji-tenjinyama-20261125":{"row":524,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000359700.html","replace":null,"pos":4564,"posVersion":"v1","body":4564,"bodyVersion":"v1","credit":"poi"},
  "sg2site-a-anegakoji-matsukura-20261125":{"row":525,"role":"X","href":"https://www.hidatakayama.or.jp/spot/detail_5817.html","replace":null,"pos":4565,"posVersion":"v1","body":4565,"bodyVersion":"v1","credit":null},
- "sg2site-a-anegakoji-senkoji-20261125":{"row":526,"role":"hold","href":null,"replace":null,"pos":4566,"posVersion":"v1","body":4566,"bodyVersion":"v1","credit":null},
- "sg2site-a-anegakoji-kuzu-20261125":{"row":527,"role":"hold","href":null,"replace":null,"pos":4567,"posVersion":"v1","body":4567,"bodyVersion":"v1","credit":null},
- "sg2site-a-anegakoji-takahara-20261125":{"row":528,"role":"hold","href":null,"replace":null,"pos":4570,"posVersion":"v1","body":4570,"bodyVersion":"v1","credit":null},
- "sg2site-a-anegakoji-kojima-20261125":{"row":529,"role":"hold","href":null,"replace":null,"pos":4572,"posVersion":"v1","body":4572,"bodyVersion":"v1","credit":null},
- "sg2site-a-anegakoji-kotakari-20261125":{"row":530,"role":"hold","href":null,"replace":null,"pos":4573,"posVersion":"v1","body":4573,"bodyVersion":"v1","credit":null},
- "sg2site-a-anegakoji-hirose-20261125":{"row":531,"role":"hold","href":null,"replace":null,"pos":4574,"posVersion":"v1","body":4574,"bodyVersion":"v1","credit":null},
- "sg2site-a-hirotsuna-moka-20261125":{"row":532,"role":"hold","href":null,"replace":null,"pos":4575,"posVersion":"v2","body":4575,"bodyVersion":"v2","credit":null},
+ "sg2site-a-anegakoji-senkoji-20261125":{"row":526,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000354500.html","replace":null,"pos":4566,"posVersion":"v1","body":4566,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-anegakoji-kuzu-20261125":{"row":527,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000336400.html","replace":null,"pos":4567,"posVersion":"v1","body":4567,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-anegakoji-takahara-20261125":{"row":528,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000388400.html","replace":null,"pos":4570,"posVersion":"v1","body":4570,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-anegakoji-kojima-20261125":{"row":529,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000375800.html","replace":null,"pos":4572,"posVersion":"v1","body":4572,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-anegakoji-kotakari-20261125":{"row":530,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000378700.html","replace":null,"pos":4573,"posVersion":"v1","body":4573,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-anegakoji-hirose-20261125":{"row":531,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000371400.html","replace":null,"pos":4574,"posVersion":"v1","body":4574,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-hirotsuna-moka-20261125":{"row":532,"role":"Y","href":"https://www.city.moka.lg.jp/kakuka/shokokanko/oshirase/27596.html","replace":null,"pos":4575,"posVersion":"v2","body":4575,"bodyVersion":"v2","credit":null},
  "sg2site-a-hirotsuna-sotome-20261125":{"row":533,"role":"X","href":"https://sakura-navi.net/tourism-speciality/tourist-spot/sightseeing/history/oshu-highway/","replace":null,"pos":4576,"posVersion":"v2","body":4576,"bodyVersion":"v2","credit":null},
- "sg2site-a-hirotsuna-takou-20261125":{"row":534,"role":"hold","href":null,"replace":null,"pos":4577,"posVersion":"v2","body":4577,"bodyVersion":"v2","credit":null},
- "sg2site-a-anegakoji-furukawa-20261125":{"row":535,"role":"hold","href":null,"replace":null,"pos":4578,"posVersion":"v2","body":4578,"bodyVersion":"v2","credit":null},
+ "sg2site-a-hirotsuna-takou-20261125":{"row":534,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000127000.html","replace":null,"pos":4577,"posVersion":"v2","body":4577,"bodyVersion":"v2","credit":"poi"},
+ "sg2site-a-anegakoji-furukawa-20261125":{"row":535,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000377400.html","replace":null,"pos":4578,"posVersion":"v2","body":4578,"bodyVersion":"v2","credit":"poi"},
  "sg2site-a-matsumae-graves-20261125":{"row":536,"role":"X","href":"https://kunishitei.bunka.go.jp/heritage/detail/401/62","replace":null,"pos":4581,"posVersion":"v2","body":4581,"bodyVersion":"v2","credit":null},
- "sg2site-a-kono-zennoji-20261126":{"row":537,"role":"hold","href":null,"replace":null,"pos":4611,"posVersion":"v1","body":4611,"bodyVersion":"v1","credit":null},
- "sg2site-a-kono-iwagara-20261126":{"row":538,"role":"hold","href":null,"replace":null,"pos":4612,"posVersion":"v1","body":4612,"bodyVersion":"v1","credit":null},
- "sg2site-a-kono-senyuji-20261126":{"row":539,"role":"hold","href":null,"replace":null,"pos":4613,"posVersion":"v1","body":4613,"bodyVersion":"v1","credit":null},
- "sg2site-a-kono-iwashimizu-20261126":{"row":540,"role":"hold","href":null,"replace":null,"pos":4614,"posVersion":"v1","body":4614,"bodyVersion":"v1","credit":null},
+ "sg2site-a-kono-zennoji-20261126":{"row":537,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000106500.html","replace":null,"pos":4611,"posVersion":"v1","body":4611,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-kono-iwagara-20261126":{"row":538,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000111700.html","replace":null,"pos":4612,"posVersion":"v1","body":4612,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-kono-senyuji-20261126":{"row":539,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000070100.html","replace":null,"pos":4613,"posVersion":"v1","body":4613,"bodyVersion":"v1","credit":"poi"},
+ "sg2site-a-kono-iwashimizu-20261126":{"row":540,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/26/260000048200.html","replace":null,"pos":4614,"posVersion":"v1","body":4614,"bodyVersion":"v1","credit":"poi"},
  "sg2site-a-kono-kannenji-20261126":{"row":541,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000061200.html","replace":null,"pos":4615,"posVersion":"v1","body":4615,"bodyVersion":"v1","credit":"poi"},
  "sg2site-a-kono-oyamazumi-20261126":{"row":542,"role":"X","href":"https://www.city.imabari.ehime.jp/kanko/spot/?a=226","replace":null,"pos":4616,"posVersion":"v1","body":4616,"bodyVersion":"v1","credit":null},
  "sg2site-a-arima-hinoe-20261127":{"row":543,"role":"X","href":"https://geoshape.ex.nii.ac.jp/nrct-poi/resource/43/430000110700.html","replace":null,"pos":4627,"posVersion":"v1","body":4627,"bodyVersion":"v1","credit":"poi"},
@@ -584,16 +584,540 @@ const clone=x=>JSON.parse(JSON.stringify(x));
 // This expected contract uses only the fixed previously published approval/display
 // records, not the candidate renderer or its allowlist. The one newly visible URL
 // is separately fixed by ⑥4937v3, ③577 and ⑤2848. Other audit candidates remain held.
+const residual37=Object.freeze({
+ "sg2site-nobu-shitaragahara": {
+  "row": 8,
+  "mode": "label",
+  "href": "https://www.city.shinshiro.lg.jp/kanko/meisyo/babousaku.html",
+  "label": "史跡現況・公式案内（個別位置根拠ではありません）",
+  "credit": false,
+  "pos": 1554,
+  "posVersion": "v2",
+  "body": 4053,
+  "bodyVersion": "v4"
+ },
+ "sg2site-hideyoshi-fushimi-kohata": {
+  "row": 39,
+  "mode": "label",
+  "href": "https://www.city.kyoto.lg.jp/kensetu/page/0000257048.html",
+  "label": "外堀公園の公式案内（個別位置根拠ではありません）",
+  "credit": false,
+  "pos": 1567,
+  "posVersion": "v2",
+  "body": 2856,
+  "bodyVersion": "v3"
+ },
+ "sg2site-mogami-sagae": {
+  "row": 250,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/06/060000133400.html",
+  "label": null,
+  "credit": false,
+  "pos": 2003,
+  "posVersion": "v2",
+  "body": 2638,
+  "bodyVersion": "v3"
+ },
+ "sg2site-nagamasa-norada": {
+  "row": 270,
+  "mode": "drop",
+  "href": null,
+  "label": null,
+  "credit": false,
+  "pos": 2012,
+  "posVersion": "v2",
+  "body": 3298,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-joun-iwaya-20261111": {
+  "row": 307,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000206300.html",
+  "label": null,
+  "credit": true,
+  "pos": 2081,
+  "posVersion": "v2",
+  "body": 4146,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-kazumasu-choshoji-20261111": {
+  "row": 309,
+  "mode": "drop",
+  "href": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8070005000007",
+  "label": null,
+  "credit": false,
+  "pos": 2082,
+  "posVersion": "v2",
+  "body": 3329,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-katsuyori-akechi-20261111": {
+  "row": 310,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000310500.html",
+  "label": null,
+  "credit": true,
+  "pos": 2084,
+  "posVersion": "v2",
+  "body": 4147,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-katsuyori-shinpu-20261111": {
+  "row": 311,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000156100.html",
+  "label": null,
+  "credit": true,
+  "pos": 2085,
+  "posVersion": "v2",
+  "body": 4148,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-katsuyori-keitokuin-20261111": {
+  "row": 312,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000052800.html",
+  "label": null,
+  "credit": true,
+  "pos": 2086,
+  "posVersion": "v2",
+  "body": 4149,
+  "bodyVersion": "v4"
+ },
+ "sg2site-a-nobutora-daisenji-20261111": {
+  "row": 315,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000083100.html",
+  "label": null,
+  "credit": true,
+  "pos": 2087,
+  "posVersion": "v2",
+  "body": 3522,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-nobutora-keisenin-20261111": {
+  "row": 316,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000137600.html",
+  "label": null,
+  "credit": true,
+  "pos": 2088,
+  "posVersion": "v2",
+  "body": 4152,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-hanbei-bodaizan-20261111": {
+  "row": 319,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000039200.html",
+  "label": null,
+  "credit": true,
+  "pos": 2090,
+  "posVersion": "v2",
+  "body": 4154,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-dosetsu-baigakuji-20261111": {
+  "row": 325,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000130200.html",
+  "label": null,
+  "credit": true,
+  "pos": 2093,
+  "posVersion": "v2",
+  "body": 4652,
+  "bodyVersion": "v4"
+ },
+ "sg2site-a-muneshige-takatorii-20261111": {
+  "row": 326,
+  "mode": "drop",
+  "href": null,
+  "label": null,
+  "credit": false,
+  "pos": 2094,
+  "posVersion": "v2",
+  "body": 3338,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-muneshige-otsu-20261111": {
+  "row": 327,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/25/250000024900.html",
+  "label": null,
+  "credit": true,
+  "pos": 2095,
+  "posVersion": "v2",
+  "body": 3339,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-muneshige-hara-20261111": {
+  "row": 329,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/43/430000112000.html",
+  "label": null,
+  "credit": true,
+  "pos": 2096,
+  "posVersion": "v2",
+  "body": 3342,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-muneshige-fukugonji-20261111": {
+  "row": 330,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000353700.html",
+  "label": null,
+  "credit": true,
+  "pos": 2097,
+  "posVersion": "v2",
+  "body": 3343,
+  "bodyVersion": "v3"
+ },
+ "sg2site-shingen-komaba": {
+  "row": 333,
+  "mode": "label",
+  "href": "https://www.vill.achi.lg.jp/soshiki/5/2009-11-post-94.html",
+  "label": "伝承に関する自治体資料（個別位置根拠ではありません）",
+  "credit": false,
+  "pos": 2077,
+  "posVersion": "v1",
+  "body": 2077,
+  "bodyVersion": "v1"
+ },
+ "sg2site-a5-kita-mise-yakata-20261121": {
+  "row": 419,
+  "mode": "drop",
+  "href": "https://web-odai.info/look/look-4776.html",
+  "label": null,
+  "credit": false,
+  "pos": 4477,
+  "posVersion": "v2",
+  "body": 4477,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a30-takanobu-seifukuji-1559-20261121": {
+  "row": 434,
+  "mode": "drop",
+  "href": "https://www.city.kanzaki.saga.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4480,
+  "posVersion": "v2",
+  "body": 4480,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a30-takanobu-suko-20261121": {
+  "row": 435,
+  "mode": "drop",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/42/420000181600.html",
+  "label": null,
+  "credit": true,
+  "pos": 4481,
+  "posVersion": "v2",
+  "body": 4481,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a40-yoshimoto-ansho-20261121": {
+  "row": 450,
+  "mode": "drop",
+  "href": "https://www.city.anjo.aichi.jp/shisei/shisetsu/shisetsu1021.html",
+  "label": null,
+  "credit": false,
+  "pos": 3922,
+  "posVersion": "v1",
+  "body": 3922,
+  "bodyVersion": "v1"
+ },
+ "sg2site-a46-yoshihisa-maizuru-20261121": {
+  "row": 456,
+  "mode": "drop",
+  "href": "https://www.kagoshima-kankou.com/guide/10070",
+  "label": null,
+  "credit": false,
+  "pos": 4493,
+  "posVersion": "v2",
+  "body": 4493,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a49-aso-iwao-castle-20261121": {
+  "row": 479,
+  "mode": "drop",
+  "href": "https://www.town.kumamoto-yamato.lg.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4485,
+  "posVersion": "v2",
+  "body": 4485,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a51-yamana-hitoi-toge-tomb-20261121": {
+  "row": 485,
+  "mode": "drop",
+  "href": "https://www.town.mikata-kami.lg.jp/kanko-bunka-sports/rekishi-bunkazai/1/3/3797.html",
+  "label": null,
+  "credit": false,
+  "pos": 4494,
+  "posVersion": "v2",
+  "body": 4494,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a38-kiyomasa-myogyoji-20261121": {
+  "row": 487,
+  "mode": "drop",
+  "href": "https://www.myougyouji.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4483,
+  "posVersion": "v2",
+  "body": 4483,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a44-miyoshi-shibojyo-birthtradition-20261121": {
+  "row": 491,
+  "mode": "drop",
+  "href": "https://miyoshi-tourism.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4484,
+  "posVersion": "v2",
+  "body": 4484,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a33-haruhisa-yamabuki-1556-20261121": {
+  "row": 496,
+  "mode": "drop",
+  "href": "https://www.kankou-shimane.com/",
+  "label": null,
+  "credit": false,
+  "pos": 4482,
+  "posVersion": "v2",
+  "body": 4482,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a50-sagara-yunomae-castle-20261121": {
+  "row": 497,
+  "mode": "drop",
+  "href": "https://www.town.yunomae.lg.jp/",
+  "label": null,
+  "credit": false,
+  "pos": 4486,
+  "posVersion": "v2",
+  "body": 4486,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a53-oda-kidayu-castle-20261121": {
+  "row": 498,
+  "mode": "drop",
+  "href": "https://www.vr-ibaraki.jp/sightseeing-spots/ibaraki-tsuchiura-360vr-tour.html",
+  "label": null,
+  "credit": false,
+  "pos": 4495,
+  "posVersion": "v2",
+  "body": 4495,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a55-tozawa-numadate-castle-20261121": {
+  "row": 499,
+  "mode": "drop",
+  "href": "https://www.city.yokote.lg.jp/kanko/1004049/1004552.html",
+  "label": null,
+  "credit": false,
+  "pos": 4488,
+  "posVersion": "v2",
+  "body": 4488,
+  "bodyVersion": "v2"
+ },
+ "sg2site-a-kono-zennoji-20261126": {
+  "row": 537,
+  "mode": "credit",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000106500.html",
+  "label": null,
+  "credit": false,
+  "pos": 4611,
+  "posVersion": "v1",
+  "body": 4611,
+  "bodyVersion": "v1"
+ },
+ "sg2site-a-kono-iwagara-20261126": {
+  "row": 538,
+  "mode": "credit",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000111700.html",
+  "label": null,
+  "credit": false,
+  "pos": 4612,
+  "posVersion": "v1",
+  "body": 4612,
+  "bodyVersion": "v1"
+ },
+ "sg2site-a-kono-senyuji-20261126": {
+  "row": 539,
+  "mode": "credit",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000070100.html",
+  "label": null,
+  "credit": false,
+  "pos": 4613,
+  "posVersion": "v1",
+  "body": 4613,
+  "bodyVersion": "v1"
+ },
+ "sg2site-a-kono-iwashimizu-20261126": {
+  "row": 540,
+  "mode": "credit",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/26/260000048200.html",
+  "label": null,
+  "credit": false,
+  "pos": 4614,
+  "posVersion": "v1",
+  "body": 4614,
+  "bodyVersion": "v1"
+ },
+ "sg2site-a-arima-kora-20261127": {
+  "row": 548,
+  "mode": "credit",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/index.html",
+  "label": null,
+  "credit": false,
+  "pos": 4642,
+  "posVersion": "v3",
+  "body": 4642,
+  "bodyVersion": "v3"
+ },
+ "sg2site-a-soma-nakamura-2026-11-28": {
+  "row": 553,
+  "mode": "credit",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/",
+  "label": null,
+  "credit": false,
+  "pos": 4676,
+  "posVersion": "v2",
+  "body": 4676,
+  "bodyVersion": "v2"
+ }
+});
+const receipt18=Object.freeze({
+ "sg2site-a-yoshihiro-hachi-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000452200.html",
+  "sourceRow": 2940,
+  "sourceId": "sg2src-a-link-connection-576-20261211"
+ },
+ "sg2site-a-hirotsuna-utsunomiya-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000131400.html",
+  "sourceRow": 2941,
+  "sourceId": "sg2src-a-link-connection-579-20261211"
+ },
+ "sg2site-a-hirotsuna-tobiyama-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000154300.html",
+  "sourceRow": 2942,
+  "sourceId": "sg2src-a-link-connection-581-20261211"
+ },
+ "sg2site-a-anegakoji-sakurabora-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000336100.html",
+  "sourceRow": 2943,
+  "sourceId": "sg2src-a-link-connection-589-20261211"
+ },
+ "sg2site-a-anegakoji-tenjinyama-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000359700.html",
+  "sourceRow": 2944,
+  "sourceId": "sg2src-a-link-connection-590-20261211"
+ },
+ "sg2site-a-anegakoji-senkoji-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000354500.html",
+  "sourceRow": 2945,
+  "sourceId": "sg2src-a-link-connection-592-20261211"
+ },
+ "sg2site-a-anegakoji-kuzu-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000336400.html",
+  "sourceRow": 2946,
+  "sourceId": "sg2src-a-link-connection-593-20261211"
+ },
+ "sg2site-a-anegakoji-takahara-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000388400.html",
+  "sourceRow": 2947,
+  "sourceId": "sg2src-a-link-connection-596-20261211"
+ },
+ "sg2site-a-anegakoji-kojima-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000375800.html",
+  "sourceRow": 2948,
+  "sourceId": "sg2src-a-link-connection-598-20261211"
+ },
+ "sg2site-a-anegakoji-kotakari-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000378700.html",
+  "sourceRow": 2949,
+  "sourceId": "sg2src-a-link-connection-599-20261211"
+ },
+ "sg2site-a-anegakoji-hirose-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000371400.html",
+  "sourceRow": 2950,
+  "sourceId": "sg2src-a-link-connection-600-20261211"
+ },
+ "sg2site-a-hirotsuna-moka-20261125": {
+  "role": "Y",
+  "href": "https://www.city.moka.lg.jp/kakuka/shokokanko/oshirase/27596.html",
+  "sourceRow": 2951,
+  "sourceId": "sg2src-a-link-connection-580-20261211"
+ },
+ "sg2site-a-hirotsuna-takou-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/09/090000127000.html",
+  "sourceRow": 2952,
+  "sourceId": "sg2src-a-link-connection-583-20261211"
+ },
+ "sg2site-a-anegakoji-furukawa-20261125": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000377400.html",
+  "sourceRow": 2953,
+  "sourceId": "sg2src-a-link-connection-597-20261211"
+ },
+ "sg2site-a-kono-zennoji-20261126": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000106500.html",
+  "sourceRow": 2954,
+  "sourceId": "sg2src-a-link-connection-601-20261211"
+ },
+ "sg2site-a-kono-iwagara-20261126": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000111700.html",
+  "sourceRow": 2955,
+  "sourceId": "sg2src-a-link-connection-602-20261211"
+ },
+ "sg2site-a-kono-senyuji-20261126": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000070100.html",
+  "sourceRow": 2956,
+  "sourceId": "sg2src-a-link-connection-603-20261211"
+ },
+ "sg2site-a-kono-iwashimizu-20261126": {
+  "role": "X",
+  "href": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/26/260000048200.html",
+  "sourceRow": 2957,
+  "sourceId": "sg2src-a-link-connection-604-20261211"
+ }
+});
+const licenseUrl="https://creativecommons.org/licenses/by/4.0/deed.ja";
 const expected=publicSites.map(s=>{
  const r=structured.has(s.siteId)?reg[s.siteId]:s.pinReview;
  a.ok(r,s.siteId);
  if(structured.has(s.siteId)){a.equal(r.positionSourceSheetRow,s.pinReview.sourceSheetRow);a.equal(JSON.stringify(r.expectedPoint),JSON.stringify(s.point));}
  const before=[r.officialInfoUrl,...(r.attributions||[]).map(x=>x.url)].filter(Boolean);
- const labels=(r.attributions||[]).map(x=>x.label);
+ const fix=residual37[s.siteId],target=fix?(fix.href??s.pinReview.positionEvidenceUrl):null;
+ const labels=(r.attributions||[]).filter(x=>!(fix?.mode==='drop'&&x.url===target)).map(x=>x.label);
+ if(fix?.mode==='label')labels.push(fix.label);
  const spec=integratedRoles[s.siteId];a.ok(spec,s.siteId);
  const newHref=spec.href;
- const hrefs=[...new Set(before.map(u=>spec.replace===u?newHref:u).concat(newHref?[newHref]:[]))];
- return {id:s.siteId,structured:structured.has(s.siteId),before,hrefs,labels,position:s.pinReview.positionEvidenceUrl||null,newHref,spec,approvalRow:s.pinApproval.sheetRow,approvalVersion:s.pinApproval.version,color:r.accessStatus,notice:structured.has(s.siteId)?r.notice:s.pinReview.restriction,body:structured.has(s.siteId)?r.historyText:s.description};
+ const needsLicense=!!(fix?.credit||(receipt18[s.siteId]?.role==='X'));
+ const hrefs=[...new Set(before.filter(u=>!(fix?.mode==='drop'&&u===target)).map(u=>spec.replace===u?newHref:u).concat(newHref?[newHref]:[]).concat(needsLicense?[licenseUrl]:[]))];
+ if(needsLicense)labels.push('日本歴史地名大系','施設・地点項目データセット','CODH','CC BY 4.0','10.20676/00000456');
+ return {fix,target,needsLicense,id:s.siteId,structured:structured.has(s.siteId),before,hrefs,labels,position:s.pinReview.positionEvidenceUrl||null,newHref,spec,approvalRow:s.pinApproval.sheetRow,approvalVersion:s.pinApproval.version,color:r.accessStatus,notice:structured.has(s.siteId)?r.notice:s.pinReview.restriction,body:structured.has(s.siteId)?r.historyText:s.description};
 });
 class Node{
  constructor(tag,text=''){this.tag=tag;this.own=text;this.children=[];}
@@ -627,9 +1151,14 @@ test('Fixed prior 554-pin href contract, exact new additions, duplicate rejectio
    else counts['added'+e.spec.role]++;
    if(e.spec.credit){const name=e.spec.credit==='poi'?'施設・地点項目データセット':'地名項目データセット',doi=e.spec.credit==='poi'?'10.20676/00000456':'10.20676/00000448';
     a.ok(['日本歴史地名大系',name,'CODH','CC BY 4.0',doi].every(v=>after.textContent.includes(v)),s.siteId+' CODH credit');counts.credit++;}
-  }else if(e.position&&e.before.includes(e.position))counts.legacyLinks++;
+  }else if(e.position&&e.hrefs.includes(e.position))counts.legacyLinks++;
+  if(e.fix){if(e.fix.mode==='drop')a.ok(!links(after).includes(e.target),s.siteId+' forbidden old anchor');else a.equal(links(after).filter(u=>u===e.target).length,1,s.siteId+' retained one anchor');}
+  if(e.needsLicense)a.equal(links(after).filter(u=>u===licenseUrl).length,1,s.siteId+' license anchor');
  }
- a.deepEqual(counts,{X:470,Y:10,hold:37,excluded:36,tano:1,duplicates:86,addedX:281,addedY:4,replaced:1,existingX:188,existingY:6,links:1017,legacyLinks:37,credit:228});
+ a.deepEqual(counts,{X:487,Y:11,hold:19,excluded:36,tano:1,duplicates:86,addedX:294,addedY:5,replaced:1,existingX:192,existingY:6,links:1018,legacyLinks:5,credit:245});
+ a.equal(Object.keys(residual37).length,37);a.equal(Object.keys(receipt18).length,18);
+ a.equal(Object.values(residual37).filter(x=>x.mode==='drop').length,28);
+ console.log('RESIDUAL37_AND_RECEIPT18_CONTRACT_PASS');
  a.ok(counts.duplicates>0);
  a.ok(hidden.every(s=>View.positionEvidence(s)===null&&View.generalEvidence(s)===null));
  a.equal(Object.keys(addedFive).length,5);
@@ -670,7 +1199,7 @@ test('Version-bound link and strict HTTPS reject injection, missing approval, un
    const b=clone(s);mutate(b);a.equal(View.positionEvidence(b),null,s.siteId);a.equal(View.generalEvidence(b),null,s.siteId);denied++;
   }
  }
- a.equal(denied,5760);console.log('INTEGRATED_NEGATIVE_PASS',denied);
+ a.equal(denied,5976);console.log('INTEGRATED_NEGATIVE_PASS',denied);
 });
 for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:717}}],['iPhone',webkit,{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:3}]])test('All 554 actual detail DOM hrefs '+label,{timeout:300000},async()=>{
  const browser=await engine.launch({headless:true}),ctx=await browser.newContext(opts),page=await ctx.newPage(),errors=[];
@@ -707,6 +1236,8 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
      check(r.width>0&&r.height>0&&intersection>0&&style.display!=='none'&&style.visibility==='visible'&&style.pointerEvents!=='none'&&a.target==='_blank'&&a.rel.split(/\s+/).includes('noopener')&&a.rel.split(/\s+/).includes('noreferrer'),e.id+' inaccessible link');
      linksChecked++;
     }
+    if(e.fix){if(e.fix.mode==='drop')check(!hrefs.includes(e.target),e.id+' forbidden legacy anchor');else{const matching=anchors.filter(a=>a.getAttribute('href')===e.target);check(matching.length===1,e.id+' preserved role anchor');if(e.fix.mode==='label')check(matching[0]?.textContent===e.fix.label,e.id+' explicit guide role');}}
+    if(e.needsLicense)check(hrefs.filter(u=>u==='https://creativecommons.org/licenses/by/4.0/deed.ja').length===1,e.id+' exact license link');
     const spec=e.spec,px=sheet.querySelector('.sengoku-pin-position-evidence'),gy=sheet.querySelector('.sengoku-pin-general-evidence');
     check(s.approval.sheetRow===spec.body&&s.approval.version===spec.bodyVersion&&s.pinApproval.sheetRow===spec.pos&&s.pinApproval.version===spec.posVersion,e.id+' both version bindings');
     if(spec.role==='X'||spec.role==='Y'){
@@ -732,7 +1263,7 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
   },{expected,addedFive});
   console.log('SOURCE_LINK_REAL_DOM_RESULT',JSON.stringify({label,...result}));
   a.equal(result.failureCount,0,JSON.stringify(result.failures));
-  a.deepEqual([result.seen,result.linksChecked,result.structured,result.legacy,result.xCount,result.yCount,result.holdCount,result.excludedCount,result.tanoCount,result.credits,result.legacyLinks.length,result.hidden],[554,1017,18,536,470,10,37,36,1,228,37,52]);
+  a.deepEqual([result.seen,result.linksChecked,result.structured,result.legacy,result.xCount,result.yCount,result.holdCount,result.excludedCount,result.tanoCount,result.credits,result.legacyLinks.length,result.hidden],[554,1018,18,536,487,11,19,36,1,245,5,52]);
   console.log('INTEGRATED_LEGACY_REVIEW',JSON.stringify({label,rows:result.legacyLinks}));
   // Old regional mode only: representative existing article rendering regression,
   // not a new article-by-article rights or approval audit.
@@ -746,6 +1277,6 @@ for(const [label,engine,opts] of [['PC',chromium,{viewport:{width:1332,height:71
    d.close();return {ok,links:links.length,storage:before===JSON.stringify({...currentBackup(),createdAt:null})};
   });
   a.ok(regional.ok&&regional.storage,JSON.stringify(regional));a.deepEqual(errors,[]);
-  console.log('SOURCE_LINK_REAL_DOM_PASS',JSON.stringify({label,public:554,hidden:52,links:result.linksChecked,positionVisible:470,general:10,withheld:73,regionalRegression:regional}));
+  console.log('SOURCE_LINK_REAL_DOM_PASS',JSON.stringify({label,public:554,hidden:52,links:result.linksChecked,positionVisible:487,general:11,withheld:56,regionalRegression:regional}));
  }finally{await browser.close();}
 });
