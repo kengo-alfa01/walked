@@ -125,9 +125,12 @@ jobs:
             a.deepEqual([target.row,target.version,target.precision,target.color,target.owners,target.relations],[4925,'v5','legacy','red',2,4]);
             a.ok(target.notice&&target.official&&target.credit&&target.links===3);a.equal(await snapshot(),before);
             console.log('LIVE_TARGET_PASS',JSON.stringify({label,...target}));
-            const usui=await page.evaluate(()=>{
+            const usui=await page.evaluate(async()=>{
               const id='sg2site-a-yoshihiro-usui-20261125',s=sengokuV2Catalog.sites.get(id),hid='sg2hist-a-yoshihiro-usui1566-20261125';
-              map.setView([s.point[1],s.point[0]],13,{animate:false});refreshSengokuPins();
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+              map.invalidateSize({pan:false,animate:false});map.setView([s.point[1],s.point[0]],13,{animate:false});
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));refreshSengokuPins();
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
               const same=m=>m.options.geoPrecision==='approximate'&&Math.abs(m.getLatLng().lat-s.point[1])<1e-9&&Math.abs(m.getLatLng().lng-s.point[0])<1e-9;
               const mm=sengokuPins.getLayers().filter(same),hh=sengokuPinHalos.getLayers().filter(same),m=mm[0],h=hh[0];
               const shape=mm.length===1&&hh.length===1&&m.getElement().getAttribute('d').includes('Q')&&h.getElement().getAttribute('d').includes('Q')&&m.options.fillColor==='#edb42d'&&h.options.fillColor==='#ffffff';
@@ -135,7 +138,7 @@ jobs:
               const detail=SengokuV2.pinDetails(s);
               const notices=['住所等から取得した概略位置です。実際の史跡位置と異なる場合があります。','歴史地名参照点','100m接近は不要','CC BY','10.20676/00000456'].every(v=>text.includes(v))&&!!detail.restriction&&text.includes(detail.restriction);
               const result={row:s.pinApproval.sheetRow,version:s.pinApproval.version,precision:geoPrecision.kind(s),color:SengokuPinDisplay.statusFor(s,SengokuPinApprovedV2),owners:s.personIds.length,relations:[...sengokuV2Catalog.linkSites.values()].filter(x=>x.has(id)).length,
-               shape,notices,body:sheet.querySelector('.sengoku-pin-history').textContent===s.description,official:!!detail.officialInfoUrl&&links.includes(detail.officialInfoUrl),credit:links.some(x=>x.includes('creativecommons.org/licenses/by/4.0')),source:links.some(x=>x.includes('geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000134300.html')),
+               shape,shapeEvidence:{markers:mm.length,halos:hh.length,markerPath:m?.getElement()?.getAttribute('d'),haloPath:h?.getElement()?.getAttribute('d'),markerColor:m?.options.fillColor,haloColor:h?.options.fillColor,mapSize:map.getSize(),center:map.getCenter(),zoom:map.getZoom()},notices,body:sheet.querySelector('.sengoku-pin-history').textContent===s.description,official:!!detail.officialInfoUrl&&links.includes(detail.officialInfoUrl),credit:links.some(x=>x.includes('creativecommons.org/licenses/by/4.0')),source:links.some(x=>x.includes('geoshape.ex.nii.ac.jp/nrct-poi/resource/12/120000134300.html')),
                owner:s.personIds.includes('sg-17496a5d9dfa'),related:sengokuV2Catalog.linkSites.get(hid).has(id),unearned:!ownsSengokuCard(hid)&&!SengokuV2.acquiredPinSiteIds(sengokuV2Catalog,state.visited,sengokuFound).has(id),municipality:s.codes.includes('12212'),danger:!sheet.querySelector('.sps-risk').hidden};
               sitePinSheet.close();return result;
             });
@@ -161,9 +164,12 @@ jobs:
             const verify=()=>page.evaluate(()=>({backup:currentBackup(),checkpoint:JSON.parse(localStorage.getItem(restoreCheckpointKey)),journal:localStorage.getItem(restoreJournalKey),home:homeBaseCode}));
             const after=await verify();
             a.deepEqual(Object.keys(after.backup.cards).sort(),prepared.expected);
-            const awarded=await page.evaluate(()=>{
+            const awarded=await page.evaluate(async()=>{
               const id='sg2site-a-yoshihiro-usui-20261125',s=sengokuV2Catalog.sites.get(id),hid='sg2hist-a-yoshihiro-usui1566-20261125';
-              map.setView([s.point[1],s.point[0]],13,{animate:false});refreshSengokuPins();
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+              map.invalidateSize({pan:false,animate:false});map.setView([s.point[1],s.point[0]],13,{animate:false});
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));refreshSengokuPins();
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
               const h=sengokuPinHalos.getLayers().filter(m=>m.options.geoPrecision==='approximate'&&Math.abs(m.getLatLng().lat-s.point[1])<1e-9&&Math.abs(m.getLatLng().lng-s.point[0])<1e-9);
               return {history:ownsSengokuCard(hid),site:SengokuV2.acquiredPinSiteIds(sengokuV2Catalog,state.visited,sengokuFound).has(id),blackTriangle:h.length===1&&h[0].options.fillColor==='#151515'&&h[0].getElement().getAttribute('d').includes('Q')};
             });
