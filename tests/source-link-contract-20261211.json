@@ -1,7 +1,7 @@
 {
  "schema": "SOURCE-LINK-FIXED-INPUT-v1",
  "baseMain": "3ed878d3678a775f95024f7665ed000f08b24716",
- "catalogSHA256": "b599ca8b387f08037e0d2f696870899d7b32166893a6fa4de22bf3b0c317e374",
+ "catalogSHA256": "5e46115d0954875112df7960794528680207d936d168fb45481e47850ae82bda",
  "catalogBlob": "fa73ac6957af4751356ff27dc7eecdb0bd3c149a",
  "auditRange": "管理_出典表示監査_20261211!A4:AD557",
  "approvalSet": "MGMT-SOURCE-LINK-RECEIPT18-20261211-v1",
@@ -9595,5 +9595,6 @@
    "bodyRow": 4676,
    "bodyVersion": "v2"
   }
- ]
+ ],
+ "runtimeCatalogSHA256": "b599ca8b387f08037e0d2f696870899d7b32166893a6fa4de22bf3b0c317e374"
 }
