@@ -1,0 +1,101 @@
+name: LIMIT51 KANA96 limited release (new owner grant only)
+run-name: limit51-kana96-release:${{ inputs.grant_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      grant_id:
+        description: Newly activated one-time LIMIT51 grant
+        required: true
+        type: string
+      precheck_sha:
+        description: Digest of independent live precheck (no private input)
+        required: true
+        type: string
+concurrency:
+  group: rights-pages-release
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  package:
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+      deployments: read
+      pages: read
+    outputs:
+      snapshot: ${{ steps.gate.outputs.snapshot }}
+      snapshot_sha: ${{ steps.gate.outputs.snapshot_sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIMIT51_KANA96_GRANT_JSON: ${{ vars.LIMIT51_KANA96_GRANT_JSON }}
+          REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
+          REQUESTED_PRECHECK_SHA: ${{ inputs.precheck_sha }}
+        run: python3 limit51-release/gate.py package
+      - run: python3 limit51-release/gate.py stage
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/limit51-stage
+          retention-days: 1
+  deploy:
+    needs: package
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+      deployments: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check active grant, same-run artifact and self-deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIMIT51_KANA96_GRANT_JSON: ${{ vars.LIMIT51_KANA96_GRANT_JSON }}
+          REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
+          REQUESTED_PRECHECK_SHA: ${{ inputs.precheck_sha }}
+          PACKAGE_SNAPSHOT: ${{ needs.package.outputs.snapshot }}
+          PACKAGE_SNAPSHOT_SHA: ${{ needs.package.outputs.snapshot_sha }}
+        run: python3 limit51-release/gate.py deploy
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python3 -c 'import os; assert os.environ["PAGES_URL"].rstrip("/")+"/"=="https://kengo-alfa01.github.io/walked/"'
+  postflight:
+    needs: [package, deploy]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+      pages: read
+      deployments: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
+          PACKAGE_SNAPSHOT: ${{ needs.package.outputs.snapshot }}
+          PACKAGE_SNAPSHOT_SHA: ${{ needs.package.outputs.snapshot_sha }}
+        run: python3 limit51-release/gate.py postflight

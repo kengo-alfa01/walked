@@ -61,14 +61,17 @@
   records(doc.visited,'制覇');
   if(doc.format==='walked-backup-v2')return {visited:doc.visited,cards:{},titles:{awards:{},selected:null},legacy:true,hasHomeBase:false};
   records(doc.cards,'カード');titleState(doc.titles);
+  if(own(doc,'storyUnlocks'))records(doc.storyUnlocks,'通史解放証跡');
   const isV4=doc.format==='walked-backup-v4';
   if(isV4){if(!own(doc,'homeBase'))throw Error('本拠地が含まれていません');checkHomeBase(doc.homeBase);}
-  return {visited:doc.visited,cards:doc.cards,titles:doc.titles,legacy:false,hasHomeBase:isV4,homeBase:isV4?doc.homeBase:undefined};
+  return {visited:doc.visited,cards:doc.cards,titles:doc.titles,legacy:false,hasHomeBase:isV4,homeBase:isV4?doc.homeBase:undefined,storyUnlocks:doc.storyUnlocks||{}};
  }
  function backup(visited,cards,titles,at=new Date().toISOString()){records(visited,'制覇');records(cards,'カード');titleState(titles);return {format:'walked-backup-v3',createdAt:at,visited:JSON.parse(JSON.stringify(visited)),cards:JSON.parse(JSON.stringify(cards)),titles:JSON.parse(JSON.stringify(titles))};}
- function backupWithHomeBase(visited,cards,titles,homeBase,at=new Date().toISOString()){
+ function backupWithHomeBase(visited,cards,titles,homeBase,at=new Date().toISOString(),storyUnlocks){
   checkHomeBase(homeBase);
-  return {...backup(visited,cards,titles,at),format:'walked-backup-v4',homeBase};
+  const doc={...backup(visited,cards,titles,at),format:'walked-backup-v4',homeBase};
+  if(storyUnlocks!==undefined){records(storyUnlocks,'通史解放証跡');doc.storyUnlocks=JSON.parse(JSON.stringify(storyUnlocks));}
+  return doc;
  }
  function mergeBackup(current,incoming){const awards=mergeRecords(current.titles.awards,incoming.titles.awards);let selected=current.titles.selected||incoming.titles.selected||null;if(selected&&!own(awards,selected))selected=null;return {visited:mergeRecords(current.visited,incoming.visited,canonical),cards:mergeRecords(current.cards,incoming.cards),titles:{awards,selected}};}
  function catalog(registry){

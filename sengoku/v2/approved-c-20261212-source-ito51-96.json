@@ -1,7 +1,7 @@
 {
   "schemaVersion": "walked.sengoku.v2.approved.v1",
   "sourceSpreadsheetId": "1KirrKgmmK6j9boIzsOGlGqFAGVK7t8K5yoDvWsxfSsw",
-  "version": "v2-approved-c-20261210-usui-geo-95",
+  "version": "v2-approved-c-20261212-source-ito51-96",
   "people": [
     {
       "personId": "sg-6eaf66c3d7c8",
@@ -4443,9 +4443,9 @@
           "https://maruoka-af.jp/pg11.html"
         ],
         "unlock": {
-          "requiredHistoryCount": 20,
-          "requiredPlaceHistoryCount": 10,
-          "historyIdsSHA256": "ff3fa41aa51a0b445de2cf47c4678cd06f62d164fddc8fd82b55faa667387746"
+          "requiredHistoryCount": 21,
+          "requiredPlaceHistoryCount": 11,
+          "historyIdsSHA256": "1e4fc8d1d0e61f6f59f054dc0deca58315b251e97fad98f93659a8c18e933acb"
         }
       }
     },
@@ -4567,6 +4567,115 @@
           "requiredHistoryCount": 17,
           "requiredPlaceHistoryCount": 7,
           "historyIdsSHA256": "a9b2dfa102b005cd58aeb2dd32a58b0a7cc7b2c9d191f6744497d89666082f19"
+        }
+      }
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "name": "伊東義祐",
+      "introduction": {
+        "text": "日向の戦国大名。家督争いを経て佐土原・都於郡を拠点に領国を広げ、1568年には飫肥城を獲得した。木崎原の敗戦後に島津氏の攻勢で日向を去り、大友氏を頼った。旧領回復を果たせず1585年に堺で死去した。",
+        "yearText": "",
+        "approval": {
+          "sheetRow": 4695,
+          "version": "v1",
+          "user": "公開OK",
+          "quality": "品質合格",
+          "rights": "位置不要・権利OK",
+          "handoff": "C候補（別途公開承認）",
+          "sourceMatch": "一致",
+          "sha256": "dacb8f0b97244cdec0c6b93294749d0221e247e3b689646cab34218a157e8e62",
+          "kind": "人物紹介",
+          "personId": "sg-added-ito-yoshisuke-20261129",
+          "sourceId": null
+        },
+        "sourceIds": [
+          "sg2src-a-ito-bio-20261129",
+          "sg2src-a-ito-sakai-20261129",
+          "sg2src-a-ito-sado-20261129",
+          "sg2src-a-ito-obi-20261129",
+          "sg2src-a-ito-tonorep-20261129"
+        ],
+        "sourceUrls": [
+          "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308",
+          "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300",
+          "https://online.bunka.go.jp/db/heritages/detail/212050",
+          "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf",
+          "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+        ]
+      },
+      "story": {
+        "text": "日向の大半を支配した男が、やがて日向から追われる身となった。長年の宿敵、島津氏から飫肥城を手に入れたとき、伊東義祐の勢力は頂点に達していた。だが、その栄光から十年もたたぬうちに、義祐は自らの城を去らなければならなくなる。\n\n伊東義祐は1512年、日向伊東氏の伊東尹祐の子として生まれたとされる。幼名は虎熊丸、初名は祐清。戦国の世にあって、まず彼が向き合ったのは、外敵ではなく一族の争いだった。\n\n1533年頃、兄の祐充が死去すると、伊東家では後継者をめぐる対立が起きた。祐清を支持する勢力は叔父の祐武を倒したものの、家督を継いだのは弟の祐吉であった。祐清は一時出家したと伝わる。しかし1536年、祐吉も世を去る。兄弟を相次いで失った祐清は、ようやく伊東家の当主となり、佐土原城に入った。\n\n1537年以降、祐清は将軍足利義晴から一字を受けて義祐と名乗ったとされる。九州の日向にあっても、京都の将軍や朝廷とのつながりは、武家の権威を支えるものだった。のちに従三位に至り、薙髪した義祐は三位入道とも呼ばれるようになる。\n\nだが、当主となった義祐の足元はまだ固まっていなかった。1537年には佐土原城が火災に遭い、宮崎城へ居所を移したと伝わる。1541年になると、家臣の長倉兄弟が反乱を起こした。彼らに援軍を送ったのは、日向南部の飫肥を領する豊州島津家である。家中の争いに近隣の勢力が入り込むなか、義祐は反乱を鎮めた。伊東家が領国を広げるには、まず家の内側を治めなければならなかった。\n\n戦いの一方で、義祐には宗教に関わる足跡も残る。佐土原の照桂山金柏寺には、1551年12月に義祐が大仏堂を設け、盧舎那三尊を安置したという伝承がある。これが寺の始まりとされる。\n\n義祐は佐土原を足場に、1554年には都於郡へ居所を移したとされる。佐土原と都於郡は、ともに伊東氏の支配を支える重要な城であった。だが、日向にはまだ大きな争いの種が残っていた。南の飫肥である。\n\n1560年、義祐は子の義益に家督を譲ったと伝わる。しかし、隠居しても伊東家の政治から離れたわけではない。島津氏との争いは続き、義祐はなお家の勢力を支えた。\n\n同じ頃、日向の領有問題には幕府も乗り出した。飫肥を幕府の直轄とし、伊東氏の旧領を返すという調停案に対し、1561年、島津貴久は再考を求めた。京都の権威をもってしても、両家の争いを収めることはできなかった。1562年には島津忠親から飫肥城を明け渡されたが、その年のうちに島津方に奪い返されてしまう。手にしたばかりの城が、再び敵の城となった。日向南部の争いには、まだ決着がつかなかった。\n\nまた、1562年には義祐が『飫肥紀行』を記したとされる。木花神社など日向の土地や社寺についての記述が残り、当時の地域の姿を伝えている。城をめぐって戦った義祐は、日向の文化を文字に残した人物でもあった。\n\n一方、日向南西部の真幸院でも対立が深まる。この頃、北原兼守が没し、その後継者をめぐる争いに義祐が介入した。兼守の妻は義祐の娘であり、縁戚を通じて伊東氏もこの土地の行く末に関わることになった。だが、島津氏と相良氏は別の後継者を支援した。1566年には島津軍が伊東方の小林城を攻め、伊東方の防戦によって撤退する。飫肥をめぐる争いと並行して、真幸院でも伊東と島津の力がぶつかっていた。\n\nそして1568年。長年にわたり争ってきた飫肥城が、ついに義祐の手に入った。義祐は子の祐兵を飫肥に置いた。佐土原、都於郡、そして飫肥。日向の各地に城を擁する伊東氏は、日向の大半を支配するまでに勢力を広げたのである。若き日に家督争いで出家した義祐は、日向を代表する戦国大名となっていた。\n\nだが、飫肥での成功は、真幸院での勝利を保証するものではなかった。同じ1568年、島津義弘が菱刈方面に出ていた機会に、義祐は飯野・加久藤への攻勢を図った。ところが目指した成果は得られず、翌年には伊東勢が撤退したと伝わる。島津氏との争いはなお続いた。\n\n1569年には、家督を譲った義益が若くして亡くなる。後継者の義賢はまだ幼い。義祐は再び政務を担うことになった。領国が広がった一方で、次代を任せた息子を失ったのである。伊東家の繁栄とその継承は、同じようには進まなかった。\n\n1572年、義祐は再び真幸院へ軍勢を進めさせた。伊東方と島津方は木崎原で戦い、勝利を得たのは島津方だった。伊東家は敗れ、有力な家臣を失った。広い領国を支えていたのは城の数だけではない。それぞれの城を守り、軍勢を率いる家臣たちである。木崎原での敗戦は、義祐が長年かけて築いた勢力が衰える転機となった。\n\n1576年、島津氏の攻勢によって高原城を失う。翌1577年には島津勢の進出に家臣たちの離反が重なり、伊東家は領国を維持できなくなった。かつて義祐が家督を継いで入った佐土原城も、もはや守りきれない。義祐は佐土原を退き、豊後の大友氏を頼った。義賢も都於郡を退いた。日向の大半に勢力を誇った伊東氏の支配が崩れたのである。\n\n義祐には、まだ旧領を取り戻す道が残されていた。1578年、豊後の大友宗麟に援助を求め、大友方の軍勢が日向に進出した。しかし、耳川の戦いで大友方は島津方に敗れた。九州の有力大名の力を借りても、日向を奪い返すことはできなかった。\n\n故郷を失った義祐は、その後、各地を流浪した。子の祐兵も父とともに国を離れ、やがて豊臣秀吉に仕えるようになる。戦国の九州を越え、家の行く末は天下の動きにも左右される時代となっていた。\n\n1585年、義祐は堺で世を去ったとされる。かつて日向にあれほど広い領国を築いた武将は、ついにその地へ戻ることなく生涯を閉じた。\n\nしかし、伊東家の歴史はそこで終わらなかった。1587年の豊臣秀吉による九州征服を経て、祐兵は旧領の一部を認められ、翌年、飫肥に帰った。義祐の存命中には果たせなかった帰郷を、子が実現したのである。伊東氏はその後、飫肥を治める近世大名として存続する。\n\n家督争いを経て、領国を広げるために戦い、築き上げたものを失った義祐。彼が長年にわたって島津氏と争った飫肥の地に、最後に残ったのは、彼自身ではなく、次の世代の伊東家だった。",
+        "yearText": "",
+        "approval": {
+          "sheetRow": 4809,
+          "version": "v3",
+          "user": "公開OK",
+          "quality": "品質合格",
+          "rights": "位置不要・権利OK",
+          "handoff": "C候補（別途公開承認）",
+          "sourceMatch": "一致",
+          "sha256": "3004a5c0bc683384b4ea8c1b04969ab87a8b6ec9a58283242177cf04518da69b",
+          "kind": "完成版ストーリー",
+          "personId": "sg-added-ito-yoshisuke-20261129",
+          "sourceId": null
+        },
+        "sourceIds": [
+          "sg2src-a-iehisa-takaharu-castle-excav-20261109",
+          "sg2src-a-iehisa-takaharu-town-chron-20261109",
+          "sg2src-a-ito-bio-20261129",
+          "sg2src-a-ito-chron-20261129",
+          "sg2src-a-ito-ebino-tabara-20261129",
+          "sg2src-a-ito-jikou-20261129",
+          "sg2src-a-ito-kikou-furnari-20261130",
+          "sg2src-a-ito-kikou-kibana-20261130",
+          "sg2src-a-ito-kikou-library-20261130",
+          "sg2src-a-ito-kinpaku-museum-20261130",
+          "sg2src-a-ito-kitahara-20261129",
+          "sg2src-a-ito-kobayashi-20261129",
+          "sg2src-a-ito-med-20261129",
+          "sg2src-a-ito-miyazaki-20261129",
+          "sg2src-a-ito-obi-20261129",
+          "sg2src-a-ito-sado-20261129",
+          "sg2src-a-ito-sadodict-20261129",
+          "sg2src-a-ito-sakai-20261129",
+          "sg2src-a-ito-tono-20261129",
+          "sg2src-a-ito-tono-honmaru-20261129",
+          "sg2src-a-ito-tonorep-20261129",
+          "sg2src-iehisa-mimikawa-kagoshima-20261109",
+          "sg2src-yoshihiro-ebino-battle",
+          "sg2src-yoshihiro-nichinan-obi"
+        ],
+        "sourceUrls": [
+          "https://www.town.takaharu.lg.jp/uploaded/attachment/3688.pdf",
+          "https://www.town.takaharu.lg.jp/soshiki/14/1235.html",
+          "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308",
+          "https://www.history.miyazaki.jp/nenpyo.html",
+          "https://sitereports.nabunken.go.jp/files/attach/9/9439/7399_1_%E3%81%88%E3%81%B3%E3%81%AE%E5%B8%82%E3%81%AE%E5%9F%8E%E9%A4%A8%E8%B7%A1.pdf",
+          "https://www.lib-sakai.jp/yuduriha/yuduriha27screen.pdf",
+          "https://www.japanesestudies.org.uk/ejcjs/vol25/iss1/furnari.html",
+          "https://www.city.miyazaki.miyazaki.jp/fs/5/3/1/9/2/4/_/531924.pdf",
+          "https://crd.ndl.go.jp/reference/entry/index.php?id=1000058564&page=ref_view",
+          "https://sadowararekishi.miyabunkyo.com/wp-content/uploads/sites/9/2023/12/c696b083998ba5298f0b657c5f790bdd.pdf",
+          "https://www.pref.kagoshima.jp/ab23/reimeikan/siroyu/documents/6756_20240402100651-1.pdf",
+          "https://www.city.kobayashi.lg.jp/material/files/group/7/201228120617202106281653320f.pdf",
+          "https://www.pref.kagoshima.jp/ab23/reimeikan/josetsu/theme/chusei/sanshu/kgs02_s3_2.html",
+          "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+          "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf",
+          "https://online.bunka.go.jp/db/heritages/detail/212050",
+          "https://kotobank.jp/word/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E%E8%B7%A1-1444017",
+          "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300",
+          "https://kunishitei.bunka.go.jp/heritage/detail/401/3266",
+          "https://sitereports.nabunken.go.jp/files/attach/9/9450/7409_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E5%9D%80%E6%9C%AC%E4%B8%B8%E8%B7%A1.pdf",
+          "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+          "https://www.kagoshima-kankou.com/feature/shimadu2019/introduction2",
+          "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/5/896.html",
+          "https://www.city.nichinan.lg.jp/museum/shishiteibunnkazai/iseki_shiseki/5/3785.html"
+        ],
+        "unlock": {
+          "requiredHistoryCount": 23,
+          "requiredPlaceHistoryCount": 10,
+          "historyIdsSHA256": "6ba9dcbecc80ad3c43591290af971ea87b1458b1fbace050c21a1fe2fbc56cfa"
         }
       }
     }
@@ -60365,6 +60474,842 @@
       ],
       "sourceOrder": 1900,
       "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-arima-hara-20261127",
+      "personId": "sg-added-arima-harunobu-20261127",
+      "kind": "place",
+      "title": "原城を堅固な城へ整備する",
+      "yearText": "慶長4～9年頃（1599～1604）",
+      "eventYear": 1599,
+      "eventYearEnd": 1604,
+      "text": "文禄・慶長の役を経た晴信は、日野江城より防御に適した新しい城を整備した。1604年には新城の完成が報告されている。原城の石垣や瓦は、晴信の時代の築城とキリシタン文化を伝えている。",
+      "approval": {
+        "sheetRow": 4993,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "7c9e342fc32c35465695ea8c5af3cbc1b628435f84bf5d0c572e4ce365bed1f1",
+        "kind": "経歴",
+        "personId": "sg-added-arima-harunobu-20261127",
+        "sourceId": "sg2hist-a-arima-hara-20261127"
+      },
+      "sourceIds": [
+        "sg2src-a-arima-hara-20261127",
+        "sg2src-a-arima-haraexc-20261127",
+        "sg2src-a-arima-kirishitan2-20261127"
+      ],
+      "sourceUrls": [
+        "https://www.city.minamishimabara.lg.jp/kyouiku/kiji0034923/",
+        "https://www.city.minamishimabara.lg.jp/kyouiku/kiji0031574/index.html",
+        "https://christian-nagasaki.jp/stories/2.html"
+      ],
+      "sourceOrder": 1882,
+      "displayOrder": 10
+    },
+    {
+      "historyId": "sg2hist-a-ito-birth-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "日向伊東氏の家に生まれる",
+      "yearText": "永正9年（1512）説",
+      "eventYear": 1512,
+      "eventYearEnd": null,
+      "text": "伊東尹祐の子として生まれ、幼名を虎熊丸、初名を祐清と伝える。のちに日向伊東氏の当主となり、島津氏と日向の領有を争うことになる。",
+      "approval": {
+        "sheetRow": 4696,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "f2512538a8e5bea17cadaf4328fe8e8365d366e85457d5be52e1d46eff686542",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-birth-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-sakai-20261129"
+      ],
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308",
+        "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300"
+      ],
+      "sourceOrder": 1918,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-succfight-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "家督争いの中で一時出家する",
+      "yearText": "天文2–3年（1533–1534）頃",
+      "eventYear": 1533,
+      "eventYearEnd": 1534,
+      "text": "兄祐充の死後、伊東家中で当主をめぐる争いが起こった。祐清を支持する勢力が叔父祐武を倒したが、弟祐吉が当主に立ち、祐清は一時出家したとされる。",
+      "approval": {
+        "sheetRow": 4697,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "1026f63e0243998eb8fd953da725592f8b9226c8fcf135399fc8c0090a48bb61",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-succfight-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-chron-20261129",
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-sakai-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.history.miyazaki.jp/nenpyo.html",
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+        "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300"
+      ],
+      "sourceOrder": 1919,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-rank-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "将軍の一字を受け義祐と名乗る",
+      "yearText": "天文6年（1537）以降",
+      "eventYear": 1537,
+      "eventYearEnd": null,
+      "text": "足利義晴から一字を受け、祐清から義祐へ名を改めたと伝わる。朝廷の位階や幕府との関係を通じ、のちには三位入道と呼ばれるようになった。",
+      "approval": {
+        "sheetRow": 4698,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "628e1253c403a12006d4239238c598768dd81360711926144fe213a7207788e8",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-rank-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "sourceUrls": [
+        "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300",
+        "https://www.history.miyazaki.jp/nenpyo.html"
+      ],
+      "sourceOrder": 1921,
+      "displayOrder": 10
+    },
+    {
+      "historyId": "sg2hist-a-ito-med-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "幕府による日向の領土調停",
+      "yearText": "永禄3–4年（1560–1561）",
+      "eventYear": 1560,
+      "eventYearEnd": 1561,
+      "text": "日向の領土をめぐり幕府が土地の返還を調停したが、島津貴久は再考を求めた。伊東氏と島津氏の領土争いは、幕府の調停でも解決しなかった。",
+      "approval": {
+        "sheetRow": 4699,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "1b3d71fd5d018cdd974df4a64104daaf1fb8f777fc7c17d480886fe0ad3d28e3",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-med-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-med-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.pref.kagoshima.jp/ab23/reimeikan/josetsu/theme/chusei/sanshu/kgs02_s3_2.html",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+      ],
+      "sourceOrder": 1928,
+      "displayOrder": 10
+    },
+    {
+      "historyId": "sg2hist-a-ito-retire-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "義益に家督を譲る",
+      "yearText": "永禄3年（1560）",
+      "eventYear": 1560,
+      "eventYearEnd": null,
+      "text": "義祐は子の義益に家督を譲ったと伝わる。隠居後も伊東家の政治に関わり、島津氏との争いが続く中で家の勢力を支えた。",
+      "approval": {
+        "sheetRow": 4700,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "032e19160863b812f4f0ace2d9437b4af644d72bc40dc6d5b27a624a4d7f0c05",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-retire-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-sadodict-20261129"
+      ],
+      "sourceUrls": [
+        "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+        "https://kotobank.jp/word/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E%E8%B7%A1-1444017"
+      ],
+      "sourceOrder": 1929,
+      "displayOrder": 20
+    },
+    {
+      "historyId": "sg2hist-a-ito-kitahara-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "北原氏の後継争いに介入する",
+      "yearText": "永禄5年（1562）頃–永禄7年（1564）",
+      "eventYear": 1562,
+      "eventYearEnd": 1564,
+      "text": "真幸院の北原兼守が没すると、義祐は縁戚関係を通じて後継争いに介入した。島津氏や相良氏は別の後継者を支援し、真幸院の領有をめぐる対立が深まった。",
+      "approval": {
+        "sheetRow": 4701,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "47ab50cf2286b76e5539eef62033ca8478a3608d6419239aceca67d837c07cbf",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-kitahara-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.pref.kagoshima.jp/ab23/reimeikan/siroyu/documents/6756_20240402100651-1.pdf",
+        "https://www.history.miyazaki.jp/nenpyo.html"
+      ],
+      "sourceOrder": 1931,
+      "displayOrder": 20
+    },
+    {
+      "historyId": "sg2hist-a-ito-return-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "義益の死後に政務を再び担う",
+      "yearText": "永禄12年（1569）",
+      "eventYear": 1569,
+      "eventYearEnd": null,
+      "text": "家督を譲った子の義益が若くして没した。後継の義賢が幼かったため、義祐は再び伊東家の政務を担い、領国の維持にあたった。",
+      "approval": {
+        "sheetRow": 4702,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "319eda3fca0bd73ad338a38effc1ed30c373d74184f240b4d75b3cced61bac60",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-return-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "sourceUrls": [
+        "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+      ],
+      "sourceOrder": 1935,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-death-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "堺で生涯を閉じる",
+      "yearText": "天正13年（1585）旧暦8月5日説",
+      "eventYear": 1585,
+      "eventYearEnd": null,
+      "text": "日向を失ってから各地を経た義祐は、1585年に堺で死去したとされる。かつて日向で大きな勢力を築いた伊東氏の当主は、旧領に戻ることなく生涯を閉じた。",
+      "approval": {
+        "sheetRow": 4703,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "c5b557f45b618aac4f3d5ae225e9cb3192696a3e6a0bb820fd664854e14fb237",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-death-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-jikou-20261129"
+      ],
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308",
+        "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300",
+        "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf",
+        "https://www.lib-sakai.jp/yuduriha/yuduriha27screen.pdf"
+      ],
+      "sourceOrder": 1941,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-tono1554-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "都於郡へ居所を移す",
+      "yearText": "天文23年（1554）",
+      "eventYear": 1554,
+      "eventYearEnd": null,
+      "text": "佐土原を拠点としていた義祐は都於郡へ居所を移したと伝わる。都於郡城は伊東氏の重要な本拠であり、領国支配を支える拠点となった。",
+      "approval": {
+        "sheetRow": 4709,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "325c94b01bf6d303b0d744ab6164349d191b8f1e07496b89f75df68ede35ea9c",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-tono1554-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-sadodict-20261129",
+        "sg2src-a-ito-tono-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E%E8%B7%A1-1444017",
+        "https://kunishitei.bunka.go.jp/heritage/detail/401/3266",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+      ],
+      "sourceOrder": 1926,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-koba-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "小林城をめぐる島津軍の攻撃を受ける",
+      "yearText": "永禄9年（1566）",
+      "eventYear": 1566,
+      "eventYearEnd": null,
+      "text": "真幸院方面で島津軍が伊東方の小林城を攻めた。伊東方は防戦し、島津氏との対立は続いた。小林城は北辺の支配をめぐる争いの拠点となった。",
+      "approval": {
+        "sheetRow": 4710,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "0754ef028636144b51ae2867c39ab73e4442249d2ae6ec82e5c7b2fd2ef83215",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-koba-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-kobayashi-20261129",
+        "sg2src-a-ito-kitahara-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.city.kobayashi.lg.jp/material/files/group/7/201228120617202106281653320f.pdf",
+        "https://www.pref.kagoshima.jp/ab23/reimeikan/siroyu/documents/6756_20240402100651-1.pdf"
+      ],
+      "sourceOrder": 1932,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-obi1568-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "飫肥城を獲得し日向で勢力を広げる",
+      "yearText": "永禄11年（1568）",
+      "eventYear": 1568,
+      "eventYearEnd": null,
+      "text": "島津氏との長年の飫肥争奪を経て、義祐は1568年に飫肥城を手にした。子の祐兵を城に置き、日向の広い地域を支配する伊東氏の勢力を築いた。",
+      "approval": {
+        "sheetRow": 4711,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "24993cf680f111037d7da3f1b7991029f9cbd667c32d57be5142d4c4eefc08c2",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-obi1568-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-yoshihiro-nichinan-obi"
+      ],
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308",
+        "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+        "https://www.city.nichinan.lg.jp/museum/shishiteibunnkazai/iseki_shiseki/5/3785.html"
+      ],
+      "sourceOrder": 1933,
+      "displayOrder": 10
+    },
+    {
+      "historyId": "sg2hist-a-ito-kizaki-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "木崎原の戦いで敗れる",
+      "yearText": "元亀3年（1572）",
+      "eventYear": 1572,
+      "eventYearEnd": null,
+      "text": "義祐は真幸院方面へ軍勢を進めさせたが、伊東方は木崎原で島津方に敗れた。有力な家臣を失ったことは、伊東氏の勢力が衰える大きな転機となった。",
+      "approval": {
+        "sheetRow": 4712,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "4da6c099914d309a7169860b0821d6e8abed2b241be23f3cbdc4713df480f53d",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-kizaki-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-yoshihiro-ebino-battle",
+        "sg2src-a-ito-bio-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.pref.kagoshima.jp/ab23/reimeikan/siroyu/documents/6756_20240402100651-1.pdf",
+        "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/5/896.html",
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308"
+      ],
+      "sourceOrder": 1936,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-nagakura-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "長倉氏の反乱を鎮める",
+      "yearText": "天文10年（1541）",
+      "eventYear": 1541,
+      "eventYearEnd": null,
+      "text": "家督争いの余波から、家臣の長倉兄弟が反乱を起こした。飫肥を領する豊州島津家が長倉方を援助したが、義祐は反乱を鎮め、家中の支配を守った。",
+      "approval": {
+        "sheetRow": 4713,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "b1ca2541a9c250eeb255cb1bb660bc8f78be362108039172d3757f31f5f34070",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-nagakura-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "sourceUrls": [
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+        "https://www.history.miyazaki.jp/nenpyo.html"
+      ],
+      "sourceOrder": 1923,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-iino1568-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "飯野・加久藤への攻勢を図る",
+      "yearText": "永禄11–12年（1568–1569）",
+      "eventYear": 1568,
+      "eventYearEnd": 1569,
+      "text": "飫肥を得た義祐は、さらに真幸院方面へ勢力を伸ばそうとした。島津義弘が菱刈方面に出ていた機会に飯野・加久藤を狙ったが、目的を果たせず、翌年に伊東勢は撤退したと伝わる。",
+      "approval": {
+        "sheetRow": 4714,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "e1224ede12aae975ab344dbade4cf8d25266abc34463df334bac4ba9ec75197b",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-iino1568-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-a-ito-ebino-tabara-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.pref.kagoshima.jp/ab23/reimeikan/siroyu/documents/6756_20240402100651-1.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/9/9439/7399_1_%E3%81%88%E3%81%B3%E3%81%AE%E5%B8%82%E3%81%AE%E5%9F%8E%E9%A4%A8%E8%B7%A1.pdf"
+      ],
+      "sourceOrder": 1934,
+      "displayOrder": 20
+    },
+    {
+      "historyId": "sg2hist-a-ito-mimi-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "大友氏の援助を求めるが旧領回復に失敗する",
+      "yearText": "天正6年（1578）",
+      "eventYear": 1578,
+      "eventYearEnd": null,
+      "text": "豊後へ逃れた義祐は大友氏に援助を求めた。大友方は日向へ進出したものの島津方に敗れ、伊東氏は旧領を取り戻すことができなかった。",
+      "approval": {
+        "sheetRow": 4715,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "3e1f60fd06eb503a631773ab11a5a88546dd42c8fcc54bf47e0c5fa4972ed24d",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-mimi-20261129"
+      },
+      "sourceIds": [
+        "sg2src-iehisa-mimikawa-kagoshima-20261109",
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.kagoshima-kankou.com/feature/shimadu2019/introduction2",
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+        "https://www.history.miyazaki.jp/nenpyo.html"
+      ],
+      "sourceOrder": 1939,
+      "displayOrder": 10
+    },
+    {
+      "historyId": "sg2hist-a-ito-wander-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "旧領を失い各地を流浪する",
+      "yearText": "天正6年（1578）以降",
+      "eventYear": 1578,
+      "eventYearEnd": null,
+      "text": "日向を失った義祐は豊後へ落ちた後、各地を流浪した。子の祐兵は父とともに国を離れ、のちに豊臣秀吉に仕えた。義祐自身の足取りと祐兵の行動を同一視することはできない。",
+      "approval": {
+        "sheetRow": 4716,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "38026375b24373561a86b4c7c5d568b99d0e1a34f92c3d0525850cc1cd792f7a",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-wander-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-jikou-20261129",
+        "sg2src-a-ito-tono-honmaru-20261129"
+      ],
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308",
+        "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300",
+        "https://www.lib-sakai.jp/yuduriha/yuduriha27screen.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/9/9450/7409_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E5%9D%80%E6%9C%AC%E4%B8%B8%E8%B7%A1.pdf"
+      ],
+      "sourceOrder": 1940,
+      "displayOrder": 20
+    },
+    {
+      "historyId": "sg2hist-a-ito-obi1562-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "飫肥城を一時手にするも奪回される",
+      "yearText": "永禄5年（1562）",
+      "eventYear": 1562,
+      "eventYearEnd": null,
+      "text": "飫肥をめぐる長年の争いの中、島津忠親は義祐に城を明け渡した。しかし同じ年に島津方が城を奪い返したため、伊東氏の飫肥支配は定着せず、争いは続いた。",
+      "approval": {
+        "sheetRow": 4717,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "66ba05b592fc470f24238da736521dc9c8abc4c79d8bd3ae31def2af82583d23",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-obi1562-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-chron-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-obi-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.history.miyazaki.jp/nenpyo.html",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf"
+      ],
+      "sourceOrder": 1930,
+      "displayOrder": 10
+    },
+    {
+      "historyId": "sg2hist-a-ito-obi-kikou-1562-20261130",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "nonplace",
+      "title": "『飫肥紀行』を記す",
+      "yearText": "永禄5年（1562）",
+      "eventYear": 1562,
+      "eventYearEnd": null,
+      "text": "永禄5年（1562）、義祐は『飫肥紀行』を記したとされる。木花神社など日向の土地や社寺についての記述が残り、当時の地域の様子を知る手掛かりとなっている。",
+      "approval": {
+        "sheetRow": 4791,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "faca769c46142aa4a44af213ec5fd825e05571166230fa16a7dc09d37ae866a0",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-obi-kikou-1562-20261130"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-kikou-kibana-20261130",
+        "sg2src-a-ito-kikou-library-20261130",
+        "sg2src-a-ito-kikou-furnari-20261130"
+      ],
+      "sourceUrls": [
+        "https://www.city.miyazaki.miyazaki.jp/fs/5/3/1/9/2/4/_/531924.pdf",
+        "https://crd.ndl.go.jp/reference/entry/index.php?id=1000058564&page=ref_view",
+        "https://www.japanesestudies.org.uk/ejcjs/vol25/iss1/furnari.html"
+      ],
+      "sourceOrder": 2016,
+      "displayOrder": 30
+    },
+    {
+      "historyId": "sg2hist-a-ito-inherit-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "家督を継ぎ佐土原城に入る",
+      "yearText": "天文5年（1536）",
+      "eventYear": 1536,
+      "eventYearEnd": null,
+      "text": "弟祐吉の死後、祐清は日向伊東氏を継いだ。佐土原城を主要拠点として領国経営を進め、家中の再編と島津氏に対する勢力拡大に取り組んだ。",
+      "approval": {
+        "sheetRow": 4990,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "6f7d08292112e0f9d309357d29795c25dae457e197fec2a7783602feb45cf3fa",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-inherit-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-sado-20261129",
+        "sg2src-a-ito-sadodict-20261129",
+        "sg2src-a-ito-miyazaki-20261129"
+      ],
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308",
+        "https://online.bunka.go.jp/db/heritages/detail/212050",
+        "https://kotobank.jp/word/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E%E8%B7%A1-1444017",
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf"
+      ],
+      "sourceOrder": 1920,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-fire-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "佐土原の火災後、宮崎城へ拠点を移す",
+      "yearText": "天文6年（1537）",
+      "eventYear": 1537,
+      "eventYearEnd": null,
+      "text": "佐土原城が火災に遭い、義祐は宮崎城へ拠点を移したとされる。伊東家の政務を続けるため、日向の別の城を利用した。",
+      "approval": {
+        "sheetRow": 4991,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "539d3a0168dd448548751346c8dd8d5b61312d4b0a3b6824762f405a0ec7dc0a",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-fire-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-sadodict-20261129",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "sourceUrls": [
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+        "https://kotobank.jp/word/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E%E8%B7%A1-1444017",
+        "https://www.history.miyazaki.jp/nenpyo.html"
+      ],
+      "sourceOrder": 1922,
+      "displayOrder": 20
+    },
+    {
+      "historyId": "sg2hist-a-ito-taka-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "高原城を失う",
+      "yearText": "天正4年（1576）",
+      "eventYear": 1576,
+      "eventYearEnd": null,
+      "text": "島津氏の攻勢によって伊東方の高原城が失われた。真幸院周辺の支配が揺らぐ中、日向における伊東家の領国防衛は厳しくなった。",
+      "approval": {
+        "sheetRow": 4794,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "db7c16754abffe5e2061323841779a0d5a9fe93e229efdcfd99162dac1e2c420",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-taka-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-iehisa-takaharu-town-chron-20261109",
+        "sg2src-a-iehisa-takaharu-castle-excav-20261109",
+        "sg2src-a-ito-chron-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.town.takaharu.lg.jp/soshiki/14/1235.html",
+        "https://www.town.takaharu.lg.jp/uploaded/attachment/3688.pdf",
+        "https://www.history.miyazaki.jp/nenpyo.html"
+      ],
+      "sourceOrder": 1937,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-flight-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "日向を去り豊後へ落ちる",
+      "yearText": "天正5–6年（1577–1578）",
+      "eventYear": 1577,
+      "eventYearEnd": 1578,
+      "text": "島津方の進出と家臣団の離反によって領国を維持できなくなった義祐は、佐土原を退き、豊後の大友氏を頼った。日向伊東氏の支配は崩れた。",
+      "approval": {
+        "sheetRow": 4992,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "648ca2c84d2b07f644550effb17f572309bc536c75e8cb405cd2f5f256496cd1",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-flight-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-chron-20261129",
+        "sg2src-a-ito-sado-20261129"
+      ],
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308",
+        "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+        "https://www.history.miyazaki.jp/nenpyo.html",
+        "https://online.bunka.go.jp/db/heritages/detail/212050"
+      ],
+      "sourceOrder": 1938,
+      "displayOrder": null
+    },
+    {
+      "historyId": "sg2hist-a-ito-kinpaku-20261129",
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "kind": "place",
+      "title": "佐土原で大仏堂を建立したと伝わる",
+      "yearText": "天文20年（1551）12月（伝承）",
+      "eventYear": 1551,
+      "eventYearEnd": null,
+      "text": "佐土原の照桂山金柏寺は義祐が創建したと伝わる。天文20年（1551）12月に大仏堂を設け、盧舎那三尊を安置したことが寺の始まりとされる。寺院全体の創建年や造像の詳細は確定していない。",
+      "approval": {
+        "sheetRow": 4856,
+        "version": "v3",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "位置不要・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "b2e72c720f70116f24e267c7d230ae5a05680e1a7e0d421bf7d31b7241a0bd7d",
+        "kind": "経歴",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2hist-a-ito-kinpaku-20261129"
+      },
+      "sourceIds": [
+        "sg2src-a-ito-kinpaku-museum-20261130"
+      ],
+      "sourceUrls": [
+        "https://sadowararekishi.miyabunkyo.com/wp-content/uploads/sites/9/2023/12/c696b083998ba5298f0b657c5f790bdd.pdf"
+      ],
+      "sourceOrder": 1925,
+      "displayOrder": null
     }
   ],
   "sites": [
@@ -84269,18 +85214,20 @@
         131.425852,
         32.047864
       ],
-      "locationAccuracy": "実地点確認済",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-iehisa-sadowara-site-20261109",
-        "sg2src-iehisa-miyazaki-graves-20261109"
+        "sg2src-iehisa-miyazaki-graves-20261109",
+        "sg2src-a-link-revision-300-20261211"
       ],
       "sourceUrls": [
         "https://www.miyazaki-archive.jp/d-museum/mch/details/view/1837",
-        "https://www.city.miyazaki.miyazaki.jp/culture/art/2162.html"
+        "https://www.city.miyazaki.miyazaki.jp/culture/art/2162.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000079200.html"
       ],
       "approval": {
-        "sheetRow": 3316,
-        "version": "v3",
+        "sheetRow": 4972,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -84292,14 +85239,14 @@
         "sourceId": "sg2site-iehisa-sadowara"
       },
       "pinApproval": {
-        "sheetRow": 2061,
-        "version": "v2",
+        "sheetRow": 4972,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "96597f629dab5638a1dd87aa026a2296c5e5c9b53b97bb0efa525a22d9923e50",
+        "sha256": "e3d07794eccfd23fcad2c08267606a96b93087a6f2d2e36b76869cbb8680488d",
         "kind": "史跡",
         "personId": "sg-41b3835895a3",
         "sourceId": "sg2site-iehisa-sadowara"
@@ -84307,22 +85254,32 @@
       "pinReview": {
         "sourceSheetRow": 300,
         "decision": "可",
-        "locationKind": "史跡現地の歴史地名参照点",
+        "locationKind": "歴史地名参照点",
         "accessStatus": "yellow",
         "restriction": "一部制限。公開情報参照点への接近や制限区域への進入を求めません。現地の指示に従ってください。",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-11",
         "municipality": "宮崎県宮崎市佐土原町",
         "officialInfoUrl": "https://online.bunka.go.jp/db/heritages/detail/212050",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000079200.html",
         "positionSourceIds": [
-          "sg2src-iehisa-sadowara-site-20261109",
-          "sg2src-iehisa-miyazaki-graves-20261109"
+          "sg2src-a-link-revision-300-20261211"
+        ],
+        "approvedE": "【③300・史跡位置】宮崎県宮崎市佐土原町［45201］。B公表参考点=32.047864,131.425852。本人の精密な所在・安全な入口とは限らない。B位置=地点確認済、史跡ピン接近不要。\n【④B直接獲得2件】島津家久 sg2hist-iehisa-1579-sadowara（④539）／島津家久 sg2hist-iehisa-1587-sadowara-andon（④566）。④保留・不採用0件は獲得対象外。\n【位置・出典限定新版の追加表示】位置情報の出典：佐土原城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000079200.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：黄。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-iehisa-sadowara｜人物ID=sg-41b3835895a3｜版=v4\n精度区分=approximate｜位置種別=歴史地名参照点｜形状=おにぎり三角\n緯度=32.047864｜経度=131.425852｜見学色=黄\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-300-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000079200.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "pinPersonIds": [
         "sg-41b3835895a3"
       ],
-      "pinApprovalText": "日向の佐土原城跡。1579年に島津家久が城主となり、島津氏の日向支配を支える拠点となった。伊東氏時代から利用され、のちの城主の時代にも整備が続いた。",
+      "pinApprovalText": "日向の佐土原城跡。伊東氏が1577年に豊後へ退いた後、島津家がこの城を治め、1579年には島津家久が城主となった。家久はここを拠点に日向の家臣団をまとめ、沖田畷や豊後での戦いにも軍勢を送った。山城部と麓の居館跡が残り、後の佐土原藩に至る長い城の歴史を伝えている。",
       "approvedPersonIds": [
         "sg-41b3835895a3"
       ]
@@ -84909,24 +85866,26 @@
         130.520297,
         33.525867
       ],
-      "locationAccuracy": "実地点確認済",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-joun-dazaifu-castle-20261111",
         "sg2src-a-joun-chikushino-20261111",
         "sg2src-a-joun-chikushino-research-20261111",
         "sg2src-b-joun-tosu-katsuo2008-20261111",
-        "sg2src-a14-joun-dazaifu-uwai-1586-20261121"
+        "sg2src-a14-joun-dazaifu-uwai-1586-20261121",
+        "sg2src-a-link-revision-321-20261211"
       ],
       "sourceUrls": [
         "https://www.city.dazaifu.lg.jp/site/kanko/12002.html",
         "https://www.city.chikushino.fukuoka.jp/soshiki/38/1890.html",
         "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/2333.pdf",
         "https://www.city.tosu.lg.jp/uploaded/attachment/2880.pdf",
-        "https://www.city.dazaifu.lg.jp/uploaded/attachment/4172.pdf"
+        "https://www.city.dazaifu.lg.jp/uploaded/attachment/4172.pdf",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000206300.html"
       ],
       "approval": {
-        "sheetRow": 4146,
-        "version": "v3",
+        "sheetRow": 4973,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -84938,14 +85897,14 @@
         "sourceId": "sg2site-a-joun-iwaya-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2081,
-        "version": "v2",
+        "sheetRow": 4973,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "b4d0dd9b47674796f3137bc0baa18d654af0cc8e2c64657d5be68c6290f1d3e0",
+        "sha256": "3f563080d1cdae7040ac8fdd085edc66e06c62a4d957f9d95d66dd27c807c279",
         "kind": "史跡",
         "personId": "sg-05d4ad2ca192\nsg-master-1262",
         "sourceId": "sg2site-a-joun-iwaya-20261111"
@@ -84957,24 +85916,33 @@
       "pinReview": {
         "sourceSheetRow": 321,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "歴史地名参照点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "福岡県太宰府市",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000206300.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000206300.html",
         "positionSourceIds": [
-          "sg2src-a-joun-dazaifu-castle-20261111",
-          "sg2src-a-joun-chikushino-20261111",
-          "sg2src-a-joun-chikushino-research-20261111"
+          "sg2src-a-link-revision-321-20261211"
+        ],
+        "approvedE": "高橋紹運：高橋家を継ぎ岩屋・宝満両城の城督となる［④572・本人直接／関係上対象］\n高橋紹運：島津勢の北上を受け岩屋城で防戦を整える［④576・本人直接／関係上対象］\n高橋紹運：岩屋城で島津の大軍を迎え撃つ［④577・本人直接／関係上対象］\n高橋紹運：岩屋城が落城し紹運が自害して死去する［④578・本人直接／関係上対象］\n獲得対象自治体［40221］\n【公開ピン位置版・v2／③321】B=公開ピン可（可）。WGS84=33.525867,130.520297（緯度・経度）。見学区分=緑。参照点種別=歴史地名／現史跡の公表情報点。B最終確認=2026-11-12。史跡名称・歴史の公表参照点であり、史実上の人物の一点所在や実際の見学入口・経路を示さない。GPS接近によるカード獲得なし。③Nの個別見学・立入制限を優先。／関連経歴：高橋紹運：sg2hist-joun-1570-succession（④572・B合格）／高橋紹運：sg2hist-joun-1586-shimazu（④576・B合格）／高橋紹運：sg2hist-joun-1586-iwaya-siege（④577・B合格）／高橋紹運：sg2hist-joun-1586-death（④578・B合格）／高橋紹運：sg2hist-a14-joun-iwaya-award-1579-20261121（④977・B合格）\n【位置・出典限定新版の追加表示】位置情報の出典：岩屋城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000206300.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-joun-iwaya-20261111｜人物ID=sg-05d4ad2ca192\nsg-master-1262｜版=v4\n精度区分=approximate｜位置種別=歴史地名参照点｜形状=おにぎり三角\n緯度=33.525867｜経度=130.520297｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-321-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000206300.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "approvedPersonIds": [
         "sg-05d4ad2ca192",
         "sg-master-1262"
       ],
-      "pinApprovalText": "岩屋城は四王寺山中腹の山城で、大友家臣高橋紹運が城主を務めた。1586年7月に島津勢の攻撃を受け、紹運は城兵とともに抗戦して7月27日の落城時に死去した。現城跡は歴史の舞台であり、個人の最期の部屋を特定するものではない。"
+      "pinApprovalText": "太宰府の四王寺山中腹に築かれた岩屋城。高橋紹運は1570年頃から宝満城とともに筑前の守りを担い、1579年には秋月・筑紫勢との攻防も起きた。1586年7月、島津の大軍が城を囲み、紹運は家臣たちと籠城して戦った。和議もまとまらず、旧暦7月27日に城は落ち、紹運も命を落とした。山上の曲輪跡と石碑は、大友家のため筑前を守ろうとした武将と家臣たちの戦いを伝えている。"
     },
     {
       "siteId": "sg2site-a-joun-head-mound-20261111",
@@ -85324,18 +86292,20 @@
         137.394414,
         35.303722
       ],
-      "locationAccuracy": "実地点確認済",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-katsuyori-archives-20261111",
-        "sg2src-a-katsuyori-gifu-20261111"
+        "sg2src-a-katsuyori-gifu-20261111",
+        "sg2src-a-link-revision-330-20261211"
       ],
       "sourceUrls": [
         "https://www.archives.go.jp/exhibition/digital/ieyasu/contents1_06/",
-        "https://www.kankou-gifu.jp/spot/detail_6027.html"
+        "https://www.kankou-gifu.jp/spot/detail_6027.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000310500.html"
       ],
       "approval": {
-        "sheetRow": 4147,
-        "version": "v3",
+        "sheetRow": 4974,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -85347,14 +86317,14 @@
         "sourceId": "sg2site-a-katsuyori-akechi-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2084,
-        "version": "v2",
+        "sheetRow": 4974,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "2b3adaf4ac5b7c109fec28b844bd8972a9f2236d4dcf392049f3f831ff2f4faf",
+        "sha256": "61d38e7d17ce99863b78640ec8ed5ae461fc46efa5e42ebe83e9fa436127631a",
         "kind": "史跡",
         "personId": "sg-e00b2631eded",
         "sourceId": "sg2site-a-katsuyori-akechi-20261111"
@@ -85365,22 +86335,32 @@
       "pinReview": {
         "sourceSheetRow": 330,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "歴史地名参照点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "岐阜県恵那市",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000310500.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000310500.html",
         "positionSourceIds": [
-          "sg2src-a-katsuyori-archives-20261111",
-          "sg2src-a-katsuyori-gifu-20261111"
+          "sg2src-a-link-revision-330-20261211"
+        ],
+        "approvedE": "武田勝頼：東美濃の明知城を攻略する［④598・出来事直接（史料）／関係上対象］\n獲得対象自治体［21210］\n【公開ピン位置版・v2／③330】B=公開ピン可（可）。WGS84=35.303722,137.394414（緯度・経度）。見学区分=緑。参照点種別=歴史地名／現史跡の公表情報点。B最終確認=2026-11-12。史跡名称・歴史の公表参照点であり、史実上の人物の一点所在や実際の見学入口・経路を示さない。GPS接近によるカード獲得なし。③Nの個別見学・立入制限を優先。／関連経歴：武田勝頼：sg2hist-katsuyori-1574-akechi（④598・B合格）\n【位置・出典限定新版の追加表示】位置情報の出典：明知城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000310500.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-katsuyori-akechi-20261111｜人物ID=sg-e00b2631eded｜版=v4\n精度区分=approximate｜位置種別=歴史地名参照点｜形状=おにぎり三角\n緯度=35.303722｜経度=137.394414｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-330-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000310500.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "approvedPersonIds": [
         "sg-e00b2631eded"
       ],
-      "pinApprovalText": "1574年正月、武田勝頼が織田方の拠点だった東美濃の明知城を攻略した。明知遠山氏の城郭遺構が恵那市明智町に残り、後世の石垣や竪堀の整備状況は当時の攻防と区別する。"
+      "pinApprovalText": "恵那の山あいに築かれた明知城は、東美濃の支配をめぐって武田氏と織田氏が争った山城である。1574年、信玄の死後に武田家を率いた勝頼はここを攻略し、織田氏の勢力圏へ迫った。今も残る曲輪や堀が、山城の戦いの姿を伝える。"
     },
     {
       "siteId": "sg2site-a-katsuyori-shinpu-20261111",
@@ -85402,16 +86382,18 @@
         138.42524,
         35.735151
       ],
-      "locationAccuracy": "実地点確認済",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
-        "sg2src-a-katsuyori-nirasaki-20261111"
+        "sg2src-a-katsuyori-nirasaki-20261111",
+        "sg2src-a-link-revision-331-20261211"
       ],
       "sourceUrls": [
-        "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/3/1344.html"
+        "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/3/1344.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000156100.html"
       ],
       "approval": {
-        "sheetRow": 4148,
-        "version": "v3",
+        "sheetRow": 4975,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -85423,14 +86405,14 @@
         "sourceId": "sg2site-a-katsuyori-shinpu-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2085,
-        "version": "v2",
+        "sheetRow": 4975,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "cdfb9557f2369984b0a9912e00b2cbe7ed055a9539d7da410eb268cd17e714c2",
+        "sha256": "b5dd1b5f07c75f04e800aa8eaf0351eb005d6c7c2eccd0202659799e85a1f915",
         "kind": "史跡",
         "personId": "sg-e00b2631eded",
         "sourceId": "sg2site-a-katsuyori-shinpu-20261111"
@@ -85441,21 +86423,32 @@
       "pinReview": {
         "sourceSheetRow": 331,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "歴史地名参照点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "山梨県韮崎市",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000156100.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000156100.html",
         "positionSourceIds": [
-          "sg2src-a-katsuyori-nirasaki-20261111"
+          "sg2src-a-link-revision-331-20261211"
+        ],
+        "approvedE": "武田勝頼：新たな本拠とする新府城の築城を始める［④603・本人直接／関係上対象］\n武田勝頼：躑躅ヶ崎館から新府城に本拠を移す［④605・本人直接／関係上対象］\n武田勝頼：新府城を焼いて退去し岩殿城を目指す［④607・本人直接／関係上対象］\n獲得対象自治体［19207］\n【公開ピン位置版・v2／③331】B=公開ピン可（可）。WGS84=35.735151,138.42524（緯度・経度）。見学区分=緑。参照点種別=歴史地名／現史跡の公表情報点。B最終確認=2026-11-12。史跡名称・歴史の公表参照点であり、史実上の人物の一点所在や実際の見学入口・経路を示さない。GPS接近によるカード獲得なし。③Nの個別見学・立入制限を優先。／関連経歴：武田勝頼：sg2hist-katsuyori-1581-shinpu-build（④603・B合格）／武田勝頼：sg2hist-katsuyori-1581-shinpu-move（④605・B合格）／武田勝頼：sg2hist-katsuyori-1582-shinpu-abandon（④607・B合格）／真田昌幸：sg2hist-a11-masayuki-shinpu-1581-20261121（④973・B合格）\n【位置・出典限定新版の追加表示】位置情報の出典：新府城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000156100.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-katsuyori-shinpu-20261111｜人物ID=sg-e00b2631eded｜版=v4\n精度区分=approximate｜位置種別=歴史地名参照点｜形状=おにぎり三角\n緯度=35.735151｜経度=138.42524｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-331-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000156100.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "approvedPersonIds": [
         "sg-e00b2631eded"
       ],
-      "pinApprovalText": "1581年、武田勝頼が武田氏の新たな拠点として築いた国指定史跡。旧暦12月24日には躑躅ヶ崎館からここに移り、翌1582年3月3日、織田・徳川軍侵攻を前に城を焼いて退いた。土塁・堀などが残る。"
+      "pinApprovalText": "新府城は、武田勝頼が1581年に甲斐の七里岩台地に築いた新たな本拠である。勝頼は長年の武田氏館を離れてこの城に移ったが、翌1582年には織田・徳川軍の侵攻を前に城を焼いて退いた。土塁や堀に、武田家が再起を懸けた城づくりの跡が残る。"
     },
     {
       "siteId": "sg2site-a-katsuyori-keitokuin-20261111",
@@ -85476,18 +86469,20 @@
         138.803513,
         35.64085
       ],
-      "locationAccuracy": "実地点確認済",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-katsuyori-koshu-20261111",
-        "sg2src-a-katsuyori-yamanashigrave-20261111"
+        "sg2src-a-katsuyori-yamanashigrave-20261111",
+        "sg2src-a-link-revision-333-20261211"
       ],
       "sourceUrls": [
         "https://www.city.koshu.yamanashi.jp/docs/2017051600118/",
-        "https://www.pref.yamanashi.jp/maizou-bnk/topics/301-400/0322.html"
+        "https://www.pref.yamanashi.jp/maizou-bnk/topics/301-400/0322.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000052800.html"
       ],
       "approval": {
-        "sheetRow": 4149,
-        "version": "v4",
+        "sheetRow": 4976,
+        "version": "v5",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -85499,14 +86494,14 @@
         "sourceId": "sg2site-a-katsuyori-keitokuin-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2086,
-        "version": "v2",
+        "sheetRow": 4976,
+        "version": "v5",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "ee0ddfce27b2d4d34781af1e3fbede236663838bfef5da038d8cfde3e934b6f9",
+        "sha256": "45d427179454523ac6c9e2660365a6c3a1331dafb45bc4be69f3c0e595fe84a7",
         "kind": "史跡",
         "personId": "sg-e00b2631eded",
         "sourceId": "sg2site-a-katsuyori-keitokuin-20261111"
@@ -85514,22 +86509,32 @@
       "pinReview": {
         "sourceSheetRow": 333,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "施設代表点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "山梨県甲州市",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000052800.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000052800.html",
         "positionSourceIds": [
-          "sg2src-a-katsuyori-koshu-20261111",
-          "sg2src-a-katsuyori-yamanashigrave-20261111"
+          "sg2src-a-link-revision-333-20261211"
+        ],
+        "approvedE": "【史跡位置③333】WGS84=35.64085,138.803513／自治体=19213。④609は間接関連・不採用で勝頼死亡経歴の直接獲得には使わない。既存B確認済の情報点であり人物の死亡当日の一点を示さない。GPS接近は獲得条件でなく、公開はユーザー承認後CがQA。\n【位置・出典限定新版の追加表示】位置情報の出典：景徳院（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000052800.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-katsuyori-keitokuin-20261111｜人物ID=sg-e00b2631eded｜版=v5\n精度区分=approximate｜位置種別=施設代表点｜形状=おにぎり三角\n緯度=35.64085｜経度=138.803513｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-333-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000052800.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "pinPersonIds": [
         "sg-e00b2631eded"
       ],
-      "pinApprovalText": "1582年3月11日に田野で死去した武田勝頼、北条夫人、嫡男信勝を弔うため、後に徳川家康の命で建立された寺院。境内には勝頼らの墓塔があり、現存する主要墓石は後世の造立である。死去当日の居室ではない。",
+      "pinApprovalText": "景徳院は、1582年に田野で死去した武田勝頼と北条夫人、嫡男信勝を弔う寺である。武田家の滅亡後、徳川家康の命で建立されたと伝えられ、境内に勝頼らの墓が残る。武田家の最期を後世の人々がどう悼んできたかを物語る場所である。",
       "approvedPersonIds": [
         "sg-e00b2631eded"
       ]
@@ -85716,19 +86721,21 @@
         138.580048,
         35.675903
       ],
-      "locationAccuracy": "市区町村確認・地点不明",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
-        "sg2src-a-nobutora-daisenji-yamanashi-20261111"
+        "sg2src-a-nobutora-daisenji-yamanashi-20261111",
+        "sg2src-a-link-revision-337-20261211"
       ],
       "sourceUrls": [
-        "https://www.yamanashi-kankou.jp/kankou/spot/p1_4487.html"
+        "https://www.yamanashi-kankou.jp/kankou/spot/p1_4487.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000083100.html"
       ],
       "approval": {
-        "sheetRow": 3522,
-        "version": "v3",
+        "sheetRow": 4977,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "5173ab8ab3ef8b9408c2c572a3e1779f5a0edb7b3ab5e55255403c31407ca703",
@@ -85737,14 +86744,14 @@
         "sourceId": "sg2site-a-nobutora-daisenji-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2087,
-        "version": "v2",
+        "sheetRow": 4977,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "9826c6cda42e87fab5f77eb59b5fe3599b8b279c8212f0047b3be832f8c98c77",
+        "sha256": "5173ab8ab3ef8b9408c2c572a3e1779f5a0edb7b3ab5e55255403c31407ca703",
         "kind": "史跡",
         "personId": "sg-98514cee0056",
         "sourceId": "sg2site-a-nobutora-daisenji-20261111"
@@ -85752,21 +86759,32 @@
       "pinReview": {
         "sourceSheetRow": 337,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "施設代表点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "山梨県甲府市",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000083100.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000083100.html",
         "positionSourceIds": [
-          "sg2src-a-nobutora-daisenji-yamanashi-20261111"
+          "sg2src-a-link-revision-337-20261211"
+        ],
+        "approvedE": "④B審査済の直接獲得リンクなし（史跡閲覧・ピン表示とカード獲得を区別）\n【ピン位置版③337】WGS84=35.675903,138.580048。見学緑（当日の安全・公開範囲は現地掲示を優先）。獲得対象自治体=19201。ピン接近をカード獲得条件にしない。\n【位置・出典限定新版の追加表示】位置情報の出典：大泉寺（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000083100.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-nobutora-daisenji-20261111｜人物ID=sg-98514cee0056｜版=v4\n精度区分=approximate｜位置種別=施設代表点｜形状=おにぎり三角\n緯度=35.675903｜経度=138.580048｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-337-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/19/190000083100.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "pinPersonIds": [
         "sg-98514cee0056"
       ],
-      "pinApprovalText": "1574年に信濃高遠で死去した武田信虎の葬儀が営まれ、埋葬されたと山梨県公式が案内する寺。現在も信虎の墓所・霊廟が伝わる。",
+      "pinApprovalText": "甲斐の国づくりを進めた武田信虎は、1574年に信濃高遠で生涯を終えた。葬儀は、信虎が甲府に開いた大泉寺で営まれ、遺骸もここに葬られたと伝わる。境内には今も五輪塔を中心とする墓所が残り、故郷を離れて最期を迎えた武将をしのぶ場所となっている。",
       "approvedPersonIds": [
         "sg-98514cee0056"
       ]
@@ -85790,21 +86808,23 @@
         138.082214,
         35.830544
       ],
-      "locationAccuracy": "市区町村確認・地点不明",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-nobutora-nagano-20261111",
-        "sg2src-a-nobutora-ina-takato-20261111"
+        "sg2src-a-nobutora-ina-takato-20261111",
+        "sg2src-a-link-revision-338-20261211"
       ],
       "sourceUrls": [
         "https://kawanakajima.nagano.jp/character/category/takeda/",
-        "https://www.inacity.jp/kurashi/shogaigakushu_bunka/bunkazai/takatojyoseki.html"
+        "https://www.inacity.jp/kurashi/shogaigakushu_bunka/bunkazai/takatojyoseki.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000137600.html"
       ],
       "approval": {
-        "sheetRow": 4152,
-        "version": "v3",
+        "sheetRow": 4978,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "31644e9d369d15e141fc3e4a00bbe250e0df6efae3a7644e6c2d0bb416a44105",
@@ -85813,14 +86833,14 @@
         "sourceId": "sg2site-a-nobutora-keisenin-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2088,
-        "version": "v2",
+        "sheetRow": 4978,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "ee406e6c9facfaf97bea665413f71a2a01c0b6f5dac4efab388f1a71948190ad",
+        "sha256": "31644e9d369d15e141fc3e4a00bbe250e0df6efae3a7644e6c2d0bb416a44105",
         "kind": "史跡",
         "personId": "sg-98514cee0056",
         "sourceId": "sg2site-a-nobutora-keisenin-20261111"
@@ -85831,22 +86851,32 @@
       "pinReview": {
         "sourceSheetRow": 338,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "施設代表点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "長野県伊那市",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000137600.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000137600.html",
         "positionSourceIds": [
-          "sg2src-a-nobutora-nagano-20261111",
-          "sg2src-a-nobutora-ina-takato-20261111"
+          "sg2src-a-link-revision-338-20261211"
+        ],
+        "approvedE": "独立史跡。没後供養・資料伝来などの間接関係は該当経歴の直接獲得対象外。\n獲得対象自治体［20209］\n【公開ピン位置版・v2／③338】B=公開ピン可（可）。WGS84=35.830544,138.082214（緯度・経度）。見学区分=緑。参照点種別=歴史地名／現史跡の公表情報点。B最終確認=2026-11-12。史跡名称・歴史の公表参照点であり、史実上の人物の一点所在や実際の見学入口・経路を示さない。GPS接近によるカード獲得なし。③Nの個別見学・立入制限を優先。\n【位置・出典限定新版の追加表示】位置情報の出典：桂泉院（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000137600.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-nobutora-keisenin-20261111｜人物ID=sg-98514cee0056｜版=v4\n精度区分=approximate｜位置種別=施設代表点｜形状=おにぎり三角\n緯度=35.830544｜経度=138.082214｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-338-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000137600.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "approvedPersonIds": [
         "sg-98514cee0056"
       ],
-      "pinApprovalText": "信濃高遠で没した武田信虎の墓が伝えられる寺。法幢院の移転や後世の改葬と関係するとされ、当初の葬儀・埋葬地点とは区別が必要である。"
+      "pinApprovalText": "信濃高遠で1574年に没した武田信虎を弔う墓所が、桂泉院にも伝わる。高遠は信虎が生涯の最期を迎えた土地であり、法幢院から桂泉院へと受け継がれた寺の歴史の中で、その名が記憶されてきた。甲府の大泉寺とともに信虎をしのぶ場所である。"
     },
     {
       "siteId": "sg2site-a-takeda-nobushige-tenkyuji-20261111",
@@ -86037,25 +87067,27 @@
         136.483144,
         35.392805
       ],
-      "locationAccuracy": "市区町村確認・地点不明",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-hanbei-tarui-profile-20261111",
         "sg2src-a-hanbei-tarui-2024-excavation-20261111",
         "sg2src-a-hanbei-gifu-bodaizan-20261111",
-        "sg2src-a19-hanbei-tarui-2025-castle-20261121"
+        "sg2src-a19-hanbei-tarui-2025-castle-20261121",
+        "sg2src-a-link-revision-341-20261211"
       ],
       "sourceUrls": [
         "https://www.tarui-bunkazai.jp/ijin/ijin000041.html",
         "https://www.town.tarui.lg.jp/uploaded/life/12066_19144_misc.pdf",
         "https://www.kankou-gifu.jp/spot/detail_6875.html",
-        "https://www.town.tarui.lg.jp/uploaded/attachment/11711.pdf"
+        "https://www.town.tarui.lg.jp/uploaded/attachment/11711.pdf",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000039200.html"
       ],
       "approval": {
-        "sheetRow": 4154,
-        "version": "v3",
+        "sheetRow": 4979,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "d7b1aa4daa84aae20015ec7009a806f5d010e5151d8637f0246f022d5d11fd0a",
@@ -86064,14 +87096,14 @@
         "sourceId": "sg2site-a-hanbei-bodaizan-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2090,
-        "version": "v2",
+        "sheetRow": 4979,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "ab6d5342e0dfef0d6fe8df1f01657a259ac34543da9ec1134ffd1c4b4a559d44",
+        "sha256": "d7b1aa4daa84aae20015ec7009a806f5d010e5151d8637f0246f022d5d11fd0a",
         "kind": "史跡",
         "personId": "sg-master-1251",
         "sourceId": "sg2site-a-hanbei-bodaizan-20261111"
@@ -86082,23 +87114,32 @@
       "pinReview": {
         "sourceSheetRow": 341,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "歴史地名参照点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "岐阜県不破郡垂井町",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000039200.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000039200.html",
         "positionSourceIds": [
-          "sg2src-a-hanbei-tarui-profile-20261111",
-          "sg2src-a-hanbei-tarui-2024-excavation-20261111",
-          "sg2src-a-hanbei-gifu-bodaizan-20261111"
+          "sg2src-a-link-revision-341-20261211"
+        ],
+        "approvedE": "竹中半兵衛：父重元とともに美濃岩手氏の勢力を退ける［④631・出来事直接（史料）／関係上対象］\n竹中半兵衛：父重元の死後、竹中家の家督を継ぐ［④633・本人直接／関係上対象］\n獲得対象自治体［21361］\n【公開ピン位置版・v2／③341】B=公開ピン可（可）。WGS84=35.392805,136.483144（緯度・経度）。見学区分=緑。参照点種別=歴史地名／現史跡の公表情報点。B最終確認=2026-11-12。史跡名称・歴史の公表参照点であり、史実上の人物の一点所在や実際の見学入口・経路を示さない。GPS接近によるカード獲得なし。③Nの個別見学・立入制限を優先。／関連経歴：竹中半兵衛：sg2hist-hanbei-iwate-1558（④631・B合格）／竹中半兵衛：sg2hist-hanbei-bodaizan-1559（④632・B合格）／竹中半兵衛：sg2hist-hanbei-headship-1562（④633・B合格）／竹中半兵衛：sg2hist-a19-hanbei-fuwa-defense-1559-20261121（④984・B合格）\n【位置・出典限定新版の追加表示】位置情報の出典：菩提山城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000039200.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-hanbei-bodaizan-20261111｜人物ID=sg-master-1251｜版=v4\n精度区分=approximate｜位置種別=歴史地名参照点｜形状=おにぎり三角\n緯度=35.392805｜経度=136.483144｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-341-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/21/210000039200.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "approvedPersonIds": [
         "sg-master-1251"
       ],
-      "pinApprovalText": "父重元と半兵衛の竹中氏が美濃西部の拠点とした菩提山城。1558年に岩手氏から城と周辺を得た後、城を整えた。現地の発掘調査では岩手氏期の遺構と竹中氏期の山上の居住施設跡が確認されている。"
+      "pinApprovalText": "美濃と近江の境にそびえる菩提山城は、岩手氏から竹中氏へ受け継がれた山城である。1558年に岩手氏を退けた竹中重元・重治父子は、翌年この城を整え、不破光治の攻撃も退けたと伝わる。発掘で見つかった土塁や礎石建物跡から、二つの時代にわたる城づくりの様子をたどれる。"
     },
     {
       "siteId": "sg2site-a-hanbei-hirai-camp-20261111",
@@ -86461,25 +87502,27 @@
         130.468084,
         33.679833
       ],
-      "locationAccuracy": "市区町村確認・地点不明",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-dosetsu-castle-20261111",
         "sg2src-a-dosetsu-family-20261111",
         "sg2src-a-dosetsu-mountain-20261111",
-        "sg2src-a20-dosetsu-mimikawa-1578-20261121"
+        "sg2src-a20-dosetsu-mimikawa-1578-20261121",
+        "sg2src-a-link-revision-346-20261211"
       ],
       "sourceUrls": [
         "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/489",
         "https://artsandculture.google.com/story/0QWRpjK3vnJiKQ?hl=ja",
         "https://www.town.shingu.fukuoka.jp/kanko_bunka/kanko/4/2306.html",
-        "https://museum.city.fukuoka.jp/archives/leaflet/087/index.html"
+        "https://museum.city.fukuoka.jp/archives/leaflet/087/index.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000129100.html"
       ],
       "approval": {
-        "sheetRow": 4155,
-        "version": "v3",
+        "sheetRow": 4980,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "1b8f210c09ef7c0450a83d67eda0bdaa0e2e36b7ce71ca5173bb61300ce02df5",
@@ -86488,14 +87531,14 @@
         "sourceId": "sg2site-a-dosetsu-tachibanajo-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2092,
-        "version": "v2",
+        "sheetRow": 4980,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "0c5e57003832ec86dbe1b7a0c0b08b85e03bc46ce1667f382c0af22d265b606a",
+        "sha256": "1b8f210c09ef7c0450a83d67eda0bdaa0e2e36b7ce71ca5173bb61300ce02df5",
         "kind": "史跡",
         "personId": "sg-fa767bbaaf2c\nsg-master-1262",
         "sourceId": "sg2site-a-dosetsu-tachibanajo-20261111"
@@ -86507,24 +87550,33 @@
       "pinReview": {
         "sourceSheetRow": 346,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "広域参照点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "福岡県福岡市東区・糟屋郡新宮町・久山町",
         "officialInfoUrl": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/item_id:101595公開資料から得た史実・地名・年次を独自に説明する範囲のみ③L=条件付き。元資料の本文・写真・地図・史料画像・図表の再利用は別途許諾が必要であり一括許諾済みを意味しない。安全な現地情報ピン",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000129100.html",
         "positionSourceIds": [
-          "sg2src-a-dosetsu-castle-20261111",
-          "sg2src-a-dosetsu-family-20261111",
-          "sg2src-a-dosetsu-mountain-20261111"
+          "sg2src-a-link-revision-346-20261211"
+        ],
+        "approvedE": "立花道雪：筑前で毛利軍と争い大友軍の前線を指揮する［④653・出来事直接（史料）／関係上対象］\n立花道雪：大友氏の加判衆を退き立花山城督に就任する［④654・本人直接／関係上対象］\n立花道雪：娘の誾千代へ立花城督を譲る文書を作る［④656・出来事直接（史料）／関係上対象］\n立花道雪：高橋統虎を養子に迎え誾千代の婿とする［④658・本人直接／関係上対象］\n立花宗茂：戸次道雪の養子となり立花山城へ入る［④664・本人直接／関係上対象］\n立花宗茂：養父道雪の死後に家中を率いる［④667・本人直接／関係上対象］\n立花宗茂：島津勢の包囲から立花山城を守る［④669・出来事直接（史料）／関係上対象］\n獲得対象自治体［40131］\n【公開ピン位置版・v2／③346】B=公開ピン可（可）。WGS84=33.679833,130.468084（緯度・経度）。見学区分=緑。参照点種別=歴史地名／現史跡の公表情報点。B最終確認=2026-11-12。史跡名称・歴史の公表参照点であり、史実上の人物の一点所在や実際の見学入口・経路を示さない。GPS接近によるカード獲得なし。③Nの個別見学・立入制限を優先。【立花城の複数自治体】立花山は近隣自治体にまたがるが、③P獲得コードを今回増やさない。山頂の位置情報を他自治体の城跡全域に拡張しない。／関連経歴：立花道雪：sg2hist-dosetsu-1567-mori（④653・B合格）／立花道雪：sg2hist-dosetsu-1571-join（④654・B合格）／立花道雪：sg2hist-dosetsu-1575-ginchiyo（④656・B合格）／立花道雪：sg2hist-dosetsu-1581-adoption（④658・B合格）／立花宗茂：sg2hist-muneshige-adoption（④664・B合格）／立花宗茂：sg2hist-muneshige-dosetsu-death（④667・B合格）／立花宗茂：sg2hist-muneshige-defend-tachibana（④669・B合格）／立花道雪：sg2hist-a20-dosetsu-defense-1578-20261121（④987・B合格）／大友宗麟：sg2hist-a37-sorin-tachibana-mouri-1569-20261121（④1032・B合格）\n【位置・出典限定新版の追加表示】位置情報の出典：立花城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000129100.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-dosetsu-tachibanajo-20261111｜人物ID=sg-fa767bbaaf2c\nsg-master-1262｜版=v4\n精度区分=approximate｜位置種別=広域参照点｜形状=おにぎり三角\n緯度=33.679833｜経度=130.468084｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-346-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000129100.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "approvedPersonIds": [
         "sg-fa767bbaaf2c",
         "sg-master-1262"
       ],
-      "pinApprovalText": "立花山の中世山城。1571年戸次鑑連（後の道雪）が大友氏から城督を任され入城、博多周辺の防衛と統治を担った。1575年に誾千代へ城督を譲り、1581年に養子統虎を迎えた。現在は山頂近くに城の石垣などが残る。"
+      "pinApprovalText": "博多の北東にそびえる立花山は、大友氏が筑前を守るために重視した山城の地である。1571年、戸次鑑連（後の道雪）が城督となり、家臣や周囲の武将をまとめた。1578年に大友軍が日向で敗れた後もここに拠って博多を守り、やがて娘誾千代や養子統虎へ城の将来を託した。山中には城の遺構が残る。"
     },
     {
       "siteId": "sg2site-a-dosetsu-baigakuji-20261111",
@@ -86545,23 +87597,25 @@
         130.471558,
         33.686947
       ],
-      "locationAccuracy": "市区町村確認・地点不明",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-dosetsu-temple-20261111",
         "sg2src-a-dosetsu-town-temple-20261111",
-        "sg2src-a-dosetsu-shingu-20261111"
+        "sg2src-a-dosetsu-shingu-20261111",
+        "sg2src-a-link-revision-347-20261211"
       ],
       "sourceUrls": [
         "https://shingu-navi.jp/history/219/",
         "https://www.town.shingu.fukuoka.jp/kanko_bunka/kanko/4/2301.html",
-        "https://www.town.shingu.fukuoka.jp/kanko_bunka/kanko/4/2304.html"
+        "https://www.town.shingu.fukuoka.jp/kanko_bunka/kanko/4/2304.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000130200.html"
       ],
       "approval": {
-        "sheetRow": 4652,
-        "version": "v4",
+        "sheetRow": 4981,
+        "version": "v5",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "d56976ea7273513bb11c649c8d6802ea679b13bb77ea2a3e31f5d94bcdbbb396",
@@ -86570,14 +87624,14 @@
         "sourceId": "sg2site-a-dosetsu-baigakuji-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2093,
-        "version": "v2",
+        "sheetRow": 4981,
+        "version": "v5",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "3c7536dca8304cfbf921e439c64ac9d249eb50dabe404bf55cf1ada6110d40e0",
+        "sha256": "d56976ea7273513bb11c649c8d6802ea679b13bb77ea2a3e31f5d94bcdbbb396",
         "kind": "史跡",
         "personId": "sg-fa767bbaaf2c",
         "sourceId": "sg2site-a-dosetsu-baigakuji-20261111"
@@ -86588,23 +87642,32 @@
       "pinReview": {
         "sourceSheetRow": 347,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "施設代表点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "福岡県糟屋郡新宮町",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000130200.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000130200.html",
         "positionSourceIds": [
-          "sg2src-a-dosetsu-temple-20261111",
-          "sg2src-a-dosetsu-town-temple-20261111",
-          "sg2src-a-dosetsu-shingu-20261111"
+          "sg2src-a-link-revision-347-20261211"
+        ],
+        "approvedE": "立花道雪：梅岳寺は没後の埋葬地（④662・663／B不採用・関係上対象外）。関連史跡として独立収集。埋葬独立カードは発行しない。墓所特例ORは別の承認済み版だけ有効。\n獲得対象自治体［40345］\n【公開ピン位置版・v2／③347】B=公開ピン可（可）。WGS84=33.686947,130.471558（緯度・経度）。見学区分=緑。参照点種別=歴史地名／現史跡の公表情報点。B最終確認=2026-11-12。史跡名称・歴史の公表参照点であり、史実上の人物の一点所在や実際の見学入口・経路を示さない。GPS接近によるカード獲得なし。③Nの個別見学・立入制限を優先。\n【位置・出典限定新版の追加表示】位置情報の出典：梅岳寺（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000130200.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-dosetsu-baigakuji-20261111｜人物ID=sg-fa767bbaaf2c｜版=v5\n精度区分=approximate｜位置種別=施設代表点｜形状=おにぎり三角\n緯度=33.686947｜経度=130.471558｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-347-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000130200.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "approvedPersonIds": [
         "sg-fa767bbaaf2c"
       ],
-      "pinApprovalText": "立花山麓の寺院。旧花谷山神宮寺は1575年道雪の母の葬送に伴い梅岳寺となり、1585年に筑後北野で死去した道雪の遺骸がここに葬られた。道雪の母と薦野増時の墓も残り、柳川の福厳寺とは異なる現代地点である。",
+      "pinApprovalText": "立花山の麓にある梅岳寺は、戸次道雪と一族をしのぶ寺である。旧花谷山神宮寺は1575年に道雪の母を弔って梅岳寺と呼ばれるようになり、1585年に筑後北野の陣で病没した道雪もここに葬られたと伝わる。境内には母や家臣・薦野増時の墓も残り、立花家に仕えた人々の歴史を伝えている。",
       "relatedOnly": true,
       "relatedPersonIds": [
         "sg-fa767bbaaf2c"
@@ -86751,21 +87814,23 @@
         135.864026,
         35.011417
       ],
-      "locationAccuracy": "市区町村確認・地点不明",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-muneshige-j-20261111",
-        "sg2src-a-muneshige-b-20261111"
+        "sg2src-a-muneshige-b-20261111",
+        "sg2src-a-link-revision-350-20261211"
       ],
       "sourceUrls": [
         "https://otsu.or.jp/thingstodo/spot82/",
-        "https://artsandculture.google.com/story/KgWRWPxXFzYZIQ?hl=ja"
+        "https://artsandculture.google.com/story/KgWRWPxXFzYZIQ?hl=ja",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/25/250000024900.html"
       ],
       "approval": {
-        "sheetRow": 3339,
-        "version": "v3",
+        "sheetRow": 4982,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "a85f8dad8e31011596393e13a575a39578783a39f5246d12553b6c45aeb659d3",
@@ -86774,14 +87839,14 @@
         "sourceId": "sg2site-a-muneshige-otsu-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2095,
-        "version": "v2",
+        "sheetRow": 4982,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "db503ca0aba9341086163918518f48659fe7e3cddeb25f5ef108d381df8d3129",
+        "sha256": "a85f8dad8e31011596393e13a575a39578783a39f5246d12553b6c45aeb659d3",
         "kind": "史跡",
         "personId": "sg-master-1262",
         "sourceId": "sg2site-a-muneshige-otsu-20261111"
@@ -86789,22 +87854,32 @@
       "pinReview": {
         "sourceSheetRow": 350,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "歴史地名参照点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "滋賀県大津市",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/25/250000024900.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/25/250000024900.html",
         "positionSourceIds": [
-          "sg2src-a-muneshige-j-20261111",
-          "sg2src-a-muneshige-b-20261111"
+          "sg2src-a-link-revision-350-20261211"
+        ],
+        "approvedE": "【③350・史跡位置】滋賀県大津市［25201］。B公表参考点=35.011417,135.864026。本人の精密な所在・安全な入口とは限らない。B位置=自治体確認済、史跡ピン接近不要。\n【④B直接獲得1件】立花宗茂 sg2hist-muneshige-otsu-siege（④674）。④保留・不採用1件は獲得対象外。\n【位置・出典限定新版の追加表示】位置情報の出典：大津城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/25/250000024900.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-muneshige-otsu-20261111｜人物ID=sg-master-1262｜版=v4\n精度区分=approximate｜位置種別=歴史地名参照点｜形状=おにぎり三角\n緯度=35.011417｜経度=135.864026｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-350-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/25/250000024900.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "pinPersonIds": [
         "sg-master-1262"
       ],
-      "pinApprovalText": "1600年、京極高次が籠もった大津城を西軍立花宗茂らが攻めた。9月15日に城が開城したが、同日に関ヶ原で西軍が敗れた。",
+      "pinApprovalText": "1600年、立花宗茂は西軍として、京極高次が守る近江大津城の攻囲に加わった。城が開城した旧暦9月15日、遠く美濃の関ヶ原では西軍が敗れていた。大津城跡は、宗茂が戦った場所での勝利と天下の戦いの敗北が重なった、運命の転機を伝えている。",
       "approvedPersonIds": [
         "sg-master-1262"
       ]
@@ -86914,21 +87989,23 @@
         130.254196,
         32.629223
       ],
-      "locationAccuracy": "市区町村確認・地点不明",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-muneshige-d-20261111",
-        "sg2src-a-muneshige-n-20261111"
+        "sg2src-a-muneshige-n-20261111",
+        "sg2src-a-link-revision-354-20261211"
       ],
       "sourceUrls": [
         "https://www.city.yanagawa.fukuoka.jp/rekishibunka/ijin/ijin_tachibanamuneshige.html",
-        "https://www.city.minamishimabara.lg.jp/kyouiku/kiji0034730/index.html"
+        "https://www.city.minamishimabara.lg.jp/kyouiku/kiji0034730/index.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/43/430000112000.html"
       ],
       "approval": {
-        "sheetRow": 3342,
-        "version": "v3",
+        "sheetRow": 4983,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "ca1b7aa706866f3c400f4acef581957e99292a2fcdd26578e90e5ebc5884fcd5",
@@ -86937,14 +88014,14 @@
         "sourceId": "sg2site-a-muneshige-hara-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2096,
-        "version": "v2",
+        "sheetRow": 4983,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "27d36414feb38685af413b5ea0816b817c28a25568edf280f1bc749914606125",
+        "sha256": "ca1b7aa706866f3c400f4acef581957e99292a2fcdd26578e90e5ebc5884fcd5",
         "kind": "史跡",
         "personId": "sg-master-1262",
         "sourceId": "sg2site-a-muneshige-hara-20261111"
@@ -86952,22 +88029,32 @@
       "pinReview": {
         "sourceSheetRow": 354,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "歴史地名参照点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "長崎県南島原市",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/43/430000112000.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/43/430000112000.html",
         "positionSourceIds": [
-          "sg2src-a-muneshige-d-20261111",
-          "sg2src-a-muneshige-n-20261111"
+          "sg2src-a-link-revision-354-20261211"
+        ],
+        "approvedE": "【③354・史跡位置】長崎県南島原市［42214］。B公表参考点=32.629223,130.254196。本人の精密な所在・安全な入口とは限らない。B位置=自治体確認済、史跡ピン接近不要。\n【④B直接獲得1件】立花宗茂 sg2hist-muneshige-hara（④682）。④保留・不採用0件は獲得対象外。\n【位置・出典限定新版の追加表示】位置情報の出典：原城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/43/430000112000.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-muneshige-hara-20261111｜人物ID=sg-master-1262｜版=v4\n精度区分=approximate｜位置種別=歴史地名参照点｜形状=おにぎり三角\n緯度=32.629223｜経度=130.254196｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-354-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/43/430000112000.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "pinPersonIds": [
         "sg-master-1262"
       ],
-      "pinApprovalText": "1637～1638年の島原・天草一揆の主戦場。高齢の立花宗茂は1638年の幕府軍の攻囲に参陣したと柳川市が記す。",
+      "pinApprovalText": "1637年に始まった島原・天草一揆では、原城に籠もった一揆勢を幕府軍が包囲した。翌1638年、老境にあった立花宗茂も幕府方としてこの攻囲に参加した。原城跡は、戦国を生き抜いた宗茂が晩年にも従軍した戦いと、一揆の人々の命運を伝える場所である。",
       "approvedPersonIds": [
         "sg-master-1262"
       ]
@@ -86991,21 +88078,23 @@
         130.405594,
         33.158405
       ],
-      "locationAccuracy": "市区町村確認・地点不明",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a-muneshige-o-20261111",
-        "sg2src-a-muneshige-p-20261111"
+        "sg2src-a-muneshige-p-20261111",
+        "sg2src-a-link-revision-355-20261211"
       ],
       "sourceUrls": [
         "https://baigakusan.fukugonji.jp/tachibana/",
-        "https://www.city.yanagawa.fukuoka.jp/rekishibunka/bunkazai/fukuokabunkazai/12722.html"
+        "https://www.city.yanagawa.fukuoka.jp/rekishibunka/bunkazai/fukuokabunkazai/12722.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000353700.html"
       ],
       "approval": {
-        "sheetRow": 3343,
-        "version": "v3",
+        "sheetRow": 4984,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "a8f1bb1d86c00dca1eb507b1efd2857b6a8b156efb6b94379482c1a43090cfc0",
@@ -87014,14 +88103,14 @@
         "sourceId": "sg2site-a-muneshige-fukugonji-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2097,
-        "version": "v2",
+        "sheetRow": 4984,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "75d7859cbbe3b3694ad57a57a781ffcf58604b7eaecf83dfcef299c87961e06a",
+        "sha256": "a8f1bb1d86c00dca1eb507b1efd2857b6a8b156efb6b94379482c1a43090cfc0",
         "kind": "史跡",
         "personId": "sg-master-1262",
         "sourceId": "sg2site-a-muneshige-fukugonji-20261111"
@@ -87029,22 +88118,32 @@
       "pinReview": {
         "sourceSheetRow": 355,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "施設代表点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "福岡県柳川市",
         "officialInfoUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000353700.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000353700.html",
         "positionSourceIds": [
-          "sg2src-a-muneshige-o-20261111",
-          "sg2src-a-muneshige-p-20261111"
+          "sg2src-a-link-revision-355-20261211"
+        ],
+        "approvedE": "【③355・史跡位置】福岡県柳川市［40207］。B公表参考点=33.158405,130.405594。本人の精密な所在・安全な入口とは限らない。B位置=自治体確認済、史跡ピン接近不要。\n【④B直接獲得0件】直接リンクなし。④保留・不採用2件は獲得対象外。\n【位置・出典限定新版の追加表示】位置情報の出典：福厳寺（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000353700.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-muneshige-fukugonji-20261111｜人物ID=sg-master-1262｜版=v4\n精度区分=approximate｜位置種別=施設代表点｜形状=おにぎり三角\n緯度=33.158405｜経度=130.405594｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-355-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/41/410000353700.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "pinPersonIds": [
         "sg-master-1262"
       ],
-      "pinApprovalText": "立花家の菩提寺。宗茂の御霊屋と没後に描かれた1643年頃の宗茂肖像が伝わる。江戸下谷での葬儀・埋葬地点とは別である。",
+      "pinApprovalText": "柳川の福嚴寺は、立花家の菩提寺として歴代の人々に守られてきた。宗茂を祀る御霊屋や、その死後の1643年頃に制作されたと伝わる肖像画が残る。失った柳川の領地を再び取り戻した宗茂の生涯を、後世に伝える寺である。",
       "approvedPersonIds": [
         "sg-master-1262"
       ]
@@ -87111,19 +88210,21 @@
         136.67572,
         35.061234
       ],
-      "locationAccuracy": "市区町村確認・地点不明",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
-        "sg2src-a-kazumasu-yada-kuwana-20261111"
+        "sg2src-a-kazumasu-yada-kuwana-20261111",
+        "sg2src-a-link-revision-356-20261211"
       ],
       "sourceUrls": [
-        "https://www.kankomie.or.jp/spot/8301"
+        "https://www.kankomie.or.jp/spot/8301",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/24/240000042900.html"
       ],
       "approval": {
-        "sheetRow": 4157,
-        "version": "v3",
+        "sheetRow": 4985,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "ef456b2950236d67034902e1ac2e6cd2012db9c48db90d8aa32faff7eeb548a1",
@@ -87132,14 +88233,14 @@
         "sourceId": "sg2site-a-kazumasu-yadacastle-20261111"
       },
       "pinApproval": {
-        "sheetRow": 2098,
-        "version": "v2",
+        "sheetRow": 4985,
+        "version": "v4",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "自治体確認済・権利OK",
+        "rights": "地点確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
-        "sha256": "ad911654ddfdffc860069fc5ce3cd6d6387c636af3dc07930a077bfa5740e73d",
+        "sha256": "ef456b2950236d67034902e1ac2e6cd2012db9c48db90d8aa32faff7eeb548a1",
         "kind": "史跡",
         "personId": "sg-6b9e823e7bf5",
         "sourceId": "sg2site-a-kazumasu-yadacastle-20261111"
@@ -87150,21 +88251,32 @@
       "pinReview": {
         "sourceSheetRow": 356,
         "decision": "可",
-        "locationKind": "歴史地名／現史跡の公表情報点",
+        "locationKind": "城域参照点",
         "accessStatus": "green",
         "restriction": "",
-        "checkedAt": "2026-11-12",
+        "checkedAt": "2026-12-11",
         "municipality": "三重県桑名市",
         "officialInfoUrl": "https://www.kankomie.or.jp/spot/8301",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/24/240000042900.html",
         "positionSourceIds": [
-          "sg2src-a-kazumasu-yada-kuwana-20261111"
+          "sg2src-a-link-revision-356-20261211"
+        ],
+        "approvedE": "1573年の矢田城入城②828（④686・本人直接・B合格）と関連。桑名市［24205］対象。【旧位置審査履歴】走井山公園・勧学寺付近の安全な公開GPSは未審査、ピン非公開（旧判定。後記の公開ピン位置版v2が現行）。\n【公開ピン位置版・v2／③356】B=公開ピン可（可）。WGS84=35.061234,136.67572（緯度・経度）。見学区分=緑。参照点種別=歴史地名／現史跡の公表情報点。B最終確認=2026-11-12。史跡名称・歴史の公表参照点であり、史実上の人物の一点所在や実際の見学入口・経路を示さない。GPS接近によるカード獲得なし。③Nの個別見学・立入制限を優先。／関連経歴：滝川一益：sg2hist-kazumasu-nagashima-yada（④686・B合格）\n【位置・出典限定新版の追加表示】位置情報の出典：勧学寺（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/24/240000042900.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-kazumasu-yadacastle-20261111｜人物ID=sg-6b9e823e7bf5｜版=v4\n精度区分=approximate｜位置種別=城域参照点｜形状=おにぎり三角\n緯度=35.061234｜経度=136.67572｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-356-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/24/240000042900.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+          }
         ]
       },
       "approvedPersonIds": [
         "sg-6b9e823e7bf5"
       ],
-      "pinApprovalText": "桑名市の走井山公園・勧学寺付近にあった中世の矢田城跡。織田方の滝川一益が手中に収め、長島一向一揆攻撃の拠点としたと伝わる。現在の寺院や公園は歴史的城郭の同一建物ではなく、城の遺構が明瞭に残るとは限らない。"
+      "pinApprovalText": "桑名市の走井山公園・勧学寺付近に残る中世の矢田城の跡。1573年、伊勢長島の一向一揆と戦った織田方では、滝川一益がこの城を前線の拠点にしたと伝えられる。木曽三川に囲まれた長島を攻めるには、桑名側の城を押さえることが重要だった。走井山からは、城をめぐる戦いが繰り返された北伊勢の歴史と、戦乱の後に寺や公園が整えられた土地の歩みをたどることができる。"
     },
     {
       "siteId": "sg2site-a-muneshige-old-kotokuji-20261111",
@@ -96121,8 +97233,8 @@
         36.339715
       ],
       "pinApproval": {
-        "sheetRow": 3904,
-        "version": "v1",
+        "sheetRow": 4986,
+        "version": "v2",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -96137,15 +97249,14 @@
         "sourceSheetRow": 495,
         "decision": "可",
         "municipality": "長野県上田市",
-        "locationKind": "B公表史跡・歴史情報参照点（入口・経路ではありません）",
+        "locationKind": "歴史地名参照点",
         "accessStatus": "green",
         "restriction": "一般に案内された散策区域を利用してください。周辺住宅・畑・私有地には立ち入らず、史跡の情報点を安全な通行経路や入口とみなさないでください。",
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-11",
         "officialInfoUrl": "https://ueda-kanko.or.jp/spot/shiodacastle/",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000093600.html",
         "positionSourceIds": [
-          "sg2src-a28-murakami-nagano-shishi-1553-20261121",
-          "sg2src-a28-murakami-ueda-shioda-1553-20261121"
+          "sg2src-a-link-revision-495-20261211"
         ],
         "attributions": [
           {
@@ -96161,7 +97272,7 @@
             "url": "https://ueda-kanko.or.jp/spot/shiodacastle/"
           }
         ],
-        "approvedE": "⑥3904 v1・③495 B公開位置版照合。一般に案内された散策区域を利用してください。周辺住宅・畑・私有地には立ち入らず、史跡の情報点を安全な通行経路や入口とみなさないでください。"
+        "approvedE": "【表示用：史跡位置・取得】\n所在地：長野県上田市（自治体コード：20203）。記載された自治体の制覇で取得判定します。\n公開参照点：緯度36.339715、経度138.19609。史跡の情報点であり、入口・通行経路・見学許可を意味しません。\n【表示用：見学上の注意】\n見学状況：緑。③I/Jの公開史跡/施設代表点を用い、一般立入りや内部アクセスの可否はB再審査で確認済み。最新の根拠・制限範囲は下記履歴の末尾『B追加公的現地見学条件の独立確認』参照。旧『ピンなし獲得可』は旧審査版であり、現行最終判定ではない。\n【旧版＋最新審査記録】\n【B・GATE-110S-17R-20261122・③495最終位置/取得判定・2026-11-22】ピン 現地掲示・管理者の案内を優先してください。\n【表示用：出典利用】\n史跡本文は独自記述で、出典の画像・地図・図版・原文は転載しません。\n【位置・出典限定新版の追加表示】位置情報の出典：塩田城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000093600.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：緑。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a28-murakami-shioda-20261121｜人物ID=sg-master-2001｜版=v2\n精度区分=approximate｜位置種別=歴史地名参照点｜形状=おにぎり三角\n緯度=36.339715｜経度=138.19609｜見学色=緑\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-495-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000093600.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。"
       },
       "locationReviewed": true,
       "rightsReviewed": true,
@@ -96178,18 +97289,20 @@
         "20203"
       ],
       "municipalityCode": "20203",
-      "locationAccuracy": "実地点確認済",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a28-murakami-nagano-shishi-1553-20261121",
-        "sg2src-a28-murakami-ueda-shioda-1553-20261121"
+        "sg2src-a28-murakami-ueda-shioda-1553-20261121",
+        "sg2src-a-link-revision-495-20261211"
       ],
       "sourceUrls": [
         "https://adeac.jp/nagano-city/texthtml/d100020/ct00000002/ht003030",
-        "https://museum.umic.jp/bunkazai/document/dot58.php"
+        "https://museum.umic.jp/bunkazai/document/dot58.php",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/20/200000093600.html"
       ],
       "approval": {
-        "sheetRow": 3904,
-        "version": "v1",
+        "sheetRow": 4986,
+        "version": "v2",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -96202,7 +97315,8 @@
       },
       "pinPersonIds": [
         "sg-master-2001"
-      ]
+      ],
+      "pinApprovalText": "塩田城は、塩田平を見渡す山腹に築かれた城で、村上氏が小県地方を守るための拠点だった。1553年、武田晴信が周囲の城を攻め落とすと、村上義清はこの城を離れ、越後へ退いた。現在は段々に築かれた曲輪や空堀が残り、上田での争いの末に義清が故郷を失った歴史を伝えている。"
     },
     {
       "siteId": "sg2site-a28-murakami-nechi-20261121",
@@ -96212,8 +97326,8 @@
         36.959569
       ],
       "pinApproval": {
-        "sheetRow": 3905,
-        "version": "v1",
+        "sheetRow": 4987,
+        "version": "v2",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -96228,15 +97342,14 @@
         "sourceSheetRow": 496,
         "decision": "可",
         "municipality": "新潟県糸魚川市",
-        "locationKind": "B公表史跡・歴史情報参照点（入口・経路ではありません）",
+        "locationKind": "広域参照点",
         "accessStatus": "yellow",
         "restriction": "山城には急な登りがあります。積雪・悪天候に注意し、現地の案内に従ってください。この情報点は登山口や安全な経路ではありません。",
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-11",
         "officialInfoUrl": "https://www.itoigawa-kanko.net/trad/nechijo/",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/15/150000023500.html",
         "positionSourceIds": [
-          "sg2src-a28-murakami-itoigawa-nechi-20261121",
-          "sg2src-a28-murakami-tokyo-u-nechi-death-20261121"
+          "sg2src-a-link-revision-496-20261211"
         ],
         "attributions": [
           {
@@ -96252,7 +97365,7 @@
             "url": "https://www.itoigawa-kanko.net/trad/nechijo/"
           }
         ],
-        "approvedE": "⑥3905 v1・③496 B公開位置版照合。山城には急な登りがあります。積雪・悪天候に注意し、現地の案内に従ってください。この情報点は登山口や安全な経路ではありません。"
+        "approvedE": "【表示用：史跡位置・取得】\n所在地：新潟県糸魚川市（自治体コード：15216）。記載された自治体の制覇で取得判定します。\n公開参照点：緯度36.959569、経度137.869634。史跡の情報点であり、入口・通行経路・見学許可を意味しません。\n【表示用：見学上の注意】\n見学状況：黄。③I/Jの公開史跡/施設代表点を用い、一般立入りや内部アクセスの可否はB再審査で確認済み。最新の根拠・制限範囲は下記履歴の末尾『B追加公的現地見学条件の独立確認』参照。旧『ピンなし獲得可』は旧審査版であり、現行最終判定ではない。\n【旧版＋最新審査記録】\n【B・GATE-110S-17R-20261122・③496最終位置/取得判定・2026-11-22】ピン 現地掲示・管理者の案内を優先してください。\n【表示用：出典利用】\n史跡本文は独自記述で、出典の画像・地図・図版・原文は転載しません。\n【位置・出典限定新版の追加表示】位置情報の出典：根知城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/15/150000023500.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：黄。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a28-murakami-nechi-20261121｜人物ID=sg-master-2001｜版=v2\n精度区分=approximate｜位置種別=広域参照点｜形状=おにぎり三角\n緯度=36.959569｜経度=137.869634｜見学色=黄\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-496-20261211｜データ版=個別頁・新潟県一覧の2025-05-15版系検索取得表示。提供元最新案内2026-11-18版も確認、当該レコードの改版日は未特定｜測地系=WGS84相当（概略位置の表示用途に限定した合理的同等判定。個別原測地系の直接明記未取得）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/15/150000023500.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。"
       },
       "locationReviewed": true,
       "rightsReviewed": true,
@@ -96269,18 +97382,20 @@
         "15216"
       ],
       "municipalityCode": "15216",
-      "locationAccuracy": "実地点確認済",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a28-murakami-itoigawa-nechi-20261121",
-        "sg2src-a28-murakami-tokyo-u-nechi-death-20261121"
+        "sg2src-a28-murakami-tokyo-u-nechi-death-20261121",
+        "sg2src-a-link-revision-496-20261211"
       ],
       "sourceUrls": [
         "https://www.itoigawa-kanko.net/trad/nechijo/",
-        "https://www.hi.u-tokyo.ac.jp/publication/syoho/04/pub_shiryo-10-13.html"
+        "https://www.hi.u-tokyo.ac.jp/publication/syoho/04/pub_shiryo-10-13.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/15/150000023500.html"
       ],
       "approval": {
-        "sheetRow": 3905,
-        "version": "v1",
+        "sheetRow": 4987,
+        "version": "v2",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -96293,7 +97408,8 @@
       },
       "pinPersonIds": [
         "sg-master-2001"
-      ]
+      ],
+      "pinApprovalText": "姫川と根知川が流れる谷を見下ろす根知城は、越後と信濃を結ぶ道を守る山城だった。故郷を追われた村上義清は上杉謙信に仕え、1560年代にこの城を任されたと伝わる。根小屋城など三つの城を合わせた広い城跡に堀切や曲輪が残り、国境を見張りながら信濃への帰還を願った義清の後半生を伝えている。"
     },
     {
       "siteId": "sg2site-a30-takanobu-seifukuji-1559-20261121",
@@ -96386,8 +97502,8 @@
         33.179999
       ],
       "pinApproval": {
-        "sheetRow": 4481,
-        "version": "v2",
+        "sheetRow": 4988,
+        "version": "v3",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -96402,23 +97518,30 @@
         "decision": "可",
         "sourceSheetRow": 499,
         "municipality": "佐賀県杵島郡白石町",
-        "locationKind": "B確認済みの史跡歴史情報参照点（安全な入口・移動経路ではありません）",
+        "locationKind": "歴史地名参照点",
         "accessStatus": "red",
         "restriction": "旧城域に小学校の敷地を含むため、校内立入り禁止の赤情報点。訪問時は現地の案内に従い、許可のない敷地に入らないでください。このピンは公表史跡の情報参照点であり、入口・通行可能な経路や立入許可を保証しません。",
-        "checkedAt": "2026-11-24",
+        "checkedAt": "2026-12-11",
         "officialInfoUrl": null,
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/42/420000181600.html",
         "positionSourceIds": [
-          "sg2src-a30-takanobu-shiroishi-life-20261121",
-          "sg2src-a30-takanobu-shiroishi-suko-castle-20261121"
+          "sg2src-a-link-revision-499-20261211"
         ],
         "attributions": [
           {
             "label": "史跡位置の確認資料",
             "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/42/420000181600.html"
+          },
+          {
+            "label": "『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456（CC BY 4.0）",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/index.html.ja"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
           }
         ],
-        "approvedE": "⑥4481 v2／③499 B公開ピン可・位置と見学色を別承認済み"
+        "approvedE": "【史跡の公開情報ピン】\n須古城跡（龍造寺隆信が1574年攻略・改修）（佐賀県杵島郡白石町／自治体コード41425）\n見学色：赤。公開参照位置：北緯33.179999、東経130.10405。\n【見学上の注意】\n旧城域に小学校の敷地を含むため、校内立入り禁止の赤情報点。訪問時は現地の案内に従い、許可のない敷地に入らないでください。このピンは公表史跡の情報参照点であり、入口・通行可能な経路や立入許可を保証しません。\n【史跡の獲得】\n佐賀県杵島郡白石町を制覇すると、この史跡を一度だけ収集します。現地ピンから100m以内に近づく必要はありません。\n【経歴カードとの関係】\n経歴カードは既存の④B合格関係と取得条件で判定し、位置公開だけを理由に追加発行しません。\n【位置・出典限定新版の追加表示】位置情報の出典：須古城跡（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/42/420000181600.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：赤。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a30-takanobu-suko-20261121｜人物ID=sg-master-2169｜版=v3\n精度区分=approximate｜位置種別=歴史地名参照点｜形状=おにぎり三角\n緯度=33.179999｜経度=130.10405｜見学色=赤\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-499-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/42/420000181600.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。"
       },
       "locationReviewed": true,
       "rightsReviewed": true,
@@ -96435,18 +97558,20 @@
         "41425"
       ],
       "municipalityCode": "41425",
-      "locationAccuracy": "実地点確認済",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a30-takanobu-shiroishi-life-20261121",
-        "sg2src-a30-takanobu-shiroishi-suko-castle-20261121"
+        "sg2src-a30-takanobu-shiroishi-suko-castle-20261121",
+        "sg2src-a-link-revision-499-20261211"
       ],
       "sourceUrls": [
         "https://www.town.shiroishi.lg.jp/jyuumin/manabu/yukari/_1152.html",
-        "https://www.town.shiroishi.lg.jp/jyuumin/manabu/shougai_gakushuu/_4235/_5064.html"
+        "https://www.town.shiroishi.lg.jp/jyuumin/manabu/shougai_gakushuu/_4235/_5064.html",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/42/420000181600.html"
       ],
       "approval": {
-        "sheetRow": 4481,
-        "version": "v2",
+        "sheetRow": 4988,
+        "version": "v3",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -96459,7 +97584,8 @@
       },
       "pinPersonIds": [
         "sg-master-2169"
-      ]
+      ],
+      "pinApprovalText": "1574年12月、龍造寺隆信は須古城主の平井経治を破り、この城を手に入れた。翌年から大規模に整え、堀や土塁、曲輪を増やした須古城は、やがて龍造寺家が肥前から北部九州の諸国へ勢力を広げる拠点となった。1580年頃に家督を子の政家へ譲った隆信も、ここを本拠として国を動かし続けた。"
     },
     {
       "siteId": "sg2site-a33-haruhisa-nakayama-shrine-1559-20261121",
@@ -102021,8 +103147,8 @@
         35.281353
       ],
       "pinApproval": {
-        "sheetRow": 3986,
-        "version": "v1",
+        "sheetRow": 4989,
+        "version": "v2",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -102037,17 +103163,14 @@
         "sourceSheetRow": 494,
         "decision": "可",
         "municipality": "静岡県富士宮市",
-        "locationKind": "B公表史跡・歴史情報参照点（入口・経路ではありません）",
+        "locationKind": "施設代表点",
         "accessStatus": "red",
         "restriction": "一般に散策できる境内と堂内・管理区画の立入制限は別です。非公開区画に入らず、公式の見学規則に従ってください。情報ピンは参拝許可や経路の保証ではありません。",
-        "checkedAt": "2026-11-22",
+        "checkedAt": "2026-12-11",
         "officialInfoUrl": "https://www.nichirenshoshu.or.jp/jpn/taisekiji-faq.html",
         "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/22/220000141900.html",
         "positionSourceIds": [
-          "sg2src-a27-ujitsuna-fujinomiya-kato-pdf-1537-20261121",
-          "sg2src-a27-ujitsuna-taisekiji-official-20261121",
-          "sg2src-a27-ujitsuna-taisekiji-1717-buildings-20261121",
-          "sg2src-a27-ujitsuna-fujinomiya-tourism-taisekiji-20261121"
+          "sg2src-a-link-revision-494-20261211"
         ],
         "attributions": [
           {
@@ -102063,7 +103186,7 @@
             "url": "https://www.nichirenshoshu.or.jp/jpn/taisekiji-faq.html"
           }
         ],
-        "approvedE": "⑥3986 v1・③494 B公開位置版照合。一般に散策できる境内と堂内・管理区画の立入制限は別です。非公開区画に入らず、公式の見学規則に従ってください。情報ピンは参拝許可や経路の保証ではありません。"
+        "approvedE": "大石寺（1537年北条氏綱禁制の伝来寺院） [22207]。静岡県富士宮市制覇で史跡を取得する。公表史跡・施設代表点（緯度35.281353、経度138.583466）、見学色=赤。立入制限・安全上の注意を示す情報ピン。堂内や管理区画への立入りを勧めない。 ④1000・関係上対象。経歴カードの直接取得は④/別の⑥承認に従う。\n【位置・出典限定新版の追加表示】位置情報の出典：大石寺（https://geoshape.ex.nii.ac.jp/nrct-poi/resource/22/220000141900.html）。『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456／CC BY 4.0。公表史跡参照点で、入口・立入許可・安全経路を保証しません。\n位置精度：approximate（概略情報点）。現行の承認済見学色：赤。従来の自治体制覇による獲得条件を維持し、現地接近・立入りを要求しません。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a27-ujitsuna-taisekiji-1537-20261121｜人物ID=sg-c594233cb2b7｜版=v2\n精度区分=approximate｜位置種別=施設代表点｜形状=おにぎり三角\n緯度=35.281353｜経度=138.583466｜見学色=赤\n概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-link-revision-494-20261211｜データ版=2025-05-15版（直接取得したデータセット案内の表示。2026-11-18版の検索表示もあり、個別レコードの改版日は未特定）｜測地系=WGS84（既存B記録の表示座標系）\n出典表示=『日本歴史地名大系』施設・地点項目データセット（CODH作成） doi:10.20676/00000456／CC BY 4.0／https://geoshape.ex.nii.ac.jp/nrct-poi/resource/22/220000141900.html\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。"
       },
       "locationReviewed": true,
       "rightsReviewed": true,
@@ -102080,22 +103203,24 @@
         "22207"
       ],
       "municipalityCode": "22207",
-      "locationAccuracy": "実地点確認済",
+      "locationAccuracy": "概略位置",
       "sourceIds": [
         "sg2src-a27-ujitsuna-fujinomiya-kato-pdf-1537-20261121",
         "sg2src-a27-ujitsuna-taisekiji-official-20261121",
         "sg2src-a27-ujitsuna-taisekiji-1717-buildings-20261121",
-        "sg2src-a27-ujitsuna-fujinomiya-tourism-taisekiji-20261121"
+        "sg2src-a27-ujitsuna-fujinomiya-tourism-taisekiji-20261121",
+        "sg2src-a-link-revision-494-20261211"
       ],
       "sourceUrls": [
         "https://www.city.fujinomiya.lg.jp/documents/6647/visuf8000002582e_2.pdf",
         "https://www.nichirenshoshu.or.jp/jpn/taisekiji.html",
         "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021544.html",
-        "https://fujinomiya.gr.jp/guide/1132/"
+        "https://fujinomiya.gr.jp/guide/1132/",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/22/220000141900.html"
       ],
       "approval": {
-        "sheetRow": 3986,
-        "version": "v1",
+        "sheetRow": 4989,
+        "version": "v2",
         "user": "公開OK",
         "quality": "品質合格",
         "rights": "地点確認済・権利OK",
@@ -102108,7 +103233,8 @@
       },
       "pinPersonIds": [
         "sg-c594233cb2b7"
-      ]
+      ],
+      "pinApprovalText": "富士山麓にある大石寺は、鎌倉時代から続く寺院である。1537年、今川氏との戦いで駿河東部へ進出した北条氏綱は、寺とその周辺で兵が乱暴を働かないよう命じる文書を出した。その禁制は戦乱の中で寺院や人々を守ろうとした動きを伝えている。現在の三門や五重塔は後の時代の建物で、戦国時代の姿とは異なる。"
     },
     {
       "siteId": "sg2site-a33-haruhisa-yamabuki-1556-20261121",
@@ -104322,12 +105448,8 @@
       "locationReviewed": true,
       "rightsReviewed": true,
       "bStatus": "合格",
-      "publicPin": true,
-      "point": [
-        139.834135,
-        35.050559
-      ],
-      "locationAccuracy": "実地点確認済",
+      "publicPin": false,
+      "point": null,
       "sourceIds": [
         "sg2src-a-yoshihiro-okamoto-20261125",
         "sg2src-a-yoshihiro-local-20261125",
@@ -104339,11 +105461,11 @@
         "https://www.city.tateyama.chiba.jp/satomi/kanzenban/kan_4shou/k4shou_3/k4shou_3min.html"
       ],
       "approval": {
-        "sheetRow": 4514,
-        "version": "v1",
+        "sheetRow": 4994,
+        "version": "v2",
         "user": "公開OK",
         "quality": "品質合格",
-        "rights": "地点確認済・権利OK",
+        "rights": "自治体確認済・権利OK",
         "handoff": "C候補（別途公開承認）",
         "sourceMatch": "一致",
         "sha256": "3c25862732025b8052215d4e5583a7048fc9a1fbb90a16d9800436a3fea57366",
@@ -104355,52 +105477,16 @@
         "sg-17496a5d9dfa"
       ],
       "relatedOnly": true,
-      "pinPersonIds": [
-        "sg-17496a5d9dfa"
-      ],
-      "pinReview": {
-        "sourceSheetRow": 578,
-        "decision": "可",
-        "municipality": "千葉県南房総市",
-        "locationKind": "入口",
-        "accessStatus": "red",
-        "restriction": "赤の情報点に限定。現地通行や駐車の許可を保証しない。私有地と学校等への無断立入り禁止",
-        "checkedAt": "2026-11-25",
-        "officialInfoUrl": "https://www.city.minamiboso.chiba.jp/0000012963.html",
-        "positionEvidenceUrl": "https://shirobito.jp/report?page=1376",
-        "positionSourceIds": [
-          "sg2src-a-yoshihiro-okamoto-20261125",
-          "sg2src-a-yoshihiro-local-20261125",
-          "sg2src-a-yoshihiro-bio-20261125"
-        ],
-        "attributions": [
-          {
-            "label": "確認済み史跡資料",
-            "url": "https://www.city.minamiboso.chiba.jp/0000012963.html"
-          },
-          {
-            "label": "確認済み史跡資料",
-            "url": "https://nippon.zaidan.info/seikabutsu/2005/00354/contents/0044.htm"
-          },
-          {
-            "label": "確認済み史跡資料",
-            "url": "https://www.city.tateyama.chiba.jp/satomi/kanzenban/kan_4shou/k4shou_3/k4shou_3min.html"
-          }
-        ],
-        "approvedE": "【史跡の公開位置・収集】\n所在地：千葉県南房総市［12234］。\n公開参照点：北緯35.050559、東経139.834135。見学色：赤。位置種別：入口。\n【見学・利用上の注意】赤の情報点に限定。現地通行や駐車の許可を保証しない。私有地と学校等への無断立入り禁止\n表示する位置は史跡の歴史情報参照点です。入口・立入許可・安全な通行経路を保証せず、赤ピンは見学を勧めるものではありません。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。人物経歴の獲得は④のB合格関係および別の公開承認に従います。"
+      "noneApproval": {
+        "precision": "none",
+        "approvalRow": 4994,
+        "version": "v2",
+        "approvalESHA256": "254da0134adbd1428a7363fda1cf4e07c82752ea9b9b060bc3be215a09da1b0b",
+        "approvalNSHA256": "251323f87e02c014ca4b70a7de97abccb4f803617f47eec63c10379ceeb70436",
+        "reviewEvidenceSHA256": "04a7a90de2a95cd73403eb2e0c76679f6f111fb11e39a24664903540fe7e5dc2"
       },
-      "pinApproval": {
-        "sheetRow": 4514,
-        "version": "v1",
-        "user": "公開OK",
-        "quality": "品質合格",
-        "rights": "地点確認済・権利OK",
-        "handoff": "C候補（別途公開承認）",
-        "sourceMatch": "一致",
-        "sha256": "3c25862732025b8052215d4e5583a7048fc9a1fbb90a16d9800436a3fea57366",
-        "kind": "史跡",
-        "personId": "sg-17496a5d9dfa",
-        "sourceId": "sg2site-a-yoshihiro-okamoto-20261125"
+      "collectionReview": {
+        "restriction": "史跡の周辺には民有地があります。私道・農地・住宅敷地などへ無断で立ち入らず、現地の掲示と管理者の指示に従ってください。"
       }
     },
     {
@@ -108688,6 +109774,560 @@
           }
         ],
         "approvedE": "【史跡の公開位置・収集】\n所在地：福島県南相馬市［07212］。\n公開参照点：北緯37.708721、東経140.995441。見学色：黄。位置種別：公表案内地点（宝蔵寺駐車場）。\n【見学・利用上の注意】寺院管理者・現地案内を優先。寺域・梵鐘・本人立位とは異なる公表駐車場。近接・駐車・立入を促さない。災害時の避難活動を妨げない。\n位置出典：国土地理院「指定緊急避難場所（津波）データ」をもとに日本見風録が史跡情報点として表示。https://cyberjapandata.gsi.go.jp/xyz/skhb05/10/913/396.geojson（確認日2026-11-28、PDL1.0、出典・加工明示）。Cは最新市公式指定・配布データ再確認、災害種別・利用上の注意を表示し、避難案内・安全保証と混同しない。条件未充足なら配信禁止。写真・地図・原文転載不可。情報参照点は入口・立入許可・安全な通行経路を保証しない。\n史跡は対象自治体の制覇で一度だけ収集。100m接近は不要。人物経歴の獲得は④のB合格関係と別の公開承認に従います。"
+      }
+    },
+    {
+      "siteId": "sg2site-a-ito-miya-20261129",
+      "name": "宮崎城跡",
+      "description": "池内町に残る中世の山城跡。1537年、佐土原城の火災後に義祐が拠点としたとされ、長倉氏の反乱を含む家中の動揺を乗り越える時期の伊東氏の歴史を伝える。",
+      "personIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "municipalityCodes": [
+        "45201"
+      ],
+      "municipalityCode": "45201",
+      "locationReviewed": true,
+      "rightsReviewed": true,
+      "bStatus": "合格",
+      "publicPin": true,
+      "point": [
+        131.410754,
+        31.968532
+      ],
+      "locationAccuracy": "実地点確認済",
+      "sourceIds": [
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-miyapoi-20261129"
+      ],
+      "sourceUrls": [
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000089500.html"
+      ],
+      "approval": {
+        "sheetRow": 4704,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "cb35f178c0ca5c5d658a9037774b9ded47fc53c60c7a01479bf9feed8fdaff1d",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-miya-20261129"
+      },
+      "approvedPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinApproval": {
+        "sheetRow": 4704,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "cb35f178c0ca5c5d658a9037774b9ded47fc53c60c7a01479bf9feed8fdaff1d",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-miya-20261129"
+      },
+      "pinPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinReview": {
+        "decision": "可",
+        "accessStatus": "yellow",
+        "sourceSheetRow": 631,
+        "municipality": "宮崎県宮崎市",
+        "locationKind": "公表史跡POI（歴史情報点）",
+        "checkedAt": "2026-11-29",
+        "restriction": "急斜面・藪・非公開区域に立ち入らない。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。",
+        "officialInfoUrl": null,
+        "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000089500.html",
+        "positionSourceIds": [
+          "sg2src-a-ito-miyapoi-20261129"
+        ],
+        "approvedE": "【史跡の公開位置・収集】\n所在地：宮崎県宮崎市［45201］。\n公開参照点：北緯31.968532、東経131.410754。見学色：黄。位置種別：公表史跡POI（歴史情報点）。\n【見学・利用上の注意】急斜面・藪・非公開区域に立ち入らない。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。\n【位置情報の利用条件】『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456（CC BY 4.0）帰属表示。\n史跡は対象自治体［45201］の制覇で一度だけ収集。100m接近不要。人物経歴の獲得は④のB合格関係と別の公開承認に従う。",
+        "attributions": [
+          {
+            "label": "「日本歴史地名大系」施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000089500.html"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      }
+    },
+    {
+      "siteId": "sg2site-a-ito-tono-20261129",
+      "name": "都於郡城跡",
+      "description": "日向伊東氏の重要な本拠。複数の曲輪が連なる山城で、義祐の時代には日向の領国経営を支えた。天正5年（1577）の伊東氏退去によって、その支配の時代は終わった。",
+      "personIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "municipalityCodes": [
+        "45208"
+      ],
+      "municipalityCode": "45208",
+      "locationReviewed": true,
+      "rightsReviewed": true,
+      "bStatus": "合格",
+      "publicPin": true,
+      "point": [
+        131.374782,
+        32.060642
+      ],
+      "locationAccuracy": "実地点確認済",
+      "sourceIds": [
+        "sg2src-a-ito-tono-20261129",
+        "sg2src-a-ito-tonocity-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-tonopoi-20261129",
+        "sg2src-a-ito-sadodict-20261129"
+      ],
+      "sourceUrls": [
+        "https://kunishitei.bunka.go.jp/heritage/detail/401/3266",
+        "https://www.city.saito.lg.jp/post_278.html",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000073100.html",
+        "https://kotobank.jp/word/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E%E8%B7%A1-1444017"
+      ],
+      "approval": {
+        "sheetRow": 4705,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "fbc70b1f96fb8de5b59d2bd1ab8c8fdadf8d35c42a47289f39b9c7b7e4db200d",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-tono-20261129"
+      },
+      "approvedPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinApproval": {
+        "sheetRow": 4705,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "fbc70b1f96fb8de5b59d2bd1ab8c8fdadf8d35c42a47289f39b9c7b7e4db200d",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-tono-20261129"
+      },
+      "pinPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinReview": {
+        "decision": "可",
+        "accessStatus": "yellow",
+        "sourceSheetRow": 630,
+        "municipality": "宮崎県西都市",
+        "locationKind": "公表史跡POI（歴史情報点）",
+        "checkedAt": "2026-11-29",
+        "restriction": "急斜面に注意し、城域内の安全な範囲に限定。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。",
+        "officialInfoUrl": null,
+        "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000073100.html",
+        "positionSourceIds": [
+          "sg2src-a-ito-tonopoi-20261129"
+        ],
+        "approvedE": "【史跡の公開位置・収集】\n所在地：宮崎県西都市［45208］。\n公開参照点：北緯32.060642、東経131.374782。見学色：黄。位置種別：公表史跡POI（歴史情報点）。\n【見学・利用上の注意】急斜面に注意し、城域内の安全な範囲に限定。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。\n【位置情報の利用条件】『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456（CC BY 4.0）帰属表示。\n史跡は対象自治体［45208］の制覇で一度だけ収集。100m接近不要。人物経歴の獲得は④のB合格関係と別の公開承認に従う。",
+        "attributions": [
+          {
+            "label": "「日本歴史地名大系」施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000073100.html"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      }
+    },
+    {
+      "siteId": "sg2site-a-ito-koba-20261129",
+      "name": "小林城跡（三ツ山城関連）",
+      "description": "真幸院と伊東氏・島津氏の勢力が交わる地域の城跡。1566年の島津軍の攻撃に伊東方が抵抗したと伝わり、1572年の木崎原の戦いへ向かう両勢力の対立を知る手掛かりとなる。",
+      "personIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "municipalityCodes": [
+        "45205"
+      ],
+      "municipalityCode": "45205",
+      "locationReviewed": true,
+      "rightsReviewed": true,
+      "bStatus": "合格",
+      "publicPin": true,
+      "point": [
+        130.984578,
+        32.002623
+      ],
+      "locationAccuracy": "実地点確認済",
+      "sourceIds": [
+        "sg2src-a-ito-kobayashi-20261129",
+        "sg2src-a-ito-kobapoi-20261129",
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-yoshihiro-ebino-battle"
+      ],
+      "sourceUrls": [
+        "https://www.city.kobayashi.lg.jp/material/files/group/7/201228120617202106281653320f.pdf",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000136500.html",
+        "https://www.pref.kagoshima.jp/ab23/reimeikan/siroyu/documents/6756_20240402100651-1.pdf",
+        "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/5/896.html"
+      ],
+      "approval": {
+        "sheetRow": 4706,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "dae4cdeb797aecf25c537897b21a856b47c04d3ad4d51d2ef36dd76df71ecbf6",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-koba-20261129"
+      },
+      "approvedPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinApproval": {
+        "sheetRow": 4706,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "dae4cdeb797aecf25c537897b21a856b47c04d3ad4d51d2ef36dd76df71ecbf6",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-koba-20261129"
+      },
+      "pinPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinReview": {
+        "decision": "可",
+        "accessStatus": "yellow",
+        "sourceSheetRow": 632,
+        "municipality": "宮崎県小林市",
+        "locationKind": "公表史跡POI（歴史情報点）",
+        "checkedAt": "2026-11-29",
+        "restriction": "公園の案内範囲に限定し、崖・堀・斜面には立ち入らない。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。",
+        "officialInfoUrl": null,
+        "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000136500.html",
+        "positionSourceIds": [
+          "sg2src-a-ito-kobapoi-20261129"
+        ],
+        "approvedE": "【史跡の公開位置・収集】\n所在地：宮崎県小林市［45205］。\n公開参照点：北緯32.002623、東経130.984578。見学色：黄。位置種別：公表史跡POI（歴史情報点）。\n【見学・利用上の注意】公園の案内範囲に限定し、崖・堀・斜面には立ち入らない。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。\n【位置情報の利用条件】『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456（CC BY 4.0）帰属表示。\n史跡は対象自治体［45205］の制覇で一度だけ収集。100m接近不要。人物経歴の獲得は④のB合格関係と別の公開承認に従う。",
+        "attributions": [
+          {
+            "label": "「日本歴史地名大系」施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000136500.html"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      }
+    },
+    {
+      "siteId": "sg2site-a-ito-hoki-20261129",
+      "name": "穂北城跡",
+      "description": "日向伊東氏の城郭網を構成した城跡。1577年、領国を失った義祐が佐土原から豊後へ退く途上、穂北城に寄ったとされる。伊東氏の退去を伝える場所の一つ。",
+      "personIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "municipalityCodes": [
+        "45208"
+      ],
+      "municipalityCode": "45208",
+      "locationReviewed": true,
+      "rightsReviewed": true,
+      "bStatus": "合格",
+      "publicPin": true,
+      "point": [
+        131.405648,
+        32.142321
+      ],
+      "locationAccuracy": "実地点確認済",
+      "sourceIds": [
+        "sg2src-a-ito-hoki-20261129",
+        "sg2src-a-ito-hokipoi-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "sourceUrls": [
+        "https://sitereports.nabunken.go.jp/files/attach/5/5073/3694_1_%E4%B8%89%E7%B4%8D%E5%9F%8E%E8%B7%A1%E3%83%BB%E7%A9%82%E5%8C%97%E5%9F%8E%E8%B7%A1.pdf",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/",
+        "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+      ],
+      "approval": {
+        "sheetRow": 4707,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "050bd7dff9ae55dda896b8e8b1192adae01a68747ec096ae1cc3b3fa7733137c",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-hoki-20261129"
+      },
+      "approvedPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinApproval": {
+        "sheetRow": 4707,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "050bd7dff9ae55dda896b8e8b1192adae01a68747ec096ae1cc3b3fa7733137c",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-hoki-20261129"
+      },
+      "pinPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinReview": {
+        "decision": "可",
+        "accessStatus": "yellow",
+        "sourceSheetRow": 633,
+        "municipality": "宮崎県西都市",
+        "locationKind": "公表史跡POI（歴史情報点）",
+        "checkedAt": "2026-11-29",
+        "restriction": "崖・藪への接近を避ける。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。",
+        "officialInfoUrl": null,
+        "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/",
+        "positionSourceIds": [
+          "sg2src-a-ito-hokipoi-20261129"
+        ],
+        "approvedE": "【史跡の公開位置・収集】\n所在地：宮崎県西都市［45208］。\n公開参照点：北緯32.142321、東経131.405648。見学色：黄。位置種別：公表史跡POI（歴史情報点）。\n【見学・利用上の注意】崖・藪への接近を避ける。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。\n【位置情報の利用条件】『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456（CC BY 4.0）帰属表示。\n史跡は対象自治体［45208］の制覇で一度だけ収集。100m接近不要。人物経歴の獲得は④のB合格関係と別の公開承認に従う。",
+        "attributions": [
+          {
+            "label": "「日本歴史地名大系」施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      }
+    },
+    {
+      "siteId": "sg2site-a-ito-jikou-20261129",
+      "name": "慈光寺（伊東義祐墓所伝承）",
+      "description": "堺市史には義祐の墓が慈光寺にあったと記される。日向を去り各地を経て堺で生涯を終えた義祐をしのぶ場所であり、後世にも伊東家が供養したことが伝わる。",
+      "personIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "municipalityCodes": [
+        "27141"
+      ],
+      "municipalityCode": "27141",
+      "locationReviewed": true,
+      "rightsReviewed": true,
+      "bStatus": "合格",
+      "publicPin": true,
+      "point": [
+        135.47345,
+        34.571903
+      ],
+      "locationAccuracy": "実地点確認済",
+      "sourceIds": [
+        "sg2src-a-ito-sakai-20261129",
+        "sg2src-a-ito-jikou-20261129",
+        "sg2src-a-ito-jikoupoi-20261129",
+        "sg2src-a-ito-bio-20261129"
+      ],
+      "sourceUrls": [
+        "https://adeac.jp/sakai-lib/texthtml/d100070/mp010000-100070/ht000300",
+        "https://www.lib-sakai.jp/yuduriha/yuduriha27screen.pdf",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/28/280000402100.html",
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308"
+      ],
+      "approval": {
+        "sheetRow": 4708,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "b7dd2e9813b7ce5c01fc0c4141e443335881e6a0fc09da511d6b02f589a5a622",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-jikou-20261129"
+      },
+      "approvedPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinApproval": {
+        "sheetRow": 4708,
+        "version": "v1",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "地点確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "b7dd2e9813b7ce5c01fc0c4141e443335881e6a0fc09da511d6b02f589a5a622",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-jikou-20261129"
+      },
+      "pinPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinReview": {
+        "decision": "可",
+        "accessStatus": "yellow",
+        "sourceSheetRow": 634,
+        "municipality": "大阪府堺市堺区",
+        "locationKind": "公表史跡POI（歴史情報点）",
+        "checkedAt": "2026-11-29",
+        "restriction": "寺院の公表参照点で墓碑・埋葬位置ではない。寺院管理者の許可・案内に従い、墓域・居住区画への立入を勧めない。墓所特例は別途保留。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。",
+        "officialInfoUrl": null,
+        "positionEvidenceUrl": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/28/280000402100.html",
+        "positionSourceIds": [
+          "sg2src-a-ito-jikoupoi-20261129"
+        ],
+        "approvedE": "【史跡の公開位置・収集】\n所在地：大阪府堺市堺区［27141］。\n公開参照点：北緯34.571903、東経135.47345。見学色：黄。位置種別：公表史跡POI（歴史情報点）。\n【見学・利用上の注意】寺院の公表参照点で墓碑・埋葬位置ではない。寺院管理者の許可・案内に従い、墓域・居住区画への立入を勧めない。墓所特例は別途保留。 現地掲示・管理者の指示を優先。入口・立入許可・安全な経路・本人立位を保証しない。\n【位置情報の利用条件】『日本歴史地名大系』施設・地点項目データセット（CODH作成）doi:10.20676/00000456（CC BY 4.0）帰属表示。\n史跡は対象自治体［27141］の制覇で一度だけ収集。100m接近不要。人物経歴の獲得は④のB合格関係と別の公開承認に従う。",
+        "attributions": [
+          {
+            "label": "「日本歴史地名大系」施設・地点項目データセット（CODH作成）doi:10.20676/00000456、CC BY 4.0",
+            "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/28/280000402100.html"
+          },
+          {
+            "label": "CC BY 4.0 利用条件",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      },
+      "relatedOnly": true,
+      "relatedPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ]
+    },
+    {
+      "siteId": "sg2site-a-ito-kinpaku-20261130",
+      "name": "金柏寺跡（佐土原・釈迦堂周辺）",
+      "description": "義祐が創建したと伝わる金柏寺の旧伽藍は、現在の釈迦堂の東側一帯にあったとされる。1877年の火災の後も釈迦堂には降誕釈迦仏像や木喰上人による仏像の一部が伝わる。",
+      "personIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "municipalityCodes": [
+        "45201"
+      ],
+      "municipalityCode": "45201",
+      "locationReviewed": true,
+      "rightsReviewed": true,
+      "bStatus": "合格",
+      "publicPin": true,
+      "point": [
+        131.429236,
+        32.049397
+      ],
+      "locationAccuracy": "概略参照点",
+      "sourceIds": [
+        "sg2src-a-ito-kinpaku-museum-20261130",
+        "sg2src-a-ito-kinpaku-jageocoder-20261203"
+      ],
+      "sourceUrls": [
+        "https://sadowararekishi.miyabunkyo.com/wp-content/uploads/sites/9/2023/12/c696b083998ba5298f0b657c5f790bdd.pdf",
+        "https://github.com/kengo-alfa01/walked/blob/research/abr-geocoder-poc-20261203/geo-support/results/GEO-SENGOKU-A-KINPAKU-652-V1-20261203.json"
+      ],
+      "approval": {
+        "sheetRow": 4855,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "463d1df3b48352a1eec2af8b58a3c46156e5619700ad9924cbaf9ca3ec4605c1",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-kinpaku-20261130"
+      },
+      "approvedPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinApproval": {
+        "sheetRow": 4855,
+        "version": "v2",
+        "user": "公開OK",
+        "quality": "品質合格",
+        "rights": "自治体確認済・権利OK",
+        "handoff": "C候補（別途公開承認）",
+        "sourceMatch": "一致",
+        "sha256": "463d1df3b48352a1eec2af8b58a3c46156e5619700ad9924cbaf9ca3ec4605c1",
+        "kind": "史跡",
+        "personId": "sg-added-ito-yoshisuke-20261129",
+        "sourceId": "sg2site-a-ito-kinpaku-20261130"
+      },
+      "pinPersonIds": [
+        "sg-added-ito-yoshisuke-20261129"
+      ],
+      "pinReview": {
+        "decision": "可",
+        "accessStatus": "yellow",
+        "sourceSheetRow": 652,
+        "municipality": "宮崎県宮崎市佐土原町",
+        "locationKind": "街区参照点",
+        "checkedAt": "2026-12-03",
+        "restriction": "現存する釈迦堂周辺の住所参照点です。旧伽藍・建物中心・入口の実測値ではありません。学校敷地に入らず、周囲の水路や現地案内に注意してください。位置表示は接近・見学・立入の許可ではありません。",
+        "officialInfoUrl": null,
+        "positionEvidenceUrl": "https://github.com/kengo-alfa01/walked/blob/research/abr-geocoder-poc-20261203/geo-support/results/GEO-SENGOKU-A-KINPAKU-652-V1-20261203.json",
+        "positionSourceIds": [
+          "sg2src-a-ito-kinpaku-jageocoder-20261203"
+        ],
+        "approvedE": "【史跡の公開位置・収集】\n所在地：宮崎県宮崎市［45201］。\n公開参照点：北緯32.049397、東経131.429236。見学色：黄。位置種別：街区参照点。\n【見学・利用上の注意】現存する釈迦堂周辺の住所参照点です。旧伽藍・建物中心・入口の実測値ではありません。学校敷地に入らず、周囲の水路や現地案内に注意してください。位置表示は接近・見学・立入の許可ではありません。\n位置出典：https://github.com/kengo-alfa01/walked/blob/research/abr-geocoder-poc-20261203/geo-support/results/GEO-SENGOKU-A-KINPAKU-652-V1-20261203.json\n史跡は宮崎市の制覇で一度だけ収集。100m接近は不要。人物経歴は④のB合格関係と別の公開承認に従います。\n\n【GEO-20261203-v1｜位置精度】\n元史跡ID=sg2site-a-ito-kinpaku-20261130｜人物ID=sg-added-ito-yoshisuke-20261129｜版=v2\n精度区分=approximate｜位置種別=街区参照点｜形状=おにぎり三角\n緯度=32.049397｜経度=131.429236｜見学色=黄\n住所等から取得した概略位置です。実際の史跡位置と異なる場合があります。\n座標出典=sg2src-a-ito-kinpaku-jageocoder-20261203｜データ版=Jageocoder辞書2026-04-17・国交省街区令和6年23.0a・結果blob c7005c47ff2c0676733c13617b97a1fe8776d75d｜測地系=JGD2000（概略表示ではWGS84相当）\n出典表示=国土交通省『街区レベル位置参照情報』令和6年23.0aを加工（Jageocoder辞書2026-04-17）。規約 https://jageocoder.info-proto.com/license 所定の全5出典を公開ヘルプ等に記載：国交省 https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi、国土地理院 https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html、Geolonia https://geolonia.github.io/japanese-addresses/、デジタル庁 https://www.digital.go.jp/policies/base_registry_address、法務省地図再加工 https://front.geospatial.jp/moj-chizu-xml-readme/。README保持\n位置表示は訪問・接近・立入許可ではありません。市区町村制覇による獲得条件は変更しません。",
+        "attributions": [
+          {
+            "label": "国土交通省「街区レベル位置参照情報」令和6年23.0aを加工（Jageocoder辞書2026-04-17）",
+            "url": "https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi"
+          },
+          {
+            "label": "国土地理院「住居表示住所」",
+            "url": "https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html"
+          },
+          {
+            "label": "Geolonia 住所データ",
+            "url": "https://geolonia.github.io/japanese-addresses/"
+          },
+          {
+            "label": "デジタル庁 アドレス・ベース・レジストリ",
+            "url": "https://www.digital.go.jp/policies/base_registry_address"
+          },
+          {
+            "label": "法務省地図データ再加工（G空間情報センターREADME）",
+            "url": "https://front.geospatial.jp/moj-chizu-xml-readme/"
+          },
+          {
+            "label": "Jageocoder 利用条件・出典表示",
+            "url": "https://jageocoder.info-proto.com/license"
+          }
+        ]
       }
     }
   ],
@@ -124001,6 +125641,224 @@
       "sourceUrls": [
         "https://www.pref.fukushima.lg.jp/uploaded/attachment/57926.pdf",
         "https://www.city.minamisoma.lg.jp/portal/culture/geijutsu_bunka/3/3671.html"
+      ]
+    },
+    {
+      "personId": "sg-added-arima-harunobu-20261127",
+      "historyId": "sg2hist-a-arima-hara-20261127",
+      "siteId": "sg2site-a-muneshige-hara-20261111",
+      "classification": "本人直接",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-arima-hara-20261127",
+        "sg2src-a-arima-haraexc-20261127"
+      ],
+      "sourceUrls": [
+        "https://www.city.minamishimabara.lg.jp/kyouiku/kiji0034923/",
+        "https://www.city.minamishimabara.lg.jp/kyouiku/kiji0031574/index.html"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-inherit-20261129",
+      "siteId": "sg2site-iehisa-sadowara",
+      "classification": "本人直接",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-sado-20261129",
+        "sg2src-a-ito-sadodict-20261129",
+        "sg2src-a-ito-bio-20261129"
+      ],
+      "sourceUrls": [
+        "https://online.bunka.go.jp/db/heritages/detail/212050",
+        "https://kotobank.jp/word/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E%E8%B7%A1-1444017",
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-fire-20261129",
+      "siteId": "sg2site-iehisa-sadowara",
+      "classification": "出来事直接（史料）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-sadodict-20261129"
+      ],
+      "sourceUrls": [
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+        "https://kotobank.jp/word/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E%E8%B7%A1-1444017"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-fire-20261129",
+      "siteId": "sg2site-a-ito-miya-20261129",
+      "classification": "本人直接",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-miyazaki-20261129",
+        "sg2src-a-ito-miyapoi-20261129"
+      ],
+      "sourceUrls": [
+        "https://sitereports.nabunken.go.jp/files/attach/39/39126/86669_1_%E5%AE%AE%E5%B4%8E%E5%9F%8E%E8%B7%A1.pdf",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000089500.html"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-tono1554-20261129",
+      "siteId": "sg2site-a-ito-tono-20261129",
+      "classification": "本人直接",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-sadodict-20261129",
+        "sg2src-a-ito-tono-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E%E8%B7%A1-1444017",
+        "https://kunishitei.bunka.go.jp/heritage/detail/401/3266",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-koba-20261129",
+      "siteId": "sg2site-a-ito-koba-20261129",
+      "classification": "出来事直接（公的伝承）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-kobayashi-20261129",
+        "sg2src-a-ito-kitahara-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.city.kobayashi.lg.jp/material/files/group/7/201228120617202106281653320f.pdf",
+        "https://www.pref.kagoshima.jp/ab23/reimeikan/siroyu/documents/6756_20240402100651-1.pdf"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-obi1568-20261129",
+      "siteId": "sg2site-yoshihiro-obi",
+      "classification": "出来事直接（史料）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-bio-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-yoshihiro-nichinan-obi"
+      ],
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BC%8A%E6%9D%B1%E7%BE%A9%E7%A5%90-1055308",
+        "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf",
+        "https://www.city.nichinan.lg.jp/museum/shishiteibunnkazai/iseki_shiseki/5/3785.html"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-kizaki-20261129",
+      "siteId": "sg2site-yoshihiro-kizakibaru",
+      "classification": "出来事直接（史料）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-kitahara-20261129",
+        "sg2src-yoshihiro-ebino-battle"
+      ],
+      "sourceUrls": [
+        "https://www.pref.kagoshima.jp/ab23/reimeikan/siroyu/documents/6756_20240402100651-1.pdf",
+        "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/5/896.html"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-taka-20261129",
+      "siteId": "sg2site-a-iehisa-takaharu-castle",
+      "classification": "出来事直接（史料）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-iehisa-takaharu-town-chron-20261109",
+        "sg2src-a-iehisa-takaharu-castle-excav-20261109"
+      ],
+      "sourceUrls": [
+        "https://www.town.takaharu.lg.jp/soshiki/14/1235.html",
+        "https://www.town.takaharu.lg.jp/uploaded/attachment/3688.pdf"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-flight-20261129",
+      "siteId": "sg2site-iehisa-sadowara",
+      "classification": "本人直接",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-sado-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "sourceUrls": [
+        "https://online.bunka.go.jp/db/heritages/detail/212050",
+        "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-flight-20261129",
+      "siteId": "sg2site-a-ito-hoki-20261129",
+      "classification": "本人直接",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-hoki-20261129",
+        "sg2src-a-ito-obi-20261129",
+        "sg2src-a-ito-tonorep-20261129"
+      ],
+      "sourceUrls": [
+        "https://sitereports.nabunken.go.jp/files/attach/5/5073/3694_1_%E4%B8%89%E7%B4%8D%E5%9F%8E%E8%B7%A1%E3%83%BB%E7%A9%82%E5%8C%97%E5%9F%8E%E8%B7%A1.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-obi1562-20261129",
+      "siteId": "sg2site-yoshihiro-obi",
+      "classification": "出来事直接（史料）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-chron-20261129",
+        "sg2src-a-ito-tonorep-20261129",
+        "sg2src-a-ito-obi-20261129"
+      ],
+      "sourceUrls": [
+        "https://www.history.miyazaki.jp/nenpyo.html",
+        "https://sitereports.nabunken.go.jp/files/attach/10/10183/7945_1_%E9%83%BD%E6%96%BC%E9%83%A1%E5%9F%8E%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E8%A6%81%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+        "https://sitereports.nabunken.go.jp/files/attach/4/4109/3053_1_%E9%A3%AB%E8%82%A5%E5%9F%8E%E8%B7%A1.pdf"
+      ]
+    },
+    {
+      "personId": "sg-added-ito-yoshisuke-20261129",
+      "historyId": "sg2hist-a-ito-kinpaku-20261129",
+      "siteId": "sg2site-a-ito-kinpaku-20261130",
+      "classification": "出来事直接（公的伝承）",
+      "bStatus": "合格",
+      "linkDecision": "関係上対象",
+      "sourceIds": [
+        "sg2src-a-ito-kinpaku-museum-20261130"
+      ],
+      "sourceUrls": [
+        "https://sadowararekishi.miyabunkyo.com/wp-content/uploads/sites/9/2023/12/c696b083998ba5298f0b657c5f790bdd.pdf"
       ]
     }
   ],

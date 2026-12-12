@@ -1,8 +1,8 @@
 {
   "schema": "GEO-MUNICIPAL-RELEASE-v1",
   "prototypeOnly": false,
-  "catalogVersion": "v2-approved-c-20261210-usui-geo-95",
-  "catalogSHA256": "b599ca8b387f08037e0d2f696870899d7b32166893a6fa4de22bf3b0c317e374",
+  "catalogVersion": "v2-approved-c-20261212-source-ito51-96",
+  "catalogSHA256": "d295031d2bda033700ad3a8464d26ba6264c9c74ea3f396705ad8bcea4026b14",
   "pointsSHA256": "a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d",
   "entries": [
     {
@@ -778,6 +778,22 @@
       "reviewEvidenceSHA256": "b1e01dc96ebe44d1722f4c5de2771bb281838faba1842b879236555dcc70a7fd",
       "approvalESHA256": "bea6f6b18e04a0a52a200cde14ec4dc64185ee99046b70cf1275becc4a93d7e5",
       "approvalNSHA256": "2412cbce4bcbce6e3925692709f844637e0d9695b1b0f0b433a158dba7d5a82f",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-yoshihiro-okamoto-20261125",
+      "name": "岡本城跡（里見氏の海城・築城主体要検証）",
+      "codes": [
+        "12234"
+      ],
+      "version": "v2",
+      "approvalRow": 4994,
+      "approvalSHA256": "3c25862732025b8052215d4e5583a7048fc9a1fbb90a16d9800436a3fea57366",
+      "reviewEvidenceSHA256": "04a7a90de2a95cd73403eb2e0c76679f6f111fb11e39a24664903540fe7e5dc2",
       "bDecision": "B合格",
       "userDecision": "公開OK",
       "approvalMatch": "一致",

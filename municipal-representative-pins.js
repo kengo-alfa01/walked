@@ -93,7 +93,12 @@
     const b=btn('',()=>detail(g,s));b.dataset.siteId=s.id;
     b.append(el('strong',s.name),el('span','関連人物：'+(s.personNames.join('・')||'—')),el('span',s.acquired?'獲得済み':'未獲得','mpin-state'));box.append(b);
    }
-   box.append(el('p',g.office.attribution,'mpin-attribution'));
+   const credit=el('p',g.office.attribution,'mpin-attribution');
+   const appendCredit=(url,label)=>{if(typeof url!=='string'||!/^https:\/\/[a-z0-9][a-z0-9.-]*(?:\/|$)/i.test(url)||/[\s\\]/.test(url))return;const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';credit.append(document.createTextNode(' / '),a);};
+   appendCredit(g.office.sourceURL,'自治体代表点データの出典');
+   if(g.office.license.includes('CC BY 4.0'))appendCredit('https://creativecommons.org/licenses/by/4.0/deed.ja','CC BY 4.0 利用条件');
+   else if(g.office.license.includes('PDL1.0'))appendCredit('https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html','国土地理院コンテンツ利用規約（PDL1.0）');
+   box.append(credit);
    sheet.openContent({id:'municipal:'+code,title:g.office.name+'の位置非表示史跡',content:box});return true;
   }
   function openTarget(t){

@@ -482,6 +482,11 @@
     "id": "sg-added-soma-moritane-20261128",
     "name": "相馬盛胤",
     "kana": "そうまもりたね"
+  },
+  {
+    "id": "sg-added-ito-yoshisuke-20261129",
+    "name": "伊東義祐",
+    "kana": "いとうよしすけ"
   }
 ].map(Object.freeze));
   const byId=new Map(entries.map(e=>[e.id,e]));
