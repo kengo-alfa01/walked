@@ -4,7 +4,7 @@ ROOT=pathlib.Path(__file__).resolve().parent.parent
 
 LOCK='temp-sengoku/lock.json'; SCRIPT='temp-sengoku/gate.py'; WORKFLOW='.github/workflows/temp-sengoku.yml'
 REPO='kengo-alfa01/walked'; OWNER='kengo-alfa01'; ENV='TEMP_SENGOKU_GRANT_JSON'; PREFIX='temp-sengoku:'; ORIGIN='https://kengo-alfa01.github.io/walked/'
-BASE='050d5d223b9254517b8f9cbde037b50211806def'
+BASE='c9df3e2568fc0be94e3be67a1e4a58a10967d0d0'
 GID=re.compile(r'TEMP-SENGOKU-[a-zA-Z0-9_-]{12,64}')
 HEX=re.compile(r'[0-9a-f]{64}')
 STATES=('in_progress','queued','waiting','requested','pending'); PENDING={'waiting':0,'pending':1,'queued':2,'in_progress':3}
@@ -33,7 +33,9 @@ def locks():
     old=lock['baseline']
     validate_inventory(lock,old);return lock,old,sha(raw)
 def validate_inventory(lock,old):
-    a,b=entries(old),entries(lock);need(len(old['excluded'])==28 and len(lock['excluded'])==32 and set(old['excluded'])<set(lock['excluded']),'excluded delta')
+    need(lock['oldDeploymentAnchors']==[{'id': 8602853652, 'run': 49821138939, 'job': 153504115267, 'sha': 'c9df3e2568fc0be94e3be67a1e4a58a10967d0d0', 'conclusion': 'success'}] and lock['baselineMain']==BASE and lock['baselineTree']=='1cee8a74477047830504a825abae73384c115acb','baseline identity')
+    need(set(lock['changedPaths'])==set(['data/c-release/records.csv', 'data/c-release/status.csv', 'data/municipal-representative-release.json', 'index.html', 'sengoku-v2-core.js']+[lock['catalogPath']]) and HEX.fullmatch(lock['manifestSHA256']) and lock['maxGrantMinutes']==60,'payload identity')
+    a,b=entries(old),entries(lock);need(sha(canon(old))=='db1eeba2804543dfc6e9f0feaa2ad4d13115086465abbd4fd84da1b382b6d175' and lock['removedPaths']==['sengoku/v2/approved-c-20261213-kono-related1-96.json'] and set(lock['excluded'])==set(old['excluded'])|set(lock['removedPaths']),'excluded delta')
     need(set(a)-set(b)==set(lock['removedPaths']) and set(b)-set(a)=={lock['catalogPath']},'catalog replacement')
     need({p for p in b if p not in a or a[p]!=b[p]}==set(lock['changedPaths']) and len(lock['changedPaths'])==6,'changed path scope')
     need(set(lock['routeFiles'])=={LOCK,SCRIPT,WORKFLOW},'route file scope');need(all(p not in b for p in lock['routeFiles']),'route file in payload')
@@ -53,7 +55,7 @@ def stage(root,lock,dst):
     return dst
 def check_tree(lock):
     h=head();need(git('rev-parse',h+'^').decode().strip()==BASE,'wrong parent');need(git('rev-parse',BASE+'^{tree}').decode().strip()==lock['baselineTree'],'baseline tree changed')
-    need(set(git('diff','--no-renames','--name-only',BASE,h).decode().splitlines())==set(lock['changedPaths']+lock['routeFiles']),'tree delta scope');need(not git('status','--porcelain','--untracked-files=no').strip(),'dirty checkout')
+    need(set(git('diff','--no-renames','--name-only',BASE,h).decode().splitlines())==set(lock['changedPaths']+[LOCK,SCRIPT]),'tree delta scope');need(not git('status','--porcelain','--untracked-files=no').strip(),'dirty checkout')
     need(git('rev-list','--parents','-n','1',h).decode().split()==[h,BASE],'merge refused')
     verify_dir(ROOT,lock)
     for p in list(entries(lock))+lock['routeFiles']:need((ROOT/p).read_bytes()==git('show',h+':'+p),'checkout not committed: '+p)
@@ -113,7 +115,7 @@ def validate_grant(gr,e,lock,locksha,commit,tree,wfblob,limit):
     need(GID.fullmatch(gid) and gid==e.get('REQUESTED_GRANT_ID'),'new grant only')
     fixed=dict(repository=REPO, candidateCommit=commit, candidateTree=tree, workflowBlob=wfblob,
         lockSHA256=locksha, manifestSHA256=lock['manifestSHA256'], baselineMain=BASE,
-        baselineSuccessDeployment=8497128508, state='ACTIVE', consumed=False, cancelled=False,
+        generation=3, baselineSuccessDeployment=8602853652, state='ACTIVE', consumed=False, cancelled=False,
         ownerApproved=True, managementReleased=True, independentQA=True, maxAttempts=1,
         consumeOnAnyAttempt=True, reservationState='CLAIMED_FOR_FIRST_ATTEMPT')
     need(all(type(gr.get(k)) is type(v) and gr[k]==v for k,v in fixed.items()),'scope or authority')
@@ -121,8 +123,21 @@ def validate_grant(gr,e,lock,locksha,commit,tree,wfblob,limit):
     need(e.get('GITHUB_REPOSITORY')==REPO and e.get('GITHUB_REF')=='refs/heads/main' and e.get('GITHUB_EVENT_NAME')=='workflow_dispatch' and e.get('GITHUB_SHA')==commit and e.get('GITHUB_ACTOR')==e.get('GITHUB_TRIGGERING_ACTOR')==OWNER and e.get('GITHUB_RUN_ATTEMPT')=='1','owner/manual/main/attempt gate')
     need(e.get('REQUESTED_PRECHECK_SHA')==gr['executionPrecheckSHA256'],'precheck digest mismatch');need(gr.get('reservationState')=='CLAIMED_FOR_FIRST_ATTEMPT' and gr.get('consumeOnAnyAttempt') is True,'exclusive reservation missing');issued,active,expiry=map(ts,(gr['issuedAt'],gr['activatedAt'],gr['expiresAt']));need(issued<=active<=limit<expiry<=issued+dt.timedelta(minutes=lock['maxGrantMinutes']),'grant expired/time invalid');return gid
 
+def prior_dispatch(v,current=None):
+    runs=v['workflow_runs']
+    need(v['total_count']==len(runs)==1+int(current is not None),'unexpected dispatch count')
+    old=[r for r in runs if r['id']==49821138939]
+    need(len(old)==1,'prior run missing')
+    x=old[0]
+    need(x['path']==WORKFLOW and x['head_sha']==BASE and x['head_branch']=='main' and x['status']=='completed' and x['conclusion']=='success' and x['event']=='workflow_dispatch' and x['run_attempt']==1 and x['actor']['login']==OWNER and sha(x['display_title'].encode())=='438402d918e4cbfa0b1e50c1c919257ba411506caf5468d0062156058838ff96','prior dispatch changed')
+    if current is not None:
+        need(current!=x['id'] and sum(t['id']==current for t in runs)==1,'unknown or repeated dispatch')
+    return x['display_title']
+
 def dispatch_history(v,rid,h,gid):
-    runs=v['workflow_runs'];need(v['total_count']==len(runs)==1,'grant consumed by prior dispatch, or incomplete history');x=runs[0];need(x['id']==rid and x['head_sha']==h and x['display_title']==PREFIX+gid and x['event']=='workflow_dispatch' and x['run_attempt']==1,'dispatch identity mismatch')
+    prior=prior_dispatch(v,rid)
+    x,=[t for t in v['workflow_runs'] if t['id']==rid]
+    need(h!=BASE and prior!=PREFIX+gid and x['head_sha']==h and x['display_title']==PREFIX+gid and x['event']=='workflow_dispatch' and x['path']==WORKFLOW and x['head_branch']=='main' and x['run_attempt']==1,'dispatch identity mismatch')
 def context(phase,gid,h,get=api,e=os.environ):
     rid=int(e['GITHUB_RUN_ID']);r=get('/actions/runs/'+str(rid));need(r['status']=='in_progress' and r['id']==rid and r['head_sha']==h and r['head_branch']=='main' and r['event']=='workflow_dispatch' and r['run_attempt']==1 and r['path']==WORKFLOW and r['actor']['login']==r['triggering_actor']['login']==OWNER and r['display_title']==PREFIX+gid and e['GITHUB_JOB']==phase,'run context mismatch')
     d=get('/actions/runs/'+str(rid)+'/attempts/1/jobs?per_page=100');j=d['jobs'];need(d['total_count']==len(j)<=3 and len({x['name'] for x in j})==len(j) and set(x['name'] for x in j)<={'package','deploy','postflight'},'job inventory');by={x['name']:x for x in j};need(phase in by and all(x['run_id']==rid and x['head_sha']==h and x['run_attempt']==1 for x in j),'job mismatch');ctx={'run':rid,'sha':h,'runCreated':r['created_at']}

@@ -1,8 +1,8 @@
 {
   "schema": "GEO-MUNICIPAL-RELEASE-v1",
   "prototypeOnly": false,
-  "catalogVersion": "v2-approved-c-20261213-kono-related1-96",
-  "catalogSHA256": "c01d573783f8c40d4c42426a40db3e2502d0c5b86bd6cfd90793a894dd34fbcf",
+  "catalogVersion": "v2-approved-c-20261217-three-99",
+  "catalogSHA256": "f9f2dc6da7e9baef5fe3a07d41747b8338b1a5015d0944f3afdcc73e7387685e",
   "pointsSHA256": "a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d",
   "entries": [
     {
@@ -794,6 +794,102 @@
       "approvalRow": 4994,
       "approvalSHA256": "3c25862732025b8052215d4e5583a7048fc9a1fbb90a16d9800436a3fea57366",
       "reviewEvidenceSHA256": "04a7a90de2a95cd73403eb2e0c76679f6f111fb11e39a24664903540fe7e5dc2",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-yusai-hachi-20261129",
+      "name": "八幡山城跡",
+      "codes": [
+        "26205"
+      ],
+      "version": "v2",
+      "approvalRow": 4969,
+      "approvalSHA256": "c5fbb6cd4cbf3388f239b2ca9d72c9620cce7279eb7965d5a6c059fc1bcf45e3",
+      "reviewEvidenceSHA256": "0e92b9fe6d2fd0f63d31f255e9cc6cd2f10574c7e65285b6a2d2677ccdd58f4e",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-kagekatsu-nagoya-20261130",
+      "name": "上杉景勝陣跡（肥前名護屋・私有地）",
+      "codes": [
+        "41202"
+      ],
+      "version": "v1",
+      "approvalRow": 4906,
+      "approvalSHA256": "547347d7c1877d09f281132416c1ecce836312f2e3489b23e7576d7b4ede3c4d",
+      "reviewEvidenceSHA256": "d00b4c371732362109b5e7a5a55ae43013834b668e972bf5acdbdfd49c39939d",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-hidenaga-birth-20261206",
+      "name": "豊臣秀長出生伝承地（尾張中村）",
+      "codes": [
+        "23105"
+      ],
+      "version": "v1",
+      "approvalRow": 4907,
+      "approvalSHA256": "0341b84f1fb838c391ded71df9a77583612added4f1dfc6f62d708725c331c5a",
+      "reviewEvidenceSHA256": "9d951690a8bc9c1390974628c6b96e9be5aeb04c60985941ce9f3c98105d8b20",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-hidenaga-kuroda-20261206",
+      "name": "黒田郷（秀長の還住文書ゆかりの地域）",
+      "codes": [
+        "25203"
+      ],
+      "version": "v1",
+      "approvalRow": 4908,
+      "approvalSHA256": "ea1a9fb340011548c83a196f68a7b67bb5acd14a6e90caf076c29f64780de2cb",
+      "reviewEvidenceSHA256": "fcf628349ccdb62f0c2f496c74dca8cfecfbd3bf60b141ded54aa358dd4a0705",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-hidenaga-tagami-20261206",
+      "name": "田上山砦跡（賤ヶ岳合戦・秀長陣跡）",
+      "codes": [
+        "25203"
+      ],
+      "version": "v1",
+      "approvalRow": 4909,
+      "approvalSHA256": "6191e03760160f7b33c160b6e2627643dba917ddacdb3193373d4c470951e53f",
+      "reviewEvidenceSHA256": "f31a5fa5e22802c6a70d66def9d936c47a5658150072284e083385530cae705e",
+      "bDecision": "B合格",
+      "userDecision": "公開OK",
+      "approvalMatch": "一致",
+      "rights": "自治体確認済・権利OK",
+      "precision": "none"
+    },
+    {
+      "siteId": "sg2site-a-hidenaga-grave-20261206",
+      "name": "大納言塚（豊臣秀長墓所）",
+      "codes": [
+        "29203"
+      ],
+      "version": "v1",
+      "approvalRow": 4910,
+      "approvalSHA256": "8726fe4627981343e0785c8d111f8275e8ae30622454c20310a1869f297f4c7f",
+      "reviewEvidenceSHA256": "36de400bdfda3797ac10d5f9c09eaad326a2a4b4ea5e20d0c11dc26413ec2374",
       "bDecision": "B合格",
       "userDecision": "公開OK",
       "approvalMatch": "一致",
