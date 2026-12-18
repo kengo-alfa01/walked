@@ -3,16 +3,16 @@ run-name: temp-sengoku:${{ inputs.grant_id }}
 on:
   workflow_dispatch:
     inputs:
-      receipt:
-        description: Single-use opaque consumption receipt (no credentials)
+      envelope:
+        description: Canonical signed public permit (base64)
         required: true
         type: string
       grant_id:
         description: New owner-approved single-use ID
         required: true
         type: string
-      precheck_sha:
-        description: Digest of independent live precheck (no private input)
+      signature:
+        description: Ed25519 signature (base64)
         required: true
         type: string
 concurrency:
@@ -41,10 +41,9 @@ jobs:
       - id: gate
         env:
           GH_TOKEN: ${{ github.token }}
-          TEMP_SENGOKU_GRANT_JSON: ${{ vars.TEMP_SENGOKU_GRANT_JSON }}
+          SIGNED_PAYLOAD: ${{ inputs.envelope }}
           REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
-          CONSUMPTION_RECEIPT: ${{ inputs.receipt }}
-          REQUESTED_PRECHECK_SHA: ${{ inputs.precheck_sha }}
+          ED_SIGNATURE: ${{ inputs.signature }}
         run: python3 temp-sengoku/gate.py package
       - run: python3 temp-sengoku/gate.py stage
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
@@ -73,10 +72,9 @@ jobs:
       - name: Check active grant, same-run artifact and self-deployment
         env:
           GH_TOKEN: ${{ github.token }}
-          TEMP_SENGOKU_GRANT_JSON: ${{ vars.TEMP_SENGOKU_GRANT_JSON }}
+          SIGNED_PAYLOAD: ${{ inputs.envelope }}
           REQUESTED_GRANT_ID: ${{ inputs.grant_id }}
-          CONSUMPTION_RECEIPT: ${{ inputs.receipt }}
-          REQUESTED_PRECHECK_SHA: ${{ inputs.precheck_sha }}
+          ED_SIGNATURE: ${{ inputs.signature }}
           PACKAGE_SNAPSHOT: ${{ needs.package.outputs.snapshot }}
           PACKAGE_SNAPSHOT_SHA: ${{ needs.package.outputs.snapshot_sha }}
         run: python3 temp-sengoku/gate.py deploy
