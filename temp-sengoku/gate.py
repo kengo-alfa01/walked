@@ -1,11 +1,13 @@
-"""Private review. Workflow disabled. No issuing credentials."""
+"""Unsigned builds cannot publish. Only the owner-reviewed public key in lock is trusted."""
 import base64, csv, datetime as dt, hashlib, io, json, os, pathlib, re, subprocess, sys, tarfile, time, urllib.request, urllib.error, urllib.parse
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 
 LOCK='temp-sengoku/lock.json'; SCRIPT='temp-sengoku/gate.py'; WORKFLOW='.github/workflows/temp-sengoku.yml'
-REPO='kengo-alfa01/walked'; OWNER='kengo-alfa01'; ENV='TEMP_SENGOKU_GRANT_JSON'; PREFIX='temp-sengoku:'; ORIGIN='https://kengo-alfa01.github.io/walked/'
+REPO='kengo-alfa01/walked'; OWNER='kengo-alfa01'; PREFIX='temp-sengoku:'; ORIGIN='https://kengo-alfa01.github.io/walked/'
 BASE='c9df3e2568fc0be94e3be67a1e4a58a10967d0d0'
-GID=re.compile(r'TEMP-SENGOKU-[a-zA-Z0-9_-]{12,64}')
+PARENT='84e52b25f40e1f748543835a9eba8defd66101c9'
+LOT='674f10019517fd5e0c4fc9e25828508390c83ba79fd16907c24cfa9200e001e9'
+GID=re.compile(r'TEMP-SENGOKU-C93-G3-[0-9a-f]{32}')
 HEX=re.compile(r'[0-9a-f]{64}')
 STATES=('in_progress','queued','waiting','requested','pending'); PENDING={'waiting':0,'pending':1,'queued':2,'in_progress':3}
 def need(cond,msg):
@@ -54,9 +56,14 @@ def stage(root,lock,dst):
     verify_dir(dst,lock,True)
     return dst
 def check_tree(lock):
-    h=head();need(git('rev-parse',h+'^').decode().strip()==BASE,'wrong parent');need(git('rev-parse',BASE+'^{tree}').decode().strip()==lock['baselineTree'],'baseline tree changed')
-    need(set(git('diff','--no-renames','--name-only',BASE,h).decode().splitlines())==set(lock['changedPaths']+[LOCK,SCRIPT]),'tree delta scope');need(not git('status','--porcelain','--untracked-files=no').strip(),'dirty checkout')
-    need(git('rev-list','--parents','-n','1',h).decode().split()==[h,BASE],'merge refused')
+    h=head();need(git('rev-parse',h+'^').decode().strip()==PARENT,'wrong parent');need(git('rev-parse',BASE+'^{tree}').decode().strip()==lock['baselineTree'],'baseline tree changed')
+    need(set(git('diff','--no-renames','--name-only',BASE,PARENT).decode().splitlines())==set(lock['changedPaths']+[LOCK,SCRIPT]),'tree delta scope');need(not git('status','--porcelain','--untracked-files=no').strip(),'dirty checkout')
+    need(git('rev-list','--parents','-n','1',h).decode().split()==[h,PARENT],'merge refused')
+    need(git('show','-s','--format=%P',PARENT).decode().split()==[BASE],'old parent')
+    need(git('rev-parse',PARENT+'^{tree}').decode().strip()=='b6647ad89104a2c0b75296aea382bf562943814d','fix3 tree')
+    need(set(git('diff','--no-renames','--name-only',PARENT,h).decode().splitlines())=={LOCK,SCRIPT,WORKFLOW},'management only')
+    prior=json.loads(git('show',PARENT+':'+LOCK))
+    need(lock==dict(prior,verificationKey=lock.get('verificationKey'),scheme='sengoku-fix3-ed25519-v1'),'inventory drift')
     verify_dir(ROOT,lock)
     for p in list(entries(lock))+lock['routeFiles']:need((ROOT/p).read_bytes()==git('show',h+':'+p),'checkout not committed: '+p)
     need(git('rev-parse',h+':'+lock['catalogPath']).decode().strip()==lock['catalogBlobSHA1'],'catalog blob');need(sha((ROOT/lock['catalogPath']).read_bytes())==lock['catalogRawSHA256'],'catalog raw')
@@ -115,13 +122,15 @@ def validate_grant(gr,e,lock,locksha,commit,tree,wfblob,limit):
     need(GID.fullmatch(gid) and gid==e.get('REQUESTED_GRANT_ID'),'new grant only')
     fixed=dict(repository=REPO, candidateCommit=commit, candidateTree=tree, workflowBlob=wfblob,
         lockSHA256=locksha, manifestSHA256=lock['manifestSHA256'], baselineMain=BASE,
-        generation=3, baselineSuccessDeployment=8602853652, state='ACTIVE', consumed=False, cancelled=False,
+        branch='main',lotSHA256=LOT,parent=PARENT,scheme=lock['scheme'],generation=3, baselineSuccessDeployment=8602853652, state='CONSUMED', consumed=True, cancelled=False,
         ownerApproved=True, managementReleased=True, independentQA=True, maxAttempts=1,
-        consumeOnAnyAttempt=True, reservationState='CLAIMED_FOR_FIRST_ATTEMPT')
+        consumeOnAnyAttempt=True, reservationState='CONSUMED_FIRST_ATTEMPT')
     need(all(type(gr.get(k)) is type(v) and gr[k]==v for k,v in fixed.items()),'scope or authority')
     need(all(HEX.fullmatch(gr.get(k,'')) for k in ('ownerApprovalSHA256','routeEvidenceSHA256','baselineHistorySHA256','executionPrecheckSHA256','managementReleaseSHA256')), 'missing proofs')
     need(e.get('GITHUB_REPOSITORY')==REPO and e.get('GITHUB_REF')=='refs/heads/main' and e.get('GITHUB_EVENT_NAME')=='workflow_dispatch' and e.get('GITHUB_SHA')==commit and e.get('GITHUB_ACTOR')==e.get('GITHUB_TRIGGERING_ACTOR')==OWNER and e.get('GITHUB_RUN_ATTEMPT')=='1','owner/manual/main/attempt gate')
-    need(e.get('REQUESTED_PRECHECK_SHA')==gr['executionPrecheckSHA256'],'precheck digest mismatch');need(gr.get('reservationState')=='CLAIMED_FOR_FIRST_ATTEMPT' and gr.get('consumeOnAnyAttempt') is True,'exclusive reservation missing');issued,active,expiry=map(ts,(gr['issuedAt'],gr['activatedAt'],gr['expiresAt']));need(issued<=active<=limit<expiry<=issued+dt.timedelta(minutes=lock['maxGrantMinutes']),'grant expired/time invalid');return gid
+    need(set(gr)==set(fixed)|{'grantId','issuedAt','activatedAt','expiresAt','ownerApprovalSHA256','routeEvidenceSHA256','baselineHistorySHA256','executionPrecheckSHA256','managementReleaseSHA256','consumptionProof'},'unexpected fields')
+    need(HEX.fullmatch(gr['consumptionProof']) and gr['baselineHistorySHA256']=='e1ac8cdbdf0581201a802b4176ff0dfaf4c7c5a00890a74e76af7666571742a2','history or proof')
+    need(gr.get('reservationState')=='CONSUMED_FIRST_ATTEMPT' and gr.get('consumeOnAnyAttempt') is True,'exclusive reservation missing');issued,active,expiry=map(ts,(gr['issuedAt'],gr['activatedAt'],gr['expiresAt']));need(issued<=active<=limit<expiry<=issued+dt.timedelta(minutes=lock['maxGrantMinutes']),'grant expired/time invalid');return gid
 
 def prior_dispatch(v,current=None):
     runs=v['workflow_runs']
@@ -137,7 +146,7 @@ def prior_dispatch(v,current=None):
 def dispatch_history(v,rid,h,gid):
     prior=prior_dispatch(v,rid)
     x,=[t for t in v['workflow_runs'] if t['id']==rid]
-    need(h!=BASE and prior!=PREFIX+gid and x['head_sha']==h and x['display_title']==PREFIX+gid and x['event']=='workflow_dispatch' and x['path']==WORKFLOW and x['head_branch']=='main' and x['run_attempt']==1,'dispatch identity mismatch')
+    need(x['actor']['login']==OWNER and h not in (BASE,PARENT) and prior!=PREFIX+gid and x['head_sha']==h and x['display_title']==PREFIX+gid and x['event']=='workflow_dispatch' and x['path']==WORKFLOW and x['head_branch']=='main' and x['run_attempt']==1,'dispatch identity mismatch')
 def context(phase,gid,h,get=api,e=os.environ):
     rid=int(e['GITHUB_RUN_ID']);r=get('/actions/runs/'+str(rid));need(r['status']=='in_progress' and r['id']==rid and r['head_sha']==h and r['head_branch']=='main' and r['event']=='workflow_dispatch' and r['run_attempt']==1 and r['path']==WORKFLOW and r['actor']['login']==r['triggering_actor']['login']==OWNER and r['display_title']==PREFIX+gid and e['GITHUB_JOB']==phase,'run context mismatch')
     d=get('/actions/runs/'+str(rid)+'/attempts/1/jobs?per_page=100');j=d['jobs'];need(d['total_count']==len(j)<=3 and len({x['name'] for x in j})==len(j) and set(x['name'] for x in j)<={'package','deploy','postflight'},'job inventory');by={x['name']:x for x in j};need(phase in by and all(x['run_id']==rid and x['head_sha']==h and x['run_attempt']==1 for x in j),'job mismatch');ctx={'run':rid,'sha':h,'runCreated':r['created_at']}
@@ -171,14 +180,29 @@ def live(lock,extra=(),reader=http_read):
     reader('',entries(lock)['index.html'])
     return True
 
-def receipt(gr,e):
-    value=e.get('CONSUMPTION_RECEIPT','')
-    need(isinstance(value,str) and HEX.fullmatch(value) and sha(value.encode())==gr.get('receiptCommitment'),'unproven consumption')
+def signed(lock,e):
+    import tempfile
+    key=lock['verificationKey']
+    need(isinstance(key,str) and HEX.fullmatch(key) and int(key,16)>1,'key unavailable')
+    def decode(name):
+        v=e[name];need(len(v)<8192,'oversize')
+        b=base64.b64decode(v,validate=True);need(base64.b64encode(b).decode()==v,'encoding');return b
+    raw=decode('SIGNED_PAYLOAD');sig=decode('ED_SIGNATURE')
+    need(len(sig)==64,'bad signature size')
+    with tempfile.TemporaryDirectory() as d:
+        root=pathlib.Path(d)
+        (root/'key').write_bytes(bytes.fromhex('302a300506032b6570032100'+key))
+        (root/'data').write_bytes(b'sengoku-fix3-ed25519-v1\x00'+raw)
+        (root/'sig').write_bytes(sig)
+        z=subprocess.run(['openssl','pkeyutl','-verify','-pubin','-keyform','DER','-inkey','key','-rawin','-in','data','-sigfile','sig'],cwd=root,capture_output=True,timeout=10)
+        need(z.returncode==0,'signature rejected')
+    gr=json.loads(raw);need(type(gr) is dict and canon(gr)==raw,'noncanonical')
+    return gr
 def still_running(run,h,gid,get=api):
     r=get('/actions/runs/'+str(run))
     need(r['id']==run and r['status']=='in_progress' and r['conclusion'] is None and r['head_sha']==h and r['run_attempt']==1 and r['display_title']==PREFIX+gid and r['path']==WORKFLOW,'cancelled or stale run')
 def authorize(phase,lock,old,locksha):
-    h=check_tree(lock);gr=json.loads(os.environ.get(ENV,'{}'));receipt(gr,os.environ);tree=git('rev-parse',h+'^{tree}').decode().strip();wf=git('rev-parse',h+':'+WORKFLOW).decode().strip();gid=validate_grant(gr,os.environ,lock,locksha,h,tree,wf,now());ctx=context(phase,gid,h);rid=ctx['run'];current_route(h);check_historical_runs(lock);exclusive(rid)
+    h=check_tree(lock);gr=signed(lock,os.environ);tree=git('rev-parse',h+'^{tree}').decode().strip();wf=git('rev-parse',h+':'+WORKFLOW).decode().strip();gid=validate_grant(gr,os.environ,lock,locksha,h,tree,wf,now());ctx=context(phase,gid,h);rid=ctx['run'];current_route(h);check_historical_runs(lock);exclusive(rid)
     dispatch_history(api('/actions/workflows/'+WORKFLOW.split('/')[-1]+'/runs?event=workflow_dispatch&per_page=100'),rid,h,gid)
     snap=None
     if phase=='deploy':snap=snap_unpack(os.environ['PACKAGE_SNAPSHOT'],os.environ['PACKAGE_SNAPSHOT_SHA'],gr,ctx,locksha,now());check_artifact(rid)
