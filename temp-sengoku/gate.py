@@ -1,13 +1,12 @@
-"""Unsigned builds cannot publish. Only the owner-reviewed public key in lock is trusted."""
-import base64, csv, datetime as dt, hashlib, io, json, os, pathlib, re, subprocess, sys, tarfile, time, urllib.request, urllib.error, urllib.parse
+"""PR #63 only. An unbound checkout is incapable of starting the package job."""
+import csv, datetime as dt, hashlib, io, json, os, pathlib, re, subprocess, sys, tarfile, time, urllib.request, urllib.error, urllib.parse
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 
 LOCK='temp-sengoku/lock.json'; SCRIPT='temp-sengoku/gate.py'; WORKFLOW='.github/workflows/temp-sengoku.yml'
 REPO='kengo-alfa01/walked'; OWNER='kengo-alfa01'; PREFIX='temp-sengoku:'; ORIGIN='https://kengo-alfa01.github.io/walked/'
 BASE='c9df3e2568fc0be94e3be67a1e4a58a10967d0d0'
-PARENT='84e52b25f40e1f748543835a9eba8defd66101c9'
-LOT='674f10019517fd5e0c4fc9e25828508390c83ba79fd16907c24cfa9200e001e9'
-GID=re.compile(r'TEMP-SENGOKU-C93-G3-[0-9a-f]{32}')
+PARENT='e7e2a3825e30ecaf3e0061dab752c52bda7fd861'
+FIXED={'scheme': 'owner-review-v1', 'lot': 'C93-136-OR1-6a5f14463a2c9413', 'targets': 'be88212917259c7d0080523c74d2cb7dc9f3378239831bc5e40888b9ed255b17', 'counts': [46, 57, 33], 'workflowId': 456553359, 'repositoryId': 1431971235, 'ownerId': 347297681, 'environmentId': 25203740383, 'previousRun': 49821138939, 'expectedNumber': 2, 'history': 'e1ac8cdbdf0581201a802b4176ff0dfaf4c7c5a00890a74e76af7666571742a2'}
 HEX=re.compile(r'[0-9a-f]{64}')
 STATES=('in_progress','queued','waiting','requested','pending'); PENDING={'waiting':0,'pending':1,'queued':2,'in_progress':3}
 def need(cond,msg):
@@ -31,12 +30,15 @@ def sorted_digest(files):return sha(json.dumps([[p,n,h] for p,(n,h) in sorted(en
 def locks():
     raw=(ROOT/LOCK).read_bytes();need(raw==git('show','HEAD:'+LOCK),'lock working tree changed');lock=json.loads(raw)
 
+    need(raw==canon(lock)+b'\n','non-canonical lock')
+    lock.pop('releaseWindow',None)
+    need(sha(canon(lock)+b'\n')=='9bd970b88690d7613fbc907b2a5e571ce5ed37089c3911db478964f64f9f12a7','content lock')
     need(lock['baselineMain']==BASE,'baseline')
     old=lock['baseline']
     validate_inventory(lock,old);return lock,old,sha(raw)
 def validate_inventory(lock,old):
     need(lock['oldDeploymentAnchors']==[{'id': 8602853652, 'run': 49821138939, 'job': 153504115267, 'sha': 'c9df3e2568fc0be94e3be67a1e4a58a10967d0d0', 'conclusion': 'success'}] and lock['baselineMain']==BASE and lock['baselineTree']=='1cee8a74477047830504a825abae73384c115acb','baseline identity')
-    need(set(lock['changedPaths'])==set(['data/c-release/records.csv', 'data/c-release/status.csv', 'data/municipal-representative-release.json', 'index.html', 'sengoku-v2-core.js']+[lock['catalogPath']]) and HEX.fullmatch(lock['manifestSHA256']) and lock['maxGrantMinutes']==60,'payload identity')
+    need(set(lock['changedPaths'])==set(['data/c-release/records.csv', 'data/c-release/status.csv', 'data/municipal-representative-release.json', 'index.html', 'sengoku-v2-core.js']+[lock['catalogPath']]) and HEX.fullmatch(lock['manifestSHA256']),'payload identity')
     a,b=entries(old),entries(lock);need(sha(canon(old))=='db1eeba2804543dfc6e9f0feaa2ad4d13115086465abbd4fd84da1b382b6d175' and lock['removedPaths']==['sengoku/v2/approved-c-20261213-kono-related1-96.json'] and set(lock['excluded'])==set(old['excluded'])|set(lock['removedPaths']),'excluded delta')
     need(set(a)-set(b)==set(lock['removedPaths']) and set(b)-set(a)=={lock['catalogPath']},'catalog replacement')
     need({p for p in b if p not in a or a[p]!=b[p]}==set(lock['changedPaths']) and len(lock['changedPaths'])==6,'changed path scope')
@@ -56,17 +58,19 @@ def stage(root,lock,dst):
     verify_dir(dst,lock,True)
     return dst
 def check_tree(lock):
-    h=head();need(git('rev-parse',h+'^').decode().strip()==PARENT,'wrong parent');need(git('rev-parse',BASE+'^{tree}').decode().strip()==lock['baselineTree'],'baseline tree changed')
-    need(set(git('diff','--no-renames','--name-only',BASE,PARENT).decode().splitlines())==set(lock['changedPaths']+[LOCK,SCRIPT]),'tree delta scope');need(not git('status','--porcelain','--untracked-files=no').strip(),'dirty checkout')
-    need(git('rev-list','--parents','-n','1',h).decode().split()==[h,PARENT],'merge refused')
-    need(git('show','-s','--format=%P',PARENT).decode().split()==[BASE],'old parent')
-    need(git('rev-parse',PARENT+'^{tree}').decode().strip()=='b6647ad89104a2c0b75296aea382bf562943814d','fix3 tree')
-    need(set(git('diff','--no-renames','--name-only',PARENT,h).decode().splitlines())=={LOCK,SCRIPT,WORKFLOW},'management only')
-    prior=json.loads(git('show',PARENT+':'+LOCK))
-    need(lock==dict(prior,verificationKey=lock.get('verificationKey'),scheme='sengoku-fix3-ed25519-v1'),'inventory drift')
+    h=head()
+    need(git('rev-list','--parents','-n','1',h).decode().split()==[h,PARENT],'parent')
+    need(git('rev-parse',PARENT+'^{tree}').decode().strip()=='a6e4a8a97ed05fed89bb4dc07064f51b016c84da','parent tree')
+    need(git('rev-parse',BASE+'^{tree}').decode().strip()==lock['baselineTree'],'old tree')
+    need(set(git('diff','--no-renames','--name-only',PARENT,h).decode().splitlines())=={LOCK,SCRIPT,WORKFLOW},'scope')
+    need(not git('status','--porcelain','--untracked-files=no').strip(),'dirty')
+    old=json.loads(git('show',PARENT+':'+LOCK))
+    del old['verificationKey'], old['maxGrantMinutes']
+    need(lock==dict(old,**FIXED),'lock')
     verify_dir(ROOT,lock)
-    for p in list(entries(lock))+lock['routeFiles']:need((ROOT/p).read_bytes()==git('show',h+':'+p),'checkout not committed: '+p)
-    need(git('rev-parse',h+':'+lock['catalogPath']).decode().strip()==lock['catalogBlobSHA1'],'catalog blob');need(sha((ROOT/lock['catalogPath']).read_bytes())==lock['catalogRawSHA256'],'catalog raw')
+    for path in list(entries(lock))+lock['routeFiles']:
+        need((ROOT/path).read_bytes()==git('show',h+':'+path) and git('ls-tree',h,'--',path).startswith(b'100644 '),'blob')
+    need(git('rev-parse',h+':'+lock['catalogPath']).decode().strip()==lock['catalogBlobSHA1'],'catalog')
     return h
 def api(path):
     need(path.startswith('/') or path=='','invalid API path');token=os.environ.get('GH_TOKEN','');need(bool(token),'GH_TOKEN absent')
@@ -117,54 +121,6 @@ def exclusive(rid,get=api):
     for state in STATES:
         v=get('/actions/runs?status='+state+'&per_page=100');runs=v['workflow_runs'];need(v['total_count']==len(runs) and all(x['id']==rid for x in runs),'other active run or incomplete inventory')
 
-def validate_grant(gr,e,lock,locksha,commit,tree,wfblob,limit):
-    gid=gr.get('grantId','')
-    need(GID.fullmatch(gid) and gid==e.get('REQUESTED_GRANT_ID'),'new grant only')
-    fixed=dict(repository=REPO, candidateCommit=commit, candidateTree=tree, workflowBlob=wfblob,
-        lockSHA256=locksha, manifestSHA256=lock['manifestSHA256'], baselineMain=BASE,
-        branch='main',lotSHA256=LOT,parent=PARENT,scheme=lock['scheme'],generation=3, baselineSuccessDeployment=8602853652, state='CONSUMED', consumed=True, cancelled=False,
-        ownerApproved=True, managementReleased=True, independentQA=True, maxAttempts=1,
-        consumeOnAnyAttempt=True, reservationState='CONSUMED_FIRST_ATTEMPT')
-    need(all(type(gr.get(k)) is type(v) and gr[k]==v for k,v in fixed.items()),'scope or authority')
-    need(all(HEX.fullmatch(gr.get(k,'')) for k in ('ownerApprovalSHA256','routeEvidenceSHA256','baselineHistorySHA256','executionPrecheckSHA256','managementReleaseSHA256')), 'missing proofs')
-    need(e.get('GITHUB_REPOSITORY')==REPO and e.get('GITHUB_REF')=='refs/heads/main' and e.get('GITHUB_EVENT_NAME')=='workflow_dispatch' and e.get('GITHUB_SHA')==commit and e.get('GITHUB_ACTOR')==e.get('GITHUB_TRIGGERING_ACTOR')==OWNER and e.get('GITHUB_RUN_ATTEMPT')=='1','owner/manual/main/attempt gate')
-    need(set(gr)==set(fixed)|{'grantId','issuedAt','activatedAt','expiresAt','ownerApprovalSHA256','routeEvidenceSHA256','baselineHistorySHA256','executionPrecheckSHA256','managementReleaseSHA256','consumptionProof'},'unexpected fields')
-    need(HEX.fullmatch(gr['consumptionProof']) and gr['baselineHistorySHA256']=='e1ac8cdbdf0581201a802b4176ff0dfaf4c7c5a00890a74e76af7666571742a2','history or proof')
-    need(gr.get('reservationState')=='CONSUMED_FIRST_ATTEMPT' and gr.get('consumeOnAnyAttempt') is True,'exclusive reservation missing');issued,active,expiry=map(ts,(gr['issuedAt'],gr['activatedAt'],gr['expiresAt']));need(issued<=active<=limit<expiry<=issued+dt.timedelta(minutes=lock['maxGrantMinutes']),'grant expired/time invalid');return gid
-
-def prior_dispatch(v,current=None):
-    runs=v['workflow_runs']
-    need(v['total_count']==len(runs)==1+int(current is not None),'unexpected dispatch count')
-    old=[r for r in runs if r['id']==49821138939]
-    need(len(old)==1,'prior run missing')
-    x=old[0]
-    need(x['path']==WORKFLOW and x['head_sha']==BASE and x['head_branch']=='main' and x['status']=='completed' and x['conclusion']=='success' and x['event']=='workflow_dispatch' and x['run_attempt']==1 and x['actor']['login']==OWNER and sha(x['display_title'].encode())=='438402d918e4cbfa0b1e50c1c919257ba411506caf5468d0062156058838ff96','prior dispatch changed')
-    if current is not None:
-        need(current!=x['id'] and sum(t['id']==current for t in runs)==1,'unknown or repeated dispatch')
-    return x['display_title']
-
-def dispatch_history(v,rid,h,gid):
-    prior=prior_dispatch(v,rid)
-    x,=[t for t in v['workflow_runs'] if t['id']==rid]
-    need(x['actor']['login']==OWNER and h not in (BASE,PARENT) and prior!=PREFIX+gid and x['head_sha']==h and x['display_title']==PREFIX+gid and x['event']=='workflow_dispatch' and x['path']==WORKFLOW and x['head_branch']=='main' and x['run_attempt']==1,'dispatch identity mismatch')
-def context(phase,gid,h,get=api,e=os.environ):
-    rid=int(e['GITHUB_RUN_ID']);r=get('/actions/runs/'+str(rid));need(r['status']=='in_progress' and r['id']==rid and r['head_sha']==h and r['head_branch']=='main' and r['event']=='workflow_dispatch' and r['run_attempt']==1 and r['path']==WORKFLOW and r['actor']['login']==r['triggering_actor']['login']==OWNER and r['display_title']==PREFIX+gid and e['GITHUB_JOB']==phase,'run context mismatch')
-    d=get('/actions/runs/'+str(rid)+'/attempts/1/jobs?per_page=100');j=d['jobs'];need(d['total_count']==len(j)<=3 and len({x['name'] for x in j})==len(j) and set(x['name'] for x in j)<={'package','deploy','postflight'},'job inventory');by={x['name']:x for x in j};need(phase in by and all(x['run_id']==rid and x['head_sha']==h and x['run_attempt']==1 for x in j),'job mismatch');ctx={'run':rid,'sha':h,'runCreated':r['created_at']}
-    if phase!='package':
-        p,z=by['package'],by['deploy'];need(p['status']=='completed' and p['conclusion']=='success' and p['completed_at'] and z['started_at'],'package/deploy identity');ctx.update(packageCompleted=p['completed_at'],deployStarted=z['started_at'],deployJob=z['id'])
-        if phase=='postflight':need(z['status']=='completed' and z['conclusion']=='success','deploy not successful')
-    return ctx
-
-def snap_pack(gr,ctx,anchor,locksha,at):
-    b=canon({'grantId':gr['grantId'],'grantSHA256':sha(canon(gr)),'run':ctx['run'],'attempt':1,'sha':ctx['sha'],'anchorsSHA256':anchor,'lockSHA256':locksha,'at':iso(at)});return base64.b64encode(b).decode(),sha(b)
-def snap_unpack(encoded,digest,gr,ctx,locksha,limit,verify_grant=True):
-    b=base64.b64decode(encoded,validate=True);need(sha(b)==digest,'snapshot hash');s=json.loads(b);need(canon(s)==b and s['grantId']==gr['grantId'] and s['run']==ctx['run'] and s['attempt']==1 and s['sha']==ctx['sha'] and s['lockSHA256']==locksha,'snapshot scope');need(ts(ctx['runCreated'])<=ts(s['at'])<=limit+dt.timedelta(seconds=5),'snapshot time');
-    if 'packageCompleted' in ctx:need(ts(s['at'])<=ts(ctx['packageCompleted']),'snapshot after package')
-    if verify_grant:need(s['grantSHA256']==sha(canon(gr)),'grant changed between jobs')
-    return s
-
-def check_artifact(rid,get=api):
-    v=get('/actions/runs/'+str(rid)+'/artifacts?per_page=100');a=v['artifacts'];need(v['total_count']==len(a)==1 and a[0]['name']=='github-pages' and a[0]['expired'] is False and a[0]['size_in_bytes']>0,'same-run artifact identity')
 def check_historical_runs(lock,get=api):
     for a in lock['oldDeploymentAnchors']:
         r=get('/actions/runs/'+str(a['run']));need(r['id']==a['run'] and r['head_sha']==a['sha'] and r['status']=='completed' and r['conclusion']==a['conclusion'] and r['event']=='workflow_dispatch' and r['run_attempt']==1 and r['actor']['login']==OWNER,'historical run changed')
@@ -172,63 +128,232 @@ def check_historical_runs(lock,get=api):
 def http_read(path,expected):
     u=ORIGIN+urllib.parse.quote(path,safe='/')+'?temp-sengoku_verify='+str(time.time_ns());req=urllib.request.Request(u,headers={'Cache-Control':'no-cache','Pragma':'no-cache','User-Agent':'temp-sengoku-readonly-verify'})
     try:
-        with urllib.request.urlopen(req,timeout=30) as r:need(r.status==200 and r.geturl().startswith(ORIGIN),'HTTP origin/status');b=r.read();need(expected is not None and len(b)==expected[0] and sha(b)==expected[1],'HTTP bytes mismatch: '+path)
-    except urllib.error.HTTPError as e:need(expected is None and e.code==404,'HTTP unexpected status: '+path)
+        with urllib.request.urlopen(req,timeout=30) as r:need(r.status==200 and r.geturl()==u,'HTTP origin/status');b=r.read();need(expected is not None and len(b)==expected[0] and sha(b)==expected[1],'HTTP bytes mismatch: '+path)
+    except urllib.error.HTTPError as e:need(expected is None and e.code==404 and e.geturl()==u,'HTTP unexpected status: '+path)
 def live(lock,extra=(),reader=http_read):
     for p,v in entries(lock).items():reader(p,v)
     for p in sorted(set(lock['excluded'])|set(extra)):reader(p,None)
     reader('',entries(lock)['index.html'])
     return True
 
-def signed(lock,e):
-    import tempfile
-    key=lock['verificationKey']
-    need(isinstance(key,str) and HEX.fullmatch(key) and int(key,16)>1,'key unavailable')
-    def decode(name):
-        v=e[name];need(len(v)<8192,'oversize')
-        b=base64.b64decode(v,validate=True);need(base64.b64encode(b).decode()==v,'encoding');return b
-    raw=decode('SIGNED_PAYLOAD');sig=decode('ED_SIGNATURE')
-    need(len(sig)==64,'bad signature size')
-    with tempfile.TemporaryDirectory() as d:
-        root=pathlib.Path(d)
-        (root/'key').write_bytes(bytes.fromhex('302a300506032b6570032100'+key))
-        (root/'data').write_bytes(b'sengoku-fix3-ed25519-v1\x00'+raw)
-        (root/'sig').write_bytes(sig)
-        z=subprocess.run(['openssl','pkeyutl','-verify','-pubin','-keyform','DER','-inkey','key','-rawin','-in','data','-sigfile','sig'],cwd=root,capture_output=True,timeout=10)
-        need(z.returncode==0,'signature rejected')
-    gr=json.loads(raw);need(type(gr) is dict and canon(gr)==raw,'noncanonical')
-    return gr
-def still_running(run,h,gid,get=api):
-    r=get('/actions/runs/'+str(run))
-    need(r['id']==run and r['status']=='in_progress' and r['conclusion'] is None and r['head_sha']==h and r['run_attempt']==1 and r['display_title']==PREFIX+gid and r['path']==WORKFLOW,'cancelled or stale run')
-def authorize(phase,lock,old,locksha):
-    h=check_tree(lock);gr=signed(lock,os.environ);tree=git('rev-parse',h+'^{tree}').decode().strip();wf=git('rev-parse',h+':'+WORKFLOW).decode().strip();gid=validate_grant(gr,os.environ,lock,locksha,h,tree,wf,now());ctx=context(phase,gid,h);rid=ctx['run'];current_route(h);check_historical_runs(lock);exclusive(rid)
-    dispatch_history(api('/actions/workflows/'+WORKFLOW.split('/')[-1]+'/runs?event=workflow_dispatch&per_page=100'),rid,h,gid)
-    snap=None
-    if phase=='deploy':snap=snap_unpack(os.environ['PACKAGE_SNAPSHOT'],os.environ['PACKAGE_SNAPSHOT_SHA'],gr,ctx,locksha,now());check_artifact(rid)
-    anchors,own=history_state(read_history(lock),lock,phase,now(),ctx,snap,gr['baselineHistorySHA256']);live(old, sorted(({lock['catalogPath']} | set(lock['excluded']) | set(lock['routeFiles'])) - set(entries(old))));current_route(h);exclusive(rid);aa,oo=history_state(read_history(lock),lock,phase,now(),ctx,snap,gr['baselineHistorySHA256']);need(anchors==aa,'history changed during HTTP')
-    if own is not None:need(oo is not None and own['id']==oo['id'] and oo['statuses'][-len(own['statuses']):]==own['statuses'],'own deployment changed')
-    dispatch_history(api('/actions/workflows/'+WORKFLOW.split('/')[-1]+'/runs?event=workflow_dispatch&per_page=100'),rid,h,gid);validate_grant(gr,os.environ,lock,locksha,h,tree,wf,now())
-    context(phase,gid,h)
-    still_running(rid,h,gid)
-    validate_grant(gr,os.environ,lock,locksha,h,tree,wf,now())
-    if phase=='package':
-        v,d=snap_pack(gr,ctx,aa,locksha,now())
-        with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('snapshot='+v+'\nsnapshot_sha='+d+'\n')
-    print('TEMP_GATE_PASS '+phase+' own='+str(oo['id'] if oo else 'absent'))
-def postflight(lock,locksha):
-    h=check_tree(lock);gid=os.environ['REQUESTED_GRANT_ID'];need(GID.fullmatch(gid),'invalid grant ID');ctx=context('postflight',gid,h);rid=ctx['run'];snap=snap_unpack(os.environ['PACKAGE_SNAPSHOT'],os.environ['PACKAGE_SNAPSHOT_SHA'],{'grantId':gid},ctx,locksha,now(),False)
-    current_route(h);exclusive(rid);dispatch_history(api('/actions/workflows/'+WORKFLOW.split('/')[-1]+'/runs?event=workflow_dispatch&per_page=100'),rid,h,gid);_,own=history_state(read_history(lock),lock,'postflight',now(),ctx,snap,snap['anchorsSHA256']);live(lock,lock['routeFiles']);current_route(h);_,after=history_state(read_history(lock),lock,'postflight',now(),ctx,snap,snap['anchorsSHA256']);need(after['id']==own['id'],'postflight deployment changed');print('TEMP_POSTFLIGHT_PASS own='+str(own['id'])+' 99 SHA/32 excluded + 3 route paths + root');return
+def target(lock):
+    h=check_tree(lock)
+    return dict(repo=REPO,sha=h,tree=git('rev-parse',h+'^{tree}').decode().strip(),
+                parent=PARENT,lot=lock['lot'],manifest=lock['manifestSHA256'],
+                rows=lock['targets'],counts=lock['counts'],lock=sha(canon(lock)+b'\n'))
 
-def main():
-    need(os.environ.get('GITHUB_ACTIONS')=='true' and len(sys.argv)==2,'workflow context only')
-    mode=sys.argv[1]
-    lock,old,d=locks()
-    if mode in ('package','deploy'):authorize(mode,lock,old,d)
-    elif mode=='stage':
-        need(os.environ['GITHUB_JOB']=='package','stage outside package')
-        check_tree(lock)
-        stage(ROOT,lock,pathlib.Path(os.environ['RUNNER_TEMP'])/'temp-sengoku-stage')
-    elif mode=='postflight':postflight(lock,d)
-    else:raise RuntimeError('invalid mode')
-if __name__=='__main__':main()
+def reviewer(u):
+    need(u['id']==FIXED['ownerId'] and u['login']==OWNER and u['type']=='User','owner only')
+
+def run_identity(r,t,rid):
+    need(type(rid) is int and rid>0 and rid!=FIXED['previousRun'] and r['id']==rid,'run')
+    need(r['workflow_id']==FIXED['workflowId'] and r['path']==WORKFLOW and r['event']=='workflow_dispatch','workflow')
+    need(r['repository']['id']==FIXED['repositoryId'] and r['repository']['full_name']==REPO,'repo')
+    need(r['run_number']==FIXED['expectedNumber'] and type(r['run_attempt']) is int and r['run_attempt']==1,'first only')
+    need(r['head_sha']==t['sha'] and r['head_branch']=='main' and r['display_title']==t['lot']+' #2','ref')
+    reviewer(r['actor']);reviewer(r['triggering_actor'])
+    need(r['conclusion'] is None,'closed')
+
+def baseline(old):
+    need(old['id']==FIXED['previousRun'] and old['workflow_id']==FIXED['workflowId'] and
+         old['run_number']==1 and old['run_attempt']==1 and old['event']=='workflow_dispatch' and
+         old['head_sha']==BASE and old['head_branch']=='main' and old['path']==WORKFLOW and
+         old['status']=='completed' and old['conclusion']=='success','prior')
+    reviewer(old['actor']);reviewer(old['triggering_actor'])
+    need(sha(old['display_title'].encode())=='438402d918e4cbfa0b1e50c1c919257ba411506caf5468d0062156058838ff96','anchor title')
+
+def inventory_runs(v,t,r=None):
+    runs=v['workflow_runs']
+    need(v['total_count']==len(runs)==(1 if r is None else 2),'missing or repeated run')
+    by={x['id']:x for x in runs}
+    baseline(by[FIXED['previousRun']])
+    if r is not None:
+        x=by[r['id']]
+        run_identity(x,t,r['id'])
+        need(x['created_at']==r['created_at'] and x['status']==r['status'],'run changed')
+
+def utc(value):
+    need(type(value) is str and re.fullmatch(
+        r'[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,6})?(?:Z|\+00:00)',value),'UTC required')
+    return ts(value)
+
+# Not a permit or a grant. The independent, versioned cutoff must be
+# established from evidenced terms before any live configuration.
+FIXED_END_UTC = None
+FIXED_START_UTC = None
+
+def bound_window(raw):
+    # Git-tracked, nonsecret effective interval only. Never use dispatch parameters,
+    # repository variables, approval comments or a default duration.
+    data=json.loads(raw)
+    need(raw==canon(data)+b'\n','window serialization')
+    value=data.pop('releaseWindow',None)
+    need(sha(canon(data)+b'\n')=='9bd970b88690d7613fbc907b2a5e571ce5ed37089c3911db478964f64f9f12a7','window scope')
+    need(type(value) is dict and set(value)=={'fromUTC','throughUTC'},'unbound')
+    start,end=utc(value['fromUTC']),utc(value['throughUTC'])
+    need(start<end,'interval')
+    return start,end
+
+def check_window(phase,t,r,snapshot,clock,after=None):
+    need(phase in ('package','receipt','guide','deploy','postflight'),'phase')
+    end=utc(FIXED_END_UTC)
+    created=utc(r['created_at'])
+    need(utc(FIXED_START_UTC)<=created<end,'invalid window')
+    mark=sha(canon(['PR63_RECEIPT_V2',t,r['id'],r['created_at'],iso(end)]))
+    if phase!='package':need(snapshot==mark,'package identity or cutoff changed')
+    now_at=clock()
+    need(type(now_at) is dt.datetime and now_at.utcoffset() is not None and created<=now_at,'unknown time')
+    if after is not None:need(now_at>=after,'clock reversed')
+    if phase!='postflight':need(now_at<end,'expired')
+    return end,mark
+
+def artifact(v,r,expected):
+    item,=v['artifacts']
+    need(v['total_count']==1 and item['name']=='github-pages' and item['expired'] is False,'artifact count')
+    need(type(expected) is int and expected>0 and item['id']==expected and item['size_in_bytes']>0,'artifact id')
+    ref=item['workflow_run']
+    need(ref['id']==r['id'] and ref['head_sha']==r['head_sha'] and ref['head_branch']=='main','artifact run')
+    need(re.fullmatch('sha256:[0-9a-f]{64}',item['digest']) and len(set(item['digest'][7:]))>1,'artifact digest')
+    return item['digest']
+
+def owner_review(rows):
+    # Only the native review on this run and environment is authoritative.
+    need(type(rows) is list and len(rows)==1,'one review required')
+    review=rows[0]
+    need(type(review['user']['id']) is int, 'reviewer id')
+    reviewer(review['user'])
+    env,=review['environments']
+    need(type(env['id']) is int, 'environment id')
+    need(env['id']==FIXED['environmentId'] and env['name']=='github-pages' and
+         review['state']=='approved','owner approval required')
+
+def verify(phase,t,lock,r,inputs,get,clock,rid,artifact_id=None,snapshot=None,receipt=None,after=None):
+    need(phase in ('package','guide','deploy','postflight'),'phase')
+    need(r['id']==rid,'run mismatch')
+    need(inputs=={'publish_once':'true','lot':lock['lot']},'explicit confirmation')
+    run_identity(r,t,rid)
+    path='/actions/runs/'+str(rid)
+    need(r['status']==('waiting' if phase=='guide' else 'in_progress'),'not active')
+    current_route(t['sha'],get);exclusive(rid,get)
+    inventory_runs(get('/actions/workflows/'+str(FIXED['workflowId'])+'/runs?per_page=100'),t,r)
+    need(get('')['id']==FIXED['repositoryId'],'repo id')
+    if phase!='package':
+        d=artifact(get(path+'/artifacts?per_page=100'),r,artifact_id)
+        need(receipt==d,'artifact changed')
+    if phase=='guide':
+        need(get(path+'/approvals')==[],'early review')
+        q,=get(path+'/pending_deployments')
+        need(q['environment']['id']==FIXED['environmentId'] and q['environment']['name']=='github-pages','pending')
+        item,=q['reviewers']
+        need(item['type']=='User','reviewer');reviewer(item['reviewer'])
+        need(q['current_user_can_approve'] is False,'reader can approve')
+    return final_check(phase,t,r,snapshot,clock,get,after)
+
+def final_check(phase,t,r,snapshot,clock,get,after=None):
+    # GitHub can check a fixed limit and native state, never the private master.
+    run_identity(r,t,r['id'])
+    path='/actions/runs/'+str(r['id'])
+    checked=None
+    def sample():
+        nonlocal checked
+        checked=clock()
+        return checked
+    end,mark=check_window(phase,t,r,snapshot,sample,after)
+    need(get('/branches/main')['commit']['sha']==t['sha'],'main changed')
+    rows=get(path+'/approvals')
+    if phase in ('deploy','postflight'):owner_review(rows)
+    else:need(rows==[],'early action')
+    current=get(path)
+    run_identity(current,t,r['id'])
+    need(current['created_at']==r['created_at'] and current['status']==r['status']==('waiting' if phase=='guide' else 'in_progress'),'run no longer active')
+    finished=clock()
+    need(finished>=checked,'clock reversed')
+    if phase!='postflight':need(finished<end,'expired during final check')
+    return end,mark
+
+def context(phase,rid,h,get):
+    path='/actions/runs/'+str(rid)
+    r=get(path)
+    d=get(path+'/attempts/1/jobs?per_page=100')
+    jobs=d['jobs'];by={j['name']:j for j in jobs}
+    need(d['total_count']==len(jobs)==len(by) and set(by)<={'package','deploy','postflight'},'jobs')
+    need(all(j['run_id']==rid and j['head_sha']==h and j['run_attempt']==1 for j in jobs),'job identity')
+    need(by[phase]['status']=='in_progress','job state')
+    c=dict(run=rid,sha=h,runCreated=r['created_at'])
+    if phase!='package':
+        p,z=by['package'],by['deploy']
+        need(p['status']=='completed' and p['conclusion']=='success' and p['completed_at'] and z['started_at'],'package')
+        c.update(packageCompleted=p['completed_at'],deployStarted=z['started_at'],deployJob=z['id'])
+        if phase=='postflight':need(z['conclusion']=='success','deploy failed')
+    return r,c
+
+def require_runtime_connected():
+    global FIXED_START_UTC,FIXED_END_UTC
+    need(FIXED_START_UTC is None and FIXED_END_UTC is None,'second invocation')
+    raw=(ROOT/LOCK).read_bytes()
+    start,end=bound_window(raw)
+    need(head()==os.environ.get('GITHUB_SHA') and raw==git('show','HEAD:'+LOCK),'runtime revision')
+    need(os.environ.get('GITHUB_REPOSITORY')==REPO and os.environ.get('GITHUB_REF')=='refs/heads/main' and
+         os.environ.get('GITHUB_RUN_NUMBER')=='2' and os.environ.get('GITHUB_RUN_ATTEMPT')=='1' and
+         os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch' and os.environ.get('GITHUB_ACTOR')==OWNER and
+         os.environ.get('GITHUB_TRIGGERING_ACTOR')==OWNER and os.environ.get('GITHUB_ACTOR_ID')==str(FIXED['ownerId']),'runtime identity')
+    FIXED_START_UTC,FIXED_END_UTC=iso(start),iso(end)
+
+def receipt(e,get):
+    lock=locks()[0];t=target(lock);rid=int(e['GITHUB_RUN_ID'])
+    path='/actions/runs/'+str(rid)
+    r=get(path);run_identity(r,t,rid)
+    need(e['GITHUB_JOB']=='package' and r['status']=='in_progress','package')
+    inputs=json.loads(pathlib.Path(e['GITHUB_EVENT_PATH']).read_bytes())['inputs']
+    need(inputs=={'publish_once':'true','lot':lock['lot']},'receipt inputs')
+    d=artifact(get(path+'/artifacts?per_page=100'),r,int(e['PACKAGE_ARTIFACT']))
+    current_route(t['sha'],get)
+    exclusive(rid,get)
+    inventory_runs(get('/actions/workflows/'+str(FIXED['workflowId'])+'/runs?per_page=100'),t,r)
+    _,mark=final_check('receipt',t,r,e['PACKAGE_SNAPSHOT_SHA'],now,get)
+    with open(e['GITHUB_OUTPUT'],'a') as out:print('digest='+d,file=out)
+    print('PR63_RECEIPT_V2',rid,t['sha'],int(e['PACKAGE_ARTIFACT']),d,mark,inputs['lot'],inputs['publish_once'],file=sys.stderr)
+
+def execute(phase,e,get,clock,reader):
+    lock,old,_=locks();t=target(lock);h=t['sha'];rid=int(e['GITHUB_RUN_ID'])
+    need(e['GITHUB_JOB']==phase and e['GITHUB_REPOSITORY']==REPO and e['GITHUB_REF']=='refs/heads/main' and
+         e['GITHUB_EVENT_NAME']=='workflow_dispatch' and e['GITHUB_SHA']==h and e['GITHUB_ACTOR']==e['GITHUB_TRIGGERING_ACTOR']==OWNER and
+         e['GITHUB_RUN_ATTEMPT']=='1' and e['GITHUB_RUN_NUMBER']=='2' and e['GITHUB_ACTOR_ID']==str(FIXED['ownerId']),'workflow context')
+    inputs=json.loads(pathlib.Path(e['GITHUB_EVENT_PATH']).read_bytes())['inputs']
+    r,c=context(phase,rid,h,get)
+    aid=int(e['PACKAGE_ARTIFACT']) if phase!='package' else None
+    snapshot=e.get('PACKAGE_SNAPSHOT_SHA')
+    check_historical_runs(lock,get)
+    def history():
+        return history_state(read_history(lock,get),lock,phase,clock(),c,{'anchorsSHA256':lock['history']},lock['history'])[1]
+    completed=None
+    def check():
+        nonlocal completed
+        def measured_clock():
+            nonlocal completed
+            completed=clock()
+            return completed
+        return verify(phase,t,lock,r,inputs,get,measured_clock,rid,aid,snapshot,e.get('PACKAGE_DIGEST'),completed)
+    initial=check()
+    first=history()
+    if phase=='postflight':live(lock,lock['routeFiles'],reader)
+    else:live(old,sorted(({lock['catalogPath']}|set(lock['excluded'])|set(lock['routeFiles']))-set(entries(old))),reader)
+    after=history()
+    if first:need(after and first['id']==after['id'] and after['statuses'][-len(first['statuses']):]==first['statuses'],'deployment changed')
+    if phase=='package':
+        stage(ROOT,lock,pathlib.Path(e['RUNNER_TEMP'])/'temp-sengoku-stage')
+    end,mark=check()
+    need(initial==(end,mark),'scope or deadline changed during verification')
+    if phase=='package':
+        with open(e['GITHUB_OUTPUT'],'a') as out:print('snapshot_sha='+mark,file=out)
+        with open(e['GITHUB_STEP_SUMMARY'],'a') as out:
+            print('細川幽斎46件・上杉景勝57件・豊臣秀長33件（136件）  ',t['lot'],rid,h,t['manifest'],'適用期限（UTC）',iso(end),'統括の最終照合後、同じ実行の承認依頼が届くまで承認しないでください。変更連絡や離席があれば承認を保留してください。コメントは不要です。',file=out)
+
+if __name__=='__main__':
+    try:
+        need(os.getenv('GITHUB_ACTIONS')=='true' and sys.argv[1] in ('package','deploy','postflight','receipt'),'context')
+        require_runtime_connected()
+        if sys.argv[1]=='receipt':receipt(os.environ,api)
+        else:execute(sys.argv[1],os.environ,api,now,http_read)
+    except Exception:
+        sys.exit('STOP / return to management / no retry')
