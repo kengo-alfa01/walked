@@ -20,7 +20,7 @@ permissions:
   contents: read
 jobs:
   package:
-    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 2 && inputs.publish_once == true && inputs.lot == 'C93-136-OR1-6a5f14463a2c9413'
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 3 && inputs.publish_once == true && inputs.lot == 'C93-136-OR1-6a5f14463a2c9413'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
@@ -54,7 +54,7 @@ jobs:
         run: python3 temp-sengoku/gate.py receipt
   deploy:
     needs: package
-    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 2 && inputs.publish_once == true && inputs.lot == 'C93-136-OR1-6a5f14463a2c9413'
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 3 && inputs.publish_once == true && inputs.lot == 'C93-136-OR1-6a5f14463a2c9413'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
@@ -85,7 +85,7 @@ jobs:
         run: python3 -c 'import os; assert os.environ["PAGES_URL"].rstrip("/")+"/"=="https://kengo-alfa01.github.io/walked/"'
   postflight:
     needs: [package, deploy]
-    if: github.run_attempt == 1 && github.run_number == 2
+    if: github.run_attempt == 1 && github.run_number == 3
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
