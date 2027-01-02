@@ -4,9 +4,10 @@ ROOT=pathlib.Path(__file__).resolve().parent.parent
 
 LOCK='temp-sengoku/lock.json'; SCRIPT='temp-sengoku/gate.py'; WORKFLOW='.github/workflows/temp-sengoku.yml'
 REPO='kengo-alfa01/walked'; OWNER='kengo-alfa01'; PREFIX='temp-sengoku:'; ORIGIN='https://kengo-alfa01.github.io/walked/'
-BASE=PARENT='e0dd109e686e40a2049589916c18f74e4fea11be'
-FIXED={'scheme': 'owner-review-90-v1', 'lot': 'SENGOKU-NIWA46-II44', 'targets': '7cfea4d6df8e2416eeef10ef852b68ebf4695dbc78d1d68c512a2118425c869b', 'counts': [46, 44], 'workflowId': 456553359, 'repositoryId': 1431971235, 'ownerId': 347297681, 'environmentId': 25203740383, 'previousRun': 52128103109, 'expectedNumber': 4, 'history': '757d6bd027489af44d4ed231ca1ab7334492aae9c4a39a598de63d281d4e4b79'}
-WORKFLOW_HASH='d4bebd1ce19191458fdfb0212b7bc7658e10dc904916a616e57893789bafdc37'
+PARENT='cc7afa05d9f1388401943df18d924829b3b3c723'
+BASE='e0dd109e686e40a2049589916c18f74e4fea11be'
+FIXED={'scheme': 'owner-review-90-official-v2', 'lot': 'SENGOKU-NIWA46-II44', 'targets': '7cfea4d6df8e2416eeef10ef852b68ebf4695dbc78d1d68c512a2118425c869b', 'counts': [46, 44], 'workflowId': 456553359, 'repositoryId': 1431971235, 'ownerId': 347297681, 'environmentId': 25203740383, 'previousRun': 53302869299, 'expectedNumber': 5, 'history': 'e63d238e15dbb4bc304a864b800cb116e23bf2cfc1170c23ea3df3ceaec4e011', 'parentMain': 'cc7afa05d9f1388401943df18d924829b3b3c723', 'parentTree': '55b3e5d6fbc2af7bf95f142a1142001e3a2e3d35'}
+WORKFLOW_HASH='1d3e14c757fb6e6e1b9d7960e4366310b10fcb8f676a848f9eec23aef227b0c1'
 HEX=re.compile(r'[0-9a-f]{64}')
 STATES=('in_progress','queued','waiting','requested','pending'); PENDING={'waiting':0,'pending':1,'queued':2,'in_progress':3}
 def need(cond,msg):
@@ -32,7 +33,7 @@ def locks():
 
     need(raw==canon(lock)+b'\n','non-canonical lock')
     lock.pop('releaseWindow',None)
-    need(sha(canon(lock)+b'\n')=='68d173d727fa61b8be566896bb9b4849ee1c8c2f2d54f18535238cfe448538ad','content lock')
+    need(sha(canon(lock)+b'\n')=='c82cfb092b1b972fdcd5db2102c7d7644e65edd7f12d970c981177bc663a1d6d','content lock')
     need(lock['baselineMain']==BASE,'baseline')
     old=lock['baseline']
     validate_inventory(lock,old);return lock,old,sha(raw)
@@ -50,24 +51,26 @@ def verify_dir(root,lock,strict=False):
     if strict:need(not any((root/p).exists() for p in lock['excluded']),'excluded path present')
     return True
 def stage(root,lock,dst):
-    # The same deterministic USTAR byte stream verified in M5.
     subprocess.run(['node',lock['generator'],'--check'],cwd=root,check=True,stdout=sys.stderr)
-    out=pathlib.Path(dst)
-    with out.open('xb') as f, tarfile.open(fileobj=f,mode='w',format=tarfile.USTAR_FORMAT) as tar:
-        for p,(n,digest) in sorted(entries(lock).items(),key=lambda t:pathlib.Path(t[0])):
-            raw=(root/p).read_bytes()
-            need(len(raw)==n and sha(raw)==digest,'stage file')
-            member=tarfile.TarInfo(p);member.size=n;member.mtime=0;member.mode=0o644
-            tar.addfile(member,io.BytesIO(raw))
-    need(sha(out.read_bytes())==lock['artifactSHA256'],'tar')
-    return out
+    dst=pathlib.Path(dst)
+    dst.mkdir(mode=0o755,exist_ok=False)
+    for name,(size,digest) in entries(lock).items():
+        b=(root/name).read_bytes()
+        need(len(b)==size and sha(b)==digest,'source changed')
+        dest=dst/name
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        with dest.open('xb') as stream:stream.write(b)
+        dest.chmod(0o644)
+    verify_dir(dst,lock,True)
+    need(not any(x.is_symlink() for x in dst.rglob('*')),'stage link')
+    return dst
 
 def check_tree(lock):
     h=head()
-    need(git('rev-list','--parents','-n','1',h).decode().split()==[h,BASE],'parent')
-    need(git('rev-parse',BASE+'^{tree}').decode().strip()==lock['baselineTree'],'parent tree')
-    changed=set(git('diff','--no-renames','--name-only',BASE,h).decode().splitlines())
-    need(changed==set(lock['changedPaths']+lock['routeFiles']+[lock['generator']]),'scope')
+    need(git('rev-list','--parents','-n','1',h).decode().split()==[h,PARENT],'parent')
+    need(git('rev-parse',PARENT+'^{tree}').decode().strip()==lock['parentTree'],'parent tree')
+    changed=set(git('diff','--no-renames','--name-only',PARENT,h).decode().splitlines())
+    need(changed=={WORKFLOW,LOCK,SCRIPT},'scope')
     verify_dir(ROOT,lock)
     need(sha((ROOT/WORKFLOW).read_bytes())==WORKFLOW_HASH,'workflow')
     need(sha((ROOT/lock['generator']).read_bytes())==lock['generatorHash'],'generator')
@@ -111,9 +114,9 @@ def history_state(rows,lock,phase,limit,ctx=None,snapshot=None,expected_anchor_s
     for i,(record,expected) in enumerate(zip(anchors,a)):
         identity(record,expected['sha']);ss=chain(record,job_url(expected['run'],expected['job']),limit)
         if ss[-1]['state']=='inactive':
-            need(expected['conclusion']=='success' and phase=='postflight','unexpected inactive');need(ss[-1]['environment_url'] in ('',None),'inactive URL');ret=ss.pop();need(bool(ss),'missing terminal');need(ts(ret['created_at'])>=ts(ss[-1]['created_at']),'inactive early')
+            need(phase=='postflight' and expected['conclusion']=='success','unexpected inactive');need(ss[-1]['environment_url'] in ('',None),'inactive URL');ret=ss.pop();need(bool(ss),'missing terminal');need(ts(ret['created_at'])>=ts(ss[-1]['created_at']),'inactive early')
             inactive=ret;record['statuses']=record['statuses'][1:]
-        need(ss[-1]['state']==expected['conclusion'],'anchor result changed');need(ss[-1]['environment_url']==ORIGIN if expected['conclusion']=='success' else ss[-1]['environment_url'] in ('',None),'anchor URL');need(len(ss)>=2,'anchor status history incomplete');pending(ss[:-1])
+        need(ss[-1]['state']==expected['conclusion'],'anchor result changed');need(ss[-1]['environment_url']==ORIGIN if expected['conclusion']=='success' else expected['id']==9024510179 and ss[-1]['environment_url']==ORIGIN,'anchor URL');need(len(ss)>=2,'anchor status history incomplete');pending(ss[:-1])
     digest=sha(canon(anchors))
     if expected_anchor_sha is not None:need(digest==expected_anchor_sha,'grant anchor snapshot changed')
     if snapshot is not None:need(snapshot['anchorsSHA256']==digest,'same-run anchor snapshot changed')
@@ -133,8 +136,13 @@ def check_historical_runs(lock,get=api):
     for a in lock['oldDeploymentAnchors']:
         r=get('/actions/runs/'+str(a['run']));need(r['id']==a['run'] and r['head_sha']==a['sha'] and r['status']=='completed' and r['conclusion']==a['conclusion'] and r['event']=='workflow_dispatch' and r['run_attempt']==1 and r['actor']['login']==OWNER,'historical run changed')
         d=get('/actions/runs/'+str(a['run'])+'/attempts/1/jobs?per_page=100');need(d['total_count']==len(d['jobs']),'historical jobs incomplete');j=[x for x in d['jobs'] if x['id']==a['job']];need(len(j)==1 and j[0]['name']=='deploy' and j[0]['conclusion']==a['conclusion'],'historical deploy job changed')
-        prior(r,3)
-        need({(x['name'],x['conclusion']) for x in d['jobs']}=={(n,'success') for n in ('package','deploy','postflight')},'prior jobs')
+        failed=a['id']==9024510179
+        prior(r,4 if failed else 3)
+        required={'package':'success','deploy':a['conclusion'],'postflight':'skipped' if failed else 'success'}
+        ids=([165072445028,165072695610,165075443516] if failed else [161188282526,161188598520,161193815499])
+        need(all(x['run_id']==r['id'] and x['run_attempt']==1 and x['head_sha']==r['head_sha'] for x in d['jobs']),'prior job scope')
+        need({x['name']:x['id'] for x in d['jobs']}==dict(zip(required,ids)),'prior job IDs')
+        need(len(d['jobs'])==3 and {x['name']:x['conclusion'] for x in d['jobs']}==required,'prior jobs')
 def http_read(path,expected,*,deadline=None,clock=now):
     # Single GET. The larger network timeout never extends release authority.
     timeout=60
@@ -176,18 +184,19 @@ def reviewer(u):
     need(u['id']==FIXED['ownerId'] and u['login']==OWNER and u['type']=='User','owner only')
 
 def run_identity(r,t,rid):
-    need(type(rid) is int and rid>0 and rid not in (FIXED['previousRun'],52120788810,49821138939) and r['id']==rid,'run')
+    need(type(rid) is int and rid>0 and rid not in (FIXED['previousRun'],52128103109,52120788810,49821138939) and r['id']==rid,'run')
     need(r['workflow_id']==FIXED['workflowId'] and r['path']==WORKFLOW and r['event']=='workflow_dispatch','workflow')
     need(r['repository']['id']==FIXED['repositoryId'] and r['repository']['full_name']==REPO,'repo')
     need(r['run_number']==FIXED['expectedNumber'] and type(r['run_attempt']) is int and r['run_attempt']==1,'first only')
-    need(r['head_sha']==t['sha'] and r['head_branch']=='main' and r['display_title']==t['lot']+' #4','ref')
+    need(r['head_sha']==t['sha'] and r['head_branch']=='main' and r['display_title']==t['lot']+' #5','ref')
     reviewer(r['actor']);reviewer(r['triggering_actor'])
     need(r['conclusion'] is None,'closed')
 
 def prior(row,no):
     history={1:(49821138939,'c9df3e2568fc0be94e3be67a1e4a58a10967d0d0','success'),
              2:(52120788810,'752f08f31a543244ef929a58d93571b0cc9fba0d','failure'),
-             3:(52128103109,BASE,'success')}
+             3:(52128103109,BASE,'success'),
+             4:(53302869299,PARENT,'failure')}
     need((row['id'],row['head_sha'],row['conclusion'])==history[no],'historical run')
     need(row['workflow_id']==FIXED['workflowId'] and row['path']==WORKFLOW and
          row['run_number']==no and type(row['run_attempt']) is int and row['run_attempt']==1 and
@@ -196,12 +205,12 @@ def prior(row,no):
 
 def inventory_runs(v,t,r=None):
     runs=v['workflow_runs']
-    need(v['total_count']==len(runs)==(3 if r is None else 4),'missing or repeated run')
+    need(v['total_count']==len(runs)==(4 if r is None else 5),'missing or repeated run')
     by={x['run_number']:x for x in runs}
     need(len(by)==len(runs)==len({x['id'] for x in runs}),'duplicate run')
-    for i in (1,2,3):prior(by[i],i)
+    for i in (1,2,3,4):prior(by[i],i)
     if r is not None:
-        x=by[4];run_identity(x,t,r['id'])
+        x=by[5];run_identity(x,t,r['id'])
         need(x['created_at']==r['created_at'] and x['status']==r['status'],'run changed')
 
 def utc(value):
@@ -220,7 +229,7 @@ def bound_window(raw):
     data=json.loads(raw)
     need(raw==canon(data)+b'\n','window serialization')
     value=data.pop('releaseWindow',None)
-    need(sha(canon(data)+b'\n')=='68d173d727fa61b8be566896bb9b4849ee1c8c2f2d54f18535238cfe448538ad','window scope')
+    need(sha(canon(data)+b'\n')=='c82cfb092b1b972fdcd5db2102c7d7644e65edd7f12d970c981177bc663a1d6d','window scope')
     need(type(value) is dict and set(value)=={'fromUTC','throughUTC'},'unbound')
     start,end=utc(value['fromUTC']),utc(value['throughUTC'])
     need(start<end<=start+dt.timedelta(hours=1),'interval')
@@ -231,7 +240,7 @@ def check_window(phase,t,r,snapshot,clock,after=None):
     end=utc(FIXED_END_UTC)
     created=utc(r['created_at'])
     need(utc(FIXED_START_UTC)<=created<end,'invalid window')
-    mark=sha(canon(['S90_RECEIPT_V1',t,r['id'],r['created_at'],iso(end)]))
+    mark=sha(canon(['S90_RECEIPT_V2',t,r['id'],r['created_at'],iso(end)]))
     if phase!='package':need(snapshot==mark,'package identity or cutoff changed')
     now_at=clock()
     need(type(now_at) is dt.datetime and now_at.utcoffset() is not None and created<=now_at,'unknown time')
@@ -243,7 +252,7 @@ def artifact(v,r,expected):
     item,=v['artifacts']
     need(v['total_count']==1 and item['name']=='github-pages' and item['expired'] is False,'artifact count')
     need(type(expected) is int and expected>0 and item['id']==expected and item['size_in_bytes']>0,'artifact id')
-    need(item['id'] not in (17980239629,17982988351),'closed artifact')
+    need(item['id'] not in (17980239629,17982988351,18466704761),'closed artifact')
     ref=item['workflow_run']
     need(ref['id']==r['id'] and ref['head_sha']==r['head_sha'] and ref['head_branch']=='main','artifact run')
     need(re.fullmatch('sha256:[0-9a-f]{64}',item['digest']) and len(set(item['digest'][7:]))>1,'artifact digest')
@@ -314,7 +323,7 @@ def context(phase,rid,h,get):
     need(d['total_count']==len(jobs)==len(by) and set(by)<={'package','deploy','postflight'},'jobs')
     need(all(j['run_id']==rid and j['head_sha']==h and j['run_attempt']==1 for j in jobs),'job identity')
     need(by[phase]['status']=='in_progress','job state')
-    need(all(j['id'] not in (161164937064,161165154409,161169864453) for j in jobs),'closed job')
+    need(all(j['id'] not in (161164937064,161165154409,161169864453,165072445028,165072695610,165075443516) for j in jobs),'closed job')
     c=dict(run=rid,sha=h,runCreated=r['created_at'])
     if phase!='package':
         p,z=by['package'],by['deploy']
@@ -330,7 +339,7 @@ def require_runtime_connected():
     start,end=bound_window(raw)
     need(head()==os.environ.get('GITHUB_SHA') and raw==git('show','HEAD:'+LOCK),'runtime revision')
     need(os.environ.get('GITHUB_REPOSITORY')==REPO and os.environ.get('GITHUB_REF')=='refs/heads/main' and
-         os.environ.get('GITHUB_RUN_NUMBER')=='4' and os.environ.get('GITHUB_RUN_ATTEMPT')=='1' and
+         os.environ.get('GITHUB_RUN_NUMBER')=='5' and os.environ.get('GITHUB_RUN_ATTEMPT')=='1' and
          os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch' and os.environ.get('GITHUB_ACTOR')==OWNER and
          os.environ.get('GITHUB_TRIGGERING_ACTOR')==OWNER and os.environ.get('GITHUB_ACTOR_ID')==str(FIXED['ownerId']),'runtime identity')
     FIXED_START_UTC,FIXED_END_UTC=iso(start),iso(end)
@@ -348,13 +357,13 @@ def receipt(e,get):
     inventory_runs(get('/actions/workflows/'+str(FIXED['workflowId'])+'/runs?per_page=100'),t,r)
     _,mark=final_check('receipt',t,r,e['PACKAGE_SNAPSHOT_SHA'],now,get)
     with open(e['GITHUB_OUTPUT'],'a') as out:print('digest='+d,file=out)
-    print('S90_RECEIPT_V1',rid,t['sha'],int(e['PACKAGE_ARTIFACT']),d,mark,inputs['lot'],inputs['publish_once'],file=sys.stderr)
+    print('S90_RECEIPT_V2',rid,t['sha'],int(e['PACKAGE_ARTIFACT']),d,mark,inputs['lot'],inputs['publish_once'],file=sys.stderr)
 
 def execute(phase,e,get,clock,reader):
     lock,old,_=locks();t=target(lock);h=t['sha'];rid=int(e['GITHUB_RUN_ID'])
     need(e['GITHUB_JOB']==phase and e['GITHUB_REPOSITORY']==REPO and e['GITHUB_REF']=='refs/heads/main' and
          e['GITHUB_EVENT_NAME']=='workflow_dispatch' and e['GITHUB_SHA']==h and e['GITHUB_ACTOR']==e['GITHUB_TRIGGERING_ACTOR']==OWNER and
-         e['GITHUB_RUN_ATTEMPT']=='1' and e['GITHUB_RUN_NUMBER']=='4' and e['GITHUB_ACTOR_ID']==str(FIXED['ownerId']),'workflow context')
+         e['GITHUB_RUN_ATTEMPT']=='1' and e['GITHUB_RUN_NUMBER']=='5' and e['GITHUB_ACTOR_ID']==str(FIXED['ownerId']),'workflow context')
     inputs=json.loads(pathlib.Path(e['GITHUB_EVENT_PATH']).read_bytes())['inputs']
     r,c=context(phase,rid,h,get)
     aid=int(e['PACKAGE_ARTIFACT']) if phase!='package' else None
@@ -389,7 +398,7 @@ def execute(phase,e,get,clock,reader):
         need(after is not None and after['statuses'][0]['state']=='in_progress','current deployment not active')
     if first:need(after and first['id']==after['id'] and after['statuses'][-len(first['statuses']):]==first['statuses'],'deployment changed')
     if phase=='package':
-        stage(ROOT,lock,pathlib.Path(e['RUNNER_TEMP'])/'artifact.tar')
+        stage(ROOT,lock,pathlib.Path(e['RUNNER_TEMP'])/'temp-sengoku-stage')
     progress('verify-final')
     end,mark=check()
     need(initial==(end,mark),'scope or deadline changed during verification')

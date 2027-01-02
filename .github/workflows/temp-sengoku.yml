@@ -20,7 +20,7 @@ permissions:
   contents: read
 jobs:
   package:
-    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 4 && inputs.publish_once == true && inputs.lot == 'SENGOKU-NIWA46-II44'
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 5 && inputs.publish_once == true && inputs.lot == 'SENGOKU-NIWA46-II44'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
@@ -29,7 +29,7 @@ jobs:
       deployments: read
       pages: read
     outputs:
-      artifact: ${{ steps.upload.outputs.artifact-id }}
+      artifact: ${{ steps.upload.outputs.artifact_id }}
       digest: ${{ steps.receipt.outputs.digest }}
       snapshot_sha: ${{ steps.gate.outputs.snapshot_sha }}
     steps:
@@ -42,22 +42,19 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 temp-sengoku/gate.py package
       - id: upload
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
         with:
-          name: github-pages
-          path: ${{ runner.temp }}/artifact.tar
-          if-no-files-found: error
-          overwrite: false
+          path: ${{ runner.temp }}/temp-sengoku-stage
           retention-days: 1
       - id: receipt
         env:
           GH_TOKEN: ${{ github.token }}
-          PACKAGE_ARTIFACT: ${{ steps.upload.outputs.artifact-id }}
+          PACKAGE_ARTIFACT: ${{ steps.upload.outputs.artifact_id }}
           PACKAGE_SNAPSHOT_SHA: ${{ steps.gate.outputs.snapshot_sha }}
         run: python3 temp-sengoku/gate.py receipt
   deploy:
     needs: package
-    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 4 && inputs.publish_once == true && inputs.lot == 'SENGOKU-NIWA46-II44'
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 5 && inputs.publish_once == true && inputs.lot == 'SENGOKU-NIWA46-II44'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
@@ -88,7 +85,7 @@ jobs:
         run: python3 -c 'import os; assert os.environ["PAGES_URL"].rstrip("/")+"/"=="https://kengo-alfa01.github.io/walked/"'
   postflight:
     needs: [package, deploy]
-    if: github.run_attempt == 1 && github.run_number == 4
+    if: github.run_attempt == 1 && github.run_number == 5
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
