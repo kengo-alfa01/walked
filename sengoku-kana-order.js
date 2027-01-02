@@ -1,6 +1,4 @@
-/* UI-20261206-NAV-KANA-v1; C uses only B-approved full-name readings.
- * KANA-DEPT-HANDOFF-20261206-v1; reading ledger C7:D100/N7:N100 and C696:D696/N696.
- * This is display-order metadata, never an award, identity or content-approval input. */
+/* M4 private, B-confirmed kana, 101 people */
 (function(root,factory){
   const api=factory();
   if(typeof module==='object'&&module.exports)module.exports=api;
@@ -487,6 +485,31 @@
     "id": "sg-added-ito-yoshisuke-20261129",
     "name": "伊東義祐",
     "kana": "いとうよしすけ"
+  },
+  {
+    "id": "sg-master-1781",
+    "name": "細川幽斎",
+    "kana": "ほそかわゆうさい"
+  },
+  {
+    "id": "sg-334f0ad961e2",
+    "name": "上杉景勝",
+    "kana": "うえすぎかげかつ"
+  },
+  {
+    "id": "sg-0dde8259f8df",
+    "name": "豊臣秀長",
+    "kana": "とよとみひでなが"
+  },
+  {
+    "id": "sg-6f62edf23a38",
+    "name": "丹羽長秀",
+    "kana": "にわながひで"
+  },
+  {
+    "id": "sg-df4ede094a85",
+    "name": "井伊直政",
+    "kana": "いいなおまさ"
   }
 ].map(Object.freeze));
   const byId=new Map(entries.map(e=>[e.id,e]));

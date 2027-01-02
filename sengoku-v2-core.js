@@ -862,7 +862,45 @@
     check(typeof body==='string'&&body.length>0,'承認本文が空です');
     check(typeof a.sha256==='string'&&/^[0-9a-f]{64}$/.test(a.sha256)&&hash(body)===a.sha256,'承認済み文章のハッシュが一致しません');
   }
-  function validate(doc,knownCodes,sha256){
+  
+ const release101='v2-approved-c-20261230-101';
+ function attach(base,x){
+ const m={...base,version:x.version}
+ for(const k of ['people','histories','sites','linkSites','codes','municipalityAwards'])m[k]=new Map(base[k])
+ function put(map,key,val){if(map.has(key))throw Error(key);map.set(key,val)}
+ for(const p of x.people)put(m.people,p.personId,p)
+ for(const s of x.sites)put(m.sites,s.siteId,{...s,codes:s.municipalityCodes})
+ for(const h of x.histories){
+  const hid=h.historyId
+  put(m.histories,hid,h)
+  if(h.kind!=='place')continue
+  const links=x.relations.filter(r=>r.historyId===hid).map(r=>r.siteId)
+  const codes=new Set(links.flatMap(k=>m.sites.get(k).codes))
+  if(links.length)put(m.linkSites,hid,new Set(links))
+  for(const a of x.municipalityAwards.filter(a=>a.historyId===hid)){
+   put(m.municipalityAwards,hid,a);codes.add(a.municipalityCode)
+  }
+  if(!codes.size)throw Error(hid)
+  m.codes.set(hid,codes)
+ }
+ m.forPerson=pid=>[...m.sites.values()].filter(s=>s.personIds.includes(pid)||x.relations.some(r=>r.personId===pid&&r.siteId===s.siteId))
+ m.localSite=h=>x.scoped.find(s=>s.personIds.includes(h.personId)&&s.siteId===m.municipalityAwards.get(h.historyId)?.relatedSiteId)
+ return m
+}
+
+ function validate(doc,knownCodes,sha256){
+  if(doc.version!==release101)return validatePrior(doc,knownCodes,sha256);
+  check(sha256(JSON.stringify(doc))==='49ecb88c9ee09870447a16b0f1c8d0f85ea2d0b98b151a819fad68f82494d3bb','101名版の固定値不一致');
+  const {scoped,...prev}=doc,delta={scoped,version:release101};
+  prev.version='v2-approved-c-20261217-three-99';
+  for(const [k,n] of Object.entries({"people":99,"histories":1822,"sites":639,"relations":1007,"municipalityAwards":9})){prev[k]=doc[k].slice(0,n);delta[k]=doc[k].slice(n)}
+  check(sha256(JSON.stringify(prev))==='f9f2dc6da7e9baef5fe3a07d41747b8338b1a5015d0944f3afdcc73e7387685e','既存版不一致');
+  for(const s of delta.sites)check(s.municipalityCodes.every(c=>knownCodes.has(c)),'取得自治体不一致');
+  const result=attach(validatePrior(prev,knownCodes,sha256),delta);
+  check(result.people.size===101&&result.histories.size===1889&&result.sites.size===655,'101名版の件数不一致');
+  return result;
+ }
+ function validatePrior(doc,knownCodes,sha256){
     check(plain(doc)&&doc.schemaVersion===SCHEMA&&doc.sourceSpreadsheetId===SOURCE,'正本・スキーマが違います');
     check(Array.isArray(doc.people)&&Array.isArray(doc.histories)&&Array.isArray(doc.sites)&&Array.isArray(doc.relations),'台帳の構造が不正です');
     check(typeof sha256==='function','本文照合関数がありません');
@@ -1102,7 +1140,7 @@
       // identify the site only if there is no alternative award route.
       // Do not infer a historical acquisition from today's unique link
       // when the saved release is unknown or different.
-      if(!saved&&record?.basis===index.version&&links.size===1&&
+      if(!saved&&(record?.basis===index.version||(index.version===release101&&record?.basis===NEXT&&index.histories.get(historyId)?.personId!=='sg-6f62edf23a38'&&index.histories.get(historyId)?.personId!=='sg-df4ede094a85'))&&links.size===1&&
          !index.municipalityAwards?.has(historyId)){
         const siteId=[...links][0],site=index.sites.get(siteId);
         const eligible=index.codes?.get(historyId);
@@ -1119,7 +1157,7 @@
     check(index?.sites&&manifest?.schema==='walked.sengoku.v2.related-presentation.v2'&&
       manifest.sourceSpreadsheetId===SOURCE&&manifest.catalogVersion===index.version&&Array.isArray(manifest.entries),'関連史跡表示の承認版が一致しません');
     const sites=new Map(index.sites),seen=new Set();
-    if(index.version===NEXT)for(const [id,[row,version,people,hash]] of Object.entries({"sg2site-a-yusai-taisho-20261129":[4735,"v1",["sg-master-1781"],"e5645193a5b795f142372543ad88cf15726de2ecc201038b18ca560b69239059"],"sg2site-a-yusai-suizen-20261129":[4852,"v4",["sg-master-1781"],"554755bee318260cf05106f03495d36b539489384a70b528256a5ff0aafd2f88"],"sg2site-a-yusai-hachi-20261129":[4969,"v2",["sg-master-1781"],"c5fbb6cd4cbf3388f239b2ca9d72c9620cce7279eb7965d5a6c059fc1bcf45e3"],"sg2site-a-kagekatsu-grave-20261130":[4848,"v2",["sg-334f0ad961e2"],"08833246575fba18c85b9dd0ae350526cbf33a5e93ee7777ab485954d2707f40"],"sg2site-a-kagekatsu-houon-20261130":[4829,"v2",["sg-334f0ad961e2"],"f5fbd14b89b4e289d0b00ee2ceb3323057df6efdbf0ac952d2839f692644b691"],"sg2site-a-kagekatsu-koya-20261130":[4849,"v2",["sg-334f0ad961e2"],"b3d61bc0b7c75a22964f10983e5c8a0c84e5e9e743570f5d24633100ae74197a"],"sg2site-a-hidenaga-grave-20261206":[4910,"v1",["sg-0dde8259f8df"],"8726fe4627981343e0785c8d111f8275e8ae30622454c20310a1869f297f4c7f"],"sg2site-a-hidenaga-shungaku-20261206":[4869,"v1",["sg-0dde8259f8df"],"58ec5b104144c6db7179b1d12874da19306b717c11a09c731d84daf7433a76e3"]})){
+    if((index.version===NEXT||index.version===release101))for(const [id,[row,version,people,hash]] of Object.entries({"sg2site-a-yusai-taisho-20261129":[4735,"v1",["sg-master-1781"],"e5645193a5b795f142372543ad88cf15726de2ecc201038b18ca560b69239059"],"sg2site-a-yusai-suizen-20261129":[4852,"v4",["sg-master-1781"],"554755bee318260cf05106f03495d36b539489384a70b528256a5ff0aafd2f88"],"sg2site-a-yusai-hachi-20261129":[4969,"v2",["sg-master-1781"],"c5fbb6cd4cbf3388f239b2ca9d72c9620cce7279eb7965d5a6c059fc1bcf45e3"],"sg2site-a-kagekatsu-grave-20261130":[4848,"v2",["sg-334f0ad961e2"],"08833246575fba18c85b9dd0ae350526cbf33a5e93ee7777ab485954d2707f40"],"sg2site-a-kagekatsu-houon-20261130":[4829,"v2",["sg-334f0ad961e2"],"f5fbd14b89b4e289d0b00ee2ceb3323057df6efdbf0ac952d2839f692644b691"],"sg2site-a-kagekatsu-koya-20261130":[4849,"v2",["sg-334f0ad961e2"],"b3d61bc0b7c75a22964f10983e5c8a0c84e5e9e743570f5d24633100ae74197a"],"sg2site-a-hidenaga-grave-20261206":[4910,"v1",["sg-0dde8259f8df"],"8726fe4627981343e0785c8d111f8275e8ae30622454c20310a1869f297f4c7f"],"sg2site-a-hidenaga-shungaku-20261206":[4869,"v1",["sg-0dde8259f8df"],"58ec5b104144c6db7179b1d12874da19306b717c11a09c731d84daf7433a76e3"]})){
       const site=sites.get(id);
       check(site?.approval.sheetRow===row && site.approval.version===version && site.approval.sha256===hash && site.approval.personId===people.join('\n') && ![...index.linkSites.values()].some(s=>s.has(id)),'related site changed');
       sites.set(id,{...site,relatedOnly:true,relatedPersonIds:people});
@@ -1127,7 +1165,7 @@
     const sameSet=(a,b)=>Array.isArray(a)&&Array.isArray(b)&&a.length===b.length&&new Set(a).size===a.length&&a.every(v=>b.includes(v));
     const binding={"sg2site-a-katsuyori-keitokuin-20261111":[4149,4976,"v5"],"sg2site-a-nobutora-daisenji-20261111":[3522,4977,"v4"],"sg2site-a-nobutora-keisenin-20261111":[4152,4978,"v4"],"sg2site-a-muneshige-fukugonji-20261111":[3343,4984,"v4"]};
     for(const original of manifest.entries){
-      const current=index.version===NEXT&&binding[original.siteId];
+      const current=(index.version===NEXT||index.version===release101)&&binding[original.siteId];
       let item=original;
       if(current){
         const [prior,row,version]=current;
@@ -1213,7 +1251,7 @@
   }
   function migrationFor(index,personId,sha256){
     const live=currentStoryRule(index,personId,sha256);if(!live)return null;
-    return STORY_MIGRATIONS.find(m=>m.personId===personId&&(index.version===m.version||((index.version===KONO_RELATED_VERSION||index.version===NEXT)&&m.version===FINAL51_VERSION))&&live.story.approval?.sheetRow===m.storyApprovalRow&&live.story.approval.sha256===m.storySHA256&&JSON.stringify(live.rule)===JSON.stringify(m.newRule)&&m.oldIds.length===m.oldRule.requiredHistoryCount&&new Set(m.oldIds).size===m.oldIds.length&&m.oldPlaces.length===m.oldRule.requiredPlaceHistoryCount&&sha256(m.oldIds.join('\n'))===m.oldRule.historyIdsSHA256&&m.oldIds.every(id=>live.ids.includes(id))&&m.oldPlaces.every(id=>index.histories.get(id)?.kind==='place'))||null;
+    return STORY_MIGRATIONS.find(m=>m.personId===personId&&(index.version===m.version||((index.version===KONO_RELATED_VERSION||(index.version===NEXT||index.version===release101))&&m.version===FINAL51_VERSION))&&live.story.approval?.sheetRow===m.storyApprovalRow&&live.story.approval.sha256===m.storySHA256&&JSON.stringify(live.rule)===JSON.stringify(m.newRule)&&m.oldIds.length===m.oldRule.requiredHistoryCount&&new Set(m.oldIds).size===m.oldIds.length&&m.oldPlaces.length===m.oldRule.requiredPlaceHistoryCount&&sha256(m.oldIds.join('\n'))===m.oldRule.historyIdsSHA256&&m.oldIds.every(id=>live.ids.includes(id))&&m.oldPlaces.every(id=>index.histories.get(id)?.kind==='place'))||null;
   }
   function validLegacyReceipt(m,receipt,cards){
     return !!(m&&plain(receipt)&&receipt.schema==='SENGOKU-STORY-LEGACY-v1'&&receipt.personId===m.personId&&receipt.historyIdsSHA256===m.oldRule.historyIdsSHA256&&plain(receipt.bases)&&Object.keys(receipt.bases).length===m.oldIds.length&&m.oldIds.every(id=>own(cards||{},id)&&own(receipt.bases,id)&&m.oldBases.includes(receipt.bases[id])));

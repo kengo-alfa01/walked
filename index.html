@@ -85,7 +85,10 @@
 .sengoku-pin-popup .sengoku-pin-history{border-bottom:1px solid #d9e6dc;padding-bottom:8px}
 .sengoku-pin-popup .sengoku-pin-attribution{font-size:11px}
 .sengoku-pin-popup a{display:inline-block;min-height:28px;padding:3px 1px}
-</style><link rel="stylesheet" href="./regional.css"><link rel="stylesheet" href="./sengoku-pin-sheet.css?v=c20261122-pc-sheet"><link rel="stylesheet" href="./municipal-representative-pins.css?v=pin-priority-20261208-v1"></head><body><header><div class="app-brand"><img class="app-icon" src="./assets/icon-192.png" width="52" height="52" alt=""><strong>日本見風録</strong></div></header><main><section class="title-profile" aria-label="プロフィール"><div><small>表示中の称号</small><strong id="profileTitle">称号なし</strong><span id="titleProgress">称号の集計表を読み込み中…</span></div><button type="button" class="alt" id="titleToggle" aria-expanded="false">🏅 称号コレクション</button></section><section id="titlePanel" class="title-panel" hidden><h2>称号コレクション</h2><p id="titleSummary"></p><label for="displayTitle">プロフィールの称号</label><select id="displayTitle"><option value="">称号を表示しない</option></select><div class="title-controls"><label for="titleCategory">表示する種類</label><select id="titleCategory"><option value="acquired">獲得済みすべて</option><option value="national">全国出世</option><option value="prefecture">都道府県</option><option value="region">地方</option></select><label for="titlePrefecture">都道府県</label><select id="titlePrefecture"></select></div><p class="small-note">再訪・町丁目の重複は数えません。獲得済み称号は保持します。過去の訪問による称号は初回判定日時を獲得日時として記録します。</p><div id="titleList" class="title-grid"></div><details><summary>対象地域と呼称について</summary><p id="titlePolicy" class="small-note"></p></details></section><div id="titleToast" class="title-toast" role="status" aria-live="polite" hidden><span></span><button type="button" id="closeTitleToast" aria-label="称号通知を閉じる">閉じる</button></div><p id="dashboardContext" class="dashboard-context" role="status" aria-live="polite">集計用マスターを確認中…</p><section class="stats" aria-label="地図モード別の制覇状況"><div class="stat"><b id="cnt">—</b><small id="cntLabel">対象総数</small></div><div class="stat"><b id="rate">—</b><small id="rateLabel">制覇率</small></div><div class="stat"><b id="pref">—</b><small id="prefLabel">制覇数</small></div></section><nav class="filters" aria-label="地図の表示フィルタ"><button class="filter" data-mode="prefecture">都道府県</button><button class="filter" data-mode="municipal">市区町村</button><button class="filter" data-mode="nationwideDetail">全国詳細</button><button class="filter active" data-mode="nearby">町田・相模原</button></nav><div class="hint" id="modehint">未制覇エリアはすべて薄いグレー、制覇済みエリアは6色で表示します。全国詳細と記録を共有し、称号は市区町村・行政区ごとに1回数えます。</div><input id="boundaryFile" type="file" accept=".geojson,.topojson,.json" hidden><div id="areaAddIndicator" class="notice" role="status" aria-live="polite" hidden>エリア追加モードが有効です。誤登録に注意してください。</div><div class="notice" id="status" aria-live="polite">境界データを読み込みます。地図タップで登録するには設定からエリア追加モードをオンにしてください。</div><div class="mapwrap"><div id="map"></div><div class="map-display-controls"><label for="mapBaseMode">背景</label><select id="mapBaseMode" aria-label="地図の背景"><option value="pale">淡色</option><option value="blank">白地図</option><option value="standard">標準</option></select></div><button class="map-center" type="button" id="centerMap" title="現在地を表示（制覇登録はしません）">⌖ 現在地へ</button><div id="detailBadge" class="detail-badge" hidden></div><div id="regionlegend" style="position:absolute;left:12px;bottom:14px;z-index:450;background:#fffffff2;padding:8px 11px;border-radius:9px;font-size:12px;box-shadow:0 2px 8px #0002;pointer-events:none"><span style="color:#5A9BD5">●</span><span style="color:#62B28C">●</span><span style="color:#E5A45F">●</span><span style="color:#9D8BCB">●</span><span style="color:#D88DA8">●</span><span style="color:#56B7B3">●</span> 制覇済み（6色）　<span style="color:#e5e7eb;text-shadow:0 0 1px #405663">●</span> 未制覇（薄いグレー）</div><div id="loading">地図データを読み込み中…</div></div><nav class="collection-mode-switch" aria-label="図鑑の表示モード"><button type="button" class="active" data-collection-mode="regional" aria-pressed="true">地域図鑑</button><button type="button" data-collection-mode="sengoku" aria-pressed="false">戦国時代</button></nav><section class="sengoku-panel" id="sengokuPanel" hidden><div class="sengoku-head"><h2>🏯 戦国時代モード</h2><span id="sengokuCount" class="history-count">人物データを確認中…</span><button class="alt" type="button" id="sengokuToggle">モードを開く</button></div><div id="sengokuQuality" class="sengoku-empty" style="margin-top:8px">史料確認状況を読み込み中…</div><p id="sengokuSelectedName" class="sengoku-selection" role="status" aria-live="polite">選択中：なし（全人物の史跡ピン）</p><div class="sengoku-pin-legend" aria-label="公開史跡の見学状況"><span><b class="pin-green">●</b> 緑：通常見学可能</span><span><b class="pin-yellow">●</b> 黄：注意あり</span><span><b class="pin-red">●</b> 赤：危険・立入制限あり</span><span>史跡位置ピン：黒縁＝獲得済み／白縁＝未獲得</span><span id="municipalRepLegend" class="mpin-legend" hidden><b>2</b> 位置非表示の史跡（自治体代表点）・数字は総数・白縁固定。このピンは自治体を示す概略的な代表点です。史跡や役場の正確な所在地を示すものではありません。</span><span class="geo-shape-legend">丸：位置確認済み（旧未分類は従来表示）／三角：概略位置</span><span class="geo-precision-legend-note">住所等から取得した概略位置です。実際の史跡位置と異なる場合があります。</span></div><div id="sengokuBody" hidden><p class="sengoku-empty">史跡がある市区町村（政令指定都市は行政区）を訪れると、公開対象のカードを獲得できます。人物別に年代順の足跡をたどれます。未発見の内容は秘密です。</p><div class="sengoku-actions"><input id="sengokuSearch" type="search" placeholder="人物を検索"></div><div id="sengokuList" class="sengoku-grid"></div><div id="sengokuDetail" class="sengoku-detail"></div></div></section><section class="regional-panel" id="regionalPanel"><div class="regional-head"><h2>地域図鑑</h2><button type="button" class="alt" aria-expanded="false">地域図鑑を開く</button></div><p data-status aria-live="polite">地域図鑑を読み込み中…</p><div data-body hidden></div></section><dialog id="regionalDialog" class="regional-dialog" aria-label="地域図鑑の記事"></dialog><div id="sengokuToast" class="sengoku-toast" role="status" aria-live="polite" hidden></div><div class="panels"><div class="tools record-tools" aria-label="記録操作"><label class="file" for="jsonFile">📥 タイムラインを取り込む</label><input id="jsonFile" type="file" accept=".json,application/json"><button id="locate">📍 現在地を登録</button><button class="alt" id="save">💾 バックアップ</button><button class="alt" id="restore">📂 復元</button><input type="file" id="restoreFile" accept=".json" hidden></div><section class="panel"><h3>🧭 記録・使い方</h3><div id="summary"><p>Googleマップの「タイムライン データをエクスポート」で保存した <code>location-history.json</code> を選択してください。</p></div></section></div><details class="settings" id="settings"><summary>⚙️ 設定</summary><div class="settings-body"><section class="home-base-settings" aria-label="本拠地設定"><h3>本拠地</h3><p class="small-note">都道府県・市区町村の順に選び、保存してください。訪問記録やカードは変更されません。</p><div class="home-base-fields"><label for="homePrefecture">都道府県<select id="homePrefecture"><option value="">都道府県を選択</option></select></label><label for="homeMunicipality">市区町村・行政区<select id="homeMunicipality" disabled><option value="">市区町村・行政区を選択</option></select></label></div><button id="saveHomeBase" type="button">本拠地を保存</button><p id="homeBaseState" class="small-note" role="status" aria-live="polite">未設定</p></section><label class="settings-toggle"><input id="areaAddMode" type="checkbox">エリア追加モード（地図で登録／解除）</label><p class="small-note">初期設定はオフです。オンの間だけ地図からエリアを登録／解除できます。</p><section class="map-color-settings" aria-label="地域の色分け設定"><label class="settings-toggle"><input id="manualMapColors" type="checkbox">地域ごとの色を手動で調整する</label><p class="small-note">制覇済みの地域は6色で表示します。市区町村モードでは同じ都道府県を同色に、全国詳細・町田／相模原では同じ市区町村を同色にします。未制覇エリアはすべて薄いグレーです。地図の地域を選ぶと色を変更でき、市区町村モードでの変更は都道府県全体に適用されます。</p><div id="mapColorEditor" hidden><strong id="selectedMapRegion">地域を選択してください</strong><label for="mapRegionColor">選択地域の色（制覇済み表示）</label><select id="mapRegionColor" aria-label="選択地域の色"><option value="auto">自動配色に戻す</option></select><p class="small-note">隣接する配色単位には同じ色を設定できません。配色は訪問履歴とは別に保存されます。</p></div></section><p>保存された制覇記録の管理を行います。削除すると手動登録とタイムラインから取り込んだ制覇記録が消えます。カードと獲得済み称号は保持します。必要なら先に「バックアップ」で保存してください。</p><p><button type="button" class="alt" id="beforeRestore">復元・削除前の控えを保存</button> <button type="button" class="alt" id="rescueStorage">保存データ救出</button></p><div class="settings-danger"><button class="warn" id="clear" type="button">制覇記録を削除</button></div></div></details><div class="foot"><details id="suizen-sources"><summary>古今伝授の間の概略位置と出典</summary>株式会社情報試作室のjageocoder用住所DB（住居表示レベル）を利用しています。辞書2026-04-17版（使用承認 R 8JHs 42）。古今伝授の間は国土交通省「街区レベル位置参照情報」令和6年23.0a（元データID 3、JGD2000）の街区参照点を加工し、WGS84相当として変換せず概略表示しています。建物や入口の正確な位置ではありません。<br><a target="_blank" rel="noopener noreferrer" href="https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi">国土交通省「位置参照情報」を加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html">国土地理院「電子国土基本図住居表示住所」を加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://geolonia.github.io/japanese-addresses/">Geolonia Inc.「Geolonia 住所データ」を加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://www.digital.go.jp/policies/base_registry_address">デジタル庁「アドレス・ベース・レジストリ」を加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://front.geospatial.jp/moj-chizu-xml-readme/">法務省「登記所備付地図データ」をデジタル庁が加工したデータを再加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://jageocoder.info-proto.com/license">Jageocoder 住居表示データベース利用規約</a></details>境界データ：町田市と相模原市の町丁・字は <a href="https://geoshape.ex.nii.ac.jp/ka/resource/13209.html" target="_blank" rel="noopener">CODH/e-Stat（2020年版）</a>（相模原市の3区も同データ）、全国の詳細境界は <a href="https://geoshape.ex.nii.ac.jp/ka/" target="_blank" rel="noopener">CODH/e-Stat（2020年版）</a> を必要な地域ごとに取得。全国の市区町村境界は国土交通省「国土数値情報（行政区域データ）」2025年版を加工した <a href="https://github.com/kyodo-official/japan-choropleth" target="_blank" rel="noopener">共同通信 japan-choropleth</a>（CC BY 4.0）。背景地図：<a href="https://maps.gsi.go.jp/" target="_blank" rel="noopener">国土地理院 地理院タイル（淡色・白地図・標準）</a>。タイムラインのJSONは外部へアップロードせず、このブラウザ内で解析します。地図・境界情報の表示には外部配信サービスへの通信が必要です。ブラウザ保存データは削除されることがあるため、定期的にバックアップしてください。</div></main><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script><script src="./walked-core.js?v=story-migrate-20261212-v1"></script><script src="./publication-runtime.js"></script><script src="./sengoku-v2-core.js?v=three-20261217-99"></script><script src="./sengoku-kana-order.js?v=kana20261206-95"></script><script src="./sengoku/v2/candidate-delta-20261128.js?v=1"></script><script src="./sengoku/v2/related-site-presentation-cv3.js?v=rights20261207-1"></script><script src="./sengoku-card-cleanup.js?v=c20261122-retired-purge"></script><script src="./sengoku-source-links.js?v=source-link-role-20261211-v3"></script><script src="./sengoku-pin-approved-v2.js?v=c20261128-approved18"></script><script src="./sengoku-pin-display.js?v=rev18-20261212-v1"></script><script src="./sengoku-pin-sheet.js?v=geo20261207"></script><script src="./municipal-representative-pins.js?v=source-link-role-20261211-v3"></script><script src="./geo-precision-shape.js?v=geo20261206"></script><script src="./geo-precision-runtime.js?v=geo20261206"></script><script src="./sengoku-chronology.js?v=c20261119"></script><script src="./regional-core.js"></script><script src="./regional-ui.js"></script><script src="./map-coloring.js"></script><script>
+.source-list-101{display:block;margin:.6em 0;line-height:1.55;overflow-wrap:anywhere}
+.source-list-101 summary{cursor:pointer;padding:6px 0;font-weight:600}
+.source-list-101 a{display:block;padding:7px 0;text-decoration:underline}
+</style><link rel="stylesheet" href="./regional.css"><link rel="stylesheet" href="./sengoku-pin-sheet.css?v=c20261122-pc-sheet"><link rel="stylesheet" href="./municipal-representative-pins.css?v=pin-priority-20261208-v1"></head><body><header><div class="app-brand"><img class="app-icon" src="./assets/icon-192.png" width="52" height="52" alt=""><strong>日本見風録</strong></div></header><main><section class="title-profile" aria-label="プロフィール"><div><small>表示中の称号</small><strong id="profileTitle">称号なし</strong><span id="titleProgress">称号の集計表を読み込み中…</span></div><button type="button" class="alt" id="titleToggle" aria-expanded="false">🏅 称号コレクション</button></section><section id="titlePanel" class="title-panel" hidden><h2>称号コレクション</h2><p id="titleSummary"></p><label for="displayTitle">プロフィールの称号</label><select id="displayTitle"><option value="">称号を表示しない</option></select><div class="title-controls"><label for="titleCategory">表示する種類</label><select id="titleCategory"><option value="acquired">獲得済みすべて</option><option value="national">全国出世</option><option value="prefecture">都道府県</option><option value="region">地方</option></select><label for="titlePrefecture">都道府県</label><select id="titlePrefecture"></select></div><p class="small-note">再訪・町丁目の重複は数えません。獲得済み称号は保持します。過去の訪問による称号は初回判定日時を獲得日時として記録します。</p><div id="titleList" class="title-grid"></div><details><summary>対象地域と呼称について</summary><p id="titlePolicy" class="small-note"></p></details></section><div id="titleToast" class="title-toast" role="status" aria-live="polite" hidden><span></span><button type="button" id="closeTitleToast" aria-label="称号通知を閉じる">閉じる</button></div><p id="dashboardContext" class="dashboard-context" role="status" aria-live="polite">集計用マスターを確認中…</p><section class="stats" aria-label="地図モード別の制覇状況"><div class="stat"><b id="cnt">—</b><small id="cntLabel">対象総数</small></div><div class="stat"><b id="rate">—</b><small id="rateLabel">制覇率</small></div><div class="stat"><b id="pref">—</b><small id="prefLabel">制覇数</small></div></section><nav class="filters" aria-label="地図の表示フィルタ"><button class="filter" data-mode="prefecture">都道府県</button><button class="filter" data-mode="municipal">市区町村</button><button class="filter" data-mode="nationwideDetail">全国詳細</button><button class="filter active" data-mode="nearby">町田・相模原</button></nav><div class="hint" id="modehint">未制覇エリアはすべて薄いグレー、制覇済みエリアは6色で表示します。全国詳細と記録を共有し、称号は市区町村・行政区ごとに1回数えます。</div><input id="boundaryFile" type="file" accept=".geojson,.topojson,.json" hidden><div id="areaAddIndicator" class="notice" role="status" aria-live="polite" hidden>エリア追加モードが有効です。誤登録に注意してください。</div><div class="notice" id="status" aria-live="polite">境界データを読み込みます。地図タップで登録するには設定からエリア追加モードをオンにしてください。</div><div class="mapwrap"><div id="map"></div><div class="map-display-controls"><label for="mapBaseMode">背景</label><select id="mapBaseMode" aria-label="地図の背景"><option value="pale">淡色</option><option value="blank">白地図</option><option value="standard">標準</option></select></div><button class="map-center" type="button" id="centerMap" title="現在地を表示（制覇登録はしません）">⌖ 現在地へ</button><div id="detailBadge" class="detail-badge" hidden></div><div id="regionlegend" style="position:absolute;left:12px;bottom:14px;z-index:450;background:#fffffff2;padding:8px 11px;border-radius:9px;font-size:12px;box-shadow:0 2px 8px #0002;pointer-events:none"><span style="color:#5A9BD5">●</span><span style="color:#62B28C">●</span><span style="color:#E5A45F">●</span><span style="color:#9D8BCB">●</span><span style="color:#D88DA8">●</span><span style="color:#56B7B3">●</span> 制覇済み（6色）　<span style="color:#e5e7eb;text-shadow:0 0 1px #405663">●</span> 未制覇（薄いグレー）</div><div id="loading">地図データを読み込み中…</div></div><nav class="collection-mode-switch" aria-label="図鑑の表示モード"><button type="button" class="active" data-collection-mode="regional" aria-pressed="true">地域図鑑</button><button type="button" data-collection-mode="sengoku" aria-pressed="false">戦国時代</button></nav><section class="sengoku-panel" id="sengokuPanel" hidden><div class="sengoku-head"><h2>🏯 戦国時代モード</h2><span id="sengokuCount" class="history-count">人物データを確認中…</span><button class="alt" type="button" id="sengokuToggle">モードを開く</button></div><div id="sengokuQuality" class="sengoku-empty" style="margin-top:8px">史料確認状況を読み込み中…</div><p id="sengokuSelectedName" class="sengoku-selection" role="status" aria-live="polite">選択中：なし（全人物の史跡ピン）</p><div class="sengoku-pin-legend" aria-label="公開史跡の見学状況"><span><b class="pin-green">●</b> 緑：通常見学可能</span><span><b class="pin-yellow">●</b> 黄：注意あり</span><span><b class="pin-red">●</b> 赤：危険・立入制限あり</span><span>史跡位置ピン：黒縁＝獲得済み／白縁＝未獲得</span><span id="municipalRepLegend" class="mpin-legend" hidden><b>2</b> 位置非表示の史跡（自治体代表点）・数字は総数・白縁固定。このピンは自治体を示す概略的な代表点です。史跡や役場の正確な所在地を示すものではありません。</span><span class="geo-shape-legend">丸：位置確認済み（旧未分類は従来表示）／三角：概略位置</span><span class="geo-precision-legend-note">住所等から取得した概略位置です。実際の史跡位置と異なる場合があります。</span></div><div id="sengokuBody" hidden><p class="sengoku-empty">史跡がある市区町村（政令指定都市は行政区）を訪れると、公開対象のカードを獲得できます。人物別に年代順の足跡をたどれます。未発見の内容は秘密です。</p><div class="sengoku-actions"><input id="sengokuSearch" type="search" placeholder="人物を検索"></div><div id="sengokuList" class="sengoku-grid"></div><div id="sengokuDetail" class="sengoku-detail"></div></div></section><section class="regional-panel" id="regionalPanel"><div class="regional-head"><h2>地域図鑑</h2><button type="button" class="alt" aria-expanded="false">地域図鑑を開く</button></div><p data-status aria-live="polite">地域図鑑を読み込み中…</p><div data-body hidden></div></section><dialog id="regionalDialog" class="regional-dialog" aria-label="地域図鑑の記事"></dialog><div id="sengokuToast" class="sengoku-toast" role="status" aria-live="polite" hidden></div><div class="panels"><div class="tools record-tools" aria-label="記録操作"><label class="file" for="jsonFile">📥 タイムラインを取り込む</label><input id="jsonFile" type="file" accept=".json,application/json"><button id="locate">📍 現在地を登録</button><button class="alt" id="save">💾 バックアップ</button><button class="alt" id="restore">📂 復元</button><input type="file" id="restoreFile" accept=".json" hidden></div><section class="panel"><h3>🧭 記録・使い方</h3><div id="summary"><p>Googleマップの「タイムライン データをエクスポート」で保存した <code>location-history.json</code> を選択してください。</p></div></section></div><details class="settings" id="settings"><summary>⚙️ 設定</summary><div class="settings-body"><section class="home-base-settings" aria-label="本拠地設定"><h3>本拠地</h3><p class="small-note">都道府県・市区町村の順に選び、保存してください。訪問記録やカードは変更されません。</p><div class="home-base-fields"><label for="homePrefecture">都道府県<select id="homePrefecture"><option value="">都道府県を選択</option></select></label><label for="homeMunicipality">市区町村・行政区<select id="homeMunicipality" disabled><option value="">市区町村・行政区を選択</option></select></label></div><button id="saveHomeBase" type="button">本拠地を保存</button><p id="homeBaseState" class="small-note" role="status" aria-live="polite">未設定</p></section><label class="settings-toggle"><input id="areaAddMode" type="checkbox">エリア追加モード（地図で登録／解除）</label><p class="small-note">初期設定はオフです。オンの間だけ地図からエリアを登録／解除できます。</p><section class="map-color-settings" aria-label="地域の色分け設定"><label class="settings-toggle"><input id="manualMapColors" type="checkbox">地域ごとの色を手動で調整する</label><p class="small-note">制覇済みの地域は6色で表示します。市区町村モードでは同じ都道府県を同色に、全国詳細・町田／相模原では同じ市区町村を同色にします。未制覇エリアはすべて薄いグレーです。地図の地域を選ぶと色を変更でき、市区町村モードでの変更は都道府県全体に適用されます。</p><div id="mapColorEditor" hidden><strong id="selectedMapRegion">地域を選択してください</strong><label for="mapRegionColor">選択地域の色（制覇済み表示）</label><select id="mapRegionColor" aria-label="選択地域の色"><option value="auto">自動配色に戻す</option></select><p class="small-note">隣接する配色単位には同じ色を設定できません。配色は訪問履歴とは別に保存されます。</p></div></section><p>保存された制覇記録の管理を行います。削除すると手動登録とタイムラインから取り込んだ制覇記録が消えます。カードと獲得済み称号は保持します。必要なら先に「バックアップ」で保存してください。</p><p><button type="button" class="alt" id="beforeRestore">復元・削除前の控えを保存</button> <button type="button" class="alt" id="rescueStorage">保存データ救出</button></p><div class="settings-danger"><button class="warn" id="clear" type="button">制覇記録を削除</button></div></div></details><div class="foot"><details id="suizen-sources"><summary>古今伝授の間の概略位置と出典</summary>株式会社情報試作室のjageocoder用住所DB（住居表示レベル）を利用しています。辞書2026-04-17版（使用承認 R 8JHs 42）。古今伝授の間は国土交通省「街区レベル位置参照情報」令和6年23.0a（元データID 3、JGD2000）の街区参照点を加工し、WGS84相当として変換せず概略表示しています。建物や入口の正確な位置ではありません。<br><a target="_blank" rel="noopener noreferrer" href="https://nlftp.mlit.go.jp/cgi-bin/isj/dls/_choose_method.cgi">国土交通省「位置参照情報」を加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://www.gsi.go.jp/kihonjohochousa/jukyo_jusho.html">国土地理院「電子国土基本図住居表示住所」を加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://geolonia.github.io/japanese-addresses/">Geolonia Inc.「Geolonia 住所データ」を加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://www.digital.go.jp/policies/base_registry_address">デジタル庁「アドレス・ベース・レジストリ」を加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://front.geospatial.jp/moj-chizu-xml-readme/">法務省「登記所備付地図データ」をデジタル庁が加工したデータを再加工</a><br><a target="_blank" rel="noopener noreferrer" href="https://jageocoder.info-proto.com/license">Jageocoder 住居表示データベース利用規約</a></details>境界データ：町田市と相模原市の町丁・字は <a href="https://geoshape.ex.nii.ac.jp/ka/resource/13209.html" target="_blank" rel="noopener">CODH/e-Stat（2020年版）</a>（相模原市の3区も同データ）、全国の詳細境界は <a href="https://geoshape.ex.nii.ac.jp/ka/" target="_blank" rel="noopener">CODH/e-Stat（2020年版）</a> を必要な地域ごとに取得。全国の市区町村境界は国土交通省「国土数値情報（行政区域データ）」2025年版を加工した <a href="https://github.com/kyodo-official/japan-choropleth" target="_blank" rel="noopener">共同通信 japan-choropleth</a>（CC BY 4.0）。背景地図：<a href="https://maps.gsi.go.jp/" target="_blank" rel="noopener">国土地理院 地理院タイル（淡色・白地図・標準）</a>。タイムラインのJSONは外部へアップロードせず、このブラウザ内で解析します。地図・境界情報の表示には外部配信サービスへの通信が必要です。ブラウザ保存データは削除されることがあるため、定期的にバックアップしてください。</div></main><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script><script src="./walked-core.js?v=story-migrate-20261212-v1"></script><script src="./publication-runtime.js"></script><script src="./sengoku-v2-core.js?v=c20261230-101"></script><script src="./sengoku-kana-order.js?v=c20261230-101"></script><script src="./sengoku/v2/candidate-delta-20261128.js?v=1"></script><script src="./sengoku/v2/related-site-presentation-cv3.js?v=rights20261207-1"></script><script src="./sengoku-card-cleanup.js?v=c20261122-retired-purge"></script><script src="./sengoku-source-links.js?v=source-link-role-20261211-v3"></script><script src="./sengoku-pin-approved-v2.js?v=c20261128-approved18"></script><script src="./sengoku-pin-display.js?v=rev18-20261212-v1"></script><script src="./sengoku-pin-sheet.js?v=geo20261207"></script><script src="./municipal-representative-pins.js?v=source-link-role-20261211-v3"></script><script src="./geo-precision-shape.js?v=geo20261206"></script><script src="./geo-precision-runtime.js?v=geo20261206"></script><script src="./sengoku-chronology.js?v=c20261119"></script><script src="./regional-core.js"></script><script src="./regional-ui.js"></script><script src="./map-coloring.js"></script><script>
 'use strict';
  // iOS Safari can ignore the viewport zoom cap; prevent page-only pinch gestures.
  // Keep touch gestures starting inside the map untouched for Leaflet pinch zoom.
@@ -773,8 +776,8 @@ const sengokuPinPane=map.createPane('sengoku-pins');
 sengokuPinPane.style.zIndex='625'; // Below tooltip/popup panes, above polygon and marker panes.
 const sengokuPinRenderer=L.svg({pane:'sengoku-pins'});
 const geoPrecision=GeoPrecisionRuntime.create(L,GeoPrecisionPreview,PublicationRuntime.sha256);
-const geoPrecisionManifest={"schema":"GEO-PRECISION-RELEASE-v1","catalogVersion":"v2-approved-c-20261217-three-99","catalogSHA256":"f9f2dc6da7e9baef5fe3a07d41747b8338b1a5015d0944f3afdcc73e7387685e","entries":[{"siteId":"sg2site-a-ujiteru-hachioji-20261113","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4860,"approvalVersion":"v4","approvalSHA256":"4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059","positionReviewRow":387,"point":[139.256515,35.652617],"reviewEvidenceSHA256":"0587e6e93cc87c3bc931bc91a5c61e447bb439befb61097258856f94541f0fbb"},{"siteId":"sg2site-a-yoshihiro-usui-20261125","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4937,"approvalVersion":"v3","approvalSHA256":"d8a1f52db66b7ccbdbb2f046b58a5edf41d8048d6b4eeceae16fc296b1342001","positionReviewRow":577,"point":[140.178667,35.738782],"reviewEvidenceSHA256":"e6760a64faa29dd7eaaf3b55313af5882f47dbce9fe2c1b05e2570068bde93d8"},{"siteId":"sg2site-iehisa-sadowara","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4972,"approvalVersion":"v4","approvalSHA256":"e3d07794eccfd23fcad2c08267606a96b93087a6f2d2e36b76869cbb8680488d","positionReviewRow":300,"point":[131.425852,32.047864],"reviewEvidenceSHA256":"acd88f60fdfd79f93b4dab7d592b0399474fc73a5ac7b526de8a2cfe24b8d384"},{"siteId":"sg2site-a-joun-iwaya-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4973,"approvalVersion":"v4","approvalSHA256":"3f563080d1cdae7040ac8fdd085edc66e06c62a4d957f9d95d66dd27c807c279","positionReviewRow":321,"point":[130.520297,33.525867],"reviewEvidenceSHA256":"22fc709168e77aaeadd4a256b2f1f8c0cd7aac4fe17d71a6b22a6bd1843ada3f"},{"siteId":"sg2site-a-katsuyori-akechi-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4974,"approvalVersion":"v4","approvalSHA256":"61d38e7d17ce99863b78640ec8ed5ae461fc46efa5e42ebe83e9fa436127631a","positionReviewRow":330,"point":[137.394414,35.303722],"reviewEvidenceSHA256":"2aa14558093a7cd21daea9060afe29b74df27c02463a388d8ce7f574a95a1bb0"},{"siteId":"sg2site-a-katsuyori-shinpu-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4975,"approvalVersion":"v4","approvalSHA256":"b5dd1b5f07c75f04e800aa8eaf0351eb005d6c7c2eccd0202659799e85a1f915","positionReviewRow":331,"point":[138.42524,35.735151],"reviewEvidenceSHA256":"c8dc2b762318a63f23be25db019ca52bd51fe157b5060ce55e9acb4cb6d2b108"},{"siteId":"sg2site-a-katsuyori-keitokuin-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4976,"approvalVersion":"v5","approvalSHA256":"45d427179454523ac6c9e2660365a6c3a1331dafb45bc4be69f3c0e595fe84a7","positionReviewRow":333,"point":[138.803513,35.64085],"reviewEvidenceSHA256":"d2a1cb49a28cf0fe2233e8ef009ebead9161017ad6dd8c616ba770b9f3c2d362"},{"siteId":"sg2site-a-nobutora-daisenji-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4977,"approvalVersion":"v4","approvalSHA256":"5173ab8ab3ef8b9408c2c572a3e1779f5a0edb7b3ab5e55255403c31407ca703","positionReviewRow":337,"point":[138.580048,35.675903],"reviewEvidenceSHA256":"1a13621c6e77cd9dfe04c7ca90b6a785174cbd44979544e0476c572cfca8a094"},{"siteId":"sg2site-a-nobutora-keisenin-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4978,"approvalVersion":"v4","approvalSHA256":"31644e9d369d15e141fc3e4a00bbe250e0df6efae3a7644e6c2d0bb416a44105","positionReviewRow":338,"point":[138.082214,35.830544],"reviewEvidenceSHA256":"3dc059eae084459ada82ded6a2605332997d2ebea0be3c0e098a9b62aac0d6be"},{"siteId":"sg2site-a-hanbei-bodaizan-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4979,"approvalVersion":"v4","approvalSHA256":"d7b1aa4daa84aae20015ec7009a806f5d010e5151d8637f0246f022d5d11fd0a","positionReviewRow":341,"point":[136.483144,35.392805],"reviewEvidenceSHA256":"77179ed5c1d447a3608bf7a86a99c05da58dfb6ca951af38d442bd55344ae0f2"},{"siteId":"sg2site-a-dosetsu-tachibanajo-20261111","classification":"approximate","positionType":"広域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4980,"approvalVersion":"v4","approvalSHA256":"1b8f210c09ef7c0450a83d67eda0bdaa0e2e36b7ce71ca5173bb61300ce02df5","positionReviewRow":346,"point":[130.468084,33.679833],"reviewEvidenceSHA256":"0ad0f112d76e5cabd6e87557ab35a4ffb6f76a54c9d42d798c1264b4602cc9ce"},{"siteId":"sg2site-a-dosetsu-baigakuji-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4981,"approvalVersion":"v5","approvalSHA256":"d56976ea7273513bb11c649c8d6802ea679b13bb77ea2a3e31f5d94bcdbbb396","positionReviewRow":347,"point":[130.471558,33.686947],"reviewEvidenceSHA256":"848e7ceeb6c632f7191ac966863d12a41ac24a4c36b8bbf6b9295cb0d6a11719"},{"siteId":"sg2site-a-muneshige-otsu-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4982,"approvalVersion":"v4","approvalSHA256":"a85f8dad8e31011596393e13a575a39578783a39f5246d12553b6c45aeb659d3","positionReviewRow":350,"point":[135.864026,35.011417],"reviewEvidenceSHA256":"36175fef41f675ccfb64744fd34529ea59334a4a5dacd68e1e07e3ea8baa9397"},{"siteId":"sg2site-a-muneshige-hara-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4983,"approvalVersion":"v4","approvalSHA256":"ca1b7aa706866f3c400f4acef581957e99292a2fcdd26578e90e5ebc5884fcd5","positionReviewRow":354,"point":[130.254196,32.629223],"reviewEvidenceSHA256":"d4ba5f2f0cb0cecd7b60525bc81e76ee22579294ef804506e63948922c519a84"},{"siteId":"sg2site-a-muneshige-fukugonji-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4984,"approvalVersion":"v4","approvalSHA256":"a8f1bb1d86c00dca1eb507b1efd2857b6a8b156efb6b94379482c1a43090cfc0","positionReviewRow":355,"point":[130.405594,33.158405],"reviewEvidenceSHA256":"8b56d55b40b3956013693572b64ab86e8a5c9414bcdee3f9185cc107567c6f42"},{"siteId":"sg2site-a-kazumasu-yadacastle-20261111","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4985,"approvalVersion":"v4","approvalSHA256":"ef456b2950236d67034902e1ac2e6cd2012db9c48db90d8aa32faff7eeb548a1","positionReviewRow":356,"point":[136.67572,35.061234],"reviewEvidenceSHA256":"c113305334fd1fd1e539bcce4ef39d7af33606c74fdf419f9c98903477f11d8b"},{"siteId":"sg2site-a28-murakami-shioda-20261121","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4986,"approvalVersion":"v2","approvalSHA256":"96b0c01816e3d24229d5c51d0a5f1bb14ef67597e85e9acf48af7d3a4b5cd485","positionReviewRow":495,"point":[138.19609,36.339715],"reviewEvidenceSHA256":"796748e12c2b965d6c70eaf48dd5d971e4f6705938c5ba14f23d1ede662521d1"},{"siteId":"sg2site-a28-murakami-nechi-20261121","classification":"approximate","positionType":"広域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4987,"approvalVersion":"v2","approvalSHA256":"e57c91a71ccc607669937a9d0b5dcfb59159ab335c61edd0d7bbc18b0d494067","positionReviewRow":496,"point":[137.869634,36.959569],"reviewEvidenceSHA256":"369da1dd31aabb8f0916e47c73f1fb1b1f8b9a026af4727be62528074b858041"},{"siteId":"sg2site-a30-takanobu-suko-20261121","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4988,"approvalVersion":"v3","approvalSHA256":"b7ae5778c093577964ef5f79deffb6598b3e433476d63e6d1d2c036feb9682c6","positionReviewRow":499,"point":[130.10405,33.179999],"reviewEvidenceSHA256":"de80ca07be6a7006dea2b90cf58f10a06f951e5175f6c0ab8d3e8593a571a73a"},{"siteId":"sg2site-a27-ujitsuna-taisekiji-1537-20261121","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4989,"approvalVersion":"v2","approvalSHA256":"9012022a208faba657b7a12ec50b490edd62dbf4c498c402822db216ce2daa24","positionReviewRow":494,"point":[138.583466,35.281353],"reviewEvidenceSHA256":"42ae7493b785ea4a3379f0861441cfc0dc2a90cb83bbc7e29f1ae1667014a14e"},{"siteId":"sg2site-a-ito-kinpaku-20261130","classification":"approximate","positionType":"街区参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4855,"approvalVersion":"v2","approvalSHA256":"463d1df3b48352a1eec2af8b58a3c46156e5619700ad9924cbaf9ca3ec4605c1","positionReviewRow":652,"point":[131.429236,32.049397],"reviewEvidenceSHA256":"b585581a038cc9f14ddf85d2b182d56befffffb7ea4064c6247fcd803d9e26bd"},{"siteId":"sg2site-a-yusai-suizen-20261129","classification":"approximate","positionType":"街区参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4852,"approvalVersion":"v4","approvalSHA256":"554755bee318260cf05106f03495d36b539489384a70b528256a5ff0aafd2f88","positionReviewRow":641,"point":[130.73563,32.790748],"reviewEvidenceSHA256":"8cbef008a570826a5b1fd8d359f4166a275ca33671c1760f3f48dcb4d014302f"},{"siteId":"sg2site-kanetsugu-untouan","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4933,"approvalVersion":"v4","approvalSHA256":"20476ac11b5e4b5e05e10ebd24d33b96ddd96fe0e374b249407f481b9830e2e7","positionReviewRow":217,"point":[138.89035,37.030965],"reviewEvidenceSHA256":"2d93e7123acc385e9caf8b42c4bfbe00628b1afae6646887ad990b47fe305466"},{"siteId":"sg2site-kenshin-kasugayama","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4934,"approvalVersion":"v4","approvalSHA256":"220c284e1b942e1f2bd5bfc87720dd72bda72d4d2501c36dae50b3be12876c16","positionReviewRow":102,"point":[138.205549,37.146655],"reviewEvidenceSHA256":"759323069b3aa1b978a32a7d449d8e6952c29c6f11c262281e650923f3c17292"},{"siteId":"sg2site-kenshin-sakado","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4935,"approvalVersion":"v4","approvalSHA256":"4fb5101b8212343d740e81fbfeb468f46ba5f81a477db8582963da679f9b69b4","positionReviewRow":106,"point":[138.898428,37.059197],"reviewEvidenceSHA256":"fbab89ecd9ce6fad787825f53df91fb14c0148bf8bcc79954c86e42ab2e43e9f"},{"siteId":"sg2site-masamune-yonezawa","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4936,"approvalVersion":"v4","approvalSHA256":"43be591eadd54181d4da87bb327589280d37519d0ecfd2e48a9af6552cf61587","positionReviewRow":113,"point":[140.105056,37.909274],"reviewEvidenceSHA256":"708447de81833535cd0a611eebd73f79840a6daeafb8ac62cc06d471aaa5abea"},{"siteId":"sg2site-a-hidenaga-takeda-20261206","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4867,"approvalVersion":"v1","approvalSHA256":"0c1b167a523aea66eb8026f02bf5fbff34add8392dd4bf0011d8bcf4eba280a8","positionReviewRow":667,"point":[134.829168,35.300604],"reviewEvidenceSHA256":"5a12f96b71db069f46345ca9aa291a0d66ddb0f420732ee4c3e66c7ffee2ad8b"},{"siteId":"sg2site-a-hidenaga-arikoyama-20261206","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4868,"approvalVersion":"v1","approvalSHA256":"a64cd046a06166fa29d35b15e2d2aaf9afa5d031364e3eb1219b2db4742d790f","positionReviewRow":668,"point":[134.878115,35.455515],"reviewEvidenceSHA256":"31c160be1de4be9c44bb1ae27847346858e52fff9418f9468585c550ff9a001c"},{"siteId":"sg2site-a-hidenaga-ichinomiya-20261206","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4870,"approvalVersion":"v1","approvalSHA256":"8f5917cb1d3f66b74017feebd40e89d0734c67eb717ff1eae6658c16773ffa17","positionReviewRow":670,"point":[134.463233,34.03405],"reviewEvidenceSHA256":"1cb02b98711c7c1694087377f1a824373c54e83704d25b68297b53c2a0e65c0f"},{"siteId":"sg2site-a-hidenaga-shungaku-20261206","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4869,"approvalVersion":"v1","approvalSHA256":"58ec5b104144c6db7179b1d12874da19306b717c11a09c731d84daf7433a76e3","positionReviewRow":672,"point":[135.784149,34.650768],"reviewEvidenceSHA256":"10728dd31e46642914941b783abae60ce0a9faad6f076563b9a9174d9224aa9d"}]};
-const geoPrecisionManifestSHA="eb3848e4fa41508e49efdef1face1aa30415474e9990fd72ec078134fb054466";
+const geoPrecisionManifest={"schema":"GEO-PRECISION-RELEASE-v1","catalogVersion":"v2-approved-c-20261230-101","catalogSHA256":"49ecb88c9ee09870447a16b0f1c8d0f85ea2d0b98b151a819fad68f82494d3bb","entries":[{"siteId":"sg2site-a-ujiteru-hachioji-20261113","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4860,"approvalVersion":"v4","approvalSHA256":"4872b502353c595312673231383f79a8ee7a0891b95cc57be5faa107b4f1f059","positionReviewRow":387,"point":[139.256515,35.652617],"reviewEvidenceSHA256":"0587e6e93cc87c3bc931bc91a5c61e447bb439befb61097258856f94541f0fbb"},{"siteId":"sg2site-a-yoshihiro-usui-20261125","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4937,"approvalVersion":"v3","approvalSHA256":"d8a1f52db66b7ccbdbb2f046b58a5edf41d8048d6b4eeceae16fc296b1342001","positionReviewRow":577,"point":[140.178667,35.738782],"reviewEvidenceSHA256":"e6760a64faa29dd7eaaf3b55313af5882f47dbce9fe2c1b05e2570068bde93d8"},{"siteId":"sg2site-iehisa-sadowara","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4972,"approvalVersion":"v4","approvalSHA256":"e3d07794eccfd23fcad2c08267606a96b93087a6f2d2e36b76869cbb8680488d","positionReviewRow":300,"point":[131.425852,32.047864],"reviewEvidenceSHA256":"acd88f60fdfd79f93b4dab7d592b0399474fc73a5ac7b526de8a2cfe24b8d384"},{"siteId":"sg2site-a-joun-iwaya-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4973,"approvalVersion":"v4","approvalSHA256":"3f563080d1cdae7040ac8fdd085edc66e06c62a4d957f9d95d66dd27c807c279","positionReviewRow":321,"point":[130.520297,33.525867],"reviewEvidenceSHA256":"22fc709168e77aaeadd4a256b2f1f8c0cd7aac4fe17d71a6b22a6bd1843ada3f"},{"siteId":"sg2site-a-katsuyori-akechi-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4974,"approvalVersion":"v4","approvalSHA256":"61d38e7d17ce99863b78640ec8ed5ae461fc46efa5e42ebe83e9fa436127631a","positionReviewRow":330,"point":[137.394414,35.303722],"reviewEvidenceSHA256":"2aa14558093a7cd21daea9060afe29b74df27c02463a388d8ce7f574a95a1bb0"},{"siteId":"sg2site-a-katsuyori-shinpu-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4975,"approvalVersion":"v4","approvalSHA256":"b5dd1b5f07c75f04e800aa8eaf0351eb005d6c7c2eccd0202659799e85a1f915","positionReviewRow":331,"point":[138.42524,35.735151],"reviewEvidenceSHA256":"c8dc2b762318a63f23be25db019ca52bd51fe157b5060ce55e9acb4cb6d2b108"},{"siteId":"sg2site-a-katsuyori-keitokuin-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4976,"approvalVersion":"v5","approvalSHA256":"45d427179454523ac6c9e2660365a6c3a1331dafb45bc4be69f3c0e595fe84a7","positionReviewRow":333,"point":[138.803513,35.64085],"reviewEvidenceSHA256":"d2a1cb49a28cf0fe2233e8ef009ebead9161017ad6dd8c616ba770b9f3c2d362"},{"siteId":"sg2site-a-nobutora-daisenji-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4977,"approvalVersion":"v4","approvalSHA256":"5173ab8ab3ef8b9408c2c572a3e1779f5a0edb7b3ab5e55255403c31407ca703","positionReviewRow":337,"point":[138.580048,35.675903],"reviewEvidenceSHA256":"1a13621c6e77cd9dfe04c7ca90b6a785174cbd44979544e0476c572cfca8a094"},{"siteId":"sg2site-a-nobutora-keisenin-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4978,"approvalVersion":"v4","approvalSHA256":"31644e9d369d15e141fc3e4a00bbe250e0df6efae3a7644e6c2d0bb416a44105","positionReviewRow":338,"point":[138.082214,35.830544],"reviewEvidenceSHA256":"3dc059eae084459ada82ded6a2605332997d2ebea0be3c0e098a9b62aac0d6be"},{"siteId":"sg2site-a-hanbei-bodaizan-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4979,"approvalVersion":"v4","approvalSHA256":"d7b1aa4daa84aae20015ec7009a806f5d010e5151d8637f0246f022d5d11fd0a","positionReviewRow":341,"point":[136.483144,35.392805],"reviewEvidenceSHA256":"77179ed5c1d447a3608bf7a86a99c05da58dfb6ca951af38d442bd55344ae0f2"},{"siteId":"sg2site-a-dosetsu-tachibanajo-20261111","classification":"approximate","positionType":"広域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4980,"approvalVersion":"v4","approvalSHA256":"1b8f210c09ef7c0450a83d67eda0bdaa0e2e36b7ce71ca5173bb61300ce02df5","positionReviewRow":346,"point":[130.468084,33.679833],"reviewEvidenceSHA256":"0ad0f112d76e5cabd6e87557ab35a4ffb6f76a54c9d42d798c1264b4602cc9ce"},{"siteId":"sg2site-a-dosetsu-baigakuji-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4981,"approvalVersion":"v5","approvalSHA256":"d56976ea7273513bb11c649c8d6802ea679b13bb77ea2a3e31f5d94bcdbbb396","positionReviewRow":347,"point":[130.471558,33.686947],"reviewEvidenceSHA256":"848e7ceeb6c632f7191ac966863d12a41ac24a4c36b8bbf6b9295cb0d6a11719"},{"siteId":"sg2site-a-muneshige-otsu-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4982,"approvalVersion":"v4","approvalSHA256":"a85f8dad8e31011596393e13a575a39578783a39f5246d12553b6c45aeb659d3","positionReviewRow":350,"point":[135.864026,35.011417],"reviewEvidenceSHA256":"36175fef41f675ccfb64744fd34529ea59334a4a5dacd68e1e07e3ea8baa9397"},{"siteId":"sg2site-a-muneshige-hara-20261111","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4983,"approvalVersion":"v4","approvalSHA256":"ca1b7aa706866f3c400f4acef581957e99292a2fcdd26578e90e5ebc5884fcd5","positionReviewRow":354,"point":[130.254196,32.629223],"reviewEvidenceSHA256":"d4ba5f2f0cb0cecd7b60525bc81e76ee22579294ef804506e63948922c519a84"},{"siteId":"sg2site-a-muneshige-fukugonji-20261111","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4984,"approvalVersion":"v4","approvalSHA256":"a8f1bb1d86c00dca1eb507b1efd2857b6a8b156efb6b94379482c1a43090cfc0","positionReviewRow":355,"point":[130.405594,33.158405],"reviewEvidenceSHA256":"8b56d55b40b3956013693572b64ab86e8a5c9414bcdee3f9185cc107567c6f42"},{"siteId":"sg2site-a-kazumasu-yadacastle-20261111","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4985,"approvalVersion":"v4","approvalSHA256":"ef456b2950236d67034902e1ac2e6cd2012db9c48db90d8aa32faff7eeb548a1","positionReviewRow":356,"point":[136.67572,35.061234],"reviewEvidenceSHA256":"c113305334fd1fd1e539bcce4ef39d7af33606c74fdf419f9c98903477f11d8b"},{"siteId":"sg2site-a28-murakami-shioda-20261121","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4986,"approvalVersion":"v2","approvalSHA256":"96b0c01816e3d24229d5c51d0a5f1bb14ef67597e85e9acf48af7d3a4b5cd485","positionReviewRow":495,"point":[138.19609,36.339715],"reviewEvidenceSHA256":"796748e12c2b965d6c70eaf48dd5d971e4f6705938c5ba14f23d1ede662521d1"},{"siteId":"sg2site-a28-murakami-nechi-20261121","classification":"approximate","positionType":"広域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4987,"approvalVersion":"v2","approvalSHA256":"e57c91a71ccc607669937a9d0b5dcfb59159ab335c61edd0d7bbc18b0d494067","positionReviewRow":496,"point":[137.869634,36.959569],"reviewEvidenceSHA256":"369da1dd31aabb8f0916e47c73f1fb1b1f8b9a026af4727be62528074b858041"},{"siteId":"sg2site-a30-takanobu-suko-20261121","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4988,"approvalVersion":"v3","approvalSHA256":"b7ae5778c093577964ef5f79deffb6598b3e433476d63e6d1d2c036feb9682c6","positionReviewRow":499,"point":[130.10405,33.179999],"reviewEvidenceSHA256":"de80ca07be6a7006dea2b90cf58f10a06f951e5175f6c0ab8d3e8593a571a73a"},{"siteId":"sg2site-a27-ujitsuna-taisekiji-1537-20261121","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4989,"approvalVersion":"v2","approvalSHA256":"9012022a208faba657b7a12ec50b490edd62dbf4c498c402822db216ce2daa24","positionReviewRow":494,"point":[138.583466,35.281353],"reviewEvidenceSHA256":"42ae7493b785ea4a3379f0861441cfc0dc2a90cb83bbc7e29f1ae1667014a14e"},{"siteId":"sg2site-a-ito-kinpaku-20261130","classification":"approximate","positionType":"街区参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4855,"approvalVersion":"v2","approvalSHA256":"463d1df3b48352a1eec2af8b58a3c46156e5619700ad9924cbaf9ca3ec4605c1","positionReviewRow":652,"point":[131.429236,32.049397],"reviewEvidenceSHA256":"b585581a038cc9f14ddf85d2b182d56befffffb7ea4064c6247fcd803d9e26bd"},{"siteId":"sg2site-a-yusai-suizen-20261129","classification":"approximate","positionType":"街区参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4852,"approvalVersion":"v4","approvalSHA256":"554755bee318260cf05106f03495d36b539489384a70b528256a5ff0aafd2f88","positionReviewRow":641,"point":[130.73563,32.790748],"reviewEvidenceSHA256":"8cbef008a570826a5b1fd8d359f4166a275ca33671c1760f3f48dcb4d014302f"},{"siteId":"sg2site-kanetsugu-untouan","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4933,"approvalVersion":"v4","approvalSHA256":"20476ac11b5e4b5e05e10ebd24d33b96ddd96fe0e374b249407f481b9830e2e7","positionReviewRow":217,"point":[138.89035,37.030965],"reviewEvidenceSHA256":"2d93e7123acc385e9caf8b42c4bfbe00628b1afae6646887ad990b47fe305466"},{"siteId":"sg2site-kenshin-kasugayama","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4934,"approvalVersion":"v4","approvalSHA256":"220c284e1b942e1f2bd5bfc87720dd72bda72d4d2501c36dae50b3be12876c16","positionReviewRow":102,"point":[138.205549,37.146655],"reviewEvidenceSHA256":"759323069b3aa1b978a32a7d449d8e6952c29c6f11c262281e650923f3c17292"},{"siteId":"sg2site-kenshin-sakado","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4935,"approvalVersion":"v4","approvalSHA256":"4fb5101b8212343d740e81fbfeb468f46ba5f81a477db8582963da679f9b69b4","positionReviewRow":106,"point":[138.898428,37.059197],"reviewEvidenceSHA256":"fbab89ecd9ce6fad787825f53df91fb14c0148bf8bcc79954c86e42ab2e43e9f"},{"siteId":"sg2site-masamune-yonezawa","classification":"approximate","positionType":"歴史地名参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4936,"approvalVersion":"v4","approvalSHA256":"43be591eadd54181d4da87bb327589280d37519d0ecfd2e48a9af6552cf61587","positionReviewRow":113,"point":[140.105056,37.909274],"reviewEvidenceSHA256":"708447de81833535cd0a611eebd73f79840a6daeafb8ac62cc06d471aaa5abea"},{"siteId":"sg2site-a-hidenaga-takeda-20261206","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4867,"approvalVersion":"v1","approvalSHA256":"0c1b167a523aea66eb8026f02bf5fbff34add8392dd4bf0011d8bcf4eba280a8","positionReviewRow":667,"point":[134.829168,35.300604],"reviewEvidenceSHA256":"5a12f96b71db069f46345ca9aa291a0d66ddb0f420732ee4c3e66c7ffee2ad8b"},{"siteId":"sg2site-a-hidenaga-arikoyama-20261206","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4868,"approvalVersion":"v1","approvalSHA256":"a64cd046a06166fa29d35b15e2d2aaf9afa5d031364e3eb1219b2db4742d790f","positionReviewRow":668,"point":[134.878115,35.455515],"reviewEvidenceSHA256":"31c160be1de4be9c44bb1ae27847346858e52fff9418f9468585c550ff9a001c"},{"siteId":"sg2site-a-hidenaga-ichinomiya-20261206","classification":"approximate","positionType":"城域参照点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4870,"approvalVersion":"v1","approvalSHA256":"8f5917cb1d3f66b74017feebd40e89d0734c67eb717ff1eae6658c16773ffa17","positionReviewRow":670,"point":[134.463233,34.03405],"reviewEvidenceSHA256":"1cb02b98711c7c1694087377f1a824373c54e83704d25b68297b53c2a0e65c0f"},{"siteId":"sg2site-a-hidenaga-shungaku-20261206","classification":"approximate","positionType":"施設代表点","bDecision":"B合格","userDecision":"公開OK","approvalRow":4869,"approvalVersion":"v1","approvalSHA256":"58ec5b104144c6db7179b1d12874da19306b717c11a09c731d84daf7433a76e3","positionReviewRow":672,"point":[135.784149,34.650768],"reviewEvidenceSHA256":"10728dd31e46642914941b783abae60ce0a9faad6f076563b9a9174d9224aa9d"},{"siteId":"sg2site-a-niwa-omizo-20261130","bDecision":"B合格","userDecision":"公開OK","approvalRow":4850,"approvalVersion":"v3","approvalSHA256":"b589c5ba40d0b980604f3b54cb34d580a94c17ec9054b18d3d43566c1075f1bd","point":[136.01278,35.2925],"reviewEvidenceSHA256":"cdc4d43254cbe306adb09278e795929fbcd0dbd9ea2db9da671404f7f8abe107","positionReviewRow":1602,"classification":"approximate","positionType":"城域参照点"},{"siteId":"sg2site-a-niwa-dodo-20261130","bDecision":"B合格","userDecision":"公開OK","approvalRow":4851,"approvalVersion":"v3","approvalSHA256":"897eb2ca1496d8ebd39981107afedb57076d5a6a75949fb810171517d6abb8fa","point":[137.000444,35.485194],"reviewEvidenceSHA256":"cec4ead1f3a94d60f87f1ecae73669e81a06274d6d3741d74ed224f03a799f83","positionReviewRow":1603,"classification":"approximate","positionType":"城域参照点"},{"siteId":"sg2site-a-niwa-kodama-20261130","bDecision":"B合格","userDecision":"公開OK","approvalRow":4857,"approvalVersion":"v3","approvalSHA256":"50a14b0344e42ff8a16a71f775c64796723eec05f17f22068aad2d6ca138f0be","point":[136.882689,35.19253],"reviewEvidenceSHA256":"2e1a64ee1ece3b61469d363630b3c72c3d65dac76451d945c1d2f6453e9eb1f3","positionReviewRow":1619,"classification":"approximate","positionType":"公表撮影参照点（P1259）"},{"siteId":"sg2site-a-ii-horaiji-20261209","bDecision":"B合格","userDecision":"公開OK","approvalRow":4961,"approvalVersion":"v2","approvalSHA256":"808999ec60f6e9a7c3ec4b3326033da564c11fc42b7f323f34e0a3544b08e02c","point":[137.586195,34.978705],"reviewEvidenceSHA256":"1ec12ff5f2ad04902f106f68ec0fa434e9156e088c1fc9fa82325c1d4e6e49ee","positionReviewRow":2024,"classification":"approximate","positionType":"施設代表点"},{"siteId":"sg2site-a-ii-ryotanji-20261209","bDecision":"B合格","userDecision":"公開OK","approvalRow":4962,"approvalVersion":"v2","approvalSHA256":"8d9b8656ea1f86cfaf91e68285c4188cd9b4ed78926be75ff225cfb310ec636b","point":[137.667953,34.828785],"reviewEvidenceSHA256":"fd497650bae97fb25d9c35cd3cccb0b83e5698671d27f8a3a64df671dbdb3c66","positionReviewRow":2025,"classification":"approximate","positionType":"施設代表点"},{"siteId":"sg2site-a-ii-takasaki-20261209","bDecision":"B合格","userDecision":"公開OK","approvalRow":4963,"approvalVersion":"v2","approvalSHA256":"37202fdc0370519ea8324e704a6ec0e040276539600d55cd2c2d9523ee1c421e","point":[139.00425,36.324109],"reviewEvidenceSHA256":"5ac9baa9d0fc76f251a41875c3defe023f6c14e5fccd8e7d1dd307dc00608d16","positionReviewRow":2026,"classification":"approximate","positionType":"城域参照点"},{"siteId":"sg2site-a-ii-tsukui-20261209","bDecision":"B合格","userDecision":"公開OK","approvalRow":4964,"approvalVersion":"v2","approvalSHA256":"62e857dacfd207a8032f22a173840be07283d74891949c64e31641b7fdb6a66c","point":[139.278755,35.583275],"reviewEvidenceSHA256":"d07dc8bc8f0a826494d47361fe31799cd24d37cede9f28aac927f412fb55e44c","positionReviewRow":2030,"classification":"approximate","positionType":"城域参照点"},{"siteId":"sg2site-a-ii-sekigahara-20261209","bDecision":"B合格","userDecision":"公開OK","approvalRow":4966,"approvalVersion":"v2","approvalSHA256":"130af28783ac54134e5245ad2b96ebd0c0967a32832f1f412ce90ef42501f119","point":[136.468166,35.363821],"reviewEvidenceSHA256":"de8d90b6c661a8490f361fa362c7ebf7e0f9178cca1576d6303a570f6a7ff20d","positionReviewRow":2037,"classification":"approximate","positionType":"公開記念碑・説明板"}]};
+const geoPrecisionManifestSHA="60c838e5e4b801030cf8b50762b551b54c549db85fed4a06d0f3d8ac5edad663";
 const sengokuPinHalos=L.layerGroup().addTo(map);
 const sengokuPins=L.layerGroup().addTo(map);
 // Municipality-wide collection areas with no approved public pin use a gentle, non-interactive SVG overlay.
@@ -834,14 +837,789 @@ function appendReviewedSources(root,site){
  if(group.childElementCount)root.append(group);
  return true;
 }
+/* 非公開のM4表示差分。承認データはそのまま保持し、表示関数に渡すコピーにだけ使用。 */
+function m4View(site) {
+ const expected={
+ "4779": [
+  "sg2site-a-niwa-obama-20261130",
+  "v2",
+  "4c4fa70538d5045f0ec4dec425a87df021e3a0767fa1f5eb0f59ef68eb87bdac"
+ ],
+ "4780": [
+  "sg2site-a-niwa-grave-20261130",
+  "v2",
+  "67d84e852f451534e7d6942cfd11325e446f1d599d68eb2e475990adff2b9bd7"
+ ],
+ "4781": [
+  "sg2site-a-niwa-kaji-20261130",
+  "v2",
+  "7c57e543fb83ae998cb3a718e288aef44d3ed81f76d8168731743a888a3fad01"
+ ],
+ "4782": [
+  "sg2site-a-niwa-saru-20261130",
+  "v2",
+  "570c4b643ff56ac61ed8a5d45955cd983424c1309d2dc09858a1d3ef19ee992d"
+ ],
+ "4783": [
+  "sg2site-a-niwa-kanki-20261130",
+  "v2",
+  "d35e957544ecf6718e4399e9f1c394072475d3c11c4ba94456acca1146e06b8d"
+ ],
+ "4789": [
+  "sg2site-a-niwa-mitsu-20261130",
+  "v3",
+  "51f69abcb481abe67670d9e4debe3d48a32eed7eeb01a5f8f36b13754d836eee"
+ ],
+ "4850": [
+  "sg2site-a-niwa-omizo-20261130",
+  "v3",
+  "e54acdbd34538b69235ac1fb1b0843331359cafa936d0387d3634eae2e142b31"
+ ],
+ "4851": [
+  "sg2site-a-niwa-dodo-20261130",
+  "v3",
+  "6d6449e38dcc5dd3b156cf55569c974978bca4b01574189cfd822359a180c2b5"
+ ],
+ "4857": [
+  "sg2site-a-niwa-kodama-20261130",
+  "v3",
+  "afe3c3da28d8fab4e8b65c4ba3d23cfeb65843870ac93c1e65a475bbef9ae5dc"
+ ],
+ "4961": [
+  "sg2site-a-ii-horaiji-20261209",
+  "v2",
+  "724eebf4979467781bbe2bf6262582a1af6a5be67f873c18a65f194a644148aa"
+ ],
+ "4962": [
+  "sg2site-a-ii-ryotanji-20261209",
+  "v2",
+  "a6c91a96991db4c1f845ed26c253a81263c42f780fcb2512d43d3f582bb80c24"
+ ],
+ "4963": [
+  "sg2site-a-ii-takasaki-20261209",
+  "v2",
+  "d88f4167cf603bd034642b19a14a6a5fe7c5c2d6037201aaf454c95beb477ef3"
+ ],
+ "4964": [
+  "sg2site-a-ii-tsukui-20261209",
+  "v2",
+  "dd995ef050b3bea695689de8a7655a85a3acc4e7f5e4e93d422d4485f61dc471"
+ ],
+ "4966": [
+  "sg2site-a-ii-sekigahara-20261209",
+  "v2",
+  "b9690096811c220a5c1e0e84ad7f9c60f531e9d3d7119e6b7b488afc45c30326"
+ ]
+};
+ const row=site.approval?.sheetRow, ref=expected[row];
+ if (!Object.hasOwn(expected,row)) return site;
+ const raw=site.pinReview?.restriction;
+ if(site.siteId!==ref[0]||site.approval.version!==ref[1]||!raw||PublicationRuntime.sha256(raw)!==ref[2])throw Error('M4 pin binding mismatch '+row);
+ const stop=raw.indexOf('100m接近は不要。');
+ if(stop<1||!site.pinReview.approvedE.includes(raw))throw Error('M4 pin approval mismatch');
+ let restriction=raw.slice(0,stop+'100m接近は不要。'.length);
+ if(row===4962)restriction+='\n'+raw.split('\n').at(-1);
+ if(row===4966)restriction+='\n通常経歴獲得は追加しない。';
+ if(/sg2|④|B合格|管理判断/.test(restriction)) throw Error('M4 pin text needs review');
+ return {...site,pinReview:{...site.pinReview,restriction}};
+}
+
+// ⑥4995の承認済み市区町村だけを人物選択時のピンなし対象に加える。
+// 座標、収集状態、経歴とのリンク、代表点の表示許可は生成しない。
+function m4UnpinnedCodes(catalog,personId,existing) {
+ const next=new Set(existing);
+ if(personId!=='sg-df4ede094a85') return next;
+ const s=catalog.sites.get('sg2site-a-ii-grave-20261209');
+ if(!s) return next;
+ if(s.approval?.sheetRow!==4995 || s.approval.version!=='v2' ||
+    s.approval.user!=='公開OK' || s.approval.personId!==personId ||
+    s.publicPin!==false || s.point!==null || s.precision!=='none' ||
+    s.codes?.length!==1 || s.codes[0]!=='25202')throw Error('M4 grave scope changed');
+ next.add(s.codes[0]);
+ return next;
+}
+
+// 101名版の追加20件。⑥承認行・版・本文・出典の組合せが一致したときだけ表示。
+const extraReferences101={
+ "4779": [
+  "sg-6f62edf23a38",
+  "v2",
+  "208fffb23705e2c84e8c9df3208483ce6766c45a44c1a167683d87811069efdc",
+  "aff378e1885bb11ca52194a9c81aaade66ffc7f61feb132ad880bd6a5a960ee1",
+  [
+   [
+    "https://www1.city.obama.fukui.jp/kanko-bunka/jisha-shiseki/75.html",
+    "小浜市"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-02-03-01.htm",
+    "福井県文書館"
+   ]
+  ]
+ ],
+ "4780": [
+  "sg-6f62edf23a38",
+  "v2",
+  "39c45ab8e0fa669f3da36c539badffaf9a59dd60f788177c4e1ac1ac2fa316ae",
+  "d765878a6f16ac6ff8de8806c2ff001d2777afc5c52756c8a851946c42297530",
+  [
+   [
+    "https://fuku-iro.jp/spot/detail_10207.html",
+    "福井市公式観光サイト 福いろ"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-03-01-02.htm",
+    "福井県文書館"
+   ]
+  ]
+ ],
+ "4781": [
+  "sg-6f62edf23a38",
+  "v2",
+  "fc60043cfd4b5d6019af42456f43eed19e0c41cf0448be1826f0750f0ccedad7",
+  "1e4c7a23fd707ce220c30edccdc04458e0d19e1871bdb21618c3a88d0609e9c0",
+  [
+   [
+    "https://www.town.tomika.gifu.jp/docs/243.html",
+    "富加町"
+   ],
+   [
+    "https://ja.wikisource.org/wiki/信長公記",
+    "Wikisource／国立国会図書館底本"
+   ]
+  ]
+ ],
+ "4782": [
+  "sg-6f62edf23a38",
+  "v2",
+  "9db18dc16beca612efefc173ce25d48c8877bd2e2bdb1c4f4b118ccce7206993",
+  "3caad02b250b4b60a156a5cc831cbcf84a4981337b1e72f9cf32b7754e47594f",
+  [
+   [
+    "https://www.town.sakahogi.gifu.jp/sightseeing/cultural-property13/",
+    "坂祝町"
+   ],
+   [
+    "https://ja.wikisource.org/wiki/信長公記",
+    "Wikisource／国立国会図書館底本"
+   ]
+  ]
+ ],
+ "4783": [
+  "sg-6f62edf23a38",
+  "v2",
+  "438b6d39dafa1baa0443ebc945514d373861e3f1671cbb64e71b81b1409c56ac",
+  "d152d7727e9a821d6acf91edd0636b251827893c22778b594d7f465d2c48fec5",
+  [
+   [
+    "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/kikakubukohoka/kouhou/kohokakogawa/kohokakogawabakkunanba/heisei25nen/text25/1414377011411.html",
+    "加古川市"
+   ],
+   [
+    "https://kako-navi.jp/spot/18980.html",
+    "加古川観光協会"
+   ],
+   [
+    "https://ja.wikisource.org/wiki/信長公記",
+    "Wikisource／国立国会図書館底本"
+   ]
+  ]
+ ],
+ "4789": [
+  "sg-6f62edf23a38",
+  "v3",
+  "13c09015f83ed2d3c3e4f2dc0ba81a5f6fa7b9aaacd26b3f154e78c27d638d51",
+  "dc626aa115fc5303237c43099a5f19c6ede3570c52ffd385ba818b09a24251cf",
+  [
+   [
+    "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000098194",
+    "滋賀県立図書館／国立国会図書館レファレンス協同DB"
+   ],
+   [
+    "https://ja.wikisource.org/wiki/信長公記",
+    "Wikisource／国立国会図書館底本"
+   ],
+   [
+    "https://www.higashiomi.net/media/asobu/a487",
+    "東近江市観光サイト／東近江トレイル実行委員会"
+   ],
+   [
+    "https://shiroexpo-shiga.jp/column/no64/",
+    "滋賀県文化財保護課執筆（お城EXPO滋賀・びわ湖）"
+   ]
+  ]
+ ],
+ "4850": [
+  "sg-6f62edf23a38",
+  "v3",
+  "b589c5ba40d0b980604f3b54cb34d580a94c17ec9054b18d3d43566c1075f1bd",
+  "6b24368c1abba403b3991f7893349ae7d0a87d379e312dd6fa2b8cc236394e8e",
+  [
+   [
+    "https://www.city.takashima.lg.jp/soshiki/bunkasports/bunkazaika/1/1/665.html",
+    "高島市"
+   ],
+   [
+    "https://rekihaku.otsu.shiga.jp/news/kaou_wallpaper.html",
+    "大津市歴史博物館"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-02-04-02.htm",
+    "福井県文書館"
+   ],
+   [
+    "https://www.pref.shiga.lg.jp/file/attachment/5161509.pdf",
+    "滋賀県教育委員会"
+   ],
+   [
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "位置情報の利用条件（CC BY-SA 4.0）"
+   ]
+  ]
+ ],
+ "4851": [
+  "sg-6f62edf23a38",
+  "v3",
+  "897eb2ca1496d8ebd39981107afedb57076d5a6a75949fb810171517d6abb8fa",
+  "8fb66924c7eb981ec982b523f5e591b125e6bfb5a858bc04ba50cdd6f3ced1ec",
+  [
+   [
+    "https://www.town.tomika.gifu.jp/docs/243.html",
+    "富加町"
+   ],
+   [
+    "https://ja.wikisource.org/wiki/信長公記",
+    "Wikisource／国立国会図書館底本"
+   ],
+   [
+    "https://www.city.minokamo.lg.jp/uploaded/life/14525_23124_misc.pdf",
+    "美濃加茂市"
+   ],
+   [
+    "https://herica.net/detail/card/231/",
+    "文化遺産カード・富加町郷土資料館配布"
+   ],
+   [
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "位置情報の利用条件（CC BY-SA 4.0）"
+   ]
+  ]
+ ],
+ "4857": [
+  "sg-6f62edf23a38",
+  "v3",
+  "50a14b0344e42ff8a16a71f775c64796723eec05f17f22068aad2d6ca138f0be",
+  "cd756124e9ad0c09918628d1f417a908ea8e4e62c9f23594ab34607dee9cabb0",
+  [
+   [
+    "https://kotobank.jp/word/%E4%B8%B9%E7%BE%BD%E9%95%B7%E7%A7%80-17349",
+    "小学館・平凡社等／コトバンク"
+   ],
+   [
+    "https://www.hb.pei.jp/shiro/owari/niwa-nagahide-yashiki/",
+    "城郭放浪記"
+   ],
+   [
+    "https://12098948.hatenablog.com/entry/2026/10/17/231000",
+    "個人公開訪問記録"
+   ],
+   [
+    "https://www.pref.fukushima.lg.jp/sec/01440a/rekishi-kako.html",
+    "福島県名古屋事務所"
+   ],
+   [
+    "https://www.post.japanpost.jp/enjoy/culture/stamp/fuke/detail.php?id=9357",
+    "日本郵便"
+   ]
+  ]
+ ],
+ "4961": [
+  "sg-df4ede094a85",
+  "v2",
+  "808999ec60f6e9a7c3ec4b3326033da564c11fc42b7f323f34e0a3544b08e02c",
+  "28d64d1bb21150c11c15af051aec3c8499de48df50244076ce073042987b95e6",
+  [
+   [
+    "https://www.city.shinshiro.lg.jp/kanko/hito/iinoya.html",
+    "新城市"
+   ],
+   [
+    "https://www.ebisukosyo.co.jp/docs/pdf/%E8%A9%A6%E3%81%97%E8%AA%AD%E3%81%BF/%E4%BA%95%E4%BC%8A%E7%9B%B4%E6%94%BF.pdf",
+    "戎光祥出版"
+   ],
+   [
+    "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/parking/park.html",
+    "通行規制情報（新城市）"
+   ]
+  ]
+ ],
+ "4962": [
+  "sg-df4ede094a85",
+  "v2",
+  "8d9b8656ea1f86cfaf91e68285c4188cd9b4ed78926be75ff225cfb310ec636b",
+  "b1be87415c2e02169e81968f6154f287a5afd2acb7c78d0783545f11615f85e7",
+  [
+   [
+    "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shitei/inasa/inasa/garan.html",
+    "浜松市"
+   ],
+   [
+    "https://www.ryotanji.com/",
+    "龍潭寺"
+   ],
+   [
+    "https://adeac.jp/hamamatsu-city/texthtml/d300060/mp003160-200010/ht000010",
+    "浜松市／ADEAC"
+   ],
+   [
+    "https://ryotanji.com/annai/index.html",
+    "拝観案内（龍潭寺）"
+   ]
+  ]
+ ],
+ "4963": [
+  "sg-df4ede094a85",
+  "v2",
+  "37202fdc0370519ea8324e704a6ec0e040276539600d55cd2c2d9523ee1c421e",
+  "e634b01e3143111baba0bee7fe0b27b9ca15caf848de149872c030dd80867b2d",
+  [
+   [
+    "https://www.city.takasaki.gunma.jp/site/cultural-assets/3512.html",
+    "高崎市"
+   ],
+   [
+    "https://www.city.takasaki.gunma.jp/site/cultural-assets/6450.html",
+    "高崎市文化財保護課"
+   ]
+  ]
+ ],
+ "4964": [
+  "sg-df4ede094a85",
+  "v2",
+  "62e857dacfd207a8032f22a173840be07283d74891949c64e31641b7fdb6a66c",
+  "872bea18f889e3c6ebc46342faf3661d5ff6ecb51181bee11e3875c9a10449d8",
+  [
+   [
+    "https://www.pref.kanagawa.jp/documents/8040/888304.pdf",
+    "かながわ考古学財団・相良英樹／神奈川県公開"
+   ],
+   [
+    "https://www.city.sagamihara.kanagawa.jp/kankou/bunka/1022295/bunkazai/1010097.html",
+    "相模原市"
+   ],
+   [
+    "https://www.pref.kanagawa.jp/docs/tu5/cnt/f6599/p19715.html",
+    "神奈川県"
+   ],
+   [
+    "https://www.pref.kanagawa.jp/docs/f4y/02yama/kouen_kouenhodou/005.html",
+    "登山道通行情報（神奈川県）"
+   ]
+  ]
+ ],
+ "4966": [
+  "sg-df4ede094a85",
+  "v2",
+  "130af28783ac54134e5245ad2b96ebd0c0967a32832f1f412ce90ef42501f119",
+  "a90832e6582a5f79ff568b74115d4126a54baf581179614da9055edadb794d3e",
+  [
+   [
+    "https://www.sekigahara1600.com/spot/matsudaira-ii-jinato.html",
+    "関ケ原町観光協会"
+   ],
+   [
+    "https://www.kankou-gifu.jp/spot/detail_6725.html",
+    "岐阜県観光連盟"
+   ],
+   [
+    "https://hikone-castle-museum.jp/history/index.php",
+    "彦根城博物館"
+   ],
+   [
+    "https://creativecommons.org/licenses/by/3.0/deed.ja",
+    "位置情報の利用条件（CC BY 3.0）"
+   ]
+  ]
+ ],
+ "4971": [
+  "sg-df4ede094a85",
+  "v2",
+  "75621d438b66f9b9d6e952b25b34ce6d9e6787745f68050f66afc22dafb10579",
+  "84083c52e992beba30f18b37f6e15f4612dc1cd9605e0618ccab5951091de29d",
+  [
+   [
+    "https://hikone-castle-museum.jp/history/index.php",
+    "彦根城博物館"
+   ],
+   [
+    "https://japanknowledge.com/introduction/keyword.html?i=550",
+    "平凡社『世界大百科事典』／ジャパンナレッジ"
+   ],
+   [
+    "https://www.ebisukosyo.co.jp/docs/pdf/%E8%A9%A6%E3%81%97%E8%AA%AD%E3%81%BF/%E4%BA%95%E4%BC%8A%E7%9B%B4%E6%94%BF.pdf",
+    "戎光祥出版"
+   ]
+  ]
+ ],
+ "4995": [
+  "sg-df4ede094a85",
+  "v2",
+  "7446423df9933fc6df72bb3acdbb9b0dff810570ee139ae4f697e1fcd31064e1",
+  "2023ef2eaeecd6deb8803b44db2eda5f6faff7fc874b0a68037ecb23c065b306",
+  [
+   [
+    "https://kunishitei.bunka.go.jp/bsys/maindetails/401/00003570",
+    "文化庁・国指定文化財等データベース"
+   ],
+   [
+    "https://hikone-castle-museum.jp/history/index.php",
+    "彦根城博物館"
+   ],
+   [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4668.html",
+    "彦根市"
+   ],
+   [
+    "https://www.city.hikone.lg.jp/material/files/group/4/48_iike_bosyo.pdf",
+    "彦根市教育委員会"
+   ]
+  ]
+ ],
+ "4758": [
+  "sg-6f62edf23a38",
+  "v1",
+  "6e4676bec7cfe92025bf1a64b60cb91ce41e7aa49403f1614ec6a225ef9b8213",
+  "efa4bc0238a639abac4a1c628023d49996ffa94cfda0b49d700aed6a836af51e",
+  [
+   [
+    "https://id.ndl.go.jp/auth/ndlna/001249850",
+    "国立国会図書館"
+   ],
+   [
+    "https://kotobank.jp/word/%E4%B8%B9%E7%BE%BD%E9%95%B7%E7%A7%80-17349",
+    "小学館・平凡社等／コトバンク"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-02-03-01.htm",
+    "福井県文書館"
+   ],
+   [
+    "https://rekihaku.otsu.shiga.jp/news/kaou_wallpaper.html",
+    "大津市歴史博物館"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-03-01-01.htm",
+    "福井県文書館"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/08/m-exhbt/20191220AM/20191220AM.html",
+    "福井県文書館"
+   ],
+   [
+    "https://ja.wikisource.org/wiki/信長公記",
+    "Wikisource／国立国会図書館底本"
+   ]
+  ]
+ ],
+ "4788": [
+  "sg-6f62edf23a38",
+  "v3",
+  "48b0caac6c1213056a42df51ecbd78914e6a8542499d9acf49192eee1a9cd63d",
+  "f37655b02c6947b5c1ab32687b49186021f1a0ac5bd9743da067675c066751f4",
+  [
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-02-03-02.htm",
+    "福井県文書館"
+   ],
+   [
+    "https://kotobank.jp/word/%E4%B8%B9%E7%BE%BD%E9%95%B7%E7%A7%80-17349",
+    "小学館・平凡社等／コトバンク"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/nenpyo/rekishi/chrn24.html",
+    "福井県文書館"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/nenpyo/rekishi/chrn25.html",
+    "福井県文書館"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-03-01-02.htm",
+    "福井県文書館"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/08/m-exhbt/20191220AM/20191220AM.html",
+    "福井県文書館"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-03-01-01.htm",
+    "福井県文書館"
+   ],
+   [
+    "https://fuku-iro.jp/spot/detail_10207.html",
+    "福井市公式観光サイト 福いろ"
+   ],
+   [
+    "https://www.city.hikone.lg.jp/kanko/rekishi/9/6/7608.html",
+    "彦根市"
+   ],
+   [
+    "https://www.hi.u-tokyo.ac.jp/publication/syoho/07/pub_shiryo-11-14.html",
+    "東京大学史料編纂所"
+   ],
+   [
+    "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/kikakubukohoka/kouhou/kohokakogawa/kohokakogawabakkunanba/heisei25nen/text25/1414377011411.html",
+    "加古川市"
+   ],
+   [
+    "https://kako-navi.jp/spot/18980.html",
+    "加古川観光協会"
+   ],
+   [
+    "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/kitanosyou.html",
+    "福井市"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-02-04-02.htm",
+    "福井県文書館"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/tosyo/file/617903.pdf",
+    "佐藤圭／若越郷土研究68巻2号（福井県立図書館公開）"
+   ],
+   [
+    "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000098194",
+    "滋賀県立図書館／国立国会図書館レファレンス協同DB"
+   ],
+   [
+    "https://www.meihaku.jp/sengoku-sword/favoriteswords-niwanagahide/",
+    "名古屋刀剣博物館"
+   ],
+   [
+    "https://id.ndl.go.jp/auth/ndlna/001249850",
+    "国立国会図書館"
+   ],
+   [
+    "https://www.city.nisshin.lg.jp/department/shogai/manabi/6/3096.html",
+    "日進市"
+   ],
+   [
+    "https://www1.city.obama.fukui.jp/kanko-bunka/jisha-shiseki/75.html",
+    "小浜市"
+   ],
+   [
+    "https://rekihaku.otsu.shiga.jp/news/kaou_wallpaper.html",
+    "大津市歴史博物館"
+   ],
+   [
+    "https://www.city.otsu.lg.jp/bz/a/03/16/60747.html",
+    "大津市"
+   ],
+   [
+    "https://www.town.sakahogi.gifu.jp/sightseeing/cultural-property13/",
+    "坂祝町"
+   ],
+   [
+    "https://ja.wikisource.org/wiki/信長公記",
+    "Wikisource／国立国会図書館底本"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-03-02-01.htm",
+    "福井県文書館"
+   ],
+   [
+    "https://www.historyfolio.com/projects/todaiki/e/t1.195",
+    "『史籍雑纂 第二』1912年刊翻刻／Historyfolio"
+   ],
+   [
+    "https://www.town.tomika.gifu.jp/docs/243.html",
+    "富加町"
+   ],
+   [
+    "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-02-02-03-01.htm",
+    "福井県文書館"
+   ],
+   [
+    "https://www.pref.shiga.lg.jp/file/attachment/5161509.pdf",
+    "滋賀県教育委員会"
+   ]
+  ]
+ ],
+ "4940": [
+  "sg-df4ede094a85",
+  "v1",
+  "4df9649a0a41b54af54ceb3ec32217c0e7902c67ccb2943f66fa9c230ba47bd4",
+  "7823aab81cedd944e06949ad585efd53844d11c4db9c689fb1b68be21e1913fe",
+  [
+   [
+    "https://hikone-castle-museum.jp/history/index.php",
+    "彦根城博物館"
+   ],
+   [
+    "https://japanknowledge.com/introduction/keyword.html?i=550",
+    "平凡社『世界大百科事典』／ジャパンナレッジ"
+   ],
+   [
+    "https://www.ebisukosyo.co.jp/docs/pdf/%E8%A9%A6%E3%81%97%E8%AA%AD%E3%81%BF/%E4%BA%95%E4%BC%8A%E7%9B%B4%E6%94%BF.pdf",
+    "戎光祥出版"
+   ],
+   [
+    "https://adeac.jp/hamamatsu-city/texthtml/d200080/mp300060-200010/ht210308",
+    "浜松市／ADEAC"
+   ],
+   [
+    "https://www.city.takasaki.gunma.jp/site/cultural-assets/6450.html",
+    "高崎市文化財保護課"
+   ],
+   [
+    "https://www.city.takasaki.gunma.jp/site/cultural-assets/3512.html",
+    "高崎市"
+   ],
+   [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4668.html",
+    "彦根市"
+   ]
+  ]
+ ],
+ "4996": [
+  "sg-df4ede094a85",
+  "v2",
+  "662c8f35eb33cc1f67e3674f3cdab4ea0200092c6d00ee38ae0a2f6bac59f360",
+  "99c2985e955dbd3d4517e04fd696f938c753caa7320a361cbd5f15621662e969",
+  [
+   [
+    "https://hikone-castle-museum.jp/history/index.php",
+    "彦根城博物館"
+   ],
+   [
+    "https://japanknowledge.com/introduction/keyword.html?i=550",
+    "平凡社『世界大百科事典』／ジャパンナレッジ"
+   ],
+   [
+    "https://www.ebisukosyo.co.jp/docs/pdf/%E8%A9%A6%E3%81%97%E8%AA%AD%E3%81%BF/%E4%BA%95%E4%BC%8A%E7%9B%B4%E6%94%BF.pdf",
+    "戎光祥出版"
+   ],
+   [
+    "https://adeac.jp/hamamatsu-city/texthtml/d300060/mp003160-200010/ht000010",
+    "浜松市／ADEAC"
+   ],
+   [
+    "https://www.city.shinshiro.lg.jp/kanko/hito/iinoya.html",
+    "新城市"
+   ],
+   [
+    "https://www.city.hamamatsu.shizuoka.jp/bunkazai/info/bunkazaijyoho93.html",
+    "浜松市"
+   ],
+   [
+    "https://adeac.jp/hamamatsu-city/texthtml/d200080/mp300060-200010/ht210308",
+    "浜松市／ADEAC"
+   ],
+   [
+    "https://komazawa-u.repo.nii.ac.jp/record/2021998/files/00401727.pdf",
+    "久保田昌希／駒澤大学禅文化歴史博物館"
+   ],
+   [
+    "https://edo-tokyo-museum.or.jp/s-exhibition/naotora-naomasa/",
+    "江戸東京博物館"
+   ],
+   [
+    "https://hikone-castle-museum.jp/collection/1670.html",
+    "彦根城博物館"
+   ],
+   [
+    "https://adeac.jp/hamamatsu-city/texthtml/d200080/mp300060-200010/ht210309",
+    "浜松市／ADEAC"
+   ],
+   [
+    "https://www.archives.go.jp/exhibition/digital/ieyasu/contents2_03/",
+    "国立公文書館"
+   ],
+   [
+    "https://crd.ndl.go.jp/reference/entry/reference/show?id=1000111864",
+    "京都市図書館／国立国会図書館レファレンス協同DB"
+   ],
+   [
+    "https://www.city.takasaki.gunma.jp/site/cultural-assets/6450.html",
+    "高崎市文化財保護課"
+   ],
+   [
+    "https://www.city.ninohe.lg.jp/info/335",
+    "二戸市教育委員会"
+   ],
+   [
+    "https://www.city.takasaki.gunma.jp/site/cultural-assets/2045.html",
+    "高崎市"
+   ],
+   [
+    "https://www.city.takasaki.gunma.jp/site/cultural-assets/3512.html",
+    "高崎市"
+   ],
+   [
+    "https://www.sekigahara1600.com/spot/matsudaira-ii-jinato.html",
+    "関ケ原町観光協会"
+   ],
+   [
+    "https://dcollections.lib.keio.ac.jp/ja/sagara/003-095",
+    "慶應義塾図書館・相良家文書"
+   ],
+   [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4668.html",
+    "彦根市"
+   ],
+   [
+    "https://dcollections.lib.keio.ac.jp/en/sagara/003-098",
+    "慶應義塾図書館・相良家文書"
+   ],
+   [
+    "https://dcollections.lib.keio.ac.jp/ja/sagara/003-107",
+    "慶應義塾大学メディアセンター"
+   ],
+   [
+    "https://kunishitei.bunka.go.jp/bsys/maindetails/401/00003570",
+    "文化庁・国指定文化財等データベース"
+   ],
+   [
+    "https://www.hi.u-tokyo.ac.jp/publication/syoho/25/pub_shiryo-11-19/",
+    "東京大学史料編纂所"
+   ],
+   [
+    "https://www.pref.kanagawa.jp/documents/8040/888304.pdf",
+    "かながわ考古学財団・相良英樹／神奈川県公開"
+   ],
+   [
+    "https://www.city.sagamihara.kanagawa.jp/kankou/bunka/1022295/bunkazai/1010097.html",
+    "相模原市"
+   ]
+  ]
+ ]
+};
+function addReferences101(root,entry,heading){
+ const a=entry?.approval, spec=extraReferences101[a?.sheetRow];
+ if(!Array.isArray(spec)||a.user!=='公開OK'||a.sourceMatch!=='一致'||
+    a.personId!==spec[0]||a.version!==spec[1]||a.sha256!==spec[2]||
+    PublicationRuntime.sha256(JSON.stringify([entry.sourceIds,entry.sourceUrls]))!==spec[3])return;
+ const used=new Set(root.tagName==='SECTION'?[]:[...root.querySelectorAll('a')].map(a=>a.getAttribute('href')));
+ const items=spec[4].filter(([url])=>!used.has(url)&&SengokuSourceLinks.validSourceUrl(url));
+ if(!items.length)return;
+ const box=document.createElement('details'),head=document.createElement('summary');
+ box.className='sengoku-source-links source-list-101';head.textContent=heading+'（'+items.length+'件）';
+ box.append(head);
+ for(const [url,label] of items){
+  const link=document.createElement('a');link.href=url;link.rel='noopener noreferrer';link.target='_blank';
+  link.textContent=label;box.append(link);
+ }
+ root.append(box);
+}
 function sengokuPinPopup(site){
- const root=geoPrecision.addNotice(SengokuPinDisplay.makePopup(site,SengokuV2,document,SengokuPinApprovedV2),site,document);
+ const root=geoPrecision.addNotice(SengokuPinDisplay.makePopup(m4View(site),SengokuV2,document,SengokuPinApprovedV2),site,document);
  if(Object.hasOwn(reviewedSiteSources,site.siteId)){
   for(const a of root.querySelectorAll('a')){
    if(a.getAttribute('href')===site.pinReview.positionEvidenceUrl)a.prepend(document.createTextNode('表示位置の根拠　'));
   }
   appendReviewedSources(root,site);
  }
+ addReferences101(root,site,"史跡資料・利用条件");
  return root;
 }
 
@@ -854,14 +1632,14 @@ const sitePinSheet=SengokuPinSheet.create({document,window,map,
 const municipalRepUI=MunicipalRepresentativePins.create({L,map,document,sheet:{...sitePinSheet,get activeSiteId(){return sitePinSheet.activeSiteId},openContent(opts){
  if(opts.id.startsWith('municipal:detail:')){
   const site=sengokuV2Catalog.sites.get(opts.id.split(':').pop());
-  if(site?.publicPin===false)appendReviewedSources(opts.content,site);
+  if(site?.publicPin===false){appendReviewedSources(opts.content,site);addReferences101(opts.content,site,'史跡資料（位置案内を除く）')}
  }
  return sitePinSheet.openContent(opts);
 }}});
 let municipalRepData=null;
 // Keep null until the exact approved release manifest and catalogue are fixed.
 // A non-null contract must be pinned by the limited release; no prototype fallback.
-const municipalRepRelease={"catalogSHA256":"f9f2dc6da7e9baef5fe3a07d41747b8338b1a5015d0944f3afdcc73e7387685e","manifestSHA256":"602ed10c92b4d7b1e9de24fed60019ad32df0dbeeff226bd3223468e1edbdace","pointsSHA256":"a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d"};
+const municipalRepRelease={"catalogSHA256":"49ecb88c9ee09870447a16b0f1c8d0f85ea2d0b98b151a819fad68f82494d3bb","manifestSHA256":"839d4d6c3f061b5a5e4d0aee141bbe4f5c4045ddcaf3f4da7c135ee453ae4a93","pointsSHA256":"a969290c1cf3c0910f8387b99207e0a92a10b739c11988e4cc4d1aa026bb5c9d"};
 async function loadMunicipalRepData(catalogSHA){
  const catalog=sengokuV2Catalog;
  municipalRepData=null;
@@ -965,7 +1743,7 @@ function unpinnedMunicipalityCodes(personId){
   if(grave?.classification==='墓所特例'&&sengokuV2Catalog.sites.get(grave.relatedSiteId)?.publicPin===true)continue;
   for(const code of placeCodes)codes.add(code);
  }
- return codes;
+ return m4UnpinnedCodes(sengokuV2Catalog,personId,codes);
 }
 function unpinnedMunicipalityFeatures(personId){
  const codes=unpinnedMunicipalityCodes(personId);
@@ -993,12 +1771,7 @@ function refreshSengokuAreaHighlights(){
   style:{color:'#aa6817',weight:3,opacity:.9,fillColor:'#eab94b',fillOpacity:.38}
  }).addTo(sengokuAreaHighlights);
 }
-function sortApprovedPeople(list){
- const extra={"sg-master-1781":"ほそかわゆうさい","sg-334f0ad961e2":"うえすぎかげかつ","sg-0dde8259f8df":"とよとみひでなが"};
- const read=p=>extra[p.id]||SengokuKanaOrder.reading(p);
- const collator=new Intl.Collator('ja',{usage:'sort',sensitivity:'variant'});
- return [...list].sort((a,b)=>read(a)&&read(b)?collator.compare(read(a),read(b))||SengokuKanaOrder.compare(a,b):SengokuKanaOrder.compare(a,b));
-}
+function sortApprovedPeople(list){return SengokuKanaOrder.sorted(list)}
 function renderSengoku(){
  const siteIds=SengokuV2.acquiredSiteIds(sengokuV2Catalog,state.visited,sengokuFound);
  const owned=sengokuPeople.filter(p=>countOwned(p.id)>0);
@@ -1088,6 +1861,7 @@ function showSengokuPerson(person){
   '関連史跡を収集しました。人物紹介は経歴カード獲得後に表示します。';
  if(countOwned(person.id)===0)intro.className='sengoku-v2-locked';
  section.append(intro);
+ if(countOwned(person.id)>0)addReferences101(section,approved.introduction,'人物紹介の出典');
  const chronology=sengokuChronology.get(person.id);
  const chronologicalHistories=typeof SengokuChronology==='undefined'
   ?approvedHistories(person.id).sort((a,b)=>(a.eventYear??9999)-(b.eventYear??9999)||a.historyId.localeCompare(b.historyId))
@@ -1140,6 +1914,13 @@ function showSengokuPerson(person){
    }else content.textContent=history.title+' — '+history.text;
    SengokuSourceLinks.append(content,history.sourceUrls,document,{role:'history',blocked:SengokuSourceLinks.hiddenHistoryUrls(history,sengokuV2Catalog)});
    // RELATED-v1 is a person/history-specific, non-acquisition display.
+   const local=sengokuV2Catalog.localSite(history);
+   if(local){
+    const block=document.createElement('p');block.className='scope';
+    block.textContent=local.name+'（位置非公開） '+local.description;
+    SengokuSourceLinks.append(block,local.sourceUrls,document,{role:'site',blocked:SengokuSourceLinks.hiddenSiteUrls(local)});
+    content.append(block)
+   }
    if(history.relatedDisplay?.ordinaryAcquisition===false){
     const related=document.createElement("p");related.className="small-note sengoku-history-related-display";related.dataset.relatedSiteId=history.relatedDisplay.siteId;
     related.textContent="関連史跡："+history.relatedDisplay.displayText;content.append(related);
@@ -1159,6 +1940,7 @@ function showSengokuPerson(person){
   story.textContent=approved.story.text;
  else{story.className='sengoku-v2-locked';story.textContent=approved.story?'全経歴カードを集めると解放されます。':'完成版ストーリーは公開準備中です。';}
  section.append(story);
+ if(!story.classList.contains('sengoku-v2-locked'))addReferences101(section,approved.story,'ストーリーの出典');
  // Standalone related sites appear after the lifetime and full biography.
  // They are acquired by municipality visit even when there is no ④ history
  // relation, but NEVER increase event-card or biography-unlock counts.
@@ -1256,12 +2038,12 @@ async function loadSengokuChronology(reviewed){
 async function loadSengoku(){
  try{
   const [r,areas]=await Promise.all([
-   fetch('./sengoku/v2/approved-c-20261217-three-99.json',{cache:'no-store'}),
+   fetch('./sengoku/v2/approved-c-20261230-101.json',{cache:'no-store'}),
    fetch('./data/title-registry.json',{cache:'no-cache'})
   ]);
   if(!r.ok||!areas.ok)throw Error('承認済み戦国v2のデータを読み込めません');
   const doc=await r.json(),registry=await areas.json();
-  if(doc.version!=="v2-approved-c-20261217-three-99"||PublicationRuntime.sha256(JSON.stringify(doc))!=="f9f2dc6da7e9baef5fe3a07d41747b8338b1a5015d0944f3afdcc73e7387685e")throw Error('C候補の統合版・ハッシュが一致しません');
+  if(doc.version!=="v2-approved-c-20261230-101"||PublicationRuntime.sha256(JSON.stringify(doc))!=="49ecb88c9ee09870447a16b0f1c8d0f85ea2d0b98b151a819fad68f82494d3bb")throw Error('C候補の統合版・ハッシュが一致しません');
   if(!Array.isArray(registry.areas))throw Error('自治体コード一覧が不正です');
   const baseReviewed=SengokuV2.validate(doc,new Set(registry.areas.map(a=>a.code)),PublicationRuntime.sha256);
   // Invalid or missing UI-only classification must not block the base catalogue,

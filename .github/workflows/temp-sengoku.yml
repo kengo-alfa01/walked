@@ -1,5 +1,5 @@
-name: 戦国編・細川幽斎46／上杉景勝57／豊臣秀長33・計136件（非公開版）
-run-name: 'C93-136-OR1-6a5f14463a2c9413 #${{ github.run_number }}'
+name: 戦国編・丹羽長秀46／井伊直政44・計90件（本人専用）
+run-name: 'SENGOKU-NIWA46-II44 #${{ github.run_number }}'
 on:
   workflow_dispatch:
     inputs:
@@ -7,9 +7,9 @@ on:
         description: 対象ロット（main限定）
         type: choice
         required: true
-        options: ['C93-136-OR1-6a5f14463a2c9413']
+        options: ['SENGOKU-NIWA46-II44']
       publish_once:
-        description: 細川幽斎46件、上杉景勝57件、豊臣秀長33件の計136件を一度だけ公開指示します。配信には別途本人承認が必要です
+        description: 丹羽長秀46件・井伊直政44件の計90件を一度だけ公開指示します。配信には別途本人承認が必要です
         type: boolean
         required: true
         default: false
@@ -20,7 +20,7 @@ permissions:
   contents: read
 jobs:
   package:
-    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 3 && inputs.publish_once == true && inputs.lot == 'C93-136-OR1-6a5f14463a2c9413'
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 4 && inputs.publish_once == true && inputs.lot == 'SENGOKU-NIWA46-II44'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
@@ -29,7 +29,7 @@ jobs:
       deployments: read
       pages: read
     outputs:
-      artifact: ${{ steps.upload.outputs.artifact_id }}
+      artifact: ${{ steps.upload.outputs.artifact-id }}
       digest: ${{ steps.receipt.outputs.digest }}
       snapshot_sha: ${{ steps.gate.outputs.snapshot_sha }}
     steps:
@@ -42,19 +42,22 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 temp-sengoku/gate.py package
       - id: upload
-        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          path: ${{ runner.temp }}/temp-sengoku-stage
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          if-no-files-found: error
+          overwrite: false
           retention-days: 1
       - id: receipt
         env:
           GH_TOKEN: ${{ github.token }}
-          PACKAGE_ARTIFACT: ${{ steps.upload.outputs.artifact_id }}
+          PACKAGE_ARTIFACT: ${{ steps.upload.outputs.artifact-id }}
           PACKAGE_SNAPSHOT_SHA: ${{ steps.gate.outputs.snapshot_sha }}
         run: python3 temp-sengoku/gate.py receipt
   deploy:
     needs: package
-    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 3 && inputs.publish_once == true && inputs.lot == 'C93-136-OR1-6a5f14463a2c9413'
+    if: github.repository == 'kengo-alfa01/walked' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'kengo-alfa01' && github.triggering_actor == 'kengo-alfa01' && github.run_attempt == 1 && github.actor_id == '347297681' && github.run_number == 4 && inputs.publish_once == true && inputs.lot == 'SENGOKU-NIWA46-II44'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
@@ -85,7 +88,7 @@ jobs:
         run: python3 -c 'import os; assert os.environ["PAGES_URL"].rstrip("/")+"/"=="https://kengo-alfa01.github.io/walked/"'
   postflight:
     needs: [package, deploy]
-    if: github.run_attempt == 1 && github.run_number == 3
+    if: github.run_attempt == 1 && github.run_number == 4
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:

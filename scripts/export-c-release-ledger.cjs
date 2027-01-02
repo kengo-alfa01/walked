@@ -13,6 +13,8 @@ const sha256=s=>crypto.createHash('sha256').update(s,'utf8').digest('hex');
 core.validate(pkg,new Set(registry.areas.map(a=>a.code)),sha256);
 const sourceBlobSha=crypto.createHash('sha1')
   .update(Buffer.from('blob '+sourceBytes.length+'\0')).update(sourceBytes).digest('hex');
+const prior=JSON.parse(fs.readFileSync(path.join(root,'sengoku/v2/approved-c-20261217-three-99.json'),'utf8'));
+if(sha256(JSON.stringify(prior))!=='f9f2dc6da7e9baef5fe3a07d41747b8338b1a5015d0944f3afdcc73e7387685e')throw Error('prior changed');
 const items=[],seen=new Set();
 function add(kind,id,name,approval,personIds,pin){
  if(!approval || approval.user!=='公開OK' || !approval.sheetRow ||
@@ -22,19 +24,22 @@ function add(kind,id,name,approval,personIds,pin){
  if(seen.has(key))throw Error('Duplicate C record '+key);
  seen.add(key);
  items.push([kind,id,name,approval.sheetRow,approval.version,approval.sha256,
-   (Array.isArray(personIds)?personIds:[personIds]).filter(Boolean).join(';'),pin?1:0,pkg.version]);
+   (Array.isArray(personIds)?personIds:[personIds]).filter(Boolean).join(';'),pin?1:0,items.length<2659?prior.version:pkg.version]);
 }
-for(const p of pkg.people){
+for(const pkgPart of [prior,{people:pkg.people.slice(99),histories:pkg.histories.slice(1822),sites:pkg.sites.slice(639).concat(pkg.scoped.map(s=>({...s,siteId:[s.siteId,s.personIds[0],s.approval.version].join('@')})))}]){
+for(const p of pkgPart.people){
  add('人物紹介',p.personId,p.name,p.introduction.approval,p.personId,false);
  if(p.story) add('完成版ストーリー',p.personId,p.name,p.story.approval,p.personId,false);
 }
-for(const h of pkg.histories)add('経歴',h.historyId,h.title,h.approval,h.personId,false);
-for(const s of pkg.sites){
+for(const h of pkgPart.histories)add('経歴',h.historyId,h.title,h.approval,h.personId,false);
+for(const s of pkgPart.sites){
  if(s.publicPin && (!s.pinApproval || !Array.isArray(s.point) || s.point.length!==2))
   throw Error('Published pin missing approved location: '+s.siteId);
  // Content uses the latest ⑥-approved text; pin approval is independently retained.
  add('史跡',s.siteId,s.name,s.approval,s.personIds||[],s.publicPin);
 }
+}
+if(items.length!==2749)throw Error('ledger count');
 const csvCell=v=>{
  let s=String(v??'');
  if(/^[=+\-@]/.test(s))s="'"+s;
